@@ -32,6 +32,8 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("flow")) flow();
 		if (only.contains("gather")) gather();
 		if (only.contains("trip")) trip();
+		if (only.contains("night")) night();
+		if (only.contains("iron")) iron();
 		if (only.contains("nether")) nether();
 		if (only.contains("deep")) deep();
 		if (only.contains("ore")) ores();
@@ -578,7 +580,7 @@ public class BotTest implements FabricClientGameTest {
 			});
 
 			// 문 두 개 있는 집을 지나서만 갈 수 있음
-			server("fill 60 -60 60 66 -57 66 stone_bricks hollow");
+			server("fill 60 -61 60 66 -57 66 stone_bricks hollow");
 			server("setblock 63 -60 60 oak_door[half=lower,facing=south]");
 			server("setblock 63 -59 60 oak_door[half=upper,facing=south]");
 			server("tp @a 63.5 -60 63.5 0 0");
@@ -621,6 +623,65 @@ public class BotTest implements FabricClientGameTest {
 			int back = context.computeOnClient(mc -> mc.player.blockPosition().distManhattan(from));
 			check("먼 데서 집으로", back < 6, back + "칸 차이, " + t + "틱, " + state());
 		} finally {
+			close();
+		}
+	}
+
+	private void wild() {
+		world = context.worldBuilder().setUseConsistentSettings(false).adjustSettings(c -> {
+			c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL);
+			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
+			c.setSeed(System.getenv().getOrDefault("BOT_SEED", "nogada"));
+		}).create();
+		context.waitTicks(100);
+		server("tick rate 40");
+		server("time set day");
+		server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
+		context.waitTicks(20);
+		kit();
+		say("bot home");
+	}
+
+	/** 밤에 바깥에서 일하면서 살아남는지 */
+	private void night() {
+		wild();
+		try {
+			server("time set 13500");
+			server("give @a diamond_shovel");
+			say("bot wood 60");
+			int t = run(9000, 200);
+			check("밤에 벌목", health() > 0 && count("_log") >= 60, "원목 " + count("_log") + ", " + t + "틱, " + state());
+			context.takeScreenshot("night");
+			server("time set 13500");
+			say("bot dirt 60");
+			t = run(5000, 200);
+			check("밤에 흙", health() > 0 && count(":dirt") >= 60, "흙 " + count(":dirt") + ", " + t + "틱, " + state());
+			log("먹은 고기 " + (32 - count("cooked_beef")));
+		} finally {
+			close();
+		}
+	}
+
+	/** 철 캐면서 다른 광물도 캐고 돌은 버리기 */
+	private void iron() {
+		wild();
+		try {
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.otherOres = true;
+				dev.nogadabot.Config.dropJunk = true;
+			});
+			for (int i = 0; i < 20; i++) at("item replace entity @s container." + (12 + i) + " with minecraft:paper 1");
+			context.waitTicks(5);
+			say("bot mine 철 30");
+			context.waitTicks(300);
+			context.takeScreenshot("iron");
+			int t = run(16000, 400);
+			check("철", health() > 0 && count("raw_iron") >= 30, "철 " + count("raw_iron") + ", 석탄 " + count(":coal") + ", 구리 " + count("raw_copper") + ", 조약돌 " + count("cobblestone") + ", 종이 " + count("paper") + ", " + t + "틱, " + state());
+		} finally {
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.otherOres = false;
+				dev.nogadabot.Config.dropJunk = false;
+			});
 			close();
 		}
 	}

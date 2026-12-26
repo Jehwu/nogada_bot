@@ -17,7 +17,7 @@ final class GatherTask implements Task {
 	private enum Step { DIG, PICKUP, CHEST }
 
 	/** 이만큼 캘 때마다 떨어진 걸 주움 */
-	private static final int PICK_EVERY = 10;
+	private static final int PICK_EVERY = 20;
 
 	private final Bot bot;
 	private final Job.Kind kind;

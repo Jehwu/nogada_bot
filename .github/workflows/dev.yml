@@ -29,10 +29,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: flat, test: flat, seed: "1" }
           - { name: gather, test: gather, seed: "1" }
-          - { name: trip, test: trip, seed: "nogada" }
-          - { name: trip2, test: trip, seed: "777" }
+          - { name: night1, test: night, seed: "nogada" }
+          - { name: night2, test: night, seed: "777" }
+          - { name: iron1, test: iron, seed: "nogada" }
+          - { name: iron2, test: iron, seed: "777" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5
