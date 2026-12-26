@@ -1,0 +1,201 @@
+package dev.nogadabot;
+
+import dev.nogadabot.core.Grid;
+import dev.nogadabot.core.P;
+
+import net.minecraft.ChatFormatting;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.client.player.KeyboardInput;
+import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.client.resources.sounds.SimpleSoundInstance;
+import net.minecraft.network.chat.Component;
+import net.minecraft.sounds.SoundEvents;
+
+/** 전체 조종. 매 틱: 생존 먼저, 안전하면 작업 */
+public final class Bot {
+	public static final Bot INSTANCE = new Bot();
+
+	final Minecraft mc = Minecraft.getInstance();
+	final BotInput input = new BotInput();
+	final Look look = new Look(this);
+	final Hands hands = new Hands(this);
+	final Inv inv = new Inv(this);
+	private Survival survival;
+	McGrid grid;
+	private Task task;
+	private LocalPlayer body;
+	private ClientLevel world;
+	private boolean surviving;
+
+	private Bot() {}
+
+	LocalPlayer player() {
+		return mc.player;
+	}
+
+	ClientLevel level() {
+		return mc.level;
+	}
+
+	public boolean active() {
+		return task != null;
+	}
+
+	public Task task() {
+		return task;
+	}
+
+	public String status() {
+		return surviving ? survival.status() : task == null ? "" : task.status();
+	}
+
+	public boolean inDanger() {
+		return surviving && survival.danger();
+	}
+
+	/** 지금 발을 두고 있는 칸. 반블록이나 흙길 위면 그 윗칸 */
+	P here() {
+		LocalPlayer p = player();
+		int x = (int) Math.floor(p.getX());
+		int y = (int) Math.floor(p.getY() + 0.01);
+		int z = (int) Math.floor(p.getZ());
+		if ((grid.at(x, y, z) & Grid.OPEN) == 0) y++;
+		if (grid.stand(x, y, z) || !p.onGround()) return new P(x, y, z);
+		// 블록 끝에 걸쳐 서 있으면 실제로 딛고 있는 옆 칸
+		P best = new P(x, y, z);
+		double bestD = 0.85;
+		for (int dx = -1; dx <= 1; dx++) {
+			for (int dz = -1; dz <= 1; dz++) {
+				if (!grid.stand(x + dx, y, z + dz)) continue;
+				double d = Math.hypot(x + dx + 0.5 - p.getX(), z + dz + 0.5 - p.getZ());
+				if (d < bestD) {
+					bestD = d;
+					best = new P(x + dx, y, z + dz);
+				}
+			}
+		}
+		return best;
+	}
+
+	String dimension() {
+		return level().dimension().identifier().toString();
+	}
+
+	// ───────── 시작과 정지 ─────────
+
+	/** 작업 준비. 작업을 만들기 전에 불러야 함 */
+	void prepare() {
+		if (active()) halt();
+		world = level();
+		grid = new McGrid(world);
+		survival = new Survival(this);
+	}
+
+	void start(Task t) {
+		task = t;
+		surviving = false;
+		body = player();
+		input.clear();
+		body.input = input;
+	}
+
+	/** 작업을 이어받음 (생존 상태 유지) */
+	void change(Task t) {
+		task = t;
+	}
+
+	public void stop(String reason) {
+		if (!active()) return;
+		String title = task.title();
+		int done = task.done();
+		int total = task.total();
+		halt();
+		say(title + " 정지: " + reason + (total > 0 ? " (" + done + "/" + total + ")" : ""));
+		ding(false);
+	}
+
+	void finish(String message) {
+		halt();
+		say(message);
+		ding(true);
+	}
+
+	private void halt() {
+		task = null;
+		surviving = false;
+		input.clear();
+		if (mc.player != null) {
+			hands.release();
+			if (mc.player.input == input) mc.player.input = new KeyboardInput(mc.options);
+		}
+		Hooks.keepMining = false;
+		Hooks.keepUsing = false;
+	}
+
+	void say(String message) {
+		if (mc.player == null) return;
+		mc.gui.hud.getChat().addClientSystemMessage(Component.literal("[노가다 봇] ").withStyle(ChatFormatting.GOLD)
+				.append(Component.literal(message).withStyle(ChatFormatting.WHITE)));
+	}
+
+	private void ding(boolean good) {
+		if (!Config.sound) return;
+		var s = good ? SoundEvents.NOTE_BLOCK_BELL : SoundEvents.NOTE_BLOCK_BASS;
+		mc.getSoundManager().play(SimpleSoundInstance.forUI(s.value(), 1.0F, 0.8F));
+	}
+
+	// ───────── 매 틱 ─────────
+
+	public void tick() {
+		if (!active()) return;
+		LocalPlayer p = player();
+		if (p == null || level() == null) {
+			halt();
+			return;
+		}
+		if (p.isDeadOrDying()) {
+			stop("죽었어요. 죽은 곳은 " + new P(p.blockPosition().getX(), p.blockPosition().getY(), p.blockPosition().getZ()));
+			return;
+		}
+		if (p != body || level() != world || p.input != input) {
+			stop("월드나 차원이 바뀌었어요");
+			return;
+		}
+		if (mc.isPaused()) return;
+		if (Config.moveStops && userMoved()) {
+			stop("직접 움직임");
+			return;
+		}
+
+		grid.refresh();
+		look.begin();
+		hands.begin();
+		inv.tick();
+		input.clear();
+
+		boolean was = surviving;
+		surviving = survival.tick();
+		if (active() && !surviving) {
+			if (was) task.resume();
+			task.tick();
+		}
+		if (!active()) return;
+
+		if (inv.busy() && !inDanger()) input.clear();
+		hands.end();
+		look.apply();
+	}
+
+	private boolean userMoved() {
+		if (mc.gui.screen() != null) return false;
+		var o = mc.options;
+		return o.keyUp.isDown() || o.keyDown.isDown() || o.keyLeft.isDown() || o.keyRight.isDown() || o.keyJump.isDown()
+				|| o.keyAttack.isDown() || o.keyUse.isDown();
+	}
+
+	/** 쓸 도구가 없음: 집으로 돌아가서 정지 */
+	void toolGone(String what) {
+		task.leave("쓸 수 있는 " + what + "가 없어요");
+	}
+}
