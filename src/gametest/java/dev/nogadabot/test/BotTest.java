@@ -27,6 +27,7 @@ public class BotTest implements FabricClientGameTest {
 			mc.options.enableVsync().set(false);
 		});
 		if (only.contains("flat")) flat();
+		if (only.contains("ore")) ores();
 		if (only.contains("natural")) natural();
 		log("===== 결과 =====");
 		results.forEach(BotTest::log);
@@ -216,8 +217,8 @@ public class BotTest implements FabricClientGameTest {
 		context.waitTicks(2);
 		say("bot home go");
 		server("summon zombie 40.5 -60 65.5");
-		context.waitTicks(40);
-		check("최후의 수단", context.computeOnClient(mc -> mc.level == null || mc.player == null), state());
+		for (int i = 0; i < 40 && context.computeOnClient(mc -> mc.level != null); i++) context.waitTick();
+		check("최후의 수단", context.computeOnClient(mc -> mc.level == null), "서버에서 나감");
 	}
 
 	/** 굴 안에서 피가 적을 때 막고 회복하는지 */
@@ -249,6 +250,52 @@ public class BotTest implements FabricClientGameTest {
 		}
 		check("굴 막고 회복", closed && health() >= 14, "막음=" + closed + ", " + t + "틱, " + state());
 		context.runOnClient(mc -> Bot.INSTANCE.stop("다음 테스트"));
+	}
+
+	/** 광물을 촘촘히 박은 돌덩이에서, 굴에 드러난 광물을 빠뜨리지 않는지 */
+	private void ores() {
+		world = context.worldBuilder().adjustSettings(c -> c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL)).create();
+		try {
+			context.waitTicks(100);
+			server("tick rate 60");
+			server("tp @a 32 -38 32 270 0");
+			for (int y = -60; y <= -40; y += 7) server("fill 2 " + y + " 2 62 " + (y + 6) + " 62 deepslate");
+			for (int x = 4; x <= 60; x += 6) {
+				for (int z = 4; z <= 60; z += 6) {
+					// 2x2x1 광맥, 높이는 조금씩 다르게
+					int y = -59 + (x + z) / 6 % 4;
+					server("fill " + x + " " + y + " " + z + " " + (x + 1) + " " + y + " " + (z + 1) + " deepslate_diamond_ore");
+				}
+			}
+			server("setblock 40 -57 30 lava");
+			kit();
+			server("tp @a 32.5 -39 32.5 270 0");
+			context.waitTicks(20);
+			say("bot mine 다이아 60");
+			context.getInput().resizeWindow(160, 120);
+			int t = run(12000, 400);
+			int[] left = world.getServer().computeOnServer(s -> {
+				var l = s.overworld();
+				int exposed = 0;
+				int all = 0;
+				for (int x = 2; x <= 62; x++) for (int z = 2; z <= 62; z++) for (int y = -60; y <= -40; y++) {
+					var p = new net.minecraft.core.BlockPos(x, y, z);
+					if (!l.getBlockState(p).is(net.minecraft.world.level.block.Blocks.DEEPSLATE_DIAMOND_ORE)) continue;
+					all++;
+					for (var d : net.minecraft.core.Direction.values()) if (l.getBlockState(p.relative(d)).isAir()) {
+						exposed++;
+						log("드러났는데 남음 " + p);
+						break;
+					}
+				}
+				return new int[] {exposed, all};
+			});
+			check("드러난 광물 다 캐기", count(":diamond") >= 55 && left[0] <= 4, "다이아 " + count(":diamond") + ", 드러났는데 남은 것 " + left[0] + ", 안 드러난 것 " + (left[1] - left[0]) + ", " + t + "틱, " + state());
+		} finally {
+			context.runOnClient(mc -> Bot.INSTANCE.stop("테스트 끝"));
+			context.waitTicks(2);
+			world.close();
+		}
 	}
 
 	private void fight(String name, String mob, int n, int dist, int limit) {
