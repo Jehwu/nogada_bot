@@ -142,7 +142,7 @@ public final class Bot {
 	private void ding(boolean good) {
 		if (!Config.sound) return;
 		var s = good ? SoundEvents.NOTE_BLOCK_BELL : SoundEvents.NOTE_BLOCK_BASS;
-		mc.getSoundManager().play(SimpleSoundInstance.forUI(s.value(), 1.0F, 0.8F));
+		mc.getSoundManager().play(SimpleSoundInstance.forUI(s, 1.0F, 0.8F));
 	}
 
 	// ───────── 매 틱 ─────────

@@ -22,7 +22,7 @@ public final class NogadaBot implements ClientModInitializer {
 		stopKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.nogadabot.stop", InputConstants.KEY_K, category));
 		Commands.register();
 		ClientTickEvents.START_CLIENT_TICK.register(NogadaBot::tick);
-		HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("nogadabot", "status"), (graphics, delta) -> Hud.render(graphics));
+		HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("nogadabot", "status"), Hud::render);
 	}
 
 	private static void tick(Minecraft mc) {

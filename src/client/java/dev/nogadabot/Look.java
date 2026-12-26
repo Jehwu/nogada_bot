@@ -49,7 +49,7 @@ final class Look {
 		float y = yawTo(p.position(), new Vec3(x, p.getY(), z));
 		wanted = true;
 		yaw = y;
-		pitch = Mth.clamp(p.getXRot(), 5, 25);
+		pitch = Math.clamp(p.getXRot(), 5, 25);
 		return Math.abs(Mth.wrapDegrees(y - p.getYRot()));
 	}
 
@@ -61,7 +61,7 @@ final class Look {
 			ny += step(Mth.wrapDegrees(yaw - ny));
 			np += step(pitch - np);
 		}
-		np = Mth.clamp(np, -90, 90);
+		np = Math.clamp(np, -90, 90);
 		if (Config.enderman && staresAtEnderman(p, ny, np)) {
 			// 엔더맨 눈높이에서 벗어나게 고개를 숙임
 			np = Math.min(80, Math.max(np + MAX_TURN, 35));
@@ -74,7 +74,7 @@ final class Look {
 		if (Math.abs(diff) < 0.5f) return diff;
 		float s = diff * 0.65f;
 		if (Math.abs(s) < 1.5f) s = Math.copySign(Math.min(1.5f, Math.abs(diff)), diff);
-		return Mth.clamp(s, -MAX_TURN, MAX_TURN);
+		return Math.clamp(s, -MAX_TURN, MAX_TURN);
 	}
 
 	private boolean staresAtEnderman(LocalPlayer p, float ny, float np) {
