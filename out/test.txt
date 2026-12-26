@@ -1,0 +1,59 @@
+[21:57:12] [Render thread/INFO] (노가다 봇) B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[21:57:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[21:57:13] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[21:57:14] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (65, -60, 24)
+[21:57:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (65, -60, 24)
+[21:57:16] [Render thread/INFO] (노가다 봇) 구역 파기 시작할게요
+[21:57:16] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구역 파기 시작할게요
+[21:57:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 0/38 | Y -59 층 파는 중
+[21:57:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 3/38 | Y -59 층 파는 중
+[21:57:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 80 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 6/38 | Y -59 층 파는 중
+[21:57:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 9/38 | Y -59 층 파는 중
+[21:57:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 160 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 13/38 | Y -59 층 파는 중
+[21:57:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 16/38 | Y -59 층 파는 중
+[21:57:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 19/38 | Y -60 층 파는 중
+[21:57:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 280 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 22/38 | Y -60 층 파는 중
+[21:57:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 320 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 26/38 | Y -60 층 파는 중
+[21:57:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 29/38 | Y -60 층 파는 중
+[21:57:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 32/38 | Y -60 층 파는 중
+[21:57:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 440 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 35/38 | Y -60 층 파는 중
+[21:57:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 38/38 | Y -59 층 파는 중
+[21:57:40] [Render thread/INFO] (노가다 봇) 구역 파기 끝! 38개 팜 (24초 걸림, 블록 38개 캠)
+[21:57:40] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구역 파기 끝! 38개 팜 (24초 걸림, 블록 38개 캠)
+[21:57:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 485 (65.5 -60.0 12.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (12칸 남음)
+[21:57:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 520 (65.5 -60.0 21.7) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (3칸 남음)
+[21:57:42] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:57:42] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:57:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 530 (65.5 -60.0 23.7) 피 20 배고픔 20 정지 | 
+[21:57:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구멍 막기 witch : 막은 돌 1, 530틱, (65.5 -60.0 23.7) 피 20 배고픔 20 정지 | 
+[21:57:51] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[21:57:52] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (65, -60, 24)
+[21:57:52] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (65, -60, 24)
+[21:57:54] [Render thread/INFO] (노가다 봇) 구역 파기 시작할게요
+[21:57:54] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구역 파기 시작할게요
+[21:57:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 0/38 | Y -59 층 파는 중
+[21:57:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 0/38 | 구멍 막는 중
+[21:57:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 0/38 | Y -59 층 파는 중
+[21:57:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 0/38 | Y -59 층 파는 중
+[21:57:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 80 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 3/38 | Y -59 층 파는 중
+[21:58:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 6/38 | Y -59 층 파는 중
+[21:58:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 160 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 9/38 | Y -59 층 파는 중
+[21:58:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 13/38 | Y -59 층 파는 중
+[21:58:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 16/38 | Y -60 층 파는 중
+[21:58:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 280 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 19/38 | Y -60 층 파는 중
+[21:58:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 320 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 22/38 | Y -60 층 파는 중
+[21:58:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 26/38 | Y -60 층 파는 중
+[21:58:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 29/38 | Y -60 층 파는 중
+[21:58:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 440 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 32/38 | Y -60 층 파는 중
+[21:58:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (65.5 -60.0 12.5) 피 20 배고픔 20 구역 파기 35/38 | Y -59 층 파는 중
+[21:58:19] [Render thread/INFO] (노가다 봇) 구역 파기 끝! 38개 팜 (24초 걸림, 블록 38개 캠)
+[21:58:19] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구역 파기 끝! 38개 팜 (24초 걸림, 블록 38개 캠)
+[21:58:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 490 (65.5 -60.0 12.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (12칸 남음)
+[21:58:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 520 (65.5 -60.0 20.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (4칸 남음)
+[21:58:21] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:58:21] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:58:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 535 (65.5 -60.0 23.7) 피 20 배고픔 20 정지 | 
+[21:58:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구멍 막기 skeleton : 막은 돌 1, 535틱, (65.5 -60.0 23.7) 피 20 배고픔 20 정지 | 
+[21:58:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[21:58:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구멍 막기 witch : 막은 돌 1, 530틱, (65.5 -60.0 23.7) 피 20 배고픔 20 정지 | 
+[21:58:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구멍 막기 skeleton : 막은 돌 1, 535틱, (65.5 -60.0 23.7) 피 20 배고픔 20 정지 | 
