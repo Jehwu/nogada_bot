@@ -1,0 +1,2 @@
+-public net.minecraft.client.gui.components.EditBox
+-public net.minecraft.client.gui.screens.ChatScreen

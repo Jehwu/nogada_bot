@@ -245,7 +245,6 @@ final class Hands {
 		if (!p.isUsingItem()) bot.mc.gameMode.useItem(p, hand);
 	}
 
-	/** 조준이 몬스터에 맞고 쿨타임이 찼으면 때림. 플레이어는 절대 안 때림 */
 	/** 칼로 휩쓸면 같이 맞을 만한 곳에 몬스터가 아닌 누가 있는지 */
 	boolean bystander(Entity target, boolean onlyPlayers) {
 		var box = target.getBoundingBox().inflate(1.5, 0.5, 1.5);
@@ -259,6 +258,7 @@ final class Hands {
 		return false;
 	}
 
+	/** 조준이 몬스터에 맞고 쿨타임이 찼으면 때림. 플레이어는 절대 안 때림 */
 	boolean attack(Entity e) {
 		LocalPlayer p = bot.player();
 		if (e instanceof Player || !e.isAlive()) return false;
