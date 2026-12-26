@@ -842,6 +842,8 @@ public class BotTest implements FabricClientGameTest {
 		try {
 			context.waitTicks(100);
 			server("tick rate 60");
+			server("effect give @a resistance 30 4");
+			server("effect give @a fire_resistance 30");
 			server("execute in minecraft:the_nether run tp @a 8.5 60 8.5");
 			context.waitTicks(100);
 			server("execute in minecraft:the_nether run fill 5 58 5 12 63 12 netherrack hollow");

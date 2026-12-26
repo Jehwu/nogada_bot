@@ -29,9 +29,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: neth1, test: nether, seed: "77" }
-          - { name: neth2, test: nether, seed: "5" }
           - { name: neth3, test: nether, seed: "abc" }
+          - { name: nat1, test: natural, seed: "777" }
+          - { name: nat2, test: natural, seed: "nogada" }
           - { name: nat3, test: natural, seed: "555" }
           - { name: nat4, test: natural, seed: "abc" }
           - { name: nat5, test: natural, seed: "2026" }

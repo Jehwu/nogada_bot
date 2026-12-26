@@ -46,7 +46,7 @@
 	"nogadabot.config.storeAfter": "끝나면 상자에 넣기",
 	"nogadabot.config.storeAfter.tip": "작업이 끝날 때마다 캔 것들을 보관 상자에 넣고 다음으로 넘어가요.",
 	"nogadabot.config.dropJunk": "돌 버리기",
-	"nogadabot.config.dropJunk.tip": "인벤이 차면 조약돌, 흙 같은 걸 버려서 상자까지 안 가도 돼요.",
+	"nogadabot.config.dropJunk.tip": "인벤이 차면 조약돌, 흙 같은 걸 버려서 상자까지 안 가도 돼요. 상자를 지정 안 했으면 꺼 놔도 버려요.",
 	"nogadabot.config.reuseMine": "전에 판 굴 쓰기",
 	"nogadabot.config.reuseMine.tip": "근처에 전에 판 굴이 있으면 새로 안 파고 거기로 내려가요.",
 	"nogadabot.config.homeAfter": "끝나면 집으로",

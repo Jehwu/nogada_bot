@@ -8,6 +8,7 @@ import dev.nogadabot.core.Goal;
 import dev.nogadabot.core.Grid;
 import dev.nogadabot.core.Guard;
 import dev.nogadabot.core.P;
+import dev.nogadabot.core.PathSearch;
 import dev.nogadabot.core.Sight;
 import dev.nogadabot.core.Trail;
 import dev.nogadabot.core.Tunnel;
@@ -387,6 +388,23 @@ final class MineTask implements Task {
 		return false;
 	}
 
+	/** 어두운 동굴에는 몬스터가 있으니 조금 돌더라도 돌 속으로 파고 감 */
+	private PathSearch.Cost caves() {
+		PathSearch.Cost seen = bot.avoid();
+		Set<P> own = new HashSet<>(trail.toFace());
+		return (x, y, z) -> {
+			double c = seen == null ? 0 : seen.at(x, y, z);
+			if (cave(own, x, y, z)) c += 5;
+			for (int[] d : new int[][] {{1, 0}, {-1, 0}, {0, 1}, {0, -1}}) if (cave(own, x + d[0], y, z + d[1])) c += 1.5;
+			return c;
+		};
+	}
+
+	private boolean cave(Set<P> own, int x, int y, int z) {
+		return bot.grid.open(x, y, z) && !own.contains(new P(x, y, z))
+				&& bot.level().getBrightness(LightLayer.SKY, new net.minecraft.core.BlockPos(x, y, z)) == 0;
+	}
+
 	private void fullInventory() {
 		if (!ChestRun.ready(bot)) {
 			leave(ChestRun.fullMessage());
@@ -428,7 +446,8 @@ final class MineTask implements Task {
 	/** 인벤이 거의 찼으면 지나온 쪽으로 돌을 던져 버림. 버리는 중이면 true */
 	private boolean dump(P here) {
 		if (!dumping) {
-			if (!Config.dropJunk || bot.inv.freeSlots() > 3 || bot.inv.junkSlot() < 0 || !bot.player().onGround()) return false;
+			// 상자가 없으면 멈추는 것보다 돌을 버리고 계속 캐는 게 나음
+			if (!Config.dropJunk && ChestRun.ready(bot) || bot.inv.freeSlots() > 3 || bot.inv.junkSlot() < 0 || !bot.player().onGround()) return false;
 			dumping = true;
 			dumpTimer = 0;
 		}
@@ -606,7 +625,7 @@ final class MineTask implements Task {
 			P v = vein;
 			boolean far = v.dist(here) > 6;
 			// 멀면 굴을 파고 가는 거라 지나온 길 바닥도 지킴
-			walker.go(Goal.tunnelTo(bot.grid, v, 4.2), far ? firm : soft, true, 1, far ? 30000 : 4000, null);
+			walker.go(Goal.tunnelTo(bot.grid, v, 4.2), far ? firm : soft, true, 1, far ? 30000 : 4000, far ? caves() : null);
 		}
 		switch (walker.tick()) {
 			case FAIL -> {
