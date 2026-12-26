@@ -19,12 +19,14 @@ final class DeathTask implements Task {
 	private Step step;
 	private boolean going;
 	private boolean dig;
+	private boolean second;
 
 	DeathTask(Bot bot, P spot) {
 		this.bot = bot;
 		this.spot = spot;
 		this.walker = new Walker(bot);
 		this.pickup = new Pickup(bot, s -> true, false);
+		this.pickup.radius = 14;
 		Mines.Mine mine = Mines.through(bot.dimension(), spot, 10);
 		if (mine != null && bot.here().dist(spot) > 16) {
 			int best = 0;
@@ -56,7 +58,14 @@ final class DeathTask implements Task {
 			}
 		}
 		if (step == Step.PICKUP) {
-			if (pickup.tick()) bot.finish("죽은 곳에서 물건을 주웠어요");
+			if (!pickup.tick()) return;
+			// 흩어져서 놓친 게 있을 수 있으니 한 번 더 둘러봄
+			if (second) {
+				bot.finish("죽은 곳에서 물건을 주웠어요");
+			} else {
+				second = true;
+				pickup.again();
+			}
 			return;
 		}
 		switch (walker.tick()) {

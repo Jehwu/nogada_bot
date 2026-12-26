@@ -382,7 +382,10 @@ final class Survival {
 	private Boolean ranged(Threat r, Threat near) {
 		LocalPlayer p = bot.player();
 		if (r.dist < 4 && Config.fight) return fight(r, with(name(r)) + " 싸우는 중");
-		boolean drawing = r.mob.isUsingItem() || r.mob.isAggressive();
+		// 마녀는 활 쏘는 몬스터와 달리 공격 중인지 표시가 없고, 물약은 방패로 못 막음
+		boolean witch = r.mob.getType().toString().contains("witch");
+		boolean drawing = r.mob.isUsingItem() || r.mob.isAggressive() || witch;
+		if (witch && Config.fight && r.dist < 12) return fight(r, with(name(r)) + " 싸우는 중");
 		if (bot.inv.hasShield()) {
 			// 활을 당기면 막고, 아니면 다가가서 싸움
 			if (r.mob.isUsingItem() && r.mob.getTicksUsingItem() > 6 || p.isBlocking() && blockTimer > 0) {
@@ -586,7 +589,8 @@ final class Survival {
 	/** 굴에서 못 닿는 몬스터가 이쪽을 보고 있으면, 그 사이 구멍을 돌로 막음 */
 	private void startPlug(Threat t) {
 		if (!Config.seal || t.dist > 16 || !bot.player().onGround() || bot.inv.count(Inv::isFiller) < 4) return;
-		if (bot.level().getBrightness(net.minecraft.world.level.LightLayer.SKY, bot.player().blockPosition()) > 0) return;
+		// 머리 위가 막힌 굴 안에서만
+		if ((bot.grid.at(bot.here().add(0, 2, 0)) & Grid.OPEN) != 0) return;
 		if (plugged.merge(t.mob.getId(), 1, Integer::sum) > 2) return;
 		P at = plugCell(t.mob);
 		if (at == null) return;

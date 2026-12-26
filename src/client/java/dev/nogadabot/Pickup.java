@@ -38,6 +38,12 @@ final class Pickup {
 		walker.stop();
 	}
 
+	/** 못 주워서 건너뛴 것까지 처음부터 다시 */
+	void again() {
+		reset();
+		skip.clear();
+	}
+
 	/** 다 주웠으면 true */
 	boolean tick() {
 		if (settle > 0) {
