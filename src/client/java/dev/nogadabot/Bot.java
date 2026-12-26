@@ -18,7 +18,7 @@ import net.minecraft.sounds.SoundEvents;
 /** 전체 조종. 매 틱: 생존 먼저, 안전하면 작업 */
 public final class Bot {
 	public static final Bot INSTANCE = new Bot();
-	private static final Logger LOG = LoggerFactory.getLogger("노가다 봇");
+	static final Logger LOG = LoggerFactory.getLogger("노가다 봇");
 
 	final Minecraft mc = Minecraft.getInstance();
 	final BotInput input = new BotInput();

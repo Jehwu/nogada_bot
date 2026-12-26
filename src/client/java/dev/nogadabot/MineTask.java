@@ -150,7 +150,8 @@ final class MineTask implements Task {
 		boolean moved = !here.equals(lastHere);
 		lastHere = here;
 		if (mining()) {
-			if (moved && bot.player().onGround() && bot.grid.stand(here.x(), here.y(), here.z())) trail.step(here);
+			// 계단을 내려올 땐 공중에서 칸이 바뀌므로, 땅에 닿은 뒤에 기록
+			if (bot.player().onGround() && !here.equals(trail.last()) && bot.grid.stand(here.x(), here.y(), here.z())) trail.step(here);
 			if (done() >= total && step != Step.PICKUP) {
 				leave("채굴 끝! " + ore.label + " " + done() + "개");
 				return;

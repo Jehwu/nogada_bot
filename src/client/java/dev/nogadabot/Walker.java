@@ -158,7 +158,7 @@ final class Walker {
 		boolean ok = search.found();
 		if (route != null) {
 			if (!ok) {
-				retry();
+				retry("길 없음");
 				return;
 			}
 			P join = found.get(found.size() - 1);
@@ -189,8 +189,9 @@ final class Walker {
 	}
 
 	/** 길이 틀어졌을 때 다시 */
-	private void retry() {
+	private void retry(String why) {
 		retries++;
+		Bot.LOG.debug("길 다시 찾기 {}: {} (위치 {}, 다음 {})", retries, why, bot.here(), index < path.size() ? path.get(index) : null);
 		if (retries > 5) {
 			state = State.FAIL;
 			return;
@@ -219,7 +220,7 @@ final class Walker {
 		// 가는 길에 용암이나 아픈 블록이 생겼으면 다시
 		int feet = grid.at(to);
 		if ((feet & (Grid.LAVA | Grid.HURT | Grid.UNLOADED)) != 0) {
-			retry();
+			retry("아픈 블록");
 			return;
 		}
 
@@ -246,7 +247,7 @@ final class Walker {
 			}
 			if ((f & Grid.OPEN) != 0) continue;
 			if (!dig || !diggable(c)) {
-				retry();
+				retry("막힌 칸");
 				return;
 			}
 			// 칸 가운데에 서서 캠
@@ -258,7 +259,7 @@ final class Walker {
 				return;
 			}
 			switch (bot.hands.dig(c)) {
-				case FAIL -> retry();
+				case FAIL -> retry("못 캠");
 				case NO_TOOL -> {
 					noTool = true;
 					state = State.FAIL;
@@ -271,17 +272,17 @@ final class Walker {
 
 		// 가려는 칸 바닥이 사라졌으면 다시
 		if (!grid.stand(to.x(), to.y(), to.z())) {
-			retry();
+			retry("바닥 없음");
 			return;
 		}
 
 		if (++still > 50) {
 			still = 0;
-			retry();
+			retry("제자리");
 			return;
 		}
 		if (d > 3.5 || p.getY() < Math.min(from.y(), to.y()) - 1.3 && !p.isInWater()) {
-			retry();
+			retry("경로 이탈");
 			return;
 		}
 
@@ -334,7 +335,7 @@ final class Walker {
 		BlockState s = bot.grid.state(c);
 		if (!s.hasProperty(BlockStateProperties.OPEN) || s.getValue(BlockStateProperties.OPEN)) return false;
 		if (doorDelay == 0 && bot.hands.clickVisible(c)) doorDelay = 12;
-		if (++still > 60) retry();
+		if (++still > 60) retry("문");
 		return true;
 	}
 }

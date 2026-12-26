@@ -74,7 +74,7 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(5);
 			String s = state();
 			String key = s.substring(s.indexOf('|') + 1);
-			key = key.replaceAll("\\d+칸", "");
+			key = key.replaceAll("\\d+칸|Y -?\\d+", "");
 			if (!key.equals(last) || t % logEvery == 0) {
 				log(t + " " + s);
 				last = key;
@@ -176,12 +176,12 @@ public class BotTest implements FabricClientGameTest {
 		server("tp @a 65.5 -60 24.5 180 0");
 		context.waitTicks(10);
 		say("bot home");
-		server("tp @a 65.5 -60 20.5 180 0");
-		context.waitTicks(5);
-		say("bot home go");
-		server("effect give @a hunger 10 40");
+		server("tp @a 65.5 -60 2.5 0 0");
+		context.waitTicks(80);
 		server("damage @a 13");
-		server("summon zombie 65.5 -60 8.5 {PersistenceRequired:1b,Tags:[\"z\"]}");
+		context.waitTicks(3);
+		say("bot home go");
+		server("summon zombie 65.5 -60 14.5 {PersistenceRequired:1b,Tags:[\"z\"]}");
 		boolean closed = false;
 		int t = 0;
 		for (; t < 1500; t += 5) {
