@@ -6,6 +6,22 @@ permissions:
   contents: write
 concurrency: { group: dev, cancel-in-progress: true }
 jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - id: f
+        run: "[ -f probe.txt ] && echo y=1 >> $GITHUB_OUTPUT || true"
+      - if: steps.f.outputs.y
+        uses: actions/setup-java@v5
+        with: { java-version: '25', distribution: 'microsoft' }
+      - if: steps.f.outputs.y
+        run: |
+          chmod +x gradlew; mkdir out; ./gradlew compileClientJava > /dev/null 2>&1 || true
+          CP=$(find ~/.gradle/caches .gradle -name '*.jar' | grep -iE 'minecraft|mojang|joml|brigadier|fastutil|datafixer|authlib' | tr '\n' ':')
+          while read o c; do echo "=== $c"; javap $o -cp "$CP" "$c" 2>&1 | sed 's/net\.minecraft\.//g;s/java\.lang\.//g'; done < probe.txt > out/api.txt
+          git config user.name ci; git config user.email ci@users.noreply.github.com
+          git checkout -q --orphan tmp; git rm -rfq --cached .; git add -f out; git commit -qm "$GITHUB_SHA"; git push -qf origin tmp:refs/heads/ci-logs
   test:
     runs-on: ubuntu-24.04
     timeout-minutes: 50
