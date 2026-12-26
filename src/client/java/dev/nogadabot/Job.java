@@ -9,6 +9,9 @@ public record Job(Kind kind, Ore ore, int count) {
 	public enum Kind {
 		MINE("채굴", "iron_pickaxe", "광물을 캐요."),
 		WOOD("벌목", "oak_log", "근처 나무에서 손이 닿는 원목만 캐요."),
+		SAND("모래", "sand", "근처 땅 위의 모래를 겉에서부터 얕게 캐요."),
+		GRAVEL("자갈", "gravel", "근처 땅 위의 자갈을 겉에서부터 얕게 캐요."),
+		DIRT("흙", "dirt", "근처 땅의 흙을 겉에서부터 얕게 캐요. 건물 근처는 안 건드려요."),
 		FARM("농사", "wheat", "다 자란 밀, 당근, 감자, 비트를 캐고 다시 심어요."),
 		FISH("낚시", "fishing_rod", "물을 바라보고 시작하면 낚시를 해요."),
 		DIG("구역 파기", "iron_shovel", "두 모서리로 정한 구역을 위에서부터 파요."),

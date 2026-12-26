@@ -190,6 +190,24 @@ public final class Bot {
 	}
 
 	private void nextOrHome(String reason) {
+		if (Config.storeAfter && ChestRun.ready(this) && StoreTask.anything(this)) {
+			prepare();
+			P at = here();
+			if (grid.stand(at.x(), at.y(), at.z())) {
+				start(new StoreTask(this, true), null);
+				return;
+			}
+		}
+		moveOn();
+	}
+
+	/** 작업을 끝내고 상자에 넣은 뒤 */
+	void afterStore() {
+		halt();
+		moveOn();
+	}
+
+	private void moveOn() {
 		if (Jobs.next()) return;
 		Config.Place home = Config.place("home");
 		if (!Config.homeAfter || home == null || !home.dimension().equals(dimension())) return;

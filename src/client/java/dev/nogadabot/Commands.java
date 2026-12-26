@@ -37,6 +37,9 @@ final class Commands {
 					.executes(c -> openMenu())
 					.then(mine)
 					.then(job("wood", Job.Kind.WOOD, null))
+					.then(job("sand", Job.Kind.SAND, null))
+					.then(job("gravel", Job.Kind.GRAVEL, null))
+					.then(job("dirt", Job.Kind.DIRT, null))
 					.then(job("farm", Job.Kind.FARM, null))
 					.then(job("fish", Job.Kind.FISH, null))
 					.then(job("hunt", Job.Kind.HUNT, null))
@@ -48,6 +51,10 @@ final class Commands {
 							.executes(c -> setHome())
 							.then(ClientCommands.literal("go").executes(c -> goHome())))
 					.then(ClientCommands.literal("chest").executes(c -> setChest()))
+					.then(ClientCommands.literal("store").executes(c -> store()))
+					.then(ClientCommands.literal("goto").then(ClientCommands.argument("x", IntegerArgumentType.integer())
+							.then(ClientCommands.argument("z", IntegerArgumentType.integer())
+									.executes(c -> go(IntegerArgumentType.getInteger(c, "x"), IntegerArgumentType.getInteger(c, "z"))))))
 					.then(ClientCommands.literal("death").executes(c -> goDeath()))
 					.then(ClientCommands.literal("resume").executes(c -> Jobs.resume() ? 1 : 0))
 					.then(ClientCommands.literal("stop").executes(c -> stop()))
@@ -68,10 +75,11 @@ final class Commands {
 	private static int help() {
 		Bot b = Bot.INSTANCE;
 		b.say("/bot : 메뉴 열기 (단축키 " + NogadaBot.menuKey.getTranslatedKeyMessage().getString() + ")");
-		b.say("/bot mine <광물> [개수] · /bot wood · farm · fish · hunt [개수] (0이면 끝없이)");
+		b.say("/bot mine <광물> [개수] · /bot wood · sand · gravel · dirt · farm · fish · hunt [개수] (0이면 끝없이)");
 		b.say("/bot dig 1, /bot dig 2 : 바라보는 블록을 모서리로 · /bot dig : 구역 파기");
 		b.say("/bot smelt : 갖고 있는 원석과 날고기 굽기");
-		b.say("/bot home : 여기를 집으로 · /bot home go : 집으로 가기 · /bot chest : 바라보는 상자 지정");
+		b.say("/bot home : 여기를 집으로 · /bot home go : 집으로 가기 · /bot goto <x> <z> : 좌표로 가기");
+		b.say("/bot chest : 바라보는 상자 지정 · /bot store : 캔 것들 상자에 넣기");
 		b.say("/bot resume : 이어서 하기 · /bot death : 죽은 곳으로 · /bot stop : 정지 · /bot config : 설정");
 		return 1;
 	}
@@ -96,6 +104,7 @@ final class Commands {
 			b.say("다른 차원에 있어요 (" + at.pos() + ")");
 			return 0;
 		}
+		if (!Jobs.onGround()) return 0;
 		b.prepare();
 		b.start(task.apply(at.pos()), null);
 		b.say(say);
@@ -110,6 +119,29 @@ final class Commands {
 	static int goDeath() {
 		Bot b = Bot.INSTANCE;
 		return travel("death", "기억해 둔 죽은 곳이 없어요", p -> new DeathTask(b, p), "죽은 곳으로 갈게요");
+	}
+
+	/** x, z만 정해서 걸어가기 */
+	static int go(int x, int z) {
+		Bot b = Bot.INSTANCE;
+		if (!Jobs.onGround()) return 0;
+		b.prepare();
+		b.start(new GoTask(b, new P(x, b.here().y(), z), true), null);
+		b.say(x + ", " + z + " 로 갈게요");
+		return 1;
+	}
+
+	static int store() {
+		Bot b = Bot.INSTANCE;
+		if (Config.chests().stream().noneMatch(c -> c.dimension().equals(b.dimension()))) {
+			b.say("보관 상자가 없어요. 상자를 바라보고 /bot chest 를 먼저 써 주세요");
+			return 0;
+		}
+		if (!Jobs.onGround()) return 0;
+		b.prepare();
+		b.start(new StoreTask(b, false), null);
+		b.say("상자에 넣으러 갈게요");
+		return 1;
 	}
 
 	private static P lookingAt() {

@@ -34,6 +34,7 @@ public final class Config {
 	public static boolean otherOres = false;
 	public static boolean deposit = true;
 	public static boolean restock = true;
+	public static boolean storeAfter = false;
 	public static boolean torch = true;
 	public static boolean dropJunk = false;
 	public static boolean reuseMine = true;
@@ -76,6 +77,7 @@ public final class Config {
 		otherOres = flag(p, "otherOres", otherOres);
 		deposit = flag(p, "deposit", deposit);
 		restock = flag(p, "restock", restock);
+		storeAfter = flag(p, "storeAfter", storeAfter);
 		torch = flag(p, "torch", torch);
 		dropJunk = flag(p, "dropJunk", dropJunk);
 		reuseMine = flag(p, "reuseMine", reuseMine);
@@ -106,6 +108,7 @@ public final class Config {
 		p.setProperty("otherOres", "" + otherOres);
 		p.setProperty("deposit", "" + deposit);
 		p.setProperty("restock", "" + restock);
+		p.setProperty("storeAfter", "" + storeAfter);
 		p.setProperty("torch", "" + torch);
 		p.setProperty("dropJunk", "" + dropJunk);
 		p.setProperty("reuseMine", "" + reuseMine);

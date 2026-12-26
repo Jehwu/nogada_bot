@@ -23,7 +23,7 @@ import net.minecraft.world.phys.HitResult;
 public class MenuScreen extends Screen {
 	private static final Identifier SELECTION = Identifier.withDefaultNamespace("hud/hotbar_selection");
 	private static final int W = 220;
-	private static final int H = 210;
+	private static final int H = 232;
 	private static final int DARK = 0xFF404040;
 
 	/** 마지막에 고른 것을 기억 */
@@ -115,6 +115,11 @@ public class MenuScreen extends Screen {
 			onClose();
 			bot.stop("메뉴");
 		});
+		button("상자에 넣기", n == 0 ? "먼저 상자를 지정해 주세요." : "캔 것들을 지금 상자에 넣어요. 도구와 음식은 그대로 둬요.", 11, 204, 98, n > 0, () -> {
+			onClose();
+			Commands.store();
+		});
+		button("좌표로 가기", null, 111, 204, 98, true, () -> minecraft.gui.setScreen(new GoScreen(this)));
 		button("설정", null, 144, 182, 65, true, () -> minecraft.gui.setScreen(new SettingsScreen(this)));
 	}
 
@@ -204,7 +209,7 @@ public class MenuScreen extends Screen {
 	// ───────── 그리기 ─────────
 
 	/** 바닐라 상자 화면과 같은 회색 판 */
-	private static void panel(GuiGraphicsExtractor g, int x, int y, int w, int h) {
+	static void panel(GuiGraphicsExtractor g, int x, int y, int w, int h) {
 		g.fill(x + 2, y, x + w - 3, y + 1, 0xFF000000);
 		g.fill(x + 3, y + h - 1, x + w - 2, y + h, 0xFF000000);
 		g.fill(x, y + 2, x + 1, y + h - 3, 0xFF000000);
@@ -231,8 +236,8 @@ public class MenuScreen extends Screen {
 		int mx = g.mouseX();
 		int my = g.mouseY();
 		Bot bot = Bot.INSTANCE;
-		g.text(font, "노가다 봇", left + 11, top + 6, DARK, false);
-		String now = bot.active() ? bot.task().title() + " 중" : "쉬는 중";
+		g.text(font, "노가다 봇 - " + picked.text(), left + 11, top + 6, DARK, false);
+		String now = bot.active() ? "일하는 중" : "쉬는 중";
 		g.text(font, now, left + W - 11 - font.width(now), top + 6, DARK, false);
 
 		List<Component> tip = null;
@@ -253,7 +258,6 @@ public class MenuScreen extends Screen {
 				g.blitSprite(GuiPipeline.TEXTURED, SELECTION, slotX(i) - 3, slotY(i) - 3, 24, 23);
 			}
 		}
-		g.text(font, picked.text(), left + 11 + 6 * 18 + 7, top + 41, DARK, false);
 
 		if (picked.kind() == Job.Kind.DIG) {
 			String size = DigTask.size();

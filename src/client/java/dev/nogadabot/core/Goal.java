@@ -35,6 +35,23 @@ public interface Goal {
 		};
 	}
 
+	/** 높이는 상관없이 그 자리 근처 */
+	static Goal column(P p, double r) {
+		return new Goal() {
+			@Override
+			public boolean done(int x, int y, int z) {
+				double dx = x - p.x();
+				double dz = z - p.z();
+				return dx * dx + dz * dz <= r * r + 0.01;
+			}
+
+			@Override
+			public double left(int x, int y, int z) {
+				return Math.max(0, octile(x - p.x(), z - p.z()) - r);
+			}
+		};
+	}
+
 	/** 멀리 있는 블록까지 굴을 파고 갈 때. 파는 비용에 맞춰 어림값을 키워서 곧장 감 */
 	static Goal tunnelTo(Grid g, P target, double reach) {
 		Goal near = reach(g, target, reach);

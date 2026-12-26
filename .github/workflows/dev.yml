@@ -30,9 +30,9 @@ jobs:
       matrix:
         include:
           - { name: flat, test: flat, seed: "1" }
-          - { name: extra, test: extra, seed: "1" }
-          - { name: flow, test: flow, seed: "1" }
-          - { name: nether, test: nether, seed: "nogada" }
+          - { name: gather, test: gather, seed: "1" }
+          - { name: trip, test: trip, seed: "nogada" }
+          - { name: trip2, test: trip, seed: "777" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5

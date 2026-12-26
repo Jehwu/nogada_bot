@@ -40,6 +40,7 @@ public class SettingsScreen extends OptionsSubScreen {
 				toggle("otherOres", Config.otherOres, v -> Config.otherOres = v),
 				toggle("deposit", Config.deposit, v -> Config.deposit = v),
 				toggle("restock", Config.restock, v -> Config.restock = v),
+				toggle("storeAfter", Config.storeAfter, v -> Config.storeAfter = v),
 				toggle("torch", Config.torch, v -> Config.torch = v),
 				toggle("dropJunk", Config.dropJunk, v -> Config.dropJunk = v),
 				toggle("reuseMine", Config.reuseMine, v -> Config.reuseMine = v),

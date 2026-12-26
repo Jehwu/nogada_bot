@@ -106,14 +106,19 @@ public final class Jobs {
 		return start(last);
 	}
 
+	/** 날거나 뭘 타고 있지 않은지 */
+	static boolean onGround() {
+		LocalPlayer p = Bot.INSTANCE.player();
+		if (p == null) return false;
+		if (!p.isSpectator() && !p.getAbilities().flying && !p.isPassenger()) return true;
+		Bot.INSTANCE.say("땅에 서 있을 때만 시작할 수 있어요");
+		return false;
+	}
+
 	public static boolean start(Job job) {
 		Bot b = Bot.INSTANCE;
 		LocalPlayer p = b.player();
-		if (p == null) return false;
-		if (p.isSpectator() || p.getAbilities().flying || p.isPassenger()) {
-			b.say("땅에 서 있을 때만 시작할 수 있어요");
-			return false;
-		}
+		if (p == null || !onGround()) return false;
 		Ore ore = job.ore();
 		if (job.kind() == Job.Kind.MINE && b.level().dimension() != (ore.nether() ? Level.NETHER : Level.OVERWORLD)) {
 			b.say(ore.label + " 채굴은 " + (ore.nether() ? "네더" : "오버월드") + "에서만 돼요");
@@ -134,6 +139,7 @@ public final class Jobs {
 				yield new MineTask(b, ore, job.count());
 			}
 			case WOOD -> new WoodTask(b, job.count());
+			case SAND, GRAVEL, DIRT -> new GatherTask(b, job.kind(), job.count());
 			case FARM -> new FarmTask(b, job.count());
 			case FISH -> FishTask.create(b, job.count());
 			case DIG -> DigTask.create(b);
