@@ -1,0 +1,43 @@
+[20:00:40] [Render thread/INFO] (노가다 봇) B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[20:00:40] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[20:00:43] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[20:00:44] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (-10, 73, -1)
+[20:00:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (-10, 73, -1)
+[20:00:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 시작 (-9.5 73.0 -0.5) 피 20 배고픔 20 정지 | 
+[20:00:44] [Render thread/INFO] (노가다 봇) 290, -201 로 갈게요
+[20:00:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 290, -201 로 갈게요
+[20:00:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (-9.5 73.0 -0.5) 피 20 배고픔 20 좌표로 가기 0/0 | 길 찾는 중
+[20:00:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 35 (-9.5 73.0 -0.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (361칸 남음)
+[20:01:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (25.9 64.0 -40.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (310칸 남음)
+[20:01:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (71.8 64.0 -86.6) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (247칸 남음)
+[20:01:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1090 (127.6 69.0 -95.5) 피 20 배고픔 20 좌표로 가기 0/0 | 길 찾는 중
+[20:01:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1130 (127.5 69.0 -95.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (194칸 남음)
+[20:01:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (133.0 70.0 -106.9) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (183칸 남음)
+[20:02:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (170.0 69.0 -164.6) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (126칸 남음)
+[20:02:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (224.7 68.0 -173.6) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (71칸 남음)
+[20:02:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (266.5 76.0 -204.8) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (24칸 남음)
+[20:03:13] [Render thread/INFO] (노가다 봇) 도착했어요 (288, 96, -201)
+[20:03:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (288, 96, -201)
+[20:03:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2720 (288.5 96.0 -200.4) 피 20 배고픔 20 정지 | 
+[20:03:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 먼 좌표로 : 2칸 차이, 2720틱, (288.5 96.0 -200.4) 피 20 배고픔 20 정지 | 
+[20:03:13] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[20:03:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[20:03:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (288.5 96.0 -200.4) 피 20 배고픔 20 집으로 가기 0/0 | 길 찾는 중
+[20:03:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 35 (288.5 96.0 -200.4) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (359칸 남음)
+[20:03:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (259.3 69.8 -191.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (330칸 남음)
+[20:03:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (195.5 63.1 -162.4) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (261칸 남음)
+[20:04:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (160.4 63.0 -115.7) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (205칸 남음)
+[20:04:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1215 (160.5 63.0 -112.3) 피 20 배고픔 20 집으로 가기 0/0 | 길 찾는 중
+[20:04:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1255 (160.4 63.0 -112.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (204칸 남음)
+[20:04:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (90.6 70.0 -91.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (135칸 남음)
+[20:04:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (48.6 62.1 -54.6) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (79칸 남음)
+[20:05:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2205 (32.6 66.0 -32.4) 피 20 배고픔 20 집으로 가기 0/0 | 길 찾는 중
+[20:05:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2210 (31.6 66.4 -32.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (52칸 남음)
+[20:05:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (8.8 74.0 -17.8) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (25칸 남음)
+[20:05:24] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[20:05:24] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[20:05:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2520 (-8.5 74.0 -1.5) 피 20 배고픔 20 정지 | 
+[20:05:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 먼 데서 집으로 : 3칸 차이, 2520틱, (-8.5 74.0 -1.5) 피 20 배고픔 20 정지 | 
+[20:05:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[20:05:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 먼 좌표로 : 2칸 차이, 2720틱, (288.5 96.0 -200.4) 피 20 배고픔 20 정지 | 
+[20:05:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 먼 데서 집으로 : 3칸 차이, 2520틱, (-8.5 74.0 -1.5) 피 20 배고픔 20 정지 | 
