@@ -23,7 +23,7 @@ final class GoTask implements Task {
 	public void tick() {
 		if (!started) {
 			started = true;
-			walker.go(Goal.near(to, 1.5), bot.grid, false, 3, 60000, null);
+			walker.go(Goal.near(to, 1.5), bot.grid, false, 3, 60000, bot.avoid());
 		}
 		switch (walker.tick()) {
 			case DONE -> bot.finish(reason == null ? "집에 도착했어요" : reason + ". 집에 와서 멈췄어요");

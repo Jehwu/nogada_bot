@@ -284,7 +284,7 @@ final class WoodTask implements Task {
 				public double left(int x, int y, int z) {
 					return Math.max(0, Goal.octile(x - base.x(), z - base.z()) + 0.6 * Math.abs(y - base.y()) - 9);
 				}
-			}, bot.grid, false, 3, cutTrips == 0 ? 15000 : 1500, null);
+			}, bot.grid, false, 3, cutTrips == 0 ? 15000 : 1500, bot.avoid());
 		}
 		switch (walker.tick()) {
 			case DONE -> {
@@ -299,7 +299,7 @@ final class WoodTask implements Task {
 	private void giveUpTree() {
 		skip.addAll(tree);
 		pickup.reset();
-		to(Step.PICKUP);
+		to(cutTrips == 0 ? Step.FIND : Step.PICKUP);
 	}
 
 	private P cutting;

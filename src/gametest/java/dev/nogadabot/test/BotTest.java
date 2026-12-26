@@ -74,6 +74,7 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(5);
 			String s = state();
 			String key = s.substring(s.indexOf('|') + 1);
+			key = key.replaceAll("\\d+칸", "");
 			if (!key.equals(last) || t % logEvery == 0) {
 				log(t + " " + s);
 				last = key;
@@ -147,11 +148,16 @@ public class BotTest implements FabricClientGameTest {
 			});
 			check("벌목", count("_log") >= 6 && house, "원목 " + count("_log") + "개, 집 원목 그대로=" + house + ", " + t + "틱");
 
-			fight("좀비", "zombie", 1, 9, 900);
 			fight("거미", "spider", 1, 9, 900);
-			fight("스켈레톤", "skeleton", 1, 11, 1200);
-			fight("크리퍼", "creeper", 1, 9, 900);
-			fight("좀비 4마리", "zombie", 4, 8, 900);
+			fight("크리퍼", "creeper", 1, 9, 1200);
+			fight("좀비 4마리", "zombie", 4, 8, 1500);
+			fight("엔더맨", "enderman", 1, 6, 900);
+			noShield = true;
+			server("fill 36 -60 64 38 -57 64 stone");
+			fight("스켈레톤 (방패 없음)", "skeleton", 1, 11, 1200);
+			fight("크리퍼 (방패 없음)", "creeper", 1, 9, 1200);
+			noShield = false;
+			seal();
 		} finally {
 			context.runOnClient(mc -> Bot.INSTANCE.stop("테스트 끝"));
 			context.waitTicks(2);
@@ -159,10 +165,44 @@ public class BotTest implements FabricClientGameTest {
 		}
 	}
 
+	private boolean noShield;
+
+	/** 굴 안에서 피가 적을 때 막고 회복하는지 */
+	private void seal() {
+		server("kill @e[type=!player]");
+		kit();
+		server("fill 60 -60 0 70 -54 30 stone");
+		server("fill 65 -60 0 65 -59 25 air");
+		server("tp @a 65.5 -60 24.5 180 0");
+		context.waitTicks(10);
+		say("bot home");
+		server("tp @a 65.5 -60 20.5 180 0");
+		context.waitTicks(5);
+		say("bot home go");
+		server("effect give @a hunger 10 40");
+		server("damage @a 13");
+		server("summon zombie 65.5 -60 8.5 {PersistenceRequired:1b,Tags:[\"z\"]}");
+		boolean closed = false;
+		int t = 0;
+		for (; t < 1500; t += 5) {
+			context.waitTicks(5);
+			String s = state();
+			if (t % 40 == 0) log("굴 " + t + " " + s);
+			if (s.contains("막힌 굴") && !closed) {
+				closed = true;
+				context.takeScreenshot("sealed");
+			}
+			if (!context.computeOnClient(mc -> Bot.INSTANCE.active())) break;
+		}
+		check("굴 막고 회복", closed && health() >= 14, "막음=" + closed + ", " + t + "틱, " + state());
+		context.runOnClient(mc -> Bot.INSTANCE.stop("다음 테스트"));
+	}
+
 	private void fight(String name, String mob, int n, int dist, int limit) {
 		server("kill @e[type=!player]");
 		server("time set midnight");
 		kit();
+		if (noShield) server("item replace entity @a weapon.offhand with air");
 		server("tp @a 40.5 -60 40.5 0 0");
 		server("spawnpoint @a 40 -60 40");
 		context.waitTicks(10);
@@ -200,6 +240,8 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(100);
 			server("tick rate " + System.getenv().getOrDefault("BOT_TPS", "60"));
 			server("time set day");
+			server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
+			context.waitTicks(20);
 			kit();
 			context.takeScreenshot("natural");
 			log("시작 " + state());

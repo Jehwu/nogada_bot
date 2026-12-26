@@ -2,6 +2,7 @@ package dev.nogadabot;
 
 import dev.nogadabot.core.Grid;
 import dev.nogadabot.core.P;
+import dev.nogadabot.core.PathSearch;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -51,6 +52,10 @@ public final class Bot {
 
 	public String status() {
 		return surviving ? survival.status() : task == null ? "" : task.status();
+	}
+
+	PathSearch.Cost avoid() {
+		return survival.avoid();
 	}
 
 	public boolean inDanger() {

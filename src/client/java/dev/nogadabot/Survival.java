@@ -30,6 +30,8 @@ final class Survival {
 
 	private record Threat(Mob mob, Kind kind, double dist) {}
 
+	private record Sighting(Vec3 pos, int time) {}
+
 	private static final Set<String> RANGED = Set.of("skeleton", "stray", "bogged", "parched", "pillager", "witch", "blaze");
 	/** 싸우지 않고 도망가는 것들 */
 	private static final Set<String> BOSSES = Set.of("warden", "ravager", "evoker", "vindicator", "illusioner", "piglin_brute",
@@ -51,6 +53,12 @@ final class Survival {
 	private String status = "";
 	private boolean danger;
 
+	/** 최근에 본 몬스터 위치. 다시 길을 찾을 때 돌아가려고 기억 */
+	private final Map<Integer, Sighting> sightings = new HashMap<>();
+	private int creeperTime;
+	private int crowdTime;
+	private int crowdRuns;
+	private boolean crowdRunning;
 	private int fleeTimer;
 	private boolean fleeing;
 	private int cornered;
@@ -127,6 +135,7 @@ final class Survival {
 		hiding = false;
 		cornered = 0;
 		blockTimer = 0;
+		crowdRunning = false;
 	}
 
 	// ───────── 감지 ─────────
@@ -146,10 +155,27 @@ final class Survival {
 			if (last == null || clock - last > 40) continue;
 			Kind k = m instanceof Creeper ? Kind.CREEPER : BOSSES.contains(id) ? Kind.BOSS : RANGED.contains(id) ? Kind.RANGED : Kind.MELEE;
 			list.add(new Threat(m, k, d));
+			sightings.put(m.getId(), new Sighting(m.position(), clock));
 		}
 		list.sort(Comparator.comparingDouble(Threat::dist));
 		threats = list;
+		if (calm > 300) creeperTime = crowdRuns = 0;
+		sightings.values().removeIf(v -> clock - v.time > 300);
 		if (clock % 200 == 0) seen.values().removeIf(t -> clock - t > 40);
+	}
+
+	/** 방금 본 몬스터 근처는 돌아가게 하는 비용 */
+	PathSearch.Cost avoid() {
+		List<Vec3> at = sightings.values().stream().map(Sighting::pos).toList();
+		if (at.isEmpty()) return null;
+		return (x, y, z) -> {
+			double c = 0;
+			for (Vec3 v : at) {
+				double d = Math.hypot(v.x - x - 0.5, v.z - z - 0.5) + Math.abs(v.y - y);
+				if (d < 16) c += (16 - d) * 0.6;
+			}
+			return c;
+		};
 	}
 
 	private Threat nearest(Kind k, double within) {
@@ -242,24 +268,33 @@ final class Survival {
 		if (Config.creeper) {
 			Threat c = nearest(Kind.CREEPER, fleeing ? 10 : 7);
 			if (c != null) {
+				creeperTime++;
 				boolean swelling = c.mob instanceof Creeper cr && (cr.getSwellDir() > 0 || cr.isIgnited());
-				if (swelling && c.dist < 4 && bot.inv.hasShield() && cornered > 0) {
+				if (swelling && c.dist < 5 && bot.inv.hasShield() && (cornered > 0 || creeperTime > 160)) {
 					raiseShield(c.mob);
 					return busy("크리퍼 폭발 막는 중", true);
 				}
-				if (flee(11)) return busy("크리퍼 피하는 중", true);
-				if (bot.inv.hasShield() && c.dist < 5) {
-					raiseShield(c.mob);
-					return busy("크리퍼 폭발 막는 중", true);
-				}
-				if (c.dist < 5 && Config.fight) return fight(c, "크리퍼 밀어내는 중");
+				// 8초 넘게 따라오면 못 떼어낸 것: 부풀지 않을 때 때려서 밀어냄
+				boolean stuckWithIt = creeperTime > 160 && Config.fight;
+				if ((!stuckWithIt || swelling) && flee(11)) return busy("크리퍼 피하는 중", true);
+				if (Config.fight) return fight(c, "크리퍼 밀어내는 중");
 			}
 		}
 
 		int crowd = 0;
 		for (Threat t : threats) if (t.dist < 9) crowd++;
-		if (crowd >= MANY && Config.flee) {
-			if (flee(16)) return busy("몬스터가 많아서 도망 중", true);
+		if (Config.flee && (crowd >= MANY || crowdRunning && threats.size() >= MANY && near.dist < 22)) {
+			if (!crowdRunning) {
+				crowdRunning = true;
+				crowdTime = 0;
+				if (++crowdRuns == 3 && Config.fleeHome && !(bot.task() instanceof GoTask)) {
+					bot.task().leave("몬스터가 계속 몰려와요");
+				}
+			}
+			// 계속 못 떼어내면 싸우는 수밖에 없음
+			if (++crowdTime < 400 && crowdRuns < 5 && flee(30)) return busy("몬스터가 많아서 도망 중", true);
+		} else {
+			crowdRunning = false;
 		}
 
 		if (hp <= LOW && near.dist < 12) {
@@ -274,7 +309,7 @@ final class Survival {
 		}
 
 		Threat m = nearest(Kind.MELEE, 7);
-		if (m != null && Config.fight) return fight(m, name(m) + "와 싸우는 중");
+		if (m != null && Config.fight) return fight(m, with(name(m)) + " 싸우는 중");
 		if (m != null && Config.flee && flee(14)) return busy(name(m) + "한테서 도망 중", true);
 		if (fleeing && near.dist < 12 && walker.active()) {
 			walker.tick();
@@ -286,7 +321,7 @@ final class Survival {
 
 	private Boolean ranged(Threat r, Threat near) {
 		LocalPlayer p = bot.player();
-		if (r.dist < 4 && Config.fight) return fight(r, name(r) + "와 싸우는 중");
+		if (r.dist < 4 && Config.fight) return fight(r, with(name(r)) + " 싸우는 중");
 		boolean drawing = r.mob.isUsingItem() || r.mob.isAggressive();
 		if (bot.inv.hasShield()) {
 			// 활을 당기면 막고, 아니면 다가가서 싸움
@@ -341,6 +376,12 @@ final class Survival {
 		if (Config.fight && r.dist < 10) return fight(r, name(r) + "한테 다가가는 중");
 		if (Config.flee && flee(18)) return busy(name(r) + "한테서 도망 중", true);
 		return null;
+	}
+
+	/** 받침에 맞춰 와/과 */
+	private static String with(String n) {
+		char c = n.charAt(n.length() - 1);
+		return n + (c >= '가' && c <= '힣' && (c - '가') % 28 != 0 ? "과" : "와");
 	}
 
 	private static String name(Threat t) {

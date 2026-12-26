@@ -66,6 +66,14 @@ final class Commands {
 		return true;
 	}
 
+	/** 나뭇잎이나 울타리 위에서는 길을 못 찾음 */
+	private static boolean onGround(Bot b) {
+		P p = b.here();
+		if (b.grid.stand(p.x(), p.y(), p.z())) return true;
+		b.say("평평한 땅에 내려와서 다시 써 주세요");
+		return false;
+	}
+
 	private static int mine(Ore ore, int count) {
 		Bot b = Bot.INSTANCE;
 		if (!survivalMode()) return 0;
@@ -78,6 +86,7 @@ final class Commands {
 			b.say(ore.label + "을(를) 캘 수 있는 곡괭이가 없어요");
 			return 0;
 		}
+		if (!onGround(b)) return 0;
 		b.start(new MineTask(b, ore, count));
 		b.say(ore.label + " " + count + "개 채굴을 시작할게요" + (ore == Ore.EMERALD ? ". 에메랄드는 산에서만 나와요" : ""));
 		return 1;
@@ -87,6 +96,7 @@ final class Commands {
 		Bot b = Bot.INSTANCE;
 		if (!survivalMode()) return 0;
 		b.prepare();
+		if (!onGround(b)) return 0;
 		b.start(new WoodTask(b, count));
 		b.say("원목 " + count + "개 벌목을 시작할게요");
 		return 1;
@@ -114,6 +124,7 @@ final class Commands {
 			return 0;
 		}
 		b.prepare();
+		if (!onGround(b)) return 0;
 		b.start(new GoTask(b, home.pos(), null));
 		b.say("집으로 갈게요");
 		return 1;
