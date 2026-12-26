@@ -7,6 +7,10 @@ repositories {
 		name = "Terraformers"
 		url = "https://maven.terraformersmc.com/"
 	}
+	maven {
+		name = "Nucleoid"
+		url = "https://maven.nucleoid.xyz/"
+	}
 }
 
 loom {
@@ -37,6 +41,7 @@ dependencies {
 
 	// Mod Menu 설정 버튼 연동 (Mod Menu가 없어도 이 모드는 작동함)
 	clientCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+	if (System.getenv("BOT_TEST")?.contains("modmenu")) gametestRuntimeOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
 }
 
 processResources {

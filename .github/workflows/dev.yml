@@ -29,10 +29,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: feat, test: feat, lag: "100" }
-          - { name: feat2, test: feat }
-          - { name: nat1, test: natural, seed: "nogada" }
+          - { name: screen, test: screen }
+          - { name: modmenu, test: modmenu }
           - { name: nether, test: nether, seed: "77" }
+          - { name: nat2, test: natural, seed: "77" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5

@@ -34,6 +34,8 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("trip")) trip();
 		if (only.contains("night")) night();
 		if (only.contains("boss")) boss();
+		if (only.contains("screen")) screens();
+		if (only.contains("modmenu")) modMenu();
 		if (only.contains("iron")) iron();
 		if (only.contains("nether")) nether();
 		if (only.contains("deep")) deep();
@@ -745,6 +747,65 @@ public class BotTest implements FabricClientGameTest {
 				}
 			}
 		}
+	}
+
+	/** 채팅창이나 인벤을 열어 둔 채로도 계속 일하는지 */
+	private void screens() {
+		open();
+		try {
+			kit();
+			server("setblock 14 -60 7 chest");
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(14, -60, 7));
+				dev.nogadabot.Config.storeAfter = true;
+			});
+			server("tp @a 12.5 -60 7.5 0 0");
+			context.waitTicks(10);
+			say("bot home");
+			for (int i = 0; i < 2; i++) {
+				boolean chat = i == 0;
+				kit();
+				say("bot dirt 12");
+				context.setScreen(() -> chat ? new net.minecraft.client.gui.screens.ChatScreen("", false)
+						: new net.minecraft.client.gui.screens.inventory.InventoryScreen(net.minecraft.client.Minecraft.getInstance().player));
+				int t = run(2500, 200);
+				int stored = world.getServer().computeOnServer(s -> {
+					int n = 0;
+					if (s.overworld().getBlockEntity(new net.minecraft.core.BlockPos(14, -60, 7)) instanceof net.minecraft.world.Container c) {
+						for (int k = 0; k < c.getContainerSize(); k++) if (c.getItem(k).getItem().toString().endsWith(":dirt")) n += c.getItem(k).getCount();
+					}
+					return n;
+				});
+				check(chat ? "채팅창 켠 채로" : "인벤 켠 채로", stored >= 12 * (i + 1), "상자에 흙 " + stored + ", " + t + "틱, " + state());
+			}
+		} finally {
+			context.runOnClient(mc -> dev.nogadabot.Config.storeAfter = false);
+			close();
+		}
+	}
+
+	/** Mod Menu의 설정 버튼이 설정 화면을 여는지 */
+	private void modMenu() {
+		boolean loaded = net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("modmenu");
+		String shown = context.computeOnClient(mc -> {
+			for (var e : net.fabricmc.loader.api.FabricLoader.getInstance().getEntrypointContainers("modmenu", Object.class)) {
+				if (!e.getProvider().getMetadata().getId().equals("nogadabot")) continue;
+				try {
+					Object factory = e.getEntrypoint().getClass().getMethod("getModConfigScreenFactory").invoke(e.getEntrypoint());
+					var create = Class.forName("com.terraformersmc.modmenu.api.ConfigScreenFactory").getMethods()[0];
+					Object screen = create.invoke(factory, mc.gui.screen());
+					mc.gui.setScreen((net.minecraft.client.gui.screens.Screen) screen);
+					return screen.getClass().getSimpleName();
+				} catch (ReflectiveOperationException x) {
+					return x.toString();
+				}
+			}
+			return "없음";
+		});
+		context.waitTicks(5);
+		context.takeScreenshot("modmenu_settings");
+		check("Mod Menu 설정 버튼", loaded && shown.equals("SettingsScreen"), "Mod Menu 켜짐=" + loaded + ", 화면 " + shown);
+		context.setScreen(() -> null);
 	}
 
 	/** 철 캐면서 다른 광물도 캐고 돌은 버리기 */
