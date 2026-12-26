@@ -245,6 +245,17 @@ final class Hands {
 		if (!p.isUsingItem()) bot.mc.gameMode.useItem(p, hand);
 	}
 
+	/** 눈에서 막히지 않고 보이는 몸의 한 점. 틈새로 발만 보이는 경우도 있어서 여러 높이를 봄 */
+	Vec3 hittable(Entity e) {
+		var box = e.getBoundingBox();
+		Vec3 c = box.getCenter();
+		for (double k : new double[] {0.5, 0.15, 0.85}) {
+			Vec3 at = new Vec3(c.x, box.minY + (box.maxY - box.minY) * k, c.z);
+			if (clear(at)) return at;
+		}
+		return null;
+	}
+
 	/** 칼로 휩쓸면 같이 맞을 만한 곳에 몬스터가 아닌 누가 있는지 */
 	boolean bystander(Entity target, boolean onlyPlayers) {
 		var box = target.getBoundingBox().inflate(1.5, 0.5, 1.5);

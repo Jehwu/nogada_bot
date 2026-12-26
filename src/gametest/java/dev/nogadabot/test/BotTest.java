@@ -34,6 +34,7 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("trip")) trip();
 		if (only.contains("night")) night();
 		if (only.contains("boss")) boss();
+		if (only.contains("plug")) plug();
 		if (only.contains("screen")) screens();
 		if (only.contains("modmenu")) modMenu();
 		if (only.contains("iron")) iron();
@@ -745,6 +746,35 @@ public class BotTest implements FabricClientGameTest {
 				} catch (Throwable e) {
 					log("월드 닫기 " + e);
 				}
+			}
+		}
+	}
+
+	/** 굴에서 작은 구멍 너머로 공격하는 몬스터: 못 닿으면 구멍을 막고 지나감 */
+	private void plug() {
+		for (String m : new String[] {"witch", "skeleton"}) {
+			open();
+			try {
+				kit();
+				server("time set midnight");
+				server("fill 60 -60 0 76 -54 30 stone");
+				server("fill 65 -60 0 65 -59 25 air");
+				server("fill 69 -60 10 73 -58 14 air");
+				server("fill 66 -59 12 68 -59 12 air");
+				server("tp @a 65.5 -60 24.5 180 0");
+				context.waitTicks(10);
+				say("bot home");
+				server("tp @a 65.5 -60 10.5 0 0");
+				context.waitTicks(5);
+				server("summon " + m + " 70.5 -60 12.5 {PersistenceRequired:1b}");
+				context.waitTicks(10);
+				server("tp @a 65.5 -60 12.5 270 0");
+				say("bot home go");
+				int t = run(1500, 40);
+				int hole = blocks(66, -59, 12, 68, -59, 12, "cobblestone");
+				check("구멍 막기 " + m, health() > 0 && !context.computeOnClient(mc -> Bot.INSTANCE.active()), "막은 돌 " + hole + ", " + t + "틱, " + state());
+			} finally {
+				close();
 			}
 		}
 	}

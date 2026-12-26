@@ -43,6 +43,9 @@ final class McGrid implements Grid {
 	boolean walkOnFarm;
 	/** 벌목할 땐 원목 위에 올라서지 않음 */
 	boolean logsAreFloor = true;
+	/** 봇이 굴을 막으려고 놓은 블록. 조약돌이라도 건축물로 안 치고 다시 캘 수 있음 */
+	private static final Set<P> PLACED = new java.util.HashSet<>();
+	private static ClientLevel placedIn;
 	private final BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
 	private LevelChunk lastChunk;
 	private int lastX = Integer.MIN_VALUE;
@@ -50,6 +53,14 @@ final class McGrid implements Grid {
 
 	McGrid(ClientLevel level) {
 		this.level = level;
+		if (placedIn != level) {
+			placedIn = level;
+			PLACED.clear();
+		}
+	}
+
+	void placed(P p) {
+		PLACED.add(p);
 	}
 
 	/** 청크가 사라졌을 수 있으니 틱마다 한 번 비움 */
@@ -83,6 +94,7 @@ final class McGrid implements Grid {
 			f = compute(s);
 			CACHE.put(s, f);
 		}
+		if ((f & BUILT) != 0 && !PLACED.isEmpty() && PLACED.contains(new P(x, y, z))) return DIG | FLOOR;
 		if ((f & FARM) != 0) return walkOnFarm ? f | FLOOR : f;
 		return (f & LOG) != 0 && !logsAreFloor ? f & ~FLOOR : f;
 	}

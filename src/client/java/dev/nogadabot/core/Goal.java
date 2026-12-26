@@ -35,6 +35,25 @@ public interface Goal {
 		};
 	}
 
+	/** 그 점(몬스터 몸)을 때릴 수 있는 자리: 가깝고 사이가 뚫려 있음 */
+	static Goal strike(Grid g, double mx, double my, double mz) {
+		return new Goal() {
+			@Override
+			public boolean done(int x, int y, int z) {
+				double ex = x + 0.5;
+				double ey = y + 1.62;
+				double ez = z + 0.5;
+				if ((ex - mx) * (ex - mx) + (ey - my) * (ey - my) + (ez - mz) * (ez - mz) > 2.7 * 2.7) return false;
+				return Sight.clear(g, ex, ey, ez, mx, my, mz);
+			}
+
+			@Override
+			public double left(int x, int y, int z) {
+				return Math.max(0, octile((int) Math.floor(mx) - x, (int) Math.floor(mz) - z) + 0.6 * Math.abs(my - y - 1) - 2.5);
+			}
+		};
+	}
+
 	/** 높이는 상관없이 그 자리 근처 */
 	static Goal column(P p, double r) {
 		return new Goal() {

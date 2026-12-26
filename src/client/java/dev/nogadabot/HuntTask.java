@@ -11,7 +11,6 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.phys.Vec3;
 
 /** 사냥: 제자리에서 손이 닿는 몬스터만 쿨타임 맞춰 때림 (몬스터 타워용) */
 final class HuntTask implements Task {
@@ -107,7 +106,7 @@ final class HuntTask implements Task {
 			if (!(e instanceof Enemy) || !(e instanceof LivingEntity l) || l.isDeadOrDying()) continue;
 			if (Survival.isPeaceful(e)) continue;
 			double d = Math.sqrt(e.getBoundingBox().distanceToSqr(bot.player().getEyePosition()));
-			if (d < bestD && canHit(e) != null) {
+			if (d < bestD && bot.hands.hittable(e) != null) {
 				bestD = d;
 				best = e;
 			}
@@ -115,23 +114,12 @@ final class HuntTask implements Task {
 		if (best == null) return;
 		int w = bot.inv.weapon(best);
 		if (w >= 0 && !bot.inv.hold(w)) return;
-		bot.look.at(canHit(best));
+		bot.look.at(bot.hands.hittable(best));
 		if (!bot.hands.attack(best)) return;
 		// 휩쓸기로 옆에 있는 것도 같이 맞음
 		var swept = best.getBoundingBox().inflate(1, 0.25, 1);
 		for (Entity e : bot.level().entitiesForRendering()) {
 			if (e instanceof Enemy && e.isAlive() && !Survival.isPeaceful(e) && e.getBoundingBox().intersects(swept)) hit.put(e.getId(), clock);
 		}
-	}
-
-	/** 눈에서 막히지 않고 보이는 몸의 한 점. 타워 틈새로 발만 보이는 경우도 있어서 여러 높이를 봄 */
-	private Vec3 canHit(Entity e) {
-		var box = e.getBoundingBox();
-		Vec3 c = box.getCenter();
-		for (double k : new double[] {0.5, 0.15, 0.85}) {
-			Vec3 at = new Vec3(c.x, box.minY + (box.maxY - box.minY) * k, c.z);
-			if (bot.hands.clear(at)) return at;
-		}
-		return null;
 	}
 }
