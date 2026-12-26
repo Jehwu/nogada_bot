@@ -25,6 +25,7 @@ public final class Config {
 	public static boolean flee = true;
 	public static boolean eat = true;
 	public static boolean totem = true;
+	public static boolean armor = true;
 	public static boolean seal = true;
 	public static boolean fleeHome = true;
 	public static boolean logout = true;
@@ -64,6 +65,7 @@ public final class Config {
 		flee = flag(p, "flee", flee);
 		eat = flag(p, "eat", eat);
 		totem = flag(p, "totem", totem);
+		armor = flag(p, "armor", armor);
 		seal = flag(p, "seal", seal);
 		fleeHome = flag(p, "fleeHome", fleeHome);
 		logout = flag(p, "logout", logout);
@@ -91,6 +93,7 @@ public final class Config {
 		p.setProperty("flee", "" + flee);
 		p.setProperty("eat", "" + eat);
 		p.setProperty("totem", "" + totem);
+		p.setProperty("armor", "" + armor);
 		p.setProperty("seal", "" + seal);
 		p.setProperty("fleeHome", "" + fleeHome);
 		p.setProperty("logout", "" + logout);

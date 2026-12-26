@@ -159,6 +159,7 @@ public class MenuScreen extends Screen {
 
 	@Override
 	public boolean mouseClicked(MouseButtonEvent e, boolean doubleClick) {
+		if (!e.isLeftMouse()) return super.mouseClicked(e, doubleClick);
 		for (int i = 0; i < choices.size(); i++) {
 			if (over(e.x(), e.y(), slotX(i), slotY(i))) {
 				Job c = choices.get(i);

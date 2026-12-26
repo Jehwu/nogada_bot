@@ -6,6 +6,7 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.item.ItemStack;
@@ -97,6 +98,25 @@ final class Inv {
 		LocalPlayer p = bot.player();
 		bot.mc.gameMode.handleContainerInput(p.inventoryMenu.containerId, menuSlot, button, kind, p);
 		clickDelay = 5;
+	}
+
+	private static final String[] ARMOR = {"_helmet", "_chestplate", "_leggings", "_boots"};
+	private static final EquipmentSlot[] ARMOR_SLOTS = {EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET};
+
+	/** 비어 있는 갑옷 칸에 인벤에 있는 갑옷을 입음. 입었으면 true */
+	boolean wearArmor() {
+		LocalPlayer p = bot.player();
+		if (clickDelay > 0 || p.containerMenu != p.inventoryMenu) return false;
+		for (int a = 0; a < ARMOR.length; a++) {
+			if (!p.getItemBySlot(ARMOR_SLOTS[a]).isEmpty()) continue;
+			for (int i = 0; i < SLOTS; i++) {
+				ItemStack s = inv().getItem(i);
+				if (s.isEmpty() || !id(s).endsWith(ARMOR[a]) || !usable(s)) continue;
+				click(i < 9 ? 36 + i : i, 0, ContainerInput.QUICK_MOVE);
+				return true;
+			}
+		}
+		return false;
 	}
 
 	/** 핫바에서 비었거나 덜 중요한 칸 */

@@ -5,6 +5,7 @@ import dev.nogadabot.core.P;
 import dev.nogadabot.mixin.FishingHookAccessor;
 
 import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.phys.HitResult;
@@ -54,6 +55,11 @@ final class FishTask implements Task {
 		}
 		// 살짝 위로 던져야 바라본 곳 근처에 떨어짐
 		return new FishTask(bot, total, hit.getLocation().add(0, 0.12 * hit.getLocation().distanceTo(eye), 0));
+	}
+
+	/** 찌가 물 위에 떠 있는지. 수면에서 오르내려서 바로 아래 칸까지 봄 */
+	private boolean floating(Entity hook) {
+		return !bot.level().getFluidState(hook.blockPosition()).isEmpty() || !bot.level().getFluidState(hook.blockPosition().below()).isEmpty();
 	}
 
 	@Override
@@ -154,7 +160,7 @@ final class FishTask implements Task {
 			bot.hands.useOnce();
 			caught++;
 			wait = 15;
-		} else if (cast > 1200 || cast > 60 && !p.fishing.isInWater()) {
+		} else if (cast > 1200 || cast > 60 && !floating(p.fishing)) {
 			// 너무 오래 안 물거나 땅에 떨어졌으면 다시 던짐
 			bot.hands.useOnce();
 			wait = 15;

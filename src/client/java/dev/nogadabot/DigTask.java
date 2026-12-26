@@ -26,6 +26,7 @@ final class DigTask implements Task {
 	private final ChestRun chest;
 	private final int total;
 	private int dug;
+	private int countTimer;
 	private int layer;
 	private P target;
 	private boolean going;
@@ -41,13 +42,18 @@ final class DigTask implements Task {
 		keepStairs();
 		this.grid = new Guard(bot.grid, p -> !inside(p) || stairs.contains(p));
 		this.layer = max.y();
+		this.total = remaining();
+	}
+
+	/** 구역 안에 아직 남은 팔 수 있는 블록 수 */
+	private int remaining() {
 		int n = 0;
 		for (int y = min.y(); y <= max.y(); y++) {
 			for (int x = min.x(); x <= max.x(); x++) {
 				for (int z = min.z(); z <= max.z(); z++) if ((grid.at(x, y, z) & Grid.DIG) != 0) n++;
 			}
 		}
-		this.total = n;
+		return n;
 	}
 
 	static P corner(int i) {
@@ -156,6 +162,8 @@ final class DigTask implements Task {
 
 	@Override
 	public void tick() {
+		// 가는 길에 판 것도 세려고 남은 블록으로 계산
+		if (++countTimer % 40 == 0) dug = Math.max(0, total - remaining());
 		if (storing) {
 			switch (chest.tick()) {
 				case DONE -> storing = false;
@@ -177,11 +185,11 @@ final class DigTask implements Task {
 			return;
 		}
 		if (target == null || (bot.grid.at(target) & Grid.OPEN) != 0) {
-			if (target != null) dug++;
 			going = false;
 			walker.stop();
 			target = next();
 			if (target == null) {
+				dug = total - remaining();
 				int left = total - dug;
 				bot.complete("구역 파기 끝! " + dug + "개 팜" + (left > 0 ? ". " + left + "개는 용암, 물, 건축물 옆이거나 못 닿아서 남겼어요" : ""));
 				return;

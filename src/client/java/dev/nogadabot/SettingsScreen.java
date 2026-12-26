@@ -30,6 +30,7 @@ public class SettingsScreen extends OptionsSubScreen {
 				toggle("flee", Config.flee, v -> Config.flee = v),
 				toggle("eat", Config.eat, v -> Config.eat = v),
 				toggle("totem", Config.totem, v -> Config.totem = v),
+				toggle("armor", Config.armor, v -> Config.armor = v),
 				toggle("seal", Config.seal, v -> Config.seal = v),
 				toggle("fleeHome", Config.fleeHome, v -> Config.fleeHome = v),
 				toggle("logout", Config.logout, v -> Config.logout = v));

@@ -174,6 +174,13 @@ final class Hands {
 		BlockHitResult hit = clip(eye, eye.add(p.getViewVector(1).scale(reach())), ClipContext.Block.OUTLINE);
 		if (hit.getType() == HitResult.Type.MISS) return ++missed > 60 ? Result.FAIL : Result.WORKING;
 		BlockPos at = hit.getBlockPos();
+		if (((DigDelay) bot.mc.gameMode).nogadabot$digDelay() > 0) {
+			// 바닐라처럼 왼쪽 버튼을 누른 채 시선을 옮기는 동안 대기 시간이 줄어듦
+			if (bot.mc.gameMode.continueDestroyBlock(at, hit.getDirection())) swing(p);
+			minedThisTick = true;
+			mining = true;
+			return Result.WORKING;
+		}
 		if (!at.equals(pos)) {
 			// 풀, 꽃, 덩굴이 앞을 가리면 그것부터 치움
 			if (!aimed || !plant(at)) return (missed += aimed ? 5 : 1) > 60 ? Result.FAIL : Result.WORKING;

@@ -680,6 +680,7 @@ final class Survival {
 
 	private boolean recover(float hp, Threat near) {
 		LocalPlayer p = bot.player();
+		if (Config.armor && clock % 40 == 1 && calm > 20) bot.inv.wearArmor();
 		if (near != null && near.dist < 14) return false;
 		int level = p.getFoodData().getFoodLevel();
 		if (eating && p.isUsingItem()) {

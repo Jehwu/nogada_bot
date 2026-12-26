@@ -129,6 +129,9 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(100);
 			menu();
 
+			server("give @a iron_helmet");
+			server("give @a iron_chestplate");
+
 			// 나무 3그루와, 원목으로 지은 집
 			server("tp @a 0.5 -60 0.5 0 0");
 			context.waitTicks(5);
@@ -145,6 +148,9 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(60);
 			context.takeScreenshot("wood");
 			int t = run(3000, 200);
+			boolean worn = context.computeOnClient(mc -> !mc.player.getItemBySlot(net.minecraft.world.entity.EquipmentSlot.HEAD).isEmpty()
+					&& !mc.player.getItemBySlot(net.minecraft.world.entity.EquipmentSlot.CHEST).isEmpty());
+			check("갑옷 입기", worn, "투구와 흉갑 " + worn);
 			boolean house = world.getServer().computeOnServer(s -> {
 				var l = s.overworld();
 				int n = 0;
@@ -215,7 +221,7 @@ public class BotTest implements FabricClientGameTest {
 	private void clickAt(double x, double y, double scale) {
 		context.getInput().setCursorPos(x * scale, y * scale);
 		context.waitTicks(1);
-		context.getInput().pressMouse(0);
+		context.getInput().pressMouse(com.mojang.blaze3d.platform.InputConstants.MOUSE_BUTTON_LEFT);
 		context.waitTicks(2);
 	}
 
@@ -361,23 +367,35 @@ public class BotTest implements FabricClientGameTest {
 			check("낚시", t < 5000, t + "틱, 찬 칸 " + fish + ", " + state());
 
 			kit();
-			server("fill 50 -60 10 56 -55 16 stone");
-			server("fill 50 -55 10 56 -55 16 grass_block");
-			server("setblock 56 -57 16 lava");
+			server("fill 48 -60 8 62 -56 22 stone");
+			server("fill 48 -55 8 62 -55 22 grass_block");
+			server("setblock 57 -58 14 lava");
 			server("give @a iron_shovel");
-			server("tp @a 48.5 -60 13.5 270 0");
+			server("tp @a 50.5 -54 10.5 270 40");
 			context.waitTicks(10);
+			say("bot home");
 			context.runOnClient(mc -> {
-				dev.nogadabot.Config.setPlace("dig1", "minecraft:overworld", new dev.nogadabot.core.P(51, -60, 11));
-				dev.nogadabot.Config.setPlace("dig2", "minecraft:overworld", new dev.nogadabot.core.P(55, -55, 15));
+				dev.nogadabot.Config.setPlace("dig1", "minecraft:overworld", new dev.nogadabot.core.P(52, -60, 12));
+				dev.nogadabot.Config.setPlace("dig2", "minecraft:overworld", new dev.nogadabot.core.P(56, -55, 16));
 			});
 			say("bot dig");
-			context.waitTicks(100);
+			context.waitTicks(400);
 			context.takeScreenshot("dig");
 			t = run(6000, 400);
-			int left = blocks(51, -60, 11, 55, -55, 15, "stone") + blocks(51, -60, 11, 55, -55, 15, "grass_block");
-			int outside = blocks(50, -60, 10, 56, -55, 16, "stone") + blocks(50, -60, 10, 56, -55, 16, "grass_block") - left;
-			check("구역 파기", left <= 8, "안에 남은 블록 " + left + " (계단 6개 포함), 바깥 " + outside + "/143, " + t + "틱, " + state());
+			int left = blocks(52, -60, 12, 56, -55, 16, "stone") + blocks(52, -60, 12, 56, -55, 16, "grass_block");
+			boolean home = context.computeOnClient(mc -> mc.player.getY() > -55);
+			check("구역 파기 (구덩이)", left <= 7 && home, "안에 남은 블록 " + left + " (계단 6, 용암 옆 1), 위로 나옴=" + home + ", " + t + "틱, " + state());
+			server("tp @a 45.5 -60 10.5 270 0");
+			context.waitTicks(10);
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.setPlace("home", "minecraft:the_end", new dev.nogadabot.core.P(0, 0, 0));
+				dev.nogadabot.Config.setPlace("dig1", "minecraft:overworld", new dev.nogadabot.core.P(48, -60, 9));
+				dev.nogadabot.Config.setPlace("dig2", "minecraft:overworld", new dev.nogadabot.core.P(51, -57, 11));
+			});
+			say("bot dig");
+			t = run(4000, 400);
+			left = blocks(48, -60, 9, 51, -57, 11, "stone");
+			check("구역 파기 (옆에서)", left <= 4, "안에 남은 블록 " + left + " (계단 4), " + t + "틱, " + state());
 			context.takeScreenshot("dig_done");
 		} finally {
 			close();

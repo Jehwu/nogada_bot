@@ -49,5 +49,7 @@
 	"nogadabot.config.reuseMine.tip": "근처에 전에 판 굴이 있으면 새로 안 파고 거기로 내려가요.",
 	"nogadabot.config.homeAfter": "끝나면 집으로",
 	"nogadabot.config.homeAfter.tip": "예약까지 다 끝나면 지정한 집으로 가요.",
-	"key.nogadabot.menu": "봇 메뉴 열기"
+	"key.nogadabot.menu": "봇 메뉴 열기",
+	"nogadabot.config.armor": "갑옷 입기",
+	"nogadabot.config.armor.tip": "비어 있는 갑옷 칸에 인벤에 있는 갑옷을 입어요."
 }
