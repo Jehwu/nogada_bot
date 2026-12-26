@@ -5,6 +5,7 @@ import java.util.function.Predicate;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.item.ItemStack;
@@ -115,7 +116,9 @@ final class Inv {
 		boolean must = s.requiresCorrectToolForDrops();
 		int best = -1;
 		float score = 0;
-		for (int i = 0; i < SLOTS; i++) {
+		// 나뭇잎은 도구를 아끼려고 손으로
+		boolean byHand = s.is(BlockTags.LEAVES);
+		for (int i = 0; i < SLOTS && !byHand; i++) {
 			ItemStack t = inv().getItem(i);
 			if (!usable(t) || !t.isDamageableItem()) continue;
 			if (must && !t.isCorrectToolForDrops(s)) continue;

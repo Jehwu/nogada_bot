@@ -129,13 +129,16 @@ public class BotTest implements FabricClientGameTest {
 			// 나무 3그루와, 원목으로 지은 집
 			server("tp @a 0.5 -60 0.5 0 0");
 			context.waitTicks(5);
-			server("place feature minecraft:oak 6 -60 6");
+			// 잎이 땅 가까이까지 내려온 낮은 참나무
+			server("fill 4 -59 4 8 -58 8 oak_leaves[persistent=false,distance=2]");
+			server("fill 6 -60 6 6 -57 6 oak_log");
 			server("place feature minecraft:oak -7 -60 9");
 			server("place feature minecraft:birch 2 -60 14");
+			server("place feature minecraft:birch 9 -60 16");
 			server("fill -4 -60 -8 0 -57 -4 oak_log hollow");
 			server("setblock -2 -58 -4 oak_planks");
 			context.waitTicks(10);
-			say("bot wood 10");
+			say("bot wood 12");
 			context.waitTicks(60);
 			context.takeScreenshot("wood");
 			int t = run(3000, 200);
@@ -147,7 +150,7 @@ public class BotTest implements FabricClientGameTest {
 				log("집에 남은 원목 " + n);
 				return n == 5 * 5 * 4 - 3 * 3 * 2 - 1;
 			});
-			check("벌목", count("_log") >= 6 && house, "원목 " + count("_log") + "개, 집 원목 그대로=" + house + ", " + t + "틱");
+			check("벌목", count("_log") >= 12 && house, "원목 " + count("_log") + "개, 집 원목 그대로=" + house + ", " + t + "틱");
 
 			fight("거미", "spider", 1, 9, 900);
 			fight("크리퍼", "creeper", 1, 9, 1200);
