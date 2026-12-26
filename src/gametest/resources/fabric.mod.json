@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "nogadabot-test",
+	"version": "1.0.0",
+	"name": "노가다 봇 테스트",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"dev.nogadabot.test.BotTest"
+		]
+	}
+}

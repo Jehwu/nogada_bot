@@ -1,0 +1,64 @@
+package dev.nogadabot;
+
+import dev.nogadabot.core.Goal;
+import dev.nogadabot.core.P;
+
+/** 정해진 곳까지 걸어가기 */
+final class GoTask implements Task {
+	private final Bot bot;
+	private final P to;
+	private final String reason;
+	private final Walker walker;
+	private boolean started;
+
+	/** reason이 있으면 도착한 뒤 그 이유로 정지했다고 알림 */
+	GoTask(Bot bot, P to, String reason) {
+		this.bot = bot;
+		this.to = to;
+		this.reason = reason;
+		this.walker = new Walker(bot);
+	}
+
+	@Override
+	public void tick() {
+		if (!started) {
+			started = true;
+			walker.go(Goal.near(to, 1.5), bot.grid, false, 3, 60000, bot.avoid());
+		}
+		switch (walker.tick()) {
+			case DONE -> bot.finish(reason == null ? "집에 도착했어요" : reason + ". 집에 와서 멈췄어요");
+			case FAIL -> bot.stop((reason == null ? "" : reason + ". ") + "집까지 길을 못 찾았어요");
+			default -> { }
+		}
+	}
+
+	@Override
+	public String title() {
+		return "집으로 가기";
+	}
+
+	@Override
+	public String status() {
+		int d = (int) Math.round(bot.here().flatDist(to));
+		return walker.state() == Walker.State.SEARCH ? "길 찾는 중" : "이동 중 (" + d + "칸 남음)";
+	}
+
+	@Override
+	public void resume() {
+		started = false;
+	}
+
+	@Override
+	public void leave(String why) {}
+
+	/** 집이 있으면 가서 멈추고, 없으면 그 자리에서 멈춤 */
+	static void homeOrStop(Bot bot, String reason) {
+		Config.Place home = Config.place("home");
+		if (home == null || !home.dimension().equals(bot.dimension())) {
+			bot.stop(reason + (home == null ? ". 집이 없어서 여기서 멈춰요" : ". 집이 다른 차원이라 여기서 멈춰요"));
+			return;
+		}
+		bot.say(reason + ". 집으로 갈게요");
+		bot.change(new GoTask(bot, home.pos(), reason));
+	}
+}

@@ -1,0 +1,442 @@
+package dev.nogadabot;
+
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+import dev.nogadabot.core.Goal;
+import dev.nogadabot.core.Grid;
+import dev.nogadabot.core.Guard;
+import dev.nogadabot.core.P;
+import dev.nogadabot.core.PathSearch;
+import dev.nogadabot.core.Sight;
+import dev.nogadabot.core.Trail;
+import dev.nogadabot.core.Tunnel;
+
+import net.minecraft.world.item.ItemStack;
+
+/** 채굴: 계단으로 내려가서 가지치기. 굴에서 드러난 광물만 캠 */
+final class MineTask implements Task {
+	private enum Step { DESCEND, TUNNEL, VEIN, PICKUP, SPOT, BACK, DETOUR, OUT, CHEST, TO_ENTRANCE, IN, LEAVE }
+
+	private static final int BRANCH = 16;
+
+	private final Bot bot;
+	private final Ore ore;
+	private final int total;
+	private final int startCount;
+	private final int targetY;
+	private final Walker walker;
+	private final ChestRun chest;
+	private final Pickup pickup;
+	private final Trail trail = new Trail();
+	private final Set<P> stairs = new HashSet<>();
+	private final Set<P> skip = new HashSet<>();
+	/** 광맥을 쫓을 때: 내려온 계단만 보호 */
+	private final Grid soft;
+	/** 굴을 뚫을 때: 지나온 길 바닥도 보호 */
+	private final Grid firm;
+	private Tunnel tunnel;
+	private int dir;
+	private Step step = Step.DESCEND;
+	private Step after = Step.DESCEND;
+	private boolean going;
+	private boolean digBack;
+	private P spot;
+	private P lastHere;
+	private P vein;
+	private boolean minedAny;
+	private int lookTimer;
+	private int detour;
+	private int deposited;
+	private int depositStart;
+	private String leaveReason;
+
+	MineTask(Bot bot, Ore ore, int total) {
+		this.bot = bot;
+		this.ore = ore;
+		this.total = total;
+		this.startCount = bot.inv.count(ore::is);
+		this.walker = new Walker(bot);
+		this.chest = new ChestRun(bot, ore::is);
+		this.pickup = new Pickup(bot, ore::is, true);
+		this.pickup.radius = 7;
+		this.soft = new Guard(bot.grid, stairs::contains);
+		this.firm = new Guard(bot.grid, p -> stairs.contains(p) || trail.isFloor(p));
+		this.pickup.grid = soft;
+		P here = bot.here();
+		this.targetY = Math.min(here.y(), ore.level);
+		double yaw = Math.toRadians(bot.player().getYRot());
+		double fx = -Math.sin(yaw);
+		double fz = Math.cos(yaw);
+		this.dir = Math.abs(fx) > Math.abs(fz) ? (fx > 0 ? 0 : 2) : (fz > 0 ? 1 : 3);
+		this.trail.step(here);
+	}
+
+	@Override
+	public int done() {
+		return Math.max(0, deposited + bot.inv.count(ore::is) - startCount);
+	}
+
+	@Override
+	public int total() {
+		return total;
+	}
+
+	@Override
+	public String title() {
+		return ore.label + " 채굴";
+	}
+
+	@Override
+	public ItemStack icon() {
+		return ore.icon();
+	}
+
+	@Override
+	public String status() {
+		return switch (step) {
+			case DESCEND -> "계단 파는 중 (Y " + bot.here().y() + " → " + targetY + ")";
+			case TUNNEL, DETOUR -> tunnel != null && tunnel.inBranch() ? "가지 굴 파는 중" : "큰 굴 파는 중";
+			case VEIN -> "광맥 캐는 중";
+			case PICKUP -> "줍는 중";
+			case SPOT, BACK -> "굴로 돌아가는 중";
+			case OUT -> "상자 가려고 나가는 중";
+			case CHEST -> chest.status();
+			case TO_ENTRANCE, IN -> "굴로 다시 가는 중";
+			case LEAVE -> "굴에서 나가는 중";
+		};
+	}
+
+	private boolean mining() {
+		return step.ordinal() <= Step.DETOUR.ordinal();
+	}
+
+	private void to(Step s) {
+		step = s;
+		going = false;
+		digBack = false;
+		walker.stop();
+	}
+
+	@Override
+	public void resume() {
+		pickup.reset();
+		vein = null;
+		if (mining()) {
+			spot = trail.last();
+			if (step == Step.DESCEND || tunnel == null) after = Step.DESCEND;
+			else after = Step.TUNNEL;
+			to(Step.SPOT);
+		} else if (step == Step.CHEST) {
+			chest.resume();
+		} else {
+			to(step);
+		}
+	}
+
+	@Override
+	public void leave(String reason) {
+		if (step == Step.LEAVE) return;
+		boolean inside = step != Step.CHEST && step != Step.TO_ENTRANCE;
+		leaveReason = reason;
+		if (inside && trail.size() > 3) to(Step.LEAVE);
+		else GoTask.homeOrStop(bot, reason);
+	}
+
+	@Override
+	public void tick() {
+		P here = bot.here();
+		boolean moved = !here.equals(lastHere);
+		lastHere = here;
+		if (mining()) {
+			// 계단을 내려올 땐 공중에서 칸이 바뀌므로, 땅에 닿은 뒤에 기록
+			if (bot.player().onGround() && !here.equals(trail.last()) && bot.grid.stand(here.x(), here.y(), here.z())) trail.step(here);
+			if (done() >= total && step != Step.PICKUP) {
+				leave("채굴 끝! " + ore.label + " " + done() + "개");
+				return;
+			}
+			if (walker.noTool) {
+				walker.noTool = false;
+				bot.toolGone("곡괭이");
+				return;
+			}
+			if ((step == Step.DESCEND || step == Step.TUNNEL) && (moved || --lookTimer <= 0)) {
+				lookTimer = 10;
+				if (bot.inv.freeSlots() <= 1) {
+					fullInventory();
+					return;
+				}
+				if (nextOre(here) != null) {
+					spot = here;
+					after = step;
+					minedAny = false;
+					vein = null;
+					to(Step.VEIN);
+				}
+			}
+		}
+		switch (step) {
+			case DESCEND -> descend(here);
+			case TUNNEL -> dig(here);
+			case VEIN -> vein(here);
+			case PICKUP -> {
+				if (pickup.tick()) {
+					if (nextOre(here) != null) to(Step.VEIN);
+					else to(Step.SPOT);
+				}
+			}
+			case SPOT -> {
+				if (backTo(spot)) to(after);
+			}
+			case BACK -> {
+				if (backTo(tunnel.mainSpot())) {
+					tunnel.arrived(bot.here());
+					to(Step.TUNNEL);
+				}
+			}
+			case DETOUR -> detour(here);
+			case OUT -> {
+				if (walkRoute(trail.toEntrance())) {
+					chest.begin();
+					to(Step.CHEST);
+				}
+			}
+			case CHEST -> {
+				switch (chest.tick()) {
+					case DONE -> {
+						deposited += depositStart - bot.inv.count(ore::is);
+						to(Step.TO_ENTRANCE);
+					}
+					case FAIL -> bot.stop(chest.problem);
+					default -> { }
+				}
+			}
+			case TO_ENTRANCE -> {
+				if (!going) {
+					going = true;
+					walker.go(Goal.near(trail.entrance(), 1), soft, false, 3, 60000, null);
+				}
+				switch (walker.tick()) {
+					case DONE -> to(Step.IN);
+					case FAIL -> bot.stop("굴 입구로 돌아가는 길을 못 찾았어요");
+					default -> { }
+				}
+			}
+			case IN -> {
+				if (walkRoute(trail.toFace())) to(tunnel == null ? Step.DESCEND : Step.TUNNEL);
+			}
+			case LEAVE -> {
+				if (!going) {
+					going = true;
+					walker.follow(trail.toEntrance(), soft, true);
+				}
+				Walker.State s = walker.tick();
+				if (s == Walker.State.DONE || s == Walker.State.FAIL) GoTask.homeOrStop(bot, leaveReason);
+			}
+		}
+	}
+
+	/** 굴 길을 따라감. 도착하면 true */
+	private boolean walkRoute(List<P> route) {
+		if (!going) {
+			going = true;
+			walker.follow(route, soft, true);
+		}
+		switch (walker.tick()) {
+			case DONE -> {
+				return true;
+			}
+			case FAIL -> bot.stop("굴 길이 막혀서 못 지나가요");
+			default -> { }
+		}
+		return false;
+	}
+
+	/** 원래 자리로. 걸어서 안 되면 파면서 감 */
+	private boolean backTo(P p) {
+		if (!going) {
+			going = true;
+			walker.go(Goal.near(p, 1), soft, digBack, 1, digBack ? 20000 : 8000, null);
+		}
+		switch (walker.tick()) {
+			case DONE -> {
+				return true;
+			}
+			case FAIL -> {
+				if (!digBack) {
+					digBack = true;
+					going = false;
+				} else {
+					// 못 돌아가면 지금 자리에서 이어서 팜
+					if (tunnel != null) tunnel.restart(bot.here());
+					return true;
+				}
+			}
+			default -> { }
+		}
+		return false;
+	}
+
+	private void fullInventory() {
+		if (!ChestRun.ready(bot)) {
+			leave(Config.place("chest") == null ? "인벤이 꽉 찼어요 (/bot chest 로 상자를 지정하면 알아서 넣어요)" : "인벤이 꽉 찼어요");
+			return;
+		}
+		depositStart = bot.inv.count(ore::is);
+		to(Step.OUT);
+	}
+
+	// ───────── 내려가기 ─────────
+
+	private void descend(P here) {
+		if (here.y() <= targetY && bot.player().onGround()) {
+			for (P c : trail.toFace()) stairs.add(c.add(0, -1, 0));
+			tunnel = new Tunnel(firm, here, dir, BRANCH);
+			to(Step.TUNNEL);
+			return;
+		}
+		if (!going) {
+			going = true;
+			int next = Math.max(targetY, here.y() - 12);
+			walker.go(Tunnel.down(next), firm, true, 1, 20000, Tunnel.straight(here, dir));
+		}
+		switch (walker.tick()) {
+			case DONE -> going = false;
+			case FAIL -> {
+				if (!walker.noTool) leave("내려갈 안전한 길이 없어요. 다른 곳에서 시작해 주세요");
+			}
+			default -> { }
+		}
+	}
+
+	// ───────── 가지치기 ─────────
+
+	private void dig(P here) {
+		if (!going) {
+			if (tunnel.goingBack()) {
+				to(Step.BACK);
+				return;
+			}
+			P n = tunnel.next(here);
+			if (n == null) {
+				detour = 0;
+				to(Step.DETOUR);
+				return;
+			}
+			if (tunnel.goingBack()) {
+				to(Step.BACK);
+				return;
+			}
+			going = true;
+			walker.follow(List.of(here, n), firm, true);
+		}
+		switch (walker.tick()) {
+			case DONE -> going = false;
+			case FAIL -> {
+				if (walker.noTool) return;
+				if (tunnel.blocked()) {
+					to(Step.BACK);
+				} else {
+					detour = 0;
+					to(Step.DETOUR);
+				}
+			}
+			default -> { }
+		}
+	}
+
+	private void detour(P here) {
+		if (!going) {
+			if (detour >= 3) {
+				if (tunnel.turn(here)) {
+					to(Step.TUNNEL);
+				} else {
+					leave("더 팔 수 있는 안전한 곳이 없어요");
+				}
+				return;
+			}
+			going = true;
+			int k = 4 + 3 * detour++;
+			int[] d = Tunnel.DIRS[tunnel.dir()];
+			walker.go(Goal.near(here.add(d[0] * k, 0, d[1] * k), 1.5), firm, true, 1, 4000, null);
+		}
+		switch (walker.tick()) {
+			case DONE -> {
+				tunnel.restart(bot.here());
+				to(Step.TUNNEL);
+			}
+			case FAIL -> going = false;
+			default -> { }
+		}
+	}
+
+	// ───────── 광맥 ─────────
+
+	/** 지금 굴에서 드러나 있고 안전하게 캘 수 있는 가장 가까운 광물 */
+	private P nextOre(P here) {
+		for (P o : Sight.exposed(bot.grid, here.add(0, 1, 0), 6, p -> ore.is(bot.grid.state(p)))) {
+			if (skip.contains(o)) continue;
+			if (soft.safeDig(o.x(), o.y(), o.z())) return o;
+		}
+		return null;
+	}
+
+	private void vein(P here) {
+		if (vein == null || !ore.is(bot.grid.state(vein))) {
+			if (vein != null) minedAny = true;
+			vein = nextOre(here);
+			going = false;
+			walker.stop();
+			if (vein == null) {
+				pickup.reset();
+				to(minedAny ? Step.PICKUP : Step.SPOT);
+				return;
+			}
+		}
+		if (!soft.safeDig(vein.x(), vein.y(), vein.z())) {
+			skip.add(vein);
+			vein = null;
+			return;
+		}
+		boolean below = vein.equals(here.add(0, -1, 0));
+		if (!walker.active() && !below && bot.hands.visible(vein) != null) {
+			switch (bot.hands.dig(vein)) {
+				case FAIL -> skip.add(vein);
+				case NO_TOOL -> bot.toolGone("곡괭이");
+				default -> { }
+			}
+			if (skip.contains(vein)) vein = null;
+			return;
+		}
+		if (!going) {
+			going = true;
+			P v = vein;
+			Goal reach = Goal.reach(bot.grid, v, 4.2);
+			walker.go(new Goal() {
+				@Override
+				public boolean done(int x, int y, int z) {
+					return !(x == v.x() && z == v.z() && y == v.y() + 1) && reach.done(x, y, z);
+				}
+
+				@Override
+				public double left(int x, int y, int z) {
+					return reach.left(x, y, z);
+				}
+			}, soft, true, 1, 3000, (PathSearch.Cost) null);
+		}
+		switch (walker.tick()) {
+			case FAIL -> {
+				skip.add(vein);
+				vein = null;
+			}
+			case DONE -> {
+				if (bot.hands.visible(vein) == null) {
+					skip.add(vein);
+					vein = null;
+				}
+			}
+			default -> { }
+		}
+	}
+}

@@ -1,0 +1,199 @@
+package dev.nogadabot;
+
+import dev.nogadabot.core.P;
+
+import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.network.protocol.game.ServerboundPunchPacket;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.ClipContext;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.HitResult;
+import net.minecraft.world.phys.Vec3;
+
+/** 캐기, 놓기, 때리기, 쓰기. 전부 조준이 맞은 뒤에만 함 */
+final class Hands {
+	enum Result { WORKING, DONE, FAIL, NO_TOOL }
+
+	private final Bot bot;
+	private P target;
+	private int ticks;
+	private int hidden;
+	private int missed;
+	private boolean minedThisTick;
+	private boolean mining;
+	private boolean useWanted;
+
+	Hands(Bot bot) {
+		this.bot = bot;
+	}
+
+	void begin() {
+		minedThisTick = false;
+		useWanted = false;
+		Hooks.keepMining = false;
+		Hooks.keepUsing = false;
+	}
+
+	/** 틱 끝: 이번 틱에 안 쓴 동작은 놓음 */
+	void end() {
+		LocalPlayer p = bot.player();
+		if (!minedThisTick && mining) {
+			bot.mc.gameMode.stopDestroyBlock();
+			mining = false;
+			target = null;
+		}
+		Hooks.keepMining = minedThisTick;
+		if (!useWanted && p.isUsingItem()) bot.mc.gameMode.releaseUsingItem(p);
+		Hooks.keepUsing = useWanted;
+	}
+
+	void release() {
+		begin();
+		if (bot.mc.gameMode != null && bot.player() != null) end();
+		mining = false;
+		target = null;
+	}
+
+	double reach() {
+		return bot.player().blockInteractionRange() - 0.1;
+	}
+
+	private BlockHitResult clip(Vec3 from, Vec3 to, ClipContext.Block shape) {
+		return bot.level().clip(new ClipContext(from, to, shape, ClipContext.Fluid.NONE, bot.player()));
+	}
+
+	/** 눈에서 보이는 블록 표면의 한 점. 없으면 null */
+	Vec3 visible(P b) {
+		Vec3 eye = bot.player().getEyePosition();
+		BlockPos pos = new BlockPos(b.x(), b.y(), b.z());
+		var shape = bot.level().getBlockState(pos).getShape(bot.level(), pos);
+		if (shape.isEmpty()) return null;
+		AABB box = shape.bounds().move(pos);
+		Vec3 c = box.getCenter();
+		double hx = (box.maxX - box.minX) / 2;
+		double hy = (box.maxY - box.minY) / 2;
+		double hz = (box.maxZ - box.minZ) / 2;
+		Vec3 best = null;
+		double bestD = Double.MAX_VALUE;
+		for (Direction d : Direction.values()) {
+			double nx = d.getStepX();
+			double ny = d.getStepY();
+			double nz = d.getStepZ();
+			Vec3 face = c.add(nx * hx, ny * hy, nz * hz);
+			if ((eye.x - face.x) * nx + (eye.y - face.y) * ny + (eye.z - face.z) * nz <= 0.01) continue;
+			for (int i = 0; i < 5; i++) {
+				double a = i == 0 ? 0 : (i & 1) == 0 ? 0.3 : -0.3;
+				double e = i == 0 ? 0 : i <= 2 ? 0.3 : -0.3;
+				Vec3 pt = nx != 0 ? face.add(0, a * 2 * hy, e * 2 * hz) : ny != 0 ? face.add(a * 2 * hx, 0, e * 2 * hz) : face.add(a * 2 * hx, e * 2 * hy, 0);
+				double dist = pt.distanceTo(eye);
+				if (dist > reach() || dist >= bestD) continue;
+				Vec3 beyond = pt.add(pt.subtract(eye).normalize().scale(0.05));
+				BlockHitResult h = clip(eye, beyond, ClipContext.Block.COLLIDER);
+				if (h.getType() == HitResult.Type.MISS || h.getBlockPos().equals(pos)) {
+					best = pt;
+					bestD = dist + (i == 0 ? -0.2 : 0);
+				}
+			}
+		}
+		return best;
+	}
+
+	/** 블록 하나 캐기. 매 틱 부름 */
+	Result dig(P b) {
+		LocalPlayer p = bot.player();
+		BlockPos pos = new BlockPos(b.x(), b.y(), b.z());
+		BlockState s = bot.level().getBlockState(pos);
+		if (s.isAir() || s.getCollisionShape(bot.level(), pos).isEmpty()) {
+			target = null;
+			return Result.DONE;
+		}
+		if (!b.equals(target)) {
+			target = b;
+			ticks = hidden = missed = 0;
+		}
+		if (++ticks > 600 || s.getDestroySpeed(bot.level(), pos) < 0) return Result.FAIL;
+		int tool = bot.inv.toolFor(s);
+		if (tool < 0) return Result.NO_TOOL;
+		if (!bot.inv.hold(tool)) return Result.WORKING;
+		Vec3 point = visible(b);
+		if (point == null) return ++hidden > 10 ? Result.FAIL : Result.WORKING;
+		hidden = 0;
+		boolean aimed = bot.look.at(point);
+		Vec3 eye = p.getEyePosition();
+		BlockHitResult hit = clip(eye, eye.add(p.getViewVector(1).scale(reach())), ClipContext.Block.OUTLINE);
+		if (hit.getType() == HitResult.Type.MISS) return ++missed > 60 ? Result.FAIL : Result.WORKING;
+		BlockPos at = hit.getBlockPos();
+		if (!at.equals(pos)) {
+			// 풀, 꽃, 덩굴이 앞을 가리면 그것부터 치움
+			BlockState front = bot.level().getBlockState(at);
+			boolean plant = front.getCollisionShape(bot.level(), at).isEmpty() && front.getDestroySpeed(bot.level(), at) <= 0.2f
+					&& (bot.grid.at(at.getX(), at.getY(), at.getZ()) & dev.nogadabot.core.Grid.BUILT) == 0;
+			if (!aimed || !plant) return (missed += aimed ? 5 : 1) > 60 ? Result.FAIL : Result.WORKING;
+		}
+		if (bot.mc.gameMode.continueDestroyBlock(at, hit.getDirection())) swing(p);
+		minedThisTick = true;
+		mining = true;
+		return Result.WORKING;
+	}
+
+	private void swing(LocalPlayer p) {
+		p.swing(InteractionHand.MAIN_HAND, p.getMainHandItem().getAttackAnimation(), false);
+		p.connection.send(ServerboundPunchPacket.INSTANCE);
+	}
+
+	/** 블록 면을 우클릭 (상자, 문, 블록 놓기). 눌렀으면 true */
+	boolean click(P b, Vec3 point, Direction face) {
+		LocalPlayer p = bot.player();
+		if (!bot.look.at(point)) return false;
+		BlockHitResult hit = new BlockHitResult(point, face, new BlockPos(b.x(), b.y(), b.z()), false);
+		var result = bot.mc.gameMode.useItemOn(p, InteractionHand.MAIN_HAND, hit);
+		if (result.consumesAction()) p.swing(InteractionHand.MAIN_HAND, p.getMainHandItem().getInteractAnimation(), false);
+		return true;
+	}
+
+	/** 보이는 면을 찾아서 우클릭 */
+	boolean clickVisible(P b) {
+		Vec3 point = visible(b);
+		if (point == null || !bot.look.at(point)) return false;
+		Vec3 eye = bot.player().getEyePosition();
+		BlockHitResult hit = clip(eye, point.add(point.subtract(eye).normalize().scale(0.1)), ClipContext.Block.OUTLINE);
+		if (hit.getType() == HitResult.Type.MISS || !hit.getBlockPos().equals(new BlockPos(b.x(), b.y(), b.z()))) return false;
+		return click(b, hit.getLocation(), hit.getDirection());
+	}
+
+	/** 손에 든 것(또는 왼손 방패)을 계속 쓰기 */
+	void use(InteractionHand hand) {
+		LocalPlayer p = bot.player();
+		useWanted = true;
+		if (!p.isUsingItem()) bot.mc.gameMode.useItem(p, hand);
+	}
+
+	/** 조준이 몬스터에 맞고 쿨타임이 찼으면 때림. 플레이어는 절대 안 때림 */
+	boolean attack(Entity e) {
+		LocalPlayer p = bot.player();
+		if (e instanceof Player || !e.isAlive()) return false;
+		if (p.getAttackStrengthScale(0.5f) < 0.97f || p.isUsingItem()) return false;
+		Vec3 eye = p.getEyePosition();
+		Vec3 end = eye.add(p.getViewVector(1).scale(p.entityInteractionRange()));
+		var at = e.getBoundingBox().inflate(e.getPickRadius()).clip(eye, end);
+		if (at.isEmpty()) return false;
+		double d = at.get().distanceTo(eye);
+		BlockHitResult wall = clip(eye, end, ClipContext.Block.OUTLINE);
+		if (wall.getType() != HitResult.Type.MISS && wall.getLocation().distanceTo(eye) < d) return false;
+		// 사이에 다른 플레이어나 동물이 있으면 안 때림
+		for (Entity o : bot.level().entitiesForRendering()) {
+			if (o == e || o == p || !o.isPickable()) continue;
+			var hit = o.getBoundingBox().inflate(o.getPickRadius()).clip(eye, end);
+			if (hit.isPresent() && hit.get().distanceTo(eye) < d + 0.3) return false;
+		}
+		bot.mc.gameMode.attack(p, e);
+		swing(p);
+		return true;
+	}
+}

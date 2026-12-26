@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "nogadabot",
+	"version": "${version}",
+	"name": "노가다 봇",
+	"description": "내 캐릭터가 야생 채굴과 벌목을 대신 해주는 클라이언트 전용 모드.",
+	"authors": [
+		"Jehwu"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/nogadabot/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.nogadabot.NogadaBot"
+		],
+		"modmenu": [
+			"dev.nogadabot.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "nogadabot.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
