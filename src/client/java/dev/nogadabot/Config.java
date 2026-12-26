@@ -27,6 +27,7 @@ public final class Config {
 	public static boolean fleeHome = true;
 	public static boolean logout = true;
 	// 작업
+	public static boolean findOre = true;
 	public static boolean deposit = true;
 	public static boolean toolSwap = true;
 	public static boolean moveStops = true;
@@ -58,6 +59,7 @@ public final class Config {
 		seal = flag(p, "seal", seal);
 		fleeHome = flag(p, "fleeHome", fleeHome);
 		logout = flag(p, "logout", logout);
+		findOre = flag(p, "findOre", findOre);
 		deposit = flag(p, "deposit", deposit);
 		toolSwap = flag(p, "toolSwap", toolSwap);
 		moveStops = flag(p, "moveStops", moveStops);
@@ -79,6 +81,7 @@ public final class Config {
 		p.setProperty("seal", "" + seal);
 		p.setProperty("fleeHome", "" + fleeHome);
 		p.setProperty("logout", "" + logout);
+		p.setProperty("findOre", "" + findOre);
 		p.setProperty("deposit", "" + deposit);
 		p.setProperty("toolSwap", "" + toolSwap);
 		p.setProperty("moveStops", "" + moveStops);

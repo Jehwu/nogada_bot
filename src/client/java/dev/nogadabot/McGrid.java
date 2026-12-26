@@ -30,7 +30,8 @@ final class McGrid implements Grid {
 	private static final Set<String> NATURAL = Set.of("stone", "deepslate", "granite", "diorite", "andesite", "tuff", "calcite",
 			"smooth_basalt", "dripstone_block", "dirt", "grass_block", "coarse_dirt", "podzol", "mycelium", "rooted_dirt", "mud",
 			"clay", "gravel", "sand", "red_sand", "sandstone", "red_sandstone", "moss_block", "snow_block", "sulfur", "cinnabar",
-			"raw_iron_block", "raw_copper_block");
+			"raw_iron_block", "raw_copper_block", "netherrack", "blackstone", "basalt", "soul_sand", "soul_soil", "ancient_debris",
+			"crimson_nylium", "warped_nylium");
 	private static final String[] BUILT_WORDS = {"planks", "cobble", "brick", "glass", "wool", "concrete", "door", "fence", "stairs",
 			"slab", "torch", "lantern", "chest", "barrel", "furnace", "smoker", "crafting_table", "rail", "_bed", "ladder", "sign",
 			"polished", "chiseled", "cut_", "smooth_stone", "smooth_quartz", "stripped", "hopper", "piston", "redstone_wire",

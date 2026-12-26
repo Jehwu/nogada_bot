@@ -8,7 +8,6 @@ import dev.nogadabot.core.Goal;
 import dev.nogadabot.core.Grid;
 import dev.nogadabot.core.Guard;
 import dev.nogadabot.core.P;
-import dev.nogadabot.core.PathSearch;
 import dev.nogadabot.core.Sight;
 import dev.nogadabot.core.Trail;
 import dev.nogadabot.core.Tunnel;
@@ -36,6 +35,8 @@ final class MineTask implements Task {
 	private final Grid soft;
 	/** 굴을 뚫을 때: 지나온 길 바닥도 보호 */
 	private final Grid firm;
+	/** 광물 위치를 아는 방식일 때만. 꺼져 있으면 null */
+	private final OreMap map;
 	private Tunnel tunnel;
 	private int dir;
 	private Step step = Step.DESCEND;
@@ -64,6 +65,7 @@ final class MineTask implements Task {
 		this.soft = new Guard(bot.grid, stairs::contains);
 		this.firm = new Guard(bot.grid, p -> stairs.contains(p) || trail.isFloor(p));
 		this.pickup.grid = soft;
+		this.map = Config.findOre ? new OreMap(bot, ore) : null;
 		P here = bot.here();
 		this.targetY = Math.min(here.y(), ore.level);
 		double yaw = Math.toRadians(bot.player().getYRot());
@@ -95,10 +97,12 @@ final class MineTask implements Task {
 
 	@Override
 	public String status() {
+		if (map != null && !map.ready() && mining()) return "주변 " + ore.label + " 찾는 중";
 		return switch (step) {
 			case DESCEND -> "계단 파는 중 (Y " + bot.here().y() + " → " + targetY + ")";
 			case TUNNEL, DETOUR -> tunnel != null && tunnel.inBranch() ? "가지 굴 파는 중" : "큰 굴 파는 중";
-			case VEIN -> "광맥 캐는 중";
+			case VEIN -> vein != null && vein.dist(bot.here()) > 6
+					? ore.label + " 쪽으로 파는 중 (" + (int) Math.round(vein.dist(bot.here())) + "칸, 근처에 " + map.count() + "개)" : "광맥 캐는 중";
 			case PICKUP -> "줍는 중";
 			case SPOT, BACK -> "굴로 돌아가는 중";
 			case OUT -> "상자 가려고 나가는 중";
@@ -149,6 +153,10 @@ final class MineTask implements Task {
 		P here = bot.here();
 		boolean moved = !here.equals(lastHere);
 		lastHere = here;
+		if (map != null) {
+			map.tick();
+			if (mining() && !map.ready()) return;
+		}
 		if (mining()) {
 			// 계단을 내려올 땐 공중에서 칸이 바뀌므로, 땅에 닿은 뒤에 기록
 			if (bot.player().onGround() && !here.equals(trail.last()) && bot.grid.stand(here.x(), here.y(), here.z())) trail.step(here);
@@ -160,6 +168,19 @@ final class MineTask implements Task {
 				walker.noTool = false;
 				bot.toolGone("곡괭이");
 				return;
+			}
+			if (step == Step.VEIN && moved && walker.active()) {
+				if (bot.inv.freeSlots() <= 1) {
+					fullInventory();
+					return;
+				}
+				// 가는 길에 드러난 게 있으면 그것부터
+				P seen = exposedOre(here);
+				if (seen != null && vein != null && vein.dist(here) > 6) {
+					vein = seen;
+					going = false;
+					walker.stop();
+				}
 			}
 			if ((step == Step.DESCEND || step == Step.TUNNEL) && (moved || --lookTimer <= 0)) {
 				lookTimer = 10;
@@ -183,6 +204,7 @@ final class MineTask implements Task {
 			case PICKUP -> {
 				if (pickup.tick()) {
 					if (nextOre(here) != null) to(Step.VEIN);
+					else if (map != null) goOn(here);
 					else to(Step.SPOT);
 				}
 			}
@@ -235,6 +257,12 @@ final class MineTask implements Task {
 				if (s == Walker.State.DONE || s == Walker.State.FAIL) GoTask.homeOrStop(bot, leaveReason);
 			}
 		}
+	}
+
+	/** 근처에 아는 광물이 없을 때: 알맞은 높이로 가서 곧게 파면서 새 청크를 찾음 */
+	private void goOn(P here) {
+		tunnel = null;
+		to(Step.DESCEND);
 	}
 
 	/** 굴 길을 따라감. 도착하면 true */
@@ -292,7 +320,8 @@ final class MineTask implements Task {
 	private void descend(P here) {
 		if (here.y() <= targetY && bot.player().onGround()) {
 			for (P c : trail.toFace()) stairs.add(c.add(0, -1, 0));
-			tunnel = new Tunnel(firm, here, dir, BRANCH);
+			// 광물 위치를 알면 가지는 필요 없음
+			tunnel = new Tunnel(firm, here, dir, map == null ? BRANCH : 0);
 			to(Step.TUNNEL);
 			return;
 		}
@@ -374,23 +403,37 @@ final class MineTask implements Task {
 	// ───────── 광맥 ─────────
 
 	/** 지금 굴에서 드러나 있고 안전하게 캘 수 있는 가장 가까운 광물 */
-	private P nextOre(P here) {
+	private P exposedOre(P here) {
 		for (P o : Sight.exposed(bot.grid, here.add(0, 1, 0), 6, p -> ore.is(bot.grid.state(p)))) {
-			if (skip.contains(o)) continue;
-			if (soft.safeDig(o.x(), o.y(), o.z())) return o;
+			if (usable(o)) return o;
 		}
 		return null;
+	}
+
+	private boolean usable(P o) {
+		return !skip.contains(o) && soft.safeDig(o.x(), o.y(), o.z());
+	}
+
+	/** 다음에 캘 광물: 드러난 것 먼저, 없으면 위치를 아는 것 중 가까운 것 */
+	private P nextOre(P here) {
+		P seen = exposedOre(here);
+		return seen != null || map == null ? seen : map.nearest(here, this::usable);
 	}
 
 	private void vein(P here) {
 		if (vein == null || !ore.is(bot.grid.state(vein))) {
 			if (vein != null) minedAny = true;
 			vein = nextOre(here);
+			// 멀리 가기 전에 떨어진 것부터 주움
+			if (minedAny && vein != null && vein.dist(here) > 4.5) vein = null;
 			going = false;
 			walker.stop();
 			if (vein == null) {
 				pickup.reset();
-				to(minedAny ? Step.PICKUP : Step.SPOT);
+				if (minedAny) to(Step.PICKUP);
+				else if (map != null) goOn(here);
+				else to(Step.SPOT);
+				minedAny = false;
 				return;
 			}
 		}
@@ -403,7 +446,10 @@ final class MineTask implements Task {
 		if (!walker.active() && !below && bot.hands.visible(vein) != null) {
 			switch (bot.hands.dig(vein)) {
 				case FAIL -> skip.add(vein);
-				case NO_TOOL -> bot.toolGone("곡괭이");
+				case NO_TOOL -> {
+					bot.toolGone("곡괭이");
+					return;
+				}
 				default -> { }
 			}
 			if (skip.contains(vein)) vein = null;
@@ -412,18 +458,9 @@ final class MineTask implements Task {
 		if (!going) {
 			going = true;
 			P v = vein;
-			Goal reach = Goal.reach(bot.grid, v, 4.2);
-			walker.go(new Goal() {
-				@Override
-				public boolean done(int x, int y, int z) {
-					return !(x == v.x() && z == v.z() && y == v.y() + 1) && reach.done(x, y, z);
-				}
-
-				@Override
-				public double left(int x, int y, int z) {
-					return reach.left(x, y, z);
-				}
-			}, soft, true, 1, 3000, (PathSearch.Cost) null);
+			boolean far = v.dist(here) > 6;
+			// 멀면 굴을 파고 가는 거라 지나온 길 바닥도 지킴
+			walker.go(Goal.tunnelTo(bot.grid, v, 4.2), far ? firm : soft, true, 1, far ? 30000 : 4000, null);
 		}
 		switch (walker.tick()) {
 			case FAIL -> {

@@ -49,7 +49,7 @@ final class Commands {
 
 	private static int help() {
 		Bot b = Bot.INSTANCE;
-		b.say("/bot mine <광물> [개수] : 채굴 (다이아, 철, 금, 석탄, 구리, 레드스톤, 청금석, 에메랄드)");
+		b.say("/bot mine <광물> [개수] : 채굴 (다이아, 철, 금, 석탄, 구리, 레드스톤, 청금석, 에메랄드, 고대잔해, 석영)");
 		b.say("/bot wood [개수] : 벌목");
 		b.say("/bot home : 지금 자리를 집으로 지정 · /bot home go : 집으로 가기");
 		b.say("/bot chest : 바라보는 상자를 보관 상자로 지정");
@@ -77,8 +77,8 @@ final class Commands {
 	private static int mine(Ore ore, int count) {
 		Bot b = Bot.INSTANCE;
 		if (!survivalMode()) return 0;
-		if (b.level().dimension() != Level.OVERWORLD) {
-			b.say("채굴은 오버월드에서만 돼요");
+		if (b.level().dimension() != (ore.nether() ? Level.NETHER : Level.OVERWORLD)) {
+			b.say(ore.label + "은 " + (ore.nether() ? "네더" : "오버월드") + "에서만 캘 수 있어요");
 			return 0;
 		}
 		b.prepare();

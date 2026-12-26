@@ -5,6 +5,7 @@ import java.util.Set;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 
 /** 캘 수 있는 광물과 파고 내려갈 높이 */
@@ -16,7 +17,9 @@ enum Ore {
 	COPPER("구리", "raw_copper", "copper_ore", 48),
 	REDSTONE("레드스톤", "redstone", "redstone_ore", -58),
 	LAPIS("청금석", "lapis_lazuli", "lapis_ore", 0),
-	EMERALD("에메랄드", "emerald", "emerald_ore", 100);
+	EMERALD("에메랄드", "emerald", "emerald_ore", 100),
+	DEBRIS("고대잔해", "ancient_debris", "ancient_debris", 15),
+	QUARTZ("석영", "quartz", "nether_quartz_ore", 40);
 
 	final String label;
 	final String drop;
@@ -30,8 +33,25 @@ enum Ore {
 		this.blocks = Set.of(block, "deepslate_" + block);
 	}
 
+	private Block normal;
+	private Block deep;
+
+	/** 청크를 훑을 때 아주 많이 불리므로 블록을 바로 비교 */
 	boolean is(BlockState s) {
-		return blocks.contains(McGrid.name(s));
+		if (normal == null) {
+			for (String b : blocks) {
+				// 없는 이름을 물어보면 공기를 돌려주므로 먼저 확인
+				if (!BuiltInRegistries.BLOCK.containsKey(Identifier.withDefaultNamespace(b))) continue;
+				Block block = BuiltInRegistries.BLOCK.getValue(Identifier.withDefaultNamespace(b));
+				if (b.startsWith("deepslate_")) deep = block;
+				else normal = block;
+			}
+		}
+		return s.getBlock() == normal || deep != null && s.getBlock() == deep;
+	}
+
+	boolean nether() {
+		return this == DEBRIS || this == QUARTZ;
 	}
 
 	/** 섬세한 손길로 캔 광석 블록도 같이 셈 */

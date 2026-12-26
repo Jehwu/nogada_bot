@@ -36,5 +36,7 @@
 	"nogadabot.config.hudRight": "오른쪽에 표시",
 	"nogadabot.config.hudRight.tip": "상태 표시를 오른쪽 위로 옮겨요.",
 	"nogadabot.config.sound": "알림 소리",
-	"nogadabot.config.sound.tip": "끝나거나 멈출 때 소리를 내요."
+	"nogadabot.config.sound.tip": "끝나거나 멈출 때 소리를 내요.",
+	"nogadabot.config.findOre": "광물 찾아서 캐기",
+	"nogadabot.config.findOre.tip": "주변 청크에서 광물 위치를 알아내서 바로 파고 가요. 끄면 굴에서 드러난 광물만 캐요."
 }

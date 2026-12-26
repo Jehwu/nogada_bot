@@ -257,6 +257,7 @@ public class BotTest implements FabricClientGameTest {
 
 	/** 광물을 촘촘히 박은 돌덩이에서, 굴에 드러난 광물을 빠뜨리지 않는지 */
 	private void ores() {
+		dev.nogadabot.Config.findOre = false;
 		world = context.worldBuilder().adjustSettings(c -> c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL)).create();
 		try {
 			context.waitTicks(100);
@@ -334,6 +335,8 @@ public class BotTest implements FabricClientGameTest {
 	}
 
 	private void natural() {
+		dev.nogadabot.Config.findOre = true;
+		int goal = Integer.parseInt(System.getenv().getOrDefault("BOT_GOAL", "12"));
 		world = context.worldBuilder().setUseConsistentSettings(false).adjustSettings(c -> {
 			c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL);
 			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
@@ -366,7 +369,7 @@ public class BotTest implements FabricClientGameTest {
 			// 인벤을 거의 채워서 상자에 넣고 돌아오는 것까지 확인
 			for (int i = 0; i < 20; i++) at("item replace entity @s container." + (12 + i) + " with minecraft:paper 1");
 			context.waitTicks(5);
-			say("bot mine 다이아 3");
+			say("bot mine 다이아 " + goal);
 			context.waitTicks(100);
 			context.takeScreenshot("mine_stairs");
 			int total = 0;
@@ -392,7 +395,7 @@ public class BotTest implements FabricClientGameTest {
 					for (int i = 0; i < c.getContainerSize(); i++) if (c.getItem(i).getItem().toString().endsWith(":diamond")) k += c.getItem(i).getCount();
 				return k;
 			});
-			check("자연 채굴", health() > 0 && done >= 3, "다이아 " + done + "개, 상자에 " + chestItems + "개, " + total + "틱, " + state());
+			check("자연 채굴", health() > 0 && done >= goal, "다이아 " + done + "개, 상자에 " + chestItems + "개, " + total + "틱, " + state());
 		} finally {
 			context.runOnClient(mc -> Bot.INSTANCE.stop("테스트 끝"));
 			context.waitTicks(2);
