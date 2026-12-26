@@ -187,7 +187,12 @@ final class DigTask implements Task {
 		if (target == null || (bot.grid.at(target) & Grid.OPEN) != 0) {
 			going = false;
 			walker.stop();
+			if (settle > 0) {
+				settle--;
+				return;
+			}
 			target = next();
+			if (target == null && settle > 0) return;
 			if (target == null) {
 				dug = total - remaining();
 				int left = total - dug;
@@ -241,6 +246,7 @@ final class DigTask implements Task {
 
 	private boolean triedTool;
 	private boolean secondPass;
+	private int settle;
 
 	private void giveUpOn(P p) {
 		skip.add(p);
@@ -268,12 +274,12 @@ final class DigTask implements Task {
 			}
 			if (best != null) return best;
 		}
-		if (!secondPass && !skip.isEmpty()) {
-			// 그때는 못 닿았어도 지금은 닿을 수 있으니 한 번 더
+		if (!secondPass) {
+			// 그때는 못 닿았어도 지금은 닿을 수 있고, 서버가 늦게 되돌린 블록이 있을 수도 있으니 잠깐 뒤에 한 번 더
 			secondPass = true;
 			skip.clear();
 			layer = max.y();
-			return next();
+			settle = 15;
 		}
 		return null;
 	}

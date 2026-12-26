@@ -33,6 +33,7 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("gather")) gather();
 		if (only.contains("trip")) trip();
 		if (only.contains("night")) night();
+		if (only.contains("boss")) boss();
 		if (only.contains("iron")) iron();
 		if (only.contains("nether")) nether();
 		if (only.contains("deep")) deep();
@@ -689,6 +690,46 @@ public class BotTest implements FabricClientGameTest {
 			log("먹은 고기 " + (32 - count("cooked_beef")));
 		} finally {
 			close();
+		}
+	}
+
+	/** 센 몬스터와 특이한 몬스터들. 봇이 서버를 나가는 것도 살아남은 것으로 침 */
+	private void boss() {
+		for (String m : new String[] {"witch", "blaze", "pillager", "vindicator", "ravager", "phantom", "slime", "drowned", "warden"}) {
+			open();
+			try {
+				server("kill @e[type=!player]");
+				server("time set midnight");
+				kit();
+				for (String a : new String[] {"head iron_helmet", "chest iron_chestplate", "legs iron_leggings", "feet iron_boots"}) server("item replace entity @a armor." + a.replace(" ", " with "));
+				server("tp @a 40.5 -60 40.5 0 0");
+				context.waitTicks(10);
+				say("bot home");
+				server("tp @a 40.5 -60 90.5 180 0");
+				context.waitTicks(5);
+				say("bot home go");
+				for (int i = 0; i < (m.equals("blaze") ? 2 : 1); i++) at("summon " + m + " ~" + (i * 3) + " ~1 ~-12 {PersistenceRequired:1b}");
+				float min = 20;
+				int t = 0;
+				boolean out = false;
+				boolean dead = false;
+				for (; t < 1200 && !out && !dead; t += 10) {
+					context.waitTicks(10);
+					float hp = context.computeOnClient(mc -> mc.level == null || mc.player == null ? -1f : mc.player.getHealth());
+					out = hp < 0;
+					dead = hp == 0;
+					if (!out) min = Math.min(min, hp);
+					if (t % 100 == 0) log(t + " " + state());
+					if (!out && !context.computeOnClient(mc -> Bot.INSTANCE.active())) break;
+				}
+				check("센 몬스터 " + m, !dead, (out ? "서버에서 나감, " : "") + "가장 적었던 피 " + min + ", " + t + "틱, " + state());
+			} finally {
+				try {
+					close();
+				} catch (Throwable e) {
+					log("월드 닫기 " + e);
+				}
+			}
 		}
 	}
 

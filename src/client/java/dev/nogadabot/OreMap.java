@@ -102,8 +102,13 @@ final class OreMap {
 			all.addAll(l);
 		}
 		all.sort(Comparator.comparingDouble(p -> cost(from, p)));
-		for (P p : all) if (usable.test(p)) return p;
+		for (P p : all) if (usable.test(p) && !deepDark(p)) return p;
 		return null;
+	}
+
+	/** 워든이 나오는 곳은 광물이 있어도 안 감 */
+	private boolean deepDark(P p) {
+		return p.y() < 0 && bot.level().getBiome(new net.minecraft.core.BlockPos(p.x(), p.y(), p.z())).is(net.minecraft.world.level.biome.Biomes.DEEP_DARK);
 	}
 
 	/** 계단은 한 칸 내려가려면 한 칸 나아가야 함 */

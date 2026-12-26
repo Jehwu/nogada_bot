@@ -29,10 +29,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: lag1, test: "gather,extra", lag: "100" }
-          - { name: lag2, test: "flow,feat", lag: "100" }
-          - { name: lag3, test: "deep", lag: "100" }
-          - { name: lag4, test: "flat", lag: "100" }
+          - { name: boss, test: boss }
+          - { name: feat, test: feat, lag: "100" }
+          - { name: nat1, test: natural, seed: "nogada" }
+          - { name: nat2, test: natural, seed: "1234" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5

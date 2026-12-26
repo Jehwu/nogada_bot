@@ -224,6 +224,15 @@ final class Survival {
 
 	private boolean lastResort(float hp, Threat near) {
 		LocalPlayer p = bot.player();
+		if (Config.logout && near != null && !Inv.isTotem(p.getOffhandItem())) {
+			// 워든은 한 대만 맞아도 죽을 수 있어서 피가 많아도 화난 채 가까이 오면 나감
+			for (Threat t : threats) {
+				if (!(t.mob instanceof net.minecraft.world.entity.monster.warden.Warden w) || t.dist > 8 || w.getClientAngerLevel() < 80) continue;
+				bot.stop("워든이 가까이 와서 서버에서 나갔어요");
+				p.connection.getConnection().disconnect(Component.literal("[노가다 봇] 화난 워든이 가까이 와서 서버에서 나왔어요"));
+				return true;
+			}
+		}
 		if (!Config.logout || hp > CRITICAL || Inv.isTotem(p.getOffhandItem())) return false;
 		if ((near == null || near.dist > 10) && p.hurtTime == 0) return false;
 		if (!sealed.isEmpty() && p.hurtTime == 0) return false;
