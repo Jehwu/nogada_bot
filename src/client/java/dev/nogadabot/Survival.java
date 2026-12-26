@@ -41,7 +41,7 @@ final class Survival {
 	private static final Set<String> RANGED = Set.of("skeleton", "stray", "bogged", "parched", "pillager", "witch", "blaze");
 	/** 싸우지 않고 도망가는 것들 */
 	private static final Set<String> BOSSES = Set.of("warden", "ravager", "evoker", "vindicator", "illusioner", "piglin_brute",
-			"wither", "elder_guardian", "guardian", "breeze", "hoglin", "zoglin", "creaking", "ghast");
+			"wither", "elder_guardian", "guardian", "breeze", "creaking", "ghast");
 	/** 먼저 건드리지 않으면 안 덤비는 것들 */
 	private static final Set<String> NEUTRAL = Set.of("enderman", "zombified_piglin", "piglin", "spider", "cave_spider");
 
