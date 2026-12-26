@@ -1,0 +1,36 @@
+[20:49:05] [Render thread/INFO] (노가다 봇) B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[20:49:05] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[20:49:06] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [We Need to Go Deeper]
+[20:49:22] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[20:49:22] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (8, 59, 8)
+[20:49:22] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (8, 59, 8)
+[20:49:22] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[20:49:22] [Render thread/INFO] (노가다 봇) 고대잔해 3개 시작할게요
+[20:49:22] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 고대잔해 3개 시작할게요
+[20:49:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (16.6 60.0 5.4) 피 20 배고픔 20 고대잔해 채굴 0/3 | 고대잔해 쪽으로 파는 중 (12칸, 근처에 433개)
+[20:49:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (16.5 60.0 4.6) 피 20 배고픔 20 고대잔해 채굴 0/3 | 고대잔해 쪽으로 파는 중 (11칸, 근처에 459개)
+[20:49:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 175 (20.5 60.0 0.5) 피 20 배고픔 20 고대잔해 채굴 0/3 | 광맥 캐는 중
+[20:49:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (21.6 60.0 0.5) 피 20 배고픔 20 고대잔해 채굴 0/3 | 광맥 캐는 중
+[20:50:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (24.5 61.0 -2.5) 피 20 배고픔 20 고대잔해 채굴 0/3 | 광맥 캐는 중
+[20:50:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 450 (24.5 61.0 -2.5) 피 20 배고픔 20 고대잔해 채굴 0/3 | 줍는 중
+[20:50:05] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Hidden in the Depths]
+[20:50:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 465 (24.5 61.0 -2.5) 피 20 배고픔 20 고대잔해 채굴 1/3 | 고대잔해 쪽으로 파는 중 (29칸, 근처에 438개)
+[20:50:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (24.5 63.0 2.7) 피 20 배고픔 20 고대잔해 채굴 1/3 | 고대잔해 쪽으로 파는 중 (24칸, 근처에 438개)
+[20:50:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (24.5 63.0 13.3) 피 20 배고픔 20 고대잔해 채굴 1/3 | 고대잔해 쪽으로 파는 중 (14칸, 근처에 438개)
+[20:50:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 865 (24.5 63.0 16.6) 피 20 배고픔 20 고대잔해 채굴 1/3 | 고대잔해 쪽으로 파는 중 (12칸, 근처에 440개)
+[20:50:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 885 (24.5 63.0 17.4) 피 20 배고픔 20 고대잔해 채굴 1/3 | 고대잔해 쪽으로 파는 중 (11칸, 근처에 453개)
+[20:50:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (22.4 63.0 19.5) 피 20 배고픔 20 고대잔해 채굴 1/3 | 고대잔해 쪽으로 파는 중 (8칸, 근처에 453개)
+[20:50:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1070 (21.5 63.0 21.5) 피 20 배고픔 20 고대잔해 채굴 1/3 | 광맥 캐는 중
+[20:50:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (18.4 63.0 23.5) 피 20 배고픔 20 고대잔해 채굴 1/3 | 광맥 캐는 중
+[20:50:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1400 (17.5 64.0 24.5) 피 20 배고픔 20 고대잔해 채굴 2/3 | 광맥 캐는 중
+[20:50:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1485 (17.5 64.0 24.5) 피 20 배고픔 20 고대잔해 채굴 2/3 | 줍는 중
+[20:50:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1510 (17.5 64.0 25.5) 피 20 배고픔 20 고대잔해 채굴 3/3 | 광맥 캐는 중
+[20:50:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1515 (17.5 64.0 25.6) 피 20 배고픔 20 고대잔해 채굴 3/3 | 굴에서 나가는 중
+[20:51:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (24.6 63.0 17.4) 피 20 배고픔 20 고대잔해 채굴 3/3 | 굴에서 나가는 중
+[20:51:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (11.6 60.0 6.5) 피 20 배고픔 20 고대잔해 채굴 3/3 | 굴에서 나가는 중
+[20:51:15] [Render thread/INFO] (노가다 봇) 채굴 끝! 고대잔해 3개 (1분 걸림, 블록 120개 캠)
+[20:51:15] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 채굴 끝! 고대잔해 3개 (1분 걸림, 블록 120개 캠)
+[20:51:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1835 (8.5 59.0 8.5) 피 20 배고픔 20 정지 | 
+[20:51:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 네더 고대잔해 : 잔해 3, 1835틱, (8.5 59.0 8.5) 피 20 배고픔 20 정지 | 
+[20:51:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[20:51:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 네더 고대잔해 : 잔해 3, 1835틱, (8.5 59.0 8.5) 피 20 배고픔 20 정지 | 
