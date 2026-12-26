@@ -21,7 +21,11 @@ public class BotTest implements FabricClientGameTest {
 	public void runTest(ClientGameTestContext context) {
 		this.context = context;
 		String only = System.getenv().getOrDefault("BOT_TEST", "flat,natural");
-		context.runOnClient(mc -> mc.options.renderDistance().set(8));
+		context.runOnClient(mc -> {
+			mc.options.renderDistance().set(7);
+			mc.options.framerateLimit().set(260);
+			mc.options.enableVsync().set(false);
+		});
 		if (only.contains("flat")) flat();
 		if (only.contains("natural")) natural();
 		log("===== 결과 =====");
@@ -109,7 +113,8 @@ public class BotTest implements FabricClientGameTest {
 			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
 		}).create();
 		try {
-			world.getConnection().waitForChunksRender();
+			context.waitTicks(100);
+			server("tick rate " + System.getenv().getOrDefault("BOT_TPS", "60"));
 			server("time set day");
 			kit();
 
@@ -192,7 +197,8 @@ public class BotTest implements FabricClientGameTest {
 			c.setSeed(System.getenv().getOrDefault("BOT_SEED", "nogada"));
 		}).create();
 		try {
-			world.getConnection().waitForChunksRender();
+			context.waitTicks(100);
+			server("tick rate " + System.getenv().getOrDefault("BOT_TPS", "60"));
 			server("time set day");
 			kit();
 			context.takeScreenshot("natural");

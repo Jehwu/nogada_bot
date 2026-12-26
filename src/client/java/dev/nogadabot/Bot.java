@@ -2,6 +2,8 @@ package dev.nogadabot;
 
 import dev.nogadabot.core.Grid;
 import dev.nogadabot.core.P;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
@@ -15,6 +17,7 @@ import net.minecraft.sounds.SoundEvents;
 /** 전체 조종. 매 틱: 생존 먼저, 안전하면 작업 */
 public final class Bot {
 	public static final Bot INSTANCE = new Bot();
+	private static final Logger LOG = LoggerFactory.getLogger("노가다 봇");
 
 	final Minecraft mc = Minecraft.getInstance();
 	final BotInput input = new BotInput();
@@ -134,6 +137,7 @@ public final class Bot {
 	}
 
 	void say(String message) {
+		LOG.info(message);
 		if (mc.player == null) return;
 		mc.gui.hud.getChat().addClientSystemMessage(Component.literal("[노가다 봇] ").withStyle(ChatFormatting.GOLD)
 				.append(Component.literal(message).withStyle(ChatFormatting.WHITE)));
