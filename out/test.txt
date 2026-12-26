@@ -1,0 +1,115 @@
+[21:00:40] [Render thread/INFO] (노가다 봇) B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[21:00:40] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[21:00:43] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[21:00:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 시작 (8.5 72.0 -2.5) 피 20 배고픔 20 정지 | 
+[21:00:44] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (8, 72, -3)
+[21:00:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (8, 72, -3)
+[21:00:44] [Render thread/INFO] (노가다 봇) 벌목 8개 시작할게요
+[21:00:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 8개 시작할게요
+[21:00:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (8.5 72.0 -2.5) 피 20 배고픔 20 벌목 0/8 | 나무 캐는 중
+[21:00:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (8.5 72.0 -2.5) 피 20 배고픔 20 벌목 0/8 | 나무로 가는 중
+[21:00:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 35 (8.5 72.0 -2.5) 피 20 배고픔 20 벌목 0/8 | 원목 줍는 중
+[21:00:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 55 (8.6 72.0 -2.5) 피 20 배고픔 20 벌목 0/8 | 나무로 가는 중
+[21:00:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (9.4 72.0 -2.5) 피 20 배고픔 20 벌목 0/8 | 나무 캐는 중
+[21:00:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 135 (9.6 72.0 -2.4) 피 20 배고픔 20 벌목 0/8 | 나무로 가는 중
+[21:00:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 155 (10.5 72.0 0.5) 피 20 배고픔 20 벌목 1/8 | 나무 캐는 중
+[21:00:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 185 (10.5 72.0 0.5) 피 20 배고픔 20 벌목 2/8 | 나무로 가는 중
+[21:00:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 190 (10.5 72.0 0.5) 피 20 배고픔 20 벌목 2/8 | 원목 줍는 중
+[21:00:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (10.5 72.0 0.6) 피 20 배고픔 20 벌목 2/8 | 원목 줍는 중
+[21:00:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 215 (11.8 72.0 1.5) 피 20 배고픔 20 벌목 6/8 | 나무 캐는 중
+[21:01:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 285 (11.8 72.0 1.5) 피 20 배고픔 20 벌목 6/8 | 나무로 가는 중
+[21:01:03] [Render thread/INFO] (노가다 봇) 벌목 끝! 원목 9개 (15초 걸림, 블록 12개 캠)
+[21:01:03] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 끝! 원목 9개 (15초 걸림, 블록 12개 캠)
+[21:01:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (11.5 72.0 3.8) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (7칸 남음)
+[21:01:05] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:01:05] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:01:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 335 (9.5 72.0 -1.5) 피 20 배고픔 20 정지 | 
+[21:01:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 자연 벌목 : 원목 9개, 335틱, (9.5 72.0 -1.5) 피 20 배고픔 20 정지 | 
+[21:01:06] [Render thread/INFO] (노가다 봇) 보관 상자를 지정했어요 (11, 72, -2). 지금 1개
+[21:01:06] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 보관 상자를 지정했어요 (11, 72, -2). 지금 1개
+[21:01:06] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (9, 72, -2)
+[21:01:06] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (9, 72, -2)
+[21:01:07] [Render thread/INFO] (노가다 봇) 다이아 12개 시작할게요
+[21:01:07] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 다이아 12개 시작할게요
+[21:01:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (10.7 71.0 -1.5) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (67칸, 근처에 6674개)
+[21:01:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (12.7 68.0 -2.6) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (64칸, 근처에 6674개)
+[21:01:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (15.7 65.0 -2.5) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (60칸, 근처에 6674개)
+[21:01:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (16.7 64.0 -2.5) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (58칸, 근처에 7073개)
+[21:01:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (19.8 61.0 -2.5) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (55칸, 근처에 7073개)
+[21:01:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (24.7 56.0 -2.5) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (49칸, 근처에 7073개)
+[21:02:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (26.4 52.0 -4.7) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (44칸, 근처에 7073개)
+[21:02:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (28.8 48.0 -6.6) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (39칸, 근처에 7073개)
+[21:02:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1400 (31.7 43.0 -8.4) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (33칸, 근처에 7073개)
+[21:02:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1510 (32.7 41.0 -9.4) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (31칸, 근처에 7216개)
+[21:02:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1535 (32.7 41.0 -9.4) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (31칸, 근처에 7496개)
+[21:02:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (32.4 40.0 -10.7) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (30칸, 근처에 7496개)
+[21:02:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (34.4 36.0 -12.7) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (25칸, 근처에 7496개)
+[21:02:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (36.4 32.0 -14.7) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (21칸, 근처에 7496개)
+[21:03:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2200 (38.4 28.0 -14.3) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (17칸, 근처에 7496개)
+[21:03:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2310 (39.6 25.0 -16.7) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (14칸, 근처에 7796개)
+[21:03:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (37.3 23.0 -16.6) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (12칸, 근처에 7796개)
+[21:03:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2600 (37.3 19.0 -14.6) 피 20 배고픔 20 다이아 채굴 0/12 | 다이아 쪽으로 파는 중 (8칸, 근처에 7796개)
+[21:03:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2740 (37.7 16.2 -15.4) 피 20 배고픔 20 다이아 채굴 0/12 | 광맥 캐는 중
+[21:03:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2800 (38.7 15.0 -15.6) 피 20 배고픔 20 다이아 채굴 0/12 | 광맥 캐는 중
+[21:03:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3000 (36.6 11.0 -15.7) 피 20 배고픔 20 다이아 채굴 0/12 | 광맥 캐는 중
+[21:03:42] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Diamonds!]
+[21:03:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3040 (37.6 10.8 -15.5) 피 20 배고픔 20 다이아 채굴 2/12 | 상자 가려고 나가는 중
+[21:03:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3200 (39.6 26.0 -15.9) 피 20 배고픔 20 다이아 채굴 2/12 | 상자 가려고 나가는 중
+[21:04:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3400 (30.5 45.2 -8.2) 피 20 배고픔 20 다이아 채굴 2/12 | 상자 가려고 나가는 중
+[21:04:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3600 (15.3 66.0 -2.5) 피 20 배고픔 20 다이아 채굴 2/12 | 상자 가려고 나가는 중
+[21:04:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3665 (9.5 72.0 -1.4) 피 20 배고픔 20 다이아 채굴 2/12 | 상자에 넣는 중
+[21:04:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3705 (9.5 72.0 -1.4) 피 20 배고픔 20 다이아 채굴 2/12 | 굴로 다시 가는 중
+[21:04:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3800 (16.9 64.0 -2.4) 피 20 배고픔 20 다이아 채굴 2/12 | 굴로 다시 가는 중
+[21:04:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (29.4 46.2 -7.7) 피 20 배고픔 20 다이아 채굴 2/12 | 굴로 다시 가는 중
+[21:04:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (38.5 28.5 -14.3) 피 20 배고픔 20 다이아 채굴 2/12 | 굴로 다시 가는 중
+[21:04:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (36.5 12.0 -15.5) 피 20 배고픔 20 다이아 채굴 2/12 | 굴로 다시 가는 중
+[21:04:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 410 (36.6 11.0 -15.7) 피 20 배고픔 20 다이아 채굴 2/12 | 계단 파는 중 (Y 11 → -58)
+[21:04:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (37.4 10.5 -15.5) 피 20 배고픔 20 다이아 채굴 2/12 | 광맥 캐는 중
+[21:04:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 435 (37.4 10.0 -15.5) 피 20 배고픔 20 다이아 채굴 2/12 | 줍는 중
+[21:04:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 450 (37.4 10.0 -15.5) 피 20 배고픔 20 다이아 채굴 3/12 | 다이아 쪽으로 파는 중 (13칸, 근처에 6690개)
+[21:05:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (37.5 7.0 -18.7) 피 20 배고픔 20 다이아 채굴 3/12 | 다이아 쪽으로 파는 중 (10칸, 근처에 6690개)
+[21:05:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 745 (38.7 3.0 -19.6) 피 20 배고픔 20 다이아 채굴 3/12 | 광맥 캐는 중
+[21:05:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (39.6 3.0 -19.5) 피 20 배고픔 20 다이아 채굴 3/12 | 광맥 캐는 중
+[21:05:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (38.5 -0.1 -18.6) 피 20 배고픔 20 다이아 채굴 3/12 | 광맥 캐는 중
+[21:05:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1135 (38.5 -2.0 -20.6) 피 20 배고픔 20 다이아 채굴 4/12 | 줍는 중
+[21:05:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1145 (38.5 -2.0 -20.6) 피 20 배고픔 20 다이아 채굴 5/12 | 다이아 쪽으로 파는 중 (14칸, 근처에 6330개)
+[21:05:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (38.5 -2.0 -19.5) 피 20 배고픔 20 다이아 채굴 5/12 | 다이아 쪽으로 파는 중 (14칸, 근처에 6330개)
+[21:05:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1385 (42.6 -5.2 -19.5) 피 20 배고픔 20 다이아 채굴 5/12 | 상자 가려고 나가는 중
+[21:05:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1400 (41.3 -4.9 -19.4) 피 20 배고픔 20 다이아 채굴 5/12 | 상자 가려고 나가는 중
+[21:05:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (38.2 16.2 -15.6) 피 20 배고픔 20 다이아 채굴 5/12 | 상자 가려고 나가는 중
+[21:06:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (35.3 35.8 -12.6) 피 20 배고픔 20 다이아 채굴 5/12 | 상자 가려고 나가는 중
+[21:06:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (26.2 54.2 -3.5) 피 20 배고픔 20 다이아 채굴 5/12 | 상자 가려고 나가는 중
+[21:06:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2055 (21.3 60.2 -2.5) 피 20 배고픔 20 다이아 채굴 5/12 | 크리퍼 피하는 중
+[21:06:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2200 (29.6 47.0 -6.6) 피 20 배고픔 20 다이아 채굴 5/12 | 크리퍼 피하는 중
+[21:06:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2215 (29.9 46.2 -7.3) 피 20 배고픔 20 다이아 채굴 5/12 | 크리퍼 밀어내는 중
+[21:06:25] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[21:06:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2260 (29.4 47.2 -7.2) 피 20 배고픔 20 다이아 채굴 5/12 | 상자 가려고 나가는 중
+[21:06:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (20.1 61.2 -2.5) 피 20 배고픔 20 다이아 채굴 5/12 | 상자 가려고 나가는 중
+[21:06:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2520 (9.3 72.0 -1.6) 피 20 배고픔 20 다이아 채굴 5/12 | 상자로 가는 중
+[21:06:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2525 (9.3 72.0 -1.5) 피 20 배고픔 20 다이아 채굴 5/12 | 상자에 넣는 중
+[21:06:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2555 (9.6 72.0 -1.5) 피 20 배고픔 20 다이아 채굴 5/12 | 굴로 다시 가는 중
+[21:06:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2600 (12.7 68.5 -2.5) 피 20 배고픔 20 다이아 채굴 5/12 | 굴로 다시 가는 중
+[21:06:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2800 (27.2 52.0 -4.5) 피 20 배고픔 20 다이아 채굴 5/12 | 굴로 다시 가는 중
+[21:07:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3000 (36.6 33.9 -13.5) 피 20 배고픔 20 다이아 채굴 5/12 | 굴로 다시 가는 중
+[21:07:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3200 (37.2 17.0 -15.5) 피 20 배고픔 20 다이아 채굴 5/12 | 굴로 다시 가는 중
+[21:07:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3400 (39.5 1.9 -17.3) 피 20 배고픔 20 다이아 채굴 5/12 | 굴로 다시 가는 중
+[21:07:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3480 (41.7 -5.0 -19.5) 피 20 배고픔 20 다이아 채굴 5/12 | 계단 파는 중 (Y -5 → -58)
+[21:07:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3490 (42.7 -5.5 -19.5) 피 20 배고픔 20 다이아 채굴 5/12 | 다이아 쪽으로 파는 중 (9칸, 근처에 6330개)
+[21:07:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3600 (44.6 -7.0 -19.5) 피 20 배고픔 20 다이아 채굴 5/12 | 다이아 쪽으로 파는 중 (7칸, 근처에 6330개)
+[21:07:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3660 (45.5 -7.0 -20.4) 피 20 배고픔 20 다이아 채굴 5/12 | 광맥 캐는 중
+[21:07:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3800 (47.5 -8.1 -21.5) 피 20 배고픔 20 다이아 채굴 5/12 | 광맥 캐는 중
+[21:07:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (48.4 -11.8 -23.7) 피 20 배고픔 20 다이아 채굴 8/12 | 광맥 캐는 중
+[21:07:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (48.4 -12.0 -23.7) 피 20 배고픔 20 다이아 채굴 11/12 | 줍는 중
+[21:08:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 135 (48.8 -12.0 -23.7) 피 20 배고픔 20 다이아 채굴 13/12 | 광맥 캐는 중
+[21:08:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 140 (48.8 -11.8 -23.4) 피 20 배고픔 20 다이아 채굴 13/12 | 굴에서 나가는 중
+[21:08:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (45.8 -7.0 -20.5) 피 20 배고픔 20 다이아 채굴 13/12 | 굴에서 나가는 중
+[21:08:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (36.7 13.0 -14.5) 피 20 배고픔 20 다이아 채굴 13/12 | 굴에서 나가는 중
+[21:08:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (36.5 33.2 -14.2) 피 20 배고픔 20 다이아 채굴 13/12 | 굴에서 나가는 중
+[21:08:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (27.4 51.1 -5.1) 피 20 배고픔 20 다이아 채굴 13/12 | 굴에서 나가는 중
+[21:08:43] [Render thread/INFO] (노가다 봇) 채굴 끝! 다이아 13개 (7분 걸림, 블록 266개 캠)
+[21:08:43] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 채굴 끝! 다이아 13개 (7분 걸림, 블록 266개 캠)
+[21:08:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (9.4 72.0 -1.4) 피 20 배고픔 20 정지 | 
+[21:08:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 자연 채굴 : 다이아 13개, 상자에 182개, 9000틱, (9.4 72.0 -1.4) 피 20 배고픔 20 정지 | 
+[21:08:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[21:08:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 자연 벌목 : 원목 9개, 335틱, (9.5 72.0 -1.5) 피 20 배고픔 20 정지 | 
+[21:08:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 자연 채굴 : 다이아 13개, 상자에 182개, 9000틱, (9.4 72.0 -1.4) 피 20 배고픔 20 정지 | 
