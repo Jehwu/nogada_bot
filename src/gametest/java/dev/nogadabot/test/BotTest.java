@@ -362,6 +362,17 @@ public class BotTest implements FabricClientGameTest {
 		world.close();
 	}
 
+	private String stones(boolean onServer) {
+		java.util.function.Function<net.minecraft.world.level.Level, String> f = l -> {
+			StringBuilder b = new StringBuilder();
+			for (int x = 48; x <= 51; x++) for (int y = -60; y <= -57; y++) for (int z = 9; z <= 11; z++) {
+				if (!l.getBlockState(new net.minecraft.core.BlockPos(x, y, z)).isAir()) b.append("(").append(x).append(" ").append(y).append(" ").append(z).append(")");
+			}
+			return b.toString();
+		};
+		return onServer ? world.getServer().computeOnServer(s -> f.apply(s.overworld())) : context.computeOnClient(mc -> f.apply(mc.level));
+	}
+
 	private int blocks(int x1, int y1, int z1, int x2, int y2, int z2, String id) {
 		return world.getServer().computeOnServer(s -> {
 			int n = 0;
@@ -438,6 +449,9 @@ public class BotTest implements FabricClientGameTest {
 			});
 			say("bot dig");
 			t = run(4000, 400);
+			log("남은 돌 서버 " + stones(true) + " 클라 " + stones(false));
+			context.waitTicks(40);
+			log("2초 뒤 서버 " + stones(true) + " 클라 " + stones(false));
 			left = blocks(48, -60, 9, 51, -57, 11, "stone");
 			check("구역 파기 (옆에서)", left <= 4, "안에 남은 블록 " + left + " (계단 4), " + t + "틱, " + state());
 			context.takeScreenshot("dig_done");

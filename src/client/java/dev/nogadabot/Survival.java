@@ -70,6 +70,7 @@ final class Survival {
 	private float standoffHealth;
 	private Vec3 standoffPos = Vec3.ZERO;
 	private int creeperTime;
+	private int bossTime;
 	private int crowdTime;
 	private int crowdRuns;
 	private boolean crowdRunning;
@@ -195,7 +196,7 @@ final class Survival {
 		}
 		list.sort(Comparator.comparingDouble(Threat::dist));
 		threats = list;
-		if (calm > 300) creeperTime = crowdRuns = 0;
+		if (calm > 300) creeperTime = crowdRuns = bossTime = 0;
 		if (clock % 200 == 0) ignored.values().removeIf(t -> t < clock);
 		sightings.values().removeIf(v -> clock - v.time > 300);
 		if (clock % 200 == 0) seen.values().removeIf(t -> clock - t > 40);
@@ -309,6 +310,12 @@ final class Survival {
 
 		Threat boss = nearest(Kind.BOSS, 24);
 		if (boss != null && Config.flee) {
+			// 45초 넘게 못 떼어내면 점점 멀리 끌려가기만 하므로 최후의 수단으로 나감
+			if (++bossTime > 900 && Config.logout) {
+				bot.stop(josa(name(boss), "이", "가") + " 계속 쫓아와서 서버에서 나갔어요");
+				p.connection.getConnection().disconnect(Component.literal("[노가다 봇] " + josa(name(boss), "을", "를") + " 못 떼어내서 서버에서 나왔어요"));
+				return true;
+			}
 			if (flee(24)) return busy(name(boss) + "한테서 도망 중", true);
 		}
 
@@ -432,10 +439,14 @@ final class Survival {
 		return null;
 	}
 
-	/** 받침에 맞춰 와/과 */
-	private static String with(String n) {
+	/** 받침이 있으면 앞의 것, 없으면 뒤의 것을 붙임 */
+	private static String josa(String n, String closed, String open) {
 		char c = n.charAt(n.length() - 1);
-		return n + (c >= '가' && c <= '힣' && (c - '가') % 28 != 0 ? "과" : "와");
+		return n + (c >= '가' && c <= '힣' && (c - '가') % 28 != 0 ? closed : open);
+	}
+
+	private static String with(String n) {
+		return josa(n, "과", "와");
 	}
 
 	private static String name(Threat t) {
