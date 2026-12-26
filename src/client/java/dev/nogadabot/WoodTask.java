@@ -43,6 +43,10 @@ final class WoodTask implements Task {
 	private boolean going;
 	private boolean hadAxe;
 	private int cutTrips;
+	/** 나뭇잎에 가려서 손이 안 닿는 낮은 나무: 가리는 잎만 치우고 캠 */
+	private boolean clearLeaves;
+	private int leavesCut;
+	private P leaf;
 
 	WoodTask(Bot bot, int total) {
 		this.bot = bot;
@@ -167,6 +171,9 @@ final class WoodTask implements Task {
 			tree = nearestTree(radius);
 			if (!tree.isEmpty()) {
 				cutTrips = 0;
+				clearLeaves = false;
+				leavesCut = 0;
+				leaf = null;
 				to(Step.GO);
 				return;
 			}
@@ -271,12 +278,13 @@ final class WoodTask implements Task {
 				return;
 			}
 			going = true;
+			Grid sight = clearLeaves ? this::throughLeaves : bot.grid;
 			P base = logs.stream().min(Comparator.comparingInt(P::y)).get();
 			walker.go(new Goal() {
 				@Override
 				public boolean done(int x, int y, int z) {
 					if ((bot.grid.at(x, y, z) & Grid.WATER) != 0) return false;
-					for (P l : logs) if (Sight.canReach(bot.grid, x + 0.5, y + 1.62, z + 0.5, l, REACH)) return true;
+					for (P l : logs) if (Sight.canReach(sight, x + 0.5, y + 1.62, z + 0.5, l, REACH)) return true;
 					return false;
 				}
 
@@ -291,9 +299,38 @@ final class WoodTask implements Task {
 				cutTrips++;
 				to(Step.CUT);
 			}
-			case FAIL -> giveUpTree();
+			case FAIL -> {
+				if (cutTrips == 0 && !clearLeaves) {
+					clearLeaves = true;
+					going = false;
+				} else {
+					giveUpTree();
+				}
+			}
 			default -> { }
 		}
+	}
+
+	private boolean naturalLeaf(P p) {
+		BlockState s = bot.grid.state(p);
+		return s.getBlock() instanceof LeavesBlock && !s.getValue(LeavesBlock.PERSISTENT);
+	}
+
+	private int throughLeaves(int x, int y, int z) {
+		int f = bot.grid.at(x, y, z);
+		return (f & Grid.OPEN) == 0 && naturalLeaf(new P(x, y, z)) ? f | Grid.OPEN : f;
+	}
+
+	/** 원목을 가리는 나뭇잎 하나. 없거나 너무 많이 치웠으면 null */
+	private P leafInFront(List<P> logs) {
+		if (!clearLeaves || leavesCut >= 10) return null;
+		var eye = bot.player().getEyePosition();
+		for (P l : logs) {
+			if (!Sight.canReach(this::throughLeaves, eye.x, eye.y, eye.z, l, REACH)) continue;
+			P front = bot.hands.inFront(l);
+			if (front != null && naturalLeaf(front) && bot.hands.visible(front) != null) return front;
+		}
+		return null;
 	}
 
 	private void giveUpTree() {
@@ -305,6 +342,11 @@ final class WoodTask implements Task {
 	private P cutting;
 
 	private void cut() {
+		if (leaf != null) {
+			if (bot.hands.dig(leaf) == Hands.Result.WORKING) return;
+			leavesCut++;
+			leaf = null;
+		}
 		if (cutting == null || skip.contains(cutting) || !isLog(bot.grid.state(cutting))) {
 			cutting = null;
 			List<P> logs = remaining();
@@ -316,6 +358,8 @@ final class WoodTask implements Task {
 				}
 			}
 			if (cutting == null) {
+				leaf = leafInFront(logs);
+				if (leaf != null) return;
 				to(Step.GO);
 				return;
 			}

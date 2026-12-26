@@ -104,6 +104,13 @@ final class Hands {
 		return best;
 	}
 
+	/** 눈에서 그 블록 가운데로 볼 때 맨 앞에 걸리는 블록 */
+	P inFront(P b) {
+		BlockHitResult h = clip(bot.player().getEyePosition(), new Vec3(b.x() + 0.5, b.y() + 0.5, b.z() + 0.5), ClipContext.Block.COLLIDER);
+		if (h.getType() == HitResult.Type.MISS) return null;
+		return new P(h.getBlockPos().getX(), h.getBlockPos().getY(), h.getBlockPos().getZ());
+	}
+
 	/** 블록 하나 캐기. 매 틱 부름 */
 	Result dig(P b) {
 		LocalPlayer p = bot.player();
