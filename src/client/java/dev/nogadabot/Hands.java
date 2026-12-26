@@ -159,7 +159,6 @@ final class Hands {
 		BlockPos pos = new BlockPos(b.x(), b.y(), b.z());
 		BlockState s = bot.level().getBlockState(pos);
 		if (s.isAir() || s.getCollisionShape(bot.level(), pos).isEmpty()) {
-			if (b.equals(target) && mining) bot.countBroken();
 			target = null;
 			return Result.DONE;
 		}
@@ -191,6 +190,7 @@ final class Hands {
 			if (!aimed || !plant(at)) return (missed += aimed ? 5 : 1) > 60 ? Result.FAIL : Result.WORKING;
 		}
 		if (bot.mc.gameMode.continueDestroyBlock(at, hit.getDirection())) swing(p);
+		if (at.equals(pos) && bot.level().getBlockState(pos).isAir()) bot.countBroken();
 		minedThisTick = true;
 		mining = true;
 		return Result.WORKING;

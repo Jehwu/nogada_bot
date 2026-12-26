@@ -27,7 +27,6 @@ fabricApi {
 		modId = "nogadabot-test"
 		enableGameTests = false
 		enableClientGameTests = true
-		eula = true
 	}
 }
 

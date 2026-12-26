@@ -321,8 +321,38 @@ public class BotTest implements FabricClientGameTest {
 			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
 		}).create();
 		context.waitTicks(100);
-		server("tick rate 60");
+		server("tick rate " + (LAG > 0 ? 20 : 60));
 		server("time set day");
+		lag();
+	}
+
+	private static final int LAG = Integer.parseInt(System.getenv().getOrDefault("BOT_LAG", "0"));
+
+	/** 인터넷 서버처럼 오가는 패킷을 양쪽 다 늦춤 */
+	private void lag() {
+		if (LAG <= 0) return;
+		context.runOnClient(mc -> {
+			try {
+				var connection = mc.player.connection.getConnection();
+				var field = net.minecraft.network.Connection.class.getDeclaredField("channel");
+				field.setAccessible(true);
+				var pipe = ((io.netty.channel.Channel) field.get(connection)).pipeline();
+				pipe.addBefore("packet_handler", "nogadabot_lag", new io.netty.channel.ChannelDuplexHandler() {
+					@Override
+					public void channelRead(io.netty.channel.ChannelHandlerContext c, Object msg) {
+						c.executor().schedule(() -> c.fireChannelRead(msg), LAG, java.util.concurrent.TimeUnit.MILLISECONDS);
+					}
+
+					@Override
+					public void write(io.netty.channel.ChannelHandlerContext c, Object msg, io.netty.channel.ChannelPromise promise) {
+						c.executor().schedule(() -> c.writeAndFlush(msg, promise), LAG, java.util.concurrent.TimeUnit.MILLISECONDS);
+					}
+				});
+				log("지연 " + LAG + "ms " + pipe.names());
+			} catch (ReflectiveOperationException e) {
+				throw new RuntimeException(e);
+			}
+		});
 	}
 
 	private void close() {
