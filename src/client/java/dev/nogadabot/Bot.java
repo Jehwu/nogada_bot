@@ -132,6 +132,10 @@ public final class Bot {
 		task = t;
 	}
 
+	int broken() {
+		return broken;
+	}
+
 	void countBroken() {
 		broken++;
 	}

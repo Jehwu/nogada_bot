@@ -133,7 +133,8 @@ final class Inv {
 
 	/** 이 블록을 캘 도구. 도구가 꼭 필요한데 없으면 -1 */
 	int toolFor(BlockState s) {
-		boolean must = s.requiresCorrectToolForDrops();
+		// 눈 블록처럼 무른 건 삽이 없어도 손으로 치울 수 있음
+		boolean must = s.requiresCorrectToolForDrops() && s.getDestroySpeed(bot.level(), net.minecraft.core.BlockPos.ZERO) > 0.6f;
 		int best = -1;
 		float score = 0;
 		// 나뭇잎은 도구를 아끼려고 손으로

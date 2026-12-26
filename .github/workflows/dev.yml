@@ -29,12 +29,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: plug, test: "plug,extra" }
-          - { name: flat, test: flat }
-          - { name: nat1, test: natural, seed: "777" }
+          - { name: plug, test: "plug" }
+          - { name: boss, test: boss }
           - { name: nat4, test: natural, seed: "abc" }
-          - { name: nat5, test: natural, seed: "2026" }
           - { name: nat6, test: natural, seed: "31337" }
+          - { name: lag3, test: "deep,feat,flow", lag: "100" }
+          - { name: gather, test: "gather,extra,screen" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5

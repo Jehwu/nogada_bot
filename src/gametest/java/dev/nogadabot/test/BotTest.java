@@ -769,8 +769,13 @@ public class BotTest implements FabricClientGameTest {
 				server("summon " + m + " 70.5 -60 12.5 {PersistenceRequired:1b}");
 				context.waitTicks(10);
 				server("tp @a 65.5 -60 12.5 270 0");
-				say("bot home go");
-				int t = run(1500, 40);
+				context.runOnClient(mc -> {
+					dev.nogadabot.Config.setPlace("dig1", "minecraft:overworld", new dev.nogadabot.core.P(61, -60, 10));
+					dev.nogadabot.Config.setPlace("dig2", "minecraft:overworld", new dev.nogadabot.core.P(64, -59, 14));
+				});
+				context.waitTicks(20);
+				say("bot dig");
+				int t = run(2500, 40);
 				int hole = blocks(66, -59, 12, 68, -59, 12, "cobblestone");
 				check("구멍 막기 " + m, health() > 0 && !context.computeOnClient(mc -> Bot.INSTANCE.active()), "막은 돌 " + hole + ", " + t + "틱, " + state());
 			} finally {
@@ -1041,6 +1046,7 @@ public class BotTest implements FabricClientGameTest {
 
 			// 상자: 바로 앞에 놓고 지정
 			kit();
+			at("fill ~1 ~ ~ ~2 ~1 ~ air");
 			at("setblock ~2 ~ ~ chest");
 			context.waitTicks(5);
 			var chest = context.computeOnClient(mc -> mc.player.blockPosition().east(2));

@@ -60,6 +60,8 @@ final class MineTask implements Task {
 	/** 목표를 채워서 나가는 중 (도망이 아니라 완료) */
 	private boolean finishing;
 	private boolean needTool;
+	/** 도구 챙기러 갔을 때까지 캔 블록 수 */
+	private int toolTrip = -1;
 	/** 전에 판 굴로 들어가는 중. 실패하면 새로 팜 */
 	private boolean reusing;
 	private boolean torching;
@@ -117,7 +119,10 @@ final class MineTask implements Task {
 
 	/** 도구가 없음: 상자에 여분이 있을 수 있으니 한 번 가 보고, 없으면 집으로 */
 	private void toolGone() {
-		if (!needTool && Config.restock && ChestRun.ready(bot)) {
+		// 방금 챙겨 왔는데 몇 개 못 캐고 또 없다고 하면 상자에 가도 소용없음
+		boolean again = toolTrip >= 0 && bot.broken() - toolTrip < 20;
+		if (!needTool && !again && Config.restock && ChestRun.ready(bot)) {
+			toolTrip = bot.broken();
 			needTool = true;
 			depositStart = bot.inv.count(ore::is);
 			bot.say("곡괭이가 없어서 상자에서 찾아볼게요");
