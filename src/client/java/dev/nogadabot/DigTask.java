@@ -240,6 +240,7 @@ final class DigTask implements Task {
 	}
 
 	private boolean triedTool;
+	private boolean secondPass;
 
 	private void giveUpOn(P p) {
 		skip.add(p);
@@ -266,6 +267,13 @@ final class DigTask implements Task {
 				}
 			}
 			if (best != null) return best;
+		}
+		if (!secondPass && !skip.isEmpty()) {
+			// 그때는 못 닿았어도 지금은 닿을 수 있으니 한 번 더
+			secondPass = true;
+			skip.clear();
+			layer = max.y();
+			return next();
 		}
 		return null;
 	}

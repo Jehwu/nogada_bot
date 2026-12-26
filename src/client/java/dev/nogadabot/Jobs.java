@@ -86,7 +86,7 @@ public final class Jobs {
 	static void remember(Job job, int done) {
 		load();
 		if (job == null) return;
-		if (job.count() == 0) last = job;
+		if (job.count() == 0 || !job.counted()) last = job;
 		else if (done < job.count()) last = job.withCount(job.count() - done);
 		save();
 	}
@@ -137,6 +137,8 @@ public final class Jobs {
 			case FARM -> new FarmTask(b, job.count());
 			case FISH -> FishTask.create(b, job.count());
 			case DIG -> DigTask.create(b);
+			case HUNT -> new HuntTask(b, job.count());
+			case SMELT -> SmeltTask.create(b);
 		};
 		if (t == null) return false;
 		b.start(t, job);

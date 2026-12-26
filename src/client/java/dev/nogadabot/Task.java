@@ -28,6 +28,11 @@ public interface Task {
 	/** 생존 행동 때문에 끊겼다가 돌아왔을 때 */
 	void resume();
 
+	/** 몬스터가 있어도 자리를 지키며 직접 상대하는 작업인지 (몬스터 사냥) */
+	default boolean holdsGround() {
+		return false;
+	}
+
 	/** 정지될 때 정리할 것 (굴 기록 저장 등) */
 	default void closed() {}
 

@@ -37,6 +37,7 @@ public class SettingsScreen extends OptionsSubScreen {
 		list.addHeader(Component.translatable("nogadabot.config.work"));
 		list.addSmall(
 				toggle("findOre", Config.findOre, v -> Config.findOre = v),
+				toggle("otherOres", Config.otherOres, v -> Config.otherOres = v),
 				toggle("deposit", Config.deposit, v -> Config.deposit = v),
 				toggle("restock", Config.restock, v -> Config.restock = v),
 				toggle("torch", Config.torch, v -> Config.torch = v),

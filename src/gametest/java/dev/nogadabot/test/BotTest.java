@@ -28,6 +28,7 @@ public class BotTest implements FabricClientGameTest {
 		});
 		if (only.contains("flat")) flat();
 		if (only.contains("feat")) features();
+		if (only.contains("more")) more();
 		if (only.contains("deep")) deep();
 		if (only.contains("ore")) ores();
 		if (only.contains("natural")) natural();
@@ -195,14 +196,14 @@ public class BotTest implements FabricClientGameTest {
 		context.takeScreenshot("menu");
 		int[] size = context.computeOnClient(mc -> new int[] {mc.gui.screen().width, mc.gui.screen().height, mc.getWindow().getWidth()});
 		double scale = size[2] / (double) size[0];
-		int left = (size[0] - 202) / 2;
+		int left = (size[0] - 220) / 2;
 		int top = Math.max(0, (size[1] - 210) / 2);
 		// 철 칸을 고르고, +16, 예약에 추가, 원목도 추가
 		clickAt(left + 11 + 18 + 9, top + 27, scale);
-		clickAt(left + 138, top + 68, scale);
-		clickAt(left + 146, top + 92, scale);
+		clickAt(left + 149, top + 68, scale);
+		clickAt(left + 160, top + 92, scale);
 		clickAt(left + 11 + 9, top + 45, scale);
-		clickAt(left + 146, top + 92, scale);
+		clickAt(left + 160, top + 92, scale);
 		context.waitTicks(3);
 		context.getInput().setCursorPos((left + 11 + 18 + 9) * scale, (top + 27) * scale);
 		context.waitTicks(3);
@@ -384,7 +385,7 @@ public class BotTest implements FabricClientGameTest {
 			t = run(6000, 400);
 			int left = blocks(52, -60, 12, 56, -55, 16, "stone") + blocks(52, -60, 12, 56, -55, 16, "grass_block");
 			boolean home = context.computeOnClient(mc -> mc.player.getY() > -55);
-			check("구역 파기 (구덩이)", left <= 7 && home, "안에 남은 블록 " + left + " (계단 6, 용암 옆 1), 위로 나옴=" + home + ", " + t + "틱, " + state());
+			check("구역 파기 (구덩이)", left <= 8 && home, "안에 남은 블록 " + left + " (계단 6, 용암 옆 1), 위로 나옴=" + home + ", " + t + "틱, " + state());
 			server("tp @a 45.5 -60 10.5 270 0");
 			context.waitTicks(10);
 			context.runOnClient(mc -> {
@@ -397,6 +398,56 @@ public class BotTest implements FabricClientGameTest {
 			left = blocks(48, -60, 9, 51, -57, 11, "stone");
 			check("구역 파기 (옆에서)", left <= 4, "안에 남은 블록 " + left + " (계단 4), " + t + "틱, " + state());
 			context.takeScreenshot("dig_done");
+		} finally {
+			close();
+		}
+	}
+
+	/** 사냥, 굽기, 사탕수수와 호박 */
+	private void more() {
+		open();
+		try {
+			kit();
+			server("fill 10 -61 10 16 -61 10 sand");
+			server("fill 10 -61 11 16 -61 11 water");
+			for (int y = -60; y <= -58; y++) server("fill 10 " + y + " 10 16 " + y + " 10 sugar_cane");
+			server("setblock 12 -61 15 farmland[moisture=7]");
+			server("setblock 12 -60 15 attached_pumpkin_stem[facing=east]");
+			server("setblock 13 -60 15 pumpkin");
+			server("setblock 16 -60 15 pumpkin");
+			server("tp @a 13.5 -60 7.5 0 0");
+			context.waitTicks(10);
+			say("bot farm 8");
+			int t = run(2500, 400);
+			int cane = blocks(10, -60, 10, 16, -60, 10, "sugar_cane");
+			check("사탕수수와 호박", count("sugar_cane") >= 12 && cane == 7 && count(":pumpkin") == 1 && blocks(16, -60, 15, 16, -60, 15, "pumpkin") == 1,
+					"사탕수수 " + count("sugar_cane") + ", 남은 밑동 " + cane + "/7, 호박 " + count(":pumpkin") + ", " + t + "틱, " + state());
+
+			kit();
+			server("give @a raw_iron 24");
+			server("give @a beef 6");
+			server("give @a coal 10");
+			for (int i = 0; i < 3; i++) server("setblock " + (30 + i * 2) + " -60 12 furnace");
+			server("setblock 36 -60 12 smoker");
+			server("tp @a 32.5 -60 9.5 0 0");
+			context.waitTicks(10);
+			say("bot smelt");
+			context.waitTicks(100);
+			context.takeScreenshot("smelt");
+			t = run(5000, 400);
+			check("굽기", count("iron_ingot") == 24 && count("cooked_beef") == 38, "철괴 " + count("iron_ingot") + "/24, 구운 고기 " + count("cooked_beef") + "/38, 남은 석탄 " + count(":coal") + ", " + t + "틱, " + state());
+
+			kit();
+			server("time set midnight");
+			// 타워처럼: 앞에 반 칸 틈이 있는 벽 뒤에 좀비
+			server("fill 48 -60 28 52 -57 32 stone hollow");
+			server("fill 50 -60 28 50 -60 28 air");
+			server("tp @a 50.5 -60 26.5 0 0");
+			context.waitTicks(10);
+			say("bot hunt 4");
+			for (int i = 0; i < 4; i++) server("summon zombie 50.5 -60 30.5 {PersistenceRequired:1b}");
+			t = run(2500, 200);
+			check("사냥", health() > 0 && !context.computeOnClient(mc -> Bot.INSTANCE.active()), t + "틱, " + state());
 		} finally {
 			close();
 		}

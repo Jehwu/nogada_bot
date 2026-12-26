@@ -15,6 +15,7 @@ import dev.nogadabot.core.Tunnel;
 import net.minecraft.core.Direction;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.LightLayer;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
 
 /** 채굴: 계단으로 내려가서 가지치기. 굴에서 드러난 광물만 캠 */
@@ -73,7 +74,7 @@ final class MineTask implements Task {
 		this.startCount = bot.inv.count(ore::is);
 		this.walker = new Walker(bot);
 		this.chest = new ChestRun(bot, ore::is, i -> Inv.id(i).endsWith("_pickaxe") && i.isCorrectToolForDrops(ore.sample()));
-		this.pickup = new Pickup(bot, ore::is, true);
+		this.pickup = new Pickup(bot, this::wanted, true);
 		this.pickup.radius = 7;
 		this.soft = new Guard(bot.grid, stairs::contains);
 		this.firm = new Guard(bot.grid, p -> stairs.contains(p) || trail.isFloor(p));
@@ -532,10 +533,27 @@ final class MineTask implements Task {
 
 	/** 지금 굴에서 드러나 있고 안전하게 캘 수 있는 가장 가까운 광물 */
 	private P exposedOre(P here) {
-		for (P o : Sight.exposed(bot.grid, here.add(0, 1, 0), 6, p -> ore.is(bot.grid.state(p)))) {
-			if (usable(o)) return o;
+		P other = null;
+		for (P o : Sight.exposed(bot.grid, here.add(0, 1, 0), 6, p -> wanted(bot.grid.state(p)))) {
+			if (!usable(o)) continue;
+			if (ore.is(bot.grid.state(o))) return o;
+			if (other == null) other = o;
 		}
-		return null;
+		return other;
+	}
+
+	private boolean wanted(BlockState s) {
+		if (ore.is(s)) return true;
+		if (!Config.otherOres) return false;
+		for (Ore o : Ore.values()) if (o.is(s)) return bot.inv.toolFor(s) >= 0;
+		return false;
+	}
+
+	private boolean wanted(ItemStack s) {
+		if (ore.is(s)) return true;
+		if (!Config.otherOres) return false;
+		for (Ore o : Ore.values()) if (o.is(s)) return true;
+		return false;
 	}
 
 	private boolean usable(P o) {
@@ -549,7 +567,7 @@ final class MineTask implements Task {
 	}
 
 	private void vein(P here) {
-		if (vein == null || !ore.is(bot.grid.state(vein))) {
+		if (vein == null || !wanted(bot.grid.state(vein))) {
 			if (vein != null) minedAny = true;
 			vein = nextOre(here);
 			// 멀리 가기 전에 떨어진 것부터 주움

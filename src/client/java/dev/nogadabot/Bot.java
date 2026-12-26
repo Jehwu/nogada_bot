@@ -231,6 +231,7 @@ public final class Bot {
 		if (!active()) return;
 		LocalPlayer p = player();
 		if (p == null || level() == null) {
+			Jobs.remember(job, task.done());
 			halt();
 			return;
 		}
@@ -250,7 +251,8 @@ public final class Bot {
 			return;
 		}
 
-		ticks++;
+		// 게임이 갑자기 꺼져도 이어서 할 수 있게
+		if (++ticks % 1200 == 0) Jobs.remember(job, task.done());
 		grid.refresh();
 		look.begin();
 		hands.begin();

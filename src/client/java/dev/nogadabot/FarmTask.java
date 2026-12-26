@@ -23,7 +23,8 @@ final class FarmTask implements Task {
 	private enum Step { FIND, GO, HARVEST, PLANT, PICKUP, CHEST, WAIT }
 
 	private static final int RADIUS = 24;
-	private static final Set<String> CROPS = Set.of("wheat", "wheat_seeds", "carrot", "potato", "beetroot", "beetroot_seeds", "nether_wart", "poisonous_potato");
+	private static final Set<String> CROPS = Set.of("wheat", "wheat_seeds", "carrot", "potato", "beetroot", "beetroot_seeds", "nether_wart", "poisonous_potato",
+			"sugar_cane", "melon_slice", "melon", "pumpkin");
 
 	private final Bot bot;
 	private final int total;
@@ -63,6 +64,32 @@ final class FarmTask implements Task {
 			case "beetroots" -> "beetroot_seeds";
 			case "nether_wart" -> "nether_wart";
 			default -> null;
+		};
+	}
+
+	/** 사탕수수는 밑동 하나를 남기고 그 윗칸을, 수박과 호박은 열매만 */
+	private boolean ripeAt(P p, BlockState s) {
+		return switch (McGrid.name(s)) {
+			case "sugar_cane" -> McGrid.name(bot.grid.state(p.add(0, -1, 0))).equals("sugar_cane")
+					&& !McGrid.name(bot.grid.state(p.add(0, -2, 0))).equals("sugar_cane");
+			case "melon", "pumpkin" -> hasStem(p);
+			default -> ripe(s);
+		};
+	}
+
+	/** 줄기가 붙어 있는 열매만 (장식으로 놓은 건 안 캠) */
+	private boolean hasStem(P p) {
+		for (int[] d : new int[][] {{1, 0}, {-1, 0}, {0, 1}, {0, -1}}) {
+			if (McGrid.name(bot.grid.state(p.add(d[0], 0, d[1]))).startsWith("attached_")) return true;
+		}
+		return false;
+	}
+
+	private static boolean isCrop(BlockState s) {
+		if (seedFor(s) != null) return true;
+		return switch (McGrid.name(s)) {
+			case "sugar_cane", "melon", "pumpkin", "melon_stem", "pumpkin_stem", "attached_melon_stem", "attached_pumpkin_stem" -> true;
+			default -> false;
 		};
 	}
 
@@ -221,11 +248,11 @@ final class FarmTask implements Task {
 			for (int x = origin.x() - RADIUS; x <= origin.x() + RADIUS; x++) {
 				for (int z = origin.z() - RADIUS; z <= origin.z() + RADIUS; z++) {
 					P p = new P(x, y, z);
-					if ((bot.grid.at(p) & (Grid.OPEN | Grid.UNLOADED)) != Grid.OPEN) continue;
+					if ((bot.grid.at(p) & Grid.UNLOADED) != 0) continue;
 					BlockState s = bot.grid.state(p);
-					if (s.isAir() || seedFor(s) == null) continue;
+					if (s.isAir() || !isCrop(s)) continue;
 					sawCrop = true;
-					if (!ripe(s) || skip.contains(p)) continue;
+					if (!ripeAt(p, s) || skip.contains(p)) continue;
 					double d = p.dist(me);
 					if (d < bestD) {
 						bestD = d;
@@ -240,18 +267,21 @@ final class FarmTask implements Task {
 	private void harvest() {
 		BlockState s = bot.grid.state(target);
 		if (ripe(s) && !empty.containsKey(target)) empty.put(target, seedFor(s));
-		switch (bot.hands.harvest(target)) {
+		boolean solid = (bot.grid.at(target) & Grid.OPEN) == 0;
+		switch (solid || fruit ? bot.hands.dig(target) : bot.hands.harvest(target)) {
 			case DONE -> {
+				fruit = false;
 				harvested++;
 				sincePickup++;
 				to(hasSeed(target) ? Step.PLANT : Step.FIND);
 			}
-			case FAIL -> {
+			case FAIL, NO_TOOL -> {
+				fruit = false;
 				empty.remove(target);
 				skip.add(target);
 				to(Step.FIND);
 			}
-			default -> { }
+			default -> fruit = solid;
 		}
 	}
 
@@ -300,4 +330,6 @@ final class FarmTask implements Task {
 	}
 
 	private int plantTries;
+	/** 수박, 호박처럼 부딪히는 열매를 캐는 중 */
+	private boolean fruit;
 }

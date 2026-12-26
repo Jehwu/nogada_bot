@@ -28,6 +28,12 @@ import net.minecraft.world.phys.Vec3;
 final class Survival {
 	private enum Kind { MELEE, RANGED, CREEPER, BOSS }
 
+	/** 먼저 안 건드리면 안 덤비는 몬스터이고 지금 화나지 않았는지 */
+	static boolean isPeaceful(Entity e) {
+		return e instanceof Mob m && NEUTRAL.contains(BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).getPath())
+				&& !m.isAggressive() && !BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).getPath().endsWith("spider");
+	}
+
 	private record Threat(Mob mob, Kind kind, double dist) {}
 
 	private record Sighting(Vec3 pos, int time) {}
@@ -127,7 +133,7 @@ final class Survival {
 		if (!sealed.isEmpty()) return inside(hp);
 
 		if (near != null) {
-			eating = false;
+			if (!bot.task().holdsGround()) eating = false;
 			resting = 0;
 			watchStandoff(near);
 			Boolean did = react(hp, near);
@@ -295,6 +301,11 @@ final class Survival {
 		Threat boss = nearest(Kind.BOSS, 24);
 		if (boss != null && Config.flee) {
 			if (flee(24)) return busy(name(boss) + "한테서 도망 중", true);
+		}
+
+		if (bot.task().holdsGround() && hp > LOW) {
+			stopMoving();
+			return null;
 		}
 
 		if (Config.creeper) {
@@ -681,7 +692,7 @@ final class Survival {
 	private boolean recover(float hp, Threat near) {
 		LocalPlayer p = bot.player();
 		if (Config.armor && clock % 40 == 1 && calm > 20) bot.inv.wearArmor();
-		if (near != null && near.dist < 14) return false;
+		if (near != null && near.dist < 14 && !(bot.task().holdsGround() && (eating || p.getFoodData().getFoodLevel() <= 14))) return false;
 		int level = p.getFoodData().getFoodLevel();
 		if (eating && p.isUsingItem()) {
 			bot.hands.use(InteractionHand.MAIN_HAND);
@@ -689,7 +700,7 @@ final class Survival {
 		}
 		eating = false;
 		boolean hungry = level <= 14 || p.getHealth() < p.getMaxHealth() - 3 && level < 20;
-		if (hungry && calm > 20 && p.onGround() && eat(p.getHealth() <= LOW)) return busy("먹는 중", false);
+		if (hungry && (calm > 20 || bot.task().holdsGround()) && p.onGround() && eat(p.getHealth() <= LOW)) return busy("먹는 중", false);
 		// 피가 적으면 안전할 때 회복부터
 		if (hp <= 10 || resting > 0 && hp < HEALED) {
 			if (Config.seal && calm > 5 && canSeal()) return startSeal();

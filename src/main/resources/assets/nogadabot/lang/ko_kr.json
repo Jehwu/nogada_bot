@@ -51,5 +51,7 @@
 	"nogadabot.config.homeAfter.tip": "예약까지 다 끝나면 지정한 집으로 가요.",
 	"key.nogadabot.menu": "봇 메뉴 열기",
 	"nogadabot.config.armor": "갑옷 입기",
-	"nogadabot.config.armor.tip": "비어 있는 갑옷 칸에 인벤에 있는 갑옷을 입어요."
+	"nogadabot.config.armor.tip": "비어 있는 갑옷 칸에 인벤에 있는 갑옷을 입어요.",
+	"nogadabot.config.otherOres": "다른 광물도 캐기",
+	"nogadabot.config.otherOres.tip": "굴에서 드러난 다른 광물도 지나가는 김에 캐요. 개수에는 안 들어가요."
 }

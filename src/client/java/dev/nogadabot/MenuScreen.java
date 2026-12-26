@@ -22,7 +22,7 @@ import net.minecraft.world.phys.HitResult;
 /** 봇 메뉴. 바닐라 상자 화면처럼 칸을 눌러서 고름 */
 public class MenuScreen extends Screen {
 	private static final Identifier SELECTION = Identifier.withDefaultNamespace("hud/hotbar_selection");
-	private static final int W = 202;
+	private static final int W = 220;
 	private static final int H = 210;
 	private static final int DARK = 0xFF404040;
 
@@ -63,59 +63,59 @@ public class MenuScreen extends Screen {
 		Bot bot = Bot.INSTANCE;
 
 		if (picked.kind() == Job.Kind.DIG) {
-			button("모서리 1", corner(1), 11, 58, 58, looking != null, () -> setCorner(1));
-			button("모서리 2", corner(2), 71, 58, 58, looking != null, () -> setCorner(2));
-		} else {
-			button("-16", null, 11, 58, 26, true, () -> count(-16));
-			button("-1", null, 38, 58, 20, true, () -> count(-1));
-			button("+1", null, 104, 58, 20, true, () -> count(1));
-			button("+16", null, 125, 58, 26, true, () -> count(16));
-			button("끝없이", "멈출 때까지 계속 해요.", 152, 58, 39, true, () -> pick(picked.withCount(picked.count() == 0 ? 64 : 0)));
+			button("모서리 1", corner(1), 11, 58, 62, looking != null, () -> setCorner(1));
+			button("모서리 2", corner(2), 75, 58, 62, looking != null, () -> setCorner(2));
+		} else if (picked.counted()) {
+			button("-16", null, 11, 58, 28, true, () -> count(-16));
+			button("-1", null, 40, 58, 22, true, () -> count(-1));
+			button("+1", null, 112, 58, 22, true, () -> count(1));
+			button("+16", null, 135, 58, 28, true, () -> count(16));
+			button("끝없이", "멈출 때까지 계속 해요.", 165, 58, 44, true, () -> pick(picked.withCount(picked.count() == 0 ? 64 : 0)));
 		}
-		button("시작", bot.active() ? "지금 하는 작업을 멈추고 이걸 시작해요." : null, 11, 82, 89, true, () -> {
+		button("시작", bot.active() ? "지금 하는 작업을 멈추고 이걸 시작해요." : null, 11, 82, 98, true, () -> {
 			onClose();
 			Jobs.start(picked);
 		});
-		button("예약에 추가", "지금 작업이 끝나면 차례대로 해요.", 102, 82, 89, Jobs.queue().size() < Jobs.MAX_QUEUE, () -> {
+		button("예약에 추가", "지금 작업이 끝나면 차례대로 해요.", 111, 82, 98, Jobs.queue().size() < Jobs.MAX_QUEUE, () -> {
 			Jobs.add(picked);
 			rebuildWidgets();
 		});
-		button("▶", "예약한 것부터 시작", 174, 115, 18, !bot.active() && !Jobs.queue().isEmpty(), () -> {
+		button("▶", "예약한 것부터 시작", 182, 115, 27, !bot.active() && !Jobs.queue().isEmpty(), () -> {
 			onClose();
 			Jobs.next();
 		});
 
 		Config.Place home = Config.place("home");
-		button("여기를 집으로", home == null ? "끝나거나 위험할 때 돌아올 곳이에요." : "지금 집: " + home.pos(), 11, 138, 89, true, () -> {
+		button("여기를 집으로", home == null ? "끝나거나 위험할 때 돌아올 곳이에요." : "지금 집: " + home.pos(), 11, 138, 98, true, () -> {
 			Commands.setHome();
 			rebuildWidgets();
 		});
-		button("집으로 가기", null, 102, 138, 89, home != null, () -> {
+		button("집으로 가기", null, 111, 138, 98, home != null, () -> {
 			onClose();
 			Commands.goHome();
 		});
 		boolean known = looking != null && lookingChest && isKnownChest();
 		int n = Config.chests().size();
 		button(known ? "이 상자 빼기" : "상자 지정 (" + n + ")", lookingChest ? "바라보는 상자: " + looking + ". 여러 개 지정하면 차례대로 채워요."
-				: "상자나 통을 바라보고 메뉴를 열어 주세요. 지금 " + n + "개 지정됨", 11, 160, 89, lookingChest, () -> {
+				: "상자나 통을 바라보고 메뉴를 열어 주세요. 지금 " + n + "개 지정됨", 11, 160, 98, lookingChest, () -> {
 					Commands.toggleChest(looking);
 					rebuildWidgets();
 				});
 		Config.Place death = Config.place("death");
-		button("죽은 곳으로", death == null ? "봇이 하다가 죽은 곳을 기억해 둬요." : "죽은 곳: " + death.pos() + ". 물건은 5분이면 사라져요.", 102, 160, 89, death != null, () -> {
+		button("죽은 곳으로", death == null ? "봇이 하다가 죽은 곳을 기억해 둬요." : "죽은 곳: " + death.pos() + ". 물건은 5분이면 사라져요.", 111, 160, 98, death != null, () -> {
 			onClose();
 			Commands.goDeath();
 		});
 		Job last = Jobs.last();
-		button("이어서", last == null ? "멈춘 작업이 있으면 남은 만큼 이어서 해요." : last.text() + " 이어서 하기", 11, 182, 59, !bot.active() && last != null, () -> {
+		button("이어서", last == null ? "멈춘 작업이 있으면 남은 만큼 이어서 해요." : last.text() + " 이어서 하기", 11, 182, 65, !bot.active() && last != null, () -> {
 			onClose();
 			Jobs.resume();
 		});
-		button("정지", null, 72, 182, 58, bot.active(), () -> {
+		button("정지", null, 78, 182, 64, bot.active(), () -> {
 			onClose();
 			bot.stop("메뉴");
 		});
-		button("설정", null, 132, 182, 59, true, () -> minecraft.gui.setScreen(new SettingsScreen(this)));
+		button("설정", null, 144, 182, 65, true, () -> minecraft.gui.setScreen(new SettingsScreen(this)));
 	}
 
 	private boolean isKnownChest() {
@@ -185,7 +185,7 @@ public class MenuScreen extends Screen {
 
 	@Override
 	public boolean mouseScrolled(double x, double y, double dx, double dy) {
-		if (picked.kind() != Job.Kind.DIG && y >= top + 58 && y < top + 78) {
+		if (picked.counted() && y >= top + 58 && y < top + 78) {
 			count(dy > 0 ? 1 : -1);
 			return true;
 		}
@@ -253,14 +253,14 @@ public class MenuScreen extends Screen {
 				g.blitSprite(GuiPipeline.TEXTURED, SELECTION, slotX(i) - 3, slotY(i) - 3, 24, 23);
 			}
 		}
-		g.text(font, picked.text(), left + 11 + 4 * 18 + 8, top + 41, DARK, false);
+		g.text(font, picked.text(), left + 11 + 6 * 18 + 7, top + 41, DARK, false);
 
 		if (picked.kind() == Job.Kind.DIG) {
 			String size = DigTask.size();
-			g.text(font, size == null ? "크기 미정" : size, left + 134, top + 64, DARK, false);
-		} else {
+			g.text(font, size == null ? "크기 미정" : size, left + 144, top + 64, DARK, false);
+		} else if (picked.counted()) {
 			String n = picked.count() == 0 ? "∞" : "" + picked.count();
-			g.centeredText(font, n, left + 81, top + 64, 0xFFFFFFFF);
+			g.centeredText(font, n, left + 87, top + 64, 0xFFFFFFFF);
 		}
 
 		List<Job> queue = Jobs.queue();

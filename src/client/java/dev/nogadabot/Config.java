@@ -31,6 +31,7 @@ public final class Config {
 	public static boolean logout = true;
 	// 작업
 	public static boolean findOre = true;
+	public static boolean otherOres = false;
 	public static boolean deposit = true;
 	public static boolean restock = true;
 	public static boolean torch = true;
@@ -70,6 +71,7 @@ public final class Config {
 		fleeHome = flag(p, "fleeHome", fleeHome);
 		logout = flag(p, "logout", logout);
 		findOre = flag(p, "findOre", findOre);
+		otherOres = flag(p, "otherOres", otherOres);
 		deposit = flag(p, "deposit", deposit);
 		restock = flag(p, "restock", restock);
 		torch = flag(p, "torch", torch);
@@ -98,6 +100,7 @@ public final class Config {
 		p.setProperty("fleeHome", "" + fleeHome);
 		p.setProperty("logout", "" + logout);
 		p.setProperty("findOre", "" + findOre);
+		p.setProperty("otherOres", "" + otherOres);
 		p.setProperty("deposit", "" + deposit);
 		p.setProperty("restock", "" + restock);
 		p.setProperty("torch", "" + torch);

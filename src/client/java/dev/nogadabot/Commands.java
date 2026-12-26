@@ -39,6 +39,8 @@ final class Commands {
 					.then(job("wood", Job.Kind.WOOD, null))
 					.then(job("farm", Job.Kind.FARM, null))
 					.then(job("fish", Job.Kind.FISH, null))
+					.then(job("hunt", Job.Kind.HUNT, null))
+					.then(ClientCommands.literal("smelt").executes(c -> start(Job.Kind.SMELT, null, 0)))
 					.then(ClientCommands.literal("dig").executes(c -> start(Job.Kind.DIG, null, 0))
 							.then(ClientCommands.literal("1").executes(c -> corner(1)))
 							.then(ClientCommands.literal("2").executes(c -> corner(2))))
@@ -66,8 +68,9 @@ final class Commands {
 	private static int help() {
 		Bot b = Bot.INSTANCE;
 		b.say("/bot : 메뉴 열기 (단축키 " + NogadaBot.menuKey.getTranslatedKeyMessage().getString() + ")");
-		b.say("/bot mine <광물> [개수] · /bot wood · farm · fish [개수] (0이면 끝없이)");
+		b.say("/bot mine <광물> [개수] · /bot wood · farm · fish · hunt [개수] (0이면 끝없이)");
 		b.say("/bot dig 1, /bot dig 2 : 바라보는 블록을 모서리로 · /bot dig : 구역 파기");
+		b.say("/bot smelt : 갖고 있는 원석과 날고기 굽기");
 		b.say("/bot home : 여기를 집으로 · /bot home go : 집으로 가기 · /bot chest : 바라보는 상자 지정");
 		b.say("/bot resume : 이어서 하기 · /bot death : 죽은 곳으로 · /bot stop : 정지 · /bot config : 설정");
 		return 1;
