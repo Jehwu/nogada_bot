@@ -1,0 +1,532 @@
+-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-mod-protocol-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, nogadabot
+[20:14:34] [Worker-Main-3/INFO] (Minecraft) Found unifont_all_no_pua-17.0.01.hex, loading
+[20:14:34] [Worker-Main-2/INFO] (Minecraft) Found unifont_pua-17.0.01.hex, loading
+[20:14:35] [Worker-Main-3/INFO] (Minecraft) Found unifont_jp_patch-17.0.01.hex, loading
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+[20:14:36] [Render thread/ERROR] (Minecraft) Error starting SoundSystem. Turning off sounds & music
+
+java.lang.IllegalStateException: Failed to open OpenAL device
+	at knot//com.mojang.blaze3d.audio.Library.openDeviceOrFallback(Library.java:274)
+	at knot//com.mojang.blaze3d.audio.Library.init(Library.java:149)
+	at knot//net.minecraft.client.sounds.SoundEngine.loadLibrary(SoundEngine.java:120)
+	at knot//net.minecraft.client.sounds.SoundEngine.reload(SoundEngine.java:109)
+	at knot//net.minecraft.client.sounds.SoundManager.apply(SoundManager.java:113)
+	at knot//net.minecraft.client.sounds.SoundManager.apply(SoundManager.java:40)
+	at knot//net.minecraft.server.packs.resources.SimplePreparableReloadListener.lambda$reload$1(SimplePreparableReloadListener.java:15)
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$3(SimpleReloadInstance.java:59)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:174)
+	at knot//net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:148)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:128)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java:1260)
+	at knot//net.minecraft.client.Minecraft.run$mixinextras$wrapped$275(Minecraft.java:983)
+	at knot//net.minecraft.client.Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276(Minecraft.java)
+	at knot//net.minecraft.client.Minecraft.wrapMethod$bgn000$fabric-client-gametest-api-v1$onRun(Minecraft.java:6769)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java)
+	at knot//net.minecraft.client.main.Main.main(Main.java:290)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86)
+[20:14:36] [Render thread/INFO] (Minecraft) Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[20:14:36] [Render thread/INFO] (Minecraft) Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[20:14:36] [Render thread/INFO] (Minecraft) Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[20:14:36] [Render thread/INFO] (Minecraft) Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[20:14:36] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[20:14:37] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[20:14:37] [Render thread/INFO] (Minecraft) Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[20:14:37] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[20:14:37] [Render thread/INFO] (Minecraft) Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[20:14:37] [Render thread/INFO] (Minecraft) Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[20:14:37] [Render thread/INFO] (Minecraft) Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[20:14:37] [Render thread/INFO] (Minecraft) Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[20:14:37] [Download-2/INFO] (Minecraft) Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: FabricMC
+[20:14:39] [Test thread/INFO] (fabric-client-gametest-api-v1) Running client gametest dev.nogadabot.test.BotTest
+[20:14:41] [Worker-Main-1/INFO] (Minecraft) Loaded 1919 advancements
+[20:14:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@53fb8fe0
+[20:14:41] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 1.036 ms
+[20:14:41] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[20:14:41] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[20:14:41] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[20:14:41] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[20:14:41] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[20:14:41] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[20:14:41] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[20:14:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Server thread/INFO] (Minecraft) Loading 48 chunks for player spawn...
+[20:14:42] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:42] [Server thread/INFO] (Minecraft) Time elapsed: 1292 ms
+[20:14:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:43] [Server thread/INFO] (Minecraft) Player0[local:E:4ae00836] logged in with entity id 1 at (0.5, -60.0, 0.5)
+[20:14:43] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[20:14:43] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[20:14:43] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[20:14:43] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:43] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[20:14:43] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:43] [Render thread/WARN] (Minecraft) Requested post effect does not exist: minecraft:end_of_frame
+[20:14:43] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[20:14:43] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:43] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[20:14:43] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:43] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[20:14:43] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:43] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[20:14:43] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[20:14:44] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:44] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[20:14:44] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[20:14:44] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:44] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:44] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:44] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:44] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:44] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[20:14:44] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[20:14:44] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@56f444e
+[20:14:44] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[20:14:44] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[20:14:44] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[20:14:45] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[20:14:45] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[20:14:47] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[20:14:47] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[20:14:48] [Render thread/INFO] (노가다 봇) B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[20:14:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 20.0 per second
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[20:14:49] [Render thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 지연 100ms [splitter, FlowControlHandler#0, decoder, fabric:merger, bundler, prepender, encoder, fabric:splitter, hackfix, nogadabot_lag, packet_handler, DefaultChannelPipeline$TailContext#0]
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:14:49] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:14:49] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[20:14:49] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[20:14:50] [Server thread/INFO] (Minecraft) System chat: Successfully filled 81 block(s)
+[20:14:50] [Server thread/INFO] (Minecraft) System chat: Changed the block at 14, -61, 14
+[20:14:50] [Server thread/INFO] (Minecraft) System chat: Successfully filled 81 block(s)
+[20:14:50] [Server thread/INFO] (Minecraft) System chat: Could not set the block
+[20:14:50] [Server thread/INFO] (Minecraft) System chat: Successfully filled 9 block(s)
+[20:14:50] [Server thread/INFO] (Minecraft) System chat: Successfully filled 4 block(s)
+[20:14:50] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 8.500000, -60.000000, 14.500000
+[20:14:50] [Render thread/INFO] (노가다 봇) 농사 30개 시작할게요
+[20:14:50] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 30개 시작할게요
+[20:14:51] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [A Seedy Place]
+[20:14:52] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [A Seedy Place]
+[20:14:52] [Render thread/INFO] (Minecraft) Loaded 27 advancements
+[20:14:52] [Render thread/INFO] (Minecraft) Loaded 29 advancements
+[20:14:53] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[20:14:53] [Render thread/INFO] (Minecraft) Resizing Terrain UBO, capacity limit of 1 reached during a single frame. New capacity will be 2.
+[20:14:53] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[20:14:53] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[20:14:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (9.6 -60.0 13.4) 피 20 배고픔 20 농사 7/30 | 수확하는 중
+[20:14:54] [Render thread/INFO] (Minecraft) Loaded 31 advancements
+[20:14:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (9.6 -60.0 13.4) 피 20 배고픔 20 농사 8/30 | 다시 심는 중
+[20:14:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (9.6 -60.0 13.4) 피 20 배고픔 20 농사 8/30 | 수확하는 중
+[20:14:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (10.6 -60.1 12.4) 피 20 배고픔 20 농사 9/30 | 다시 심는 중
+[20:14:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (10.6 -60.1 12.4) 피 20 배고픔 20 농사 9/30 | 수확하는 중
+[20:14:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 50 (10.6 -60.1 12.4) 피 20 배고픔 20 농사 10/30 | 다시 심는 중
+[20:14:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 55 (10.6 -60.1 12.4) 피 20 배고픔 20 농사 10/30 | 수확하는 중
+[20:14:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (10.6 -60.1 12.4) 피 20 배고픔 20 농사 11/30 | 다시 심는 중
+[20:14:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (10.6 -60.1 12.4) 피 20 배고픔 20 농사 11/30 | 수확하는 중
+[20:14:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 70 (10.6 -60.1 12.4) 피 20 배고픔 20 농사 12/30 | 다시 심는 중
+[20:14:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 75 (10.6 -60.1 12.4) 피 20 배고픔 20 농사 12/30 | 작물 줍는 중
+[20:15:01] [Render thread/INFO] (Minecraft) Loaded 42 advancements
+[20:15:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 170 (11.6 -60.1 15.3) 피 20 배고픔 20 농사 12/30 | 수확하는 중
+[20:15:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 175 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 13/30 | 다시 심는 중
+[20:15:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 13/30 | 수확하는 중
+[20:15:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 185 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 14/30 | 다시 심는 중
+[20:15:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 190 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 14/30 | 수확하는 중
+[20:15:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 195 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 15/30 | 다시 심는 중
+[20:15:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 15/30 | 수확하는 중
+[20:15:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 210 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 16/30 | 다시 심는 중
+[20:15:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 215 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 16/30 | 수확하는 중
+[20:15:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 225 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 17/30 | 다시 심는 중
+[20:15:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 230 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 17/30 | 수확하는 중
+[20:15:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 235 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 18/30 | 다시 심는 중
+[20:15:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 18/30 | 수확하는 중
+[20:15:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 245 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 19/30 | 다시 심는 중
+[20:15:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 250 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 19/30 | 수확하는 중
+[20:15:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 255 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 20/30 | 다시 심는 중
+[20:15:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 260 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 20/30 | 수확하는 중
+[20:15:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 280 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 22/30 | 다시 심는 중
+[20:15:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 285 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 22/30 | 수확하는 중
+[20:15:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 295 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 23/30 | 다시 심는 중
+[20:15:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 23/30 | 수확하는 중
+[20:15:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 305 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 24/30 | 다시 심는 중
+[20:15:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 310 (11.6 -60.1 15.4) 피 20 배고픔 20 농사 24/30 | 작물 줍는 중
+[20:15:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (14.6 -60.1 16.1) 피 20 배고픔 20 농사 24/30 | 작물 줍는 중
+[20:15:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (13.3 -60.1 14.3) 피 20 배고픔 20 농사 24/30 | 수확하는 중
+[20:15:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 425 (13.3 -60.1 14.3) 피 20 배고픔 20 농사 25/30 | 다시 심는 중
+[20:15:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 430 (13.3 -60.1 14.3) 피 20 배고픔 20 농사 25/30 | 수확하는 중
+[20:15:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 435 (13.3 -60.1 14.3) 피 20 배고픔 20 농사 26/30 | 다시 심는 중
+[20:15:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 440 (13.3 -60.1 14.3) 피 20 배고픔 20 농사 26/30 | 수확하는 중
+[20:15:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 445 (13.3 -60.1 14.3) 피 20 배고픔 20 농사 27/30 | 다시 심는 중
+[20:15:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 450 (13.3 -60.1 14.3) 피 20 배고픔 20 농사 27/30 | 수확하는 중
+[20:15:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 485 (13.3 -60.1 14.3) 피 20 배고픔 20 농사 30/30 | 다시 심는 중
+[20:15:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 490 (13.3 -60.1 14.3) 피 20 배고픔 20 농사 30/30 | 작물 줍는 중
+[20:15:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 570 (14.0 -60.1 15.9) 피 20 배고픔 20 농사 30/30 | 수확하는 중
+[20:15:22] [Render thread/INFO] (노가다 봇) 농사 끝! 작물 30개 수확 (32초 걸림)
+[20:15:22] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 끝! 작물 30개 수확 (32초 걸림)
+[20:15:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 575 (14.0 -60.1 15.9) 피 20 배고픔 20 정지 | 
+[20:15:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 농사 : 밀 24, 당근 17, 밭에 있는 작물 80/80, 밭 80/80, 575틱, (14.0 -60.1 15.9) 피 20 배고픔 20 정지 | 
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Removed 162 item(s) from player Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Successfully filled 676 block(s)
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Fishing Rod] to Player0
+[20:15:23] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 26.500000, -60.000000, 14.500000
+[20:15:24] [Render thread/INFO] (노가다 봇) 낚시 3번 시작할게요
+[20:15:24] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 낚시 3번 시작할게요
+[20:15:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (26.5 -60.0 14.5) 피 20 배고픔 20 낚시 0/3 | 입질 기다리는 중
+[20:15:30] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Fishy Business]
+[20:15:30] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Fishy Business]
+[20:15:30] [Render thread/INFO] (Minecraft) Loaded 45 advancements
+[20:15:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (26.5 -60.0 14.5) 피 20 배고픔 20 낚시 1/3 | 던지는 중
+[20:15:31] [Render thread/INFO] (Minecraft) Loaded 48 advancements
+[20:15:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 55 (26.5 -60.0 14.5) 피 20 배고픔 20 낚시 1/3 | 입질 기다리는 중
+[20:15:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 295 (26.5 -60.0 14.5) 피 20 배고픔 20 낚시 2/3 | 던지는 중
+[20:15:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 310 (26.5 -60.0 14.5) 피 20 배고픔 20 낚시 2/3 | 입질 기다리는 중
+[20:15:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (26.5 -60.0 14.5) 피 20 배고픔 20 낚시 2/3 | 입질 기다리는 중
+[20:15:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (26.5 -60.0 14.5) 피 20 배고픔 20 낚시 3/3 | 던지는 중
+[20:15:56] [Render thread/INFO] (노가다 봇) 낚시 끝! 3번 낚음 (31초 걸림)
+[20:15:56] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 낚시 끝! 3번 낚음 (31초 걸림)
+[20:15:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 550 (26.5 -60.0 14.5) 피 20 배고픔 20 정지 | 
+[20:15:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 낚시 : 550틱, 찬 칸 9, (26.5 -60.0 14.5) 피 20 배고픔 20 정지 | 
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Removed 73 item(s) from player Player0
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:15:56] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:15:57] [Server thread/INFO] (Minecraft) System chat: Successfully filled 1125 block(s)
+[20:15:57] [Server thread/INFO] (Minecraft) System chat: Successfully filled 225 block(s)
+[20:15:57] [Server thread/INFO] (Minecraft) System chat: Changed the block at 57, -58, 14
+[20:15:57] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Shovel] to Player0
+[20:15:57] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 50.500000, -54.000000, 10.500000
+[20:15:57] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (50, -54, 10)
+[20:15:57] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (50, -54, 10)
+[20:15:57] [Render thread/INFO] (노가다 봇) 구역 파기 시작할게요
+[20:15:57] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구역 파기 시작할게요
+[20:16:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (53.5 -55.0 13.5) 피 20 배고픔 20 구역 파기 32/144 | Y -56 층 파는 중
+[20:16:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (54.6 -57.0 13.4) 피 20 배고픔 20 구역 파기 61/144 | Y -57 층 파는 중
+[20:16:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (55.5 -58.0 13.5) 피 20 배고픔 20 구역 파기 92/144 | Y -59 층 파는 중
+[20:17:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (54.3 -59.0 13.5) 피 20 배고픔 20 구역 파기 123/144 | Y -60 층 파는 중
+[20:17:30] [Render thread/INFO] (노가다 봇) 구역 파기 끝! 143개 팜. 1개는 용암, 물, 건축물 옆이거나 못 닿아서 남겼어요 (1분 걸림, 블록 143개 캠)
+[20:17:30] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구역 파기 끝! 143개 팜. 1개는 용암, 물, 건축물 옆이거나 못 닿아서 남겼어요 (1분 걸림, 블록 143개 캠)
+[20:17:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1445 (55.7 -60.0 13.4) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (6칸 남음)
+[20:17:33] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[20:17:33] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[20:17:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1520 (51.5 -54.0 11.5) 피 20 배고픔 20 정지 | 
+[20:17:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구역 파기 (구덩이) : 안에 남은 블록 7 (계단 6, 용암 옆 1), 위로 나옴=true, 1520틱, (51.5 -54.0 11.5) 피 20 배고픔 20 정지 | 
+[20:17:34] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 45.500000, -60.000000, 10.500000
+[20:17:34] [Render thread/INFO] (노가다 봇) 구역 파기 시작할게요
+[20:17:34] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구역 파기 시작할게요
+[20:17:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (45.5 -60.0 10.5) 피 20 배고픔 20 구역 파기 0/44 | Y -57 층 파는 중
+[20:17:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (49.6 -58.0 10.5) 피 20 배고픔 20 구역 파기 29/44 | Y -59 층 파는 중
+[20:18:05] [Render thread/INFO] (노가다 봇) 구역 파기 끝! 44개 팜 (31초 걸림, 블록 44개 캠)
+[20:18:05] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구역 파기 끝! 44개 팜 (31초 걸림, 블록 44개 캠)
+[20:18:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 615 (51.7 -60.0 10.5) 피 20 배고픔 20 정지 | 
+[20:18:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 구역 파기 (옆에서) : 안에 남은 블록 5 (계단 4), 615틱, (51.7 -60.0 10.5) 피 20 배고픔 20 정지 | 
+[20:18:05] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[20:18:05] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[20:18:05] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[20:18:05] [Server thread/INFO] (Minecraft) Stopping server
+[20:18:05] [Server thread/INFO] (Minecraft) Saving players
+[20:18:05] [Server thread/INFO] (Minecraft) Saving worlds
+[20:18:06] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[20:18:06] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[20:18:06] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[20:18:07] [Worker-Main-2/INFO] (Minecraft) Loaded 1919 advancements
+[20:18:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@508a13ac
+[20:18:07] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 273.1 μs
+[20:18:07] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[20:18:07] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[20:18:07] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[20:18:07] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[20:18:07] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[20:18:07] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[20:18:07] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[20:18:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Server thread/INFO] (Minecraft) Loading 48 chunks for player spawn...
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Server thread/INFO] (Minecraft) Preparing spawn area: 100%
+[20:18:08] [Server thread/INFO] (Minecraft) Time elapsed: 509 ms
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Server thread/INFO] (Minecraft) Player0[local:E:0d046e90] logged in with entity id 280 at (0.5, -60.0, 0.5)
+[20:18:08] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[20:18:08] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[20:18:08] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[20:18:08] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@725c9af9
+[20:18:09] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 20.0 per second
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[20:18:14] [Render thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 지연 100ms [splitter, FlowControlHandler#0, decoder, fabric:merger, bundler, prepender, encoder, fabric:splitter, hackfix, nogadabot_lag, packet_handler, DefaultChannelPipeline$TailContext#0]
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:18:14] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[20:18:14] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Successfully filled 25 block(s)
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Successfully filled 25 block(s)
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Placed "minecraft:birch" at 22, -60, 12
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Placed "minecraft:birch" at 28, -60, 12
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Placed "minecraft:birch" at 34, -60, 12
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Placed "minecraft:birch" at 40, -60, 12
+[20:18:14] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 12.500000, -60.000000, 7.500000
+[20:18:15] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (12, -60, 7)
+[20:18:15] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (12, -60, 7)
+[20:18:15] [Render thread/INFO] (노가다 봇) 농사 10개 시작할게요
+[20:18:15] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 10개 시작할게요
+[20:18:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (12.5 -60.0 8.1) 피 20 배고픔 20 농사 0/10 | 수확하는 중
+[20:18:16] [Render thread/INFO] (Minecraft) Loaded 25 advancements
+[20:18:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 35 (11.4 -60.0 9.6) 피 20 배고픔 20 농사 4/10 | 다시 심는 중
+[20:18:17] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [A Seedy Place]
+[20:18:17] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [A Seedy Place]
+[20:18:17] [Render thread/INFO] (Minecraft) Loaded 29 advancements
+[20:18:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 55 (11.4 -60.0 9.6) 피 20 배고픔 20 농사 4/10 | 수확하는 중
+[20:18:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (11.4 -60.0 9.6) 피 20 배고픔 20 농사 5/10 | 다시 심는 중
+[20:18:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (11.4 -60.0 9.6) 피 20 배고픔 20 농사 5/10 | 수확하는 중
+[20:18:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 115 (12.6 -60.1 10.6) 피 20 배고픔 20 농사 10/10 | 다시 심는 중
+[20:18:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (12.6 -60.1 10.6) 피 20 배고픔 20 농사 10/10 | 작물 줍는 중
+[20:18:25] [Render thread/INFO] (노가다 봇) 농사 끝! 작물 10개 수확 (10초 걸림)
+[20:18:25] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 끝! 작물 10개 수확 (10초 걸림)
+[20:18:25] [Render thread/INFO] (노가다 봇) 벌목 8개 시작할게요
+[20:18:25] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 8개 시작할게요
+[20:18:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 195 (15.1 -60.0 10.6) 피 20 배고픔 20 벌목 0/8 | 나무 찾는 중
+[20:18:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (15.8 -60.0 10.5) 피 20 배고픔 20 벌목 0/8 | 나무로 가는 중
+[20:18:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 215 (18.6 -60.0 10.5) 피 20 배고픔 20 벌목 0/8 | 나무 캐는 중
+[20:18:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 280 (18.7 -60.0 10.6) 피 20 배고픔 20 벌목 0/8 | 나무로 가는 중
+[20:18:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 290 (19.5 -60.0 11.5) 피 20 배고픔 20 벌목 0/8 | 나무 캐는 중
+[20:18:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 305 (19.5 -60.0 11.5) 피 20 배고픔 20 벌목 0/8 | 나무로 가는 중
+[20:18:31] [Render thread/INFO] (Minecraft) Loaded 33 advancements
+[20:18:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 320 (21.6 -60.0 11.5) 피 20 배고픔 20 벌목 2/8 | 나무 캐는 중
+[20:18:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 335 (21.6 -60.0 11.5) 피 20 배고픔 20 벌목 3/8 | 나무로 가는 중
+[20:18:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 340 (21.6 -60.0 11.5) 피 20 배고픔 20 벌목 3/8 | 원목 줍는 중
+[20:18:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 365 (23.0 -60.0 12.4) 피 20 배고픔 20 벌목 6/8 | 나무로 가는 중
+[20:18:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 375 (24.6 -60.0 12.5) 피 20 배고픔 20 벌목 6/8 | 나무 캐는 중
+[20:18:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (24.6 -60.0 12.5) 피 20 배고픔 20 벌목 6/8 | 나무 캐는 중
+[20:18:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 445 (25.3 -60.0 12.5) 피 20 배고픔 20 벌목 6/8 | 나무로 가는 중
+[20:18:38] [Render thread/INFO] (노가다 봇) 벌목 끝! 원목 8개 (13초 걸림, 블록 10개 캠)
+[20:18:38] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 끝! 원목 8개 (13초 걸림, 블록 10개 캠)
+[20:18:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 460 (27.6 -60.0 12.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (16칸 남음)
+[20:18:41] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[20:18:41] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[20:18:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 535 (13.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[20:18:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 예약 : 밀 10, 원목 9, 집에 옴=true, 535틱
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Removed 109 item(s) from player Player0
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:18:42] [Server thread/INFO] (Minecraft) System chat: Successfully filled 10 block(s)
+[20:18:42] [Render thread/INFO] (노가다 봇) 농사 20개 시작할게요
+[20:18:42] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 20개 시작할게요
+[20:18:48] [Render thread/INFO] (노가다 봇) 농사 정지: 명령어 (10/20)
+[20:18:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 정지: 명령어 (10/20)
+[20:18:50] [Render thread/INFO] (노가다 봇) 농사 10개 시작할게요
+[20:18:50] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 10개 시작할게요
+[20:18:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (11.5 -60.1 10.5) 피 20 배고픔 20 농사 1/10 | 다시 심는 중
+[20:18:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (11.5 -60.1 10.5) 피 20 배고픔 20 농사 1/10 | 수확하는 중
+[20:18:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 3/10 | 다시 심는 중
+[20:18:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 3/10 | 수확하는 중
+[20:18:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 35 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 4/10 | 다시 심는 중
+[20:18:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 4/10 | 수확하는 중
+[20:18:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 5/10 | 다시 심는 중
+[20:18:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 50 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 5/10 | 수확하는 중
+[20:18:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 7/10 | 다시 심는 중
+[20:18:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 70 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 7/10 | 수확하는 중
+[20:18:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 75 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 8/10 | 다시 심는 중
+[20:18:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 80 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 8/10 | 수확하는 중
+[20:18:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 95 (11.4 -60.1 12.6) 피 20 배고픔 20 농사 9/10 | 다시 심는 중
+[20:18:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (11.4 -60.1 12.6) 피 20 배고픔 20 농사 9/10 | 수확하는 중
+[20:18:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 105 (11.4 -60.1 12.6) 피 20 배고픔 20 농사 10/10 | 다시 심는 중
+[20:18:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 110 (11.4 -60.1 12.6) 피 20 배고픔 20 농사 10/10 | 작물 줍는 중
+[20:19:00] [Render thread/INFO] (노가다 봇) 농사 끝! 작물 10개 수확 (10초 걸림)
+[20:19:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 끝! 작물 10개 수확 (10초 걸림)
+[20:19:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 210 (12.9 -60.1 14.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (7칸 남음)
+[20:19:02] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[20:19:02] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[20:19:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 235 (12.5 -60.0 8.3) 피 20 배고픔 20 정지 | 
+[20:19:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 이어서 하기 : 10개에서 멈춤, 기억한 일: 농사 10개, 235틱
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Removed 130 item(s) from player Player0
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 40.500000
+[20:19:02] [Server thread/INFO] (Minecraft) System chat: Set spawn point to 12, -60, 4 [0.0, 0.0] in minecraft:overworld for Player0
+[20:19:03] [Render thread/INFO] (노가다 봇) 벌목 50개 시작할게요
+[20:19:03] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 50개 시작할게요
+[20:19:04] [Server thread/INFO] (Minecraft) System chat: Player0 was killed
+[20:19:04] [Server thread/INFO] (Minecraft) System chat: Killed Player0
+[20:19:04] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 was killed
+[20:19:04] [Render thread/INFO] (노가다 봇) 벌목 정지: 죽었어요 (40, -60, 35). 부활한 뒤 메뉴에서 '죽은 곳으로'를 누르면 물건을 주우러 가요 (0/50)
+[20:19:04] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 정지: 죽었어요 (40, -60, 35). 부활한 뒤 메뉴에서 '죽은 곳으로'를 누르면 물건을 주우러 가요 (0/50)
+[20:19:07] [Render thread/INFO] (노가다 봇) 죽은 곳으로 갈게요
+[20:19:07] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 죽은 곳으로 갈게요
+[20:19:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (12.5 -60.0 5.8) 피 20 배고픔 20 죽은 곳으로 0/0 | 이동 중 (41칸 남음)
+[20:19:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 145 (39.5 -60.0 34.5) 피 20 배고픔 20 죽은 곳으로 0/0 | 물건 줍는 중
+[20:19:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (39.8 -60.0 38.7) 피 20 배고픔 20 죽은 곳으로 0/0 | 물건 줍는 중
+[20:19:21] [Render thread/INFO] (노가다 봇) 죽은 곳에서 물건을 주웠어요
+[20:19:21] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 죽은 곳에서 물건을 주웠어요
+[20:19:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 270 (45.2 -60.0 33.6) 피 20 배고픔 20 정지 | 
+[20:19:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 죽은 곳에서 줍기 : 검 1, 곡괭이 2, 고기 32, 270틱, (45.2 -60.0 33.6) 피 20 배고픔 20 정지 | 
+[20:19:21] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[20:19:21] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[20:19:21] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[20:19:21] [Server thread/INFO] (Minecraft) Stopping server
+[20:19:21] [Server thread/INFO] (Minecraft) Saving players
+[20:19:21] [Server thread/INFO] (Minecraft) Saving worlds
+[20:19:21] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[20:19:22] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[20:19:22] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[20:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[20:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 농사 : 밀 24, 당근 17, 밭에 있는 작물 80/80, 밭 80/80, 575틱, (14.0 -60.1 15.9) 피 20 배고픔 20 정지 | 
+[20:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 낚시 : 550틱, 찬 칸 9, (26.5 -60.0 14.5) 피 20 배고픔 20 정지 | 
+[20:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구역 파기 (구덩이) : 안에 남은 블록 7 (계단 6, 용암 옆 1), 위로 나옴=true, 1520틱, (51.5 -54.0 11.5) 피 20 배고픔 20 정지 | 
+[20:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 구역 파기 (옆에서) : 안에 남은 블록 5 (계단 4), 615틱, (51.7 -60.0 10.5) 피 20 배고픔 20 정지 | 
+[20:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 예약 : 밀 10, 원목 9, 집에 옴=true, 535틱
+[20:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 이어서 하기 : 10개에서 멈춤, 기억한 일: 농사 10개, 235틱
+[20:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 죽은 곳에서 줍기 : 검 1, 곡괭이 2, 고기 32, 270틱, (45.2 -60.0 33.6) 피 20 배고픔 20 정지 | 
+[20:19:22] [Test thread/ERROR] (fabric-client-gametest-api-v1) Client gametests failed with an exception
+
+java.lang.AssertionError: 통과 농사 : 밀 24, 당근 17, 밭에 있는 작물 80/80, 밭 80/80, 575틱, (14.0 -60.1 15.9) 피 20 배고픔 20 정지 | 
+통과 낚시 : 550틱, 찬 칸 9, (26.5 -60.0 14.5) 피 20 배고픔 20 정지 | 
+통과 구역 파기 (구덩이) : 안에 남은 블록 7 (계단 6, 용암 옆 1), 위로 나옴=true, 1520틱, (51.5 -54.0 11.5) 피 20 배고픔 20 정지 | 
+실패 구역 파기 (옆에서) : 안에 남은 블록 5 (계단 4), 615틱, (51.7 -60.0 10.5) 피 20 배고픔 20 정지 | 
+통과 예약 : 밀 10, 원목 9, 집에 옴=true, 535틱
+통과 이어서 하기 : 10개에서 멈춤, 기억한 일: 농사 10개, 235틱
+통과 죽은 곳에서 줍기 : 검 1, 곡괭이 2, 고기 32, 270틱, (45.2 -60.0 33.6) 피 20 배고픔 20 정지 | 
+	at knot//dev.nogadabot.test.BotTest.runTest(BotTest.java:43)
+	at knot//net.fabricmc.fabric.impl.client.gametest.FabricClientGameTestRunner.lambda$start$0(FabricClientGameTestRunner.java:57)
+	at knot//net.fabricmc.fabric.impl.client.gametest.threading.ThreadingImpl.lambda$runTestThread$0(ThreadingImpl.java:139)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[20:19:22] [Render thread/ERROR] (FabricLoader) Minecraft has crashed!
+
+net.fabricmc.loader.impl.FormattedException: java.lang.AssertionError: 통과 농사 : 밀 24, 당근 17, 밭에 있는 작물 80/80, 밭 80/80, 575틱, (14.0 -60.1 15.9) 피 20 배고픔 20 정지 | 
+통과 낚시 : 550틱, 찬 칸 9, (26.5 -60.0 14.5) 피 20 배고픔 20 정지 | 
+통과 구역 파기 (구덩이) : 안에 남은 블록 7 (계단 6, 용암 옆 1), 위로 나옴=true, 1520틱, (51.5 -54.0 11.5) 피 20 배고픔 20 정지 | 
+실패 구역 파기 (옆에서) : 안에 남은 블록 5 (계단 4), 615틱, (51.7 -60.0 10.5) 피 20 배고픔 20 정지 | 
+통과 예약 : 밀 10, 원목 9, 집에 옴=true, 535틱
+통과 이어서 하기 : 10개에서 멈춤, 기억한 일: 농사 10개, 235틱
+통과 죽은 곳에서 줍기 : 검 1, 곡괭이 2, 고기 32, 270틱, (45.2 -60.0 33.6) 피 20 배고픔 20 정지 | 
+	at net.fabricmc.loader.impl.FormattedException.ofLocalized(FormattedException.java:63)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:519)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86)
+Caused by: java.lang.AssertionError: 통과 농사 : 밀 24, 당근 17, 밭에 있는 작물 80/80, 밭 80/80, 575틱, (14.0 -60.1 15.9) 피 20 배고픔 20 정지 | 
+통과 낚시 : 550틱, 찬 칸 9, (26.5 -60.0 14.5) 피 20 배고픔 20 정지 | 
+통과 구역 파기 (구덩이) : 안에 남은 블록 7 (계단 6, 용암 옆 1), 위로 나옴=true, 1520틱, (51.5 -54.0 11.5) 피 20 배고픔 20 정지 | 
+실패 구역 파기 (옆에서) : 안에 남은 블록 5 (계단 4), 615틱, (51.7 -60.0 10.5) 피 20 배고픔 20 정지 | 
+통과 예약 : 밀 10, 원목 9, 집에 옴=true, 535틱
+통과 이어서 하기 : 10개에서 멈춤, 기억한 일: 농사 10개, 235틱
+통과 죽은 곳에서 줍기 : 검 1, 곡괭이 2, 고기 32, 270틱, (45.2 -60.0 33.6) 피 20 배고픔 20 정지 | 
+	at knot//dev.nogadabot.test.BotTest.runTest(BotTest.java:43)
+	at knot//net.fabricmc.fabric.impl.client.gametest.FabricClientGameTestRunner.lambda$start$0(FabricClientGameTestRunner.java:57)
+	at knot//net.fabricmc.fabric.impl.client.gametest.threading.ThreadingImpl.lambda$runTestThread$0(ThreadingImpl.java:139)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+> Task :runClientGameTest FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':runClientGameTest' (registered by plugin 'fabric-loom').
+> Process 'command 'xvfb-run'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 5m 1s
+10 actionable tasks: 6 executed, 4 up-to-date
+Configuration cache entry stored.
