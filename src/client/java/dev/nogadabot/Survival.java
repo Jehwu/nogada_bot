@@ -55,6 +55,14 @@ final class Survival {
 
 	/** 최근에 본 몬스터 위치. 다시 길을 찾을 때 돌아가려고 기억 */
 	private final Map<Integer, Sighting> sightings = new HashMap<>();
+	/** 못 닿는 곳에 있어서 당분간 무시할 몬스터와 그 시한 */
+	private final Map<Integer, Integer> ignored = new HashMap<>();
+	private boolean chasing;
+	private int chaseTimer;
+	private int standoff;
+	private int standoffId = -1;
+	private float standoffHealth;
+	private Vec3 standoffPos = Vec3.ZERO;
 	private int creeperTime;
 	private int crowdTime;
 	private int crowdRuns;
@@ -121,6 +129,7 @@ final class Survival {
 		if (near != null) {
 			eating = false;
 			resting = 0;
+			watchStandoff(near);
 			Boolean did = react(hp, near);
 			if (did != null) return did;
 		} else {
@@ -130,12 +139,31 @@ final class Survival {
 	}
 
 	private void stopMoving() {
-		if (fleeing || hiding) walker.stop();
+		if (fleeing || hiding || chasing) walker.stop();
 		fleeing = false;
 		hiding = false;
+		chasing = false;
 		cornered = 0;
 		blockTimer = 0;
 		crowdRunning = false;
+	}
+
+	/** 서로 못 닿은 채 8초 넘게 대치하면 그 몬스터는 무시하고 하던 일을 함 */
+	private void watchStandoff(Threat near) {
+		Vec3 pos = bot.player().position();
+		if (near.mob.getId() != standoffId || near.mob.getHealth() < standoffHealth || pos.distanceTo(standoffPos) > 3) {
+			standoffId = near.mob.getId();
+			standoffHealth = near.mob.getHealth();
+			standoffPos = pos;
+			standoff = 0;
+		} else if (++standoff > 160) {
+			standoff = 0;
+			ignore(near);
+		}
+	}
+
+	private void ignore(Threat t) {
+		ignored.put(t.mob.getId(), clock + 600);
 	}
 
 	// ───────── 감지 ─────────
@@ -151,6 +179,8 @@ final class Survival {
 			if (NEUTRAL.contains(id) && !m.isAggressive() && !(d < 3.5 && p.hurtTime > 0)) continue;
 			// 벽 너머에 있는 건 무시. 방금까지 보였으면 2초 동안 기억
 			if (p.hasLineOfSight(m)) seen.put(m.getId(), clock);
+			// 피가 적거나 코앞까지 오면 무시하던 것도 다시 상대함
+			if (ignored.getOrDefault(m.getId(), 0) > clock && d > 3.5 && p.getHealth() > LOW) continue;
 			Integer last = seen.get(m.getId());
 			if (last == null || clock - last > 40) continue;
 			Kind k = m instanceof Creeper ? Kind.CREEPER : BOSSES.contains(id) ? Kind.BOSS : RANGED.contains(id) ? Kind.RANGED : Kind.MELEE;
@@ -160,6 +190,7 @@ final class Survival {
 		list.sort(Comparator.comparingDouble(Threat::dist));
 		threats = list;
 		if (calm > 300) creeperTime = crowdRuns = 0;
+		if (clock % 200 == 0) ignored.values().removeIf(t -> t < clock);
 		sightings.values().removeIf(v -> clock - v.time > 300);
 		if (clock % 200 == 0) seen.values().removeIf(t -> clock - t > 40);
 	}
@@ -233,6 +264,7 @@ final class Survival {
 		if (!lavaFlee || !walker.active()) {
 			lavaFlee = true;
 			fleeing = false;
+			chasing = false;
 			walker.go(new Goal() {
 				@Override
 				public boolean done(int x, int y, int z) {
@@ -332,7 +364,7 @@ final class Survival {
 				return busy("화살 막는 중", true);
 			}
 			if (Config.fight && drawing && r.dist < 12) return fight(r, name(r) + "한테 다가가는 중");
-			return r.dist < 12 ? busy(name(r) + " 지켜보는 중", true) : null;
+			return null;
 		}
 		if (!drawing && r.dist > 12) return null;
 		if (hiding) {
@@ -352,6 +384,7 @@ final class Survival {
 		if (noHide == 0) {
 			hiding = true;
 			fleeing = false;
+			chasing = false;
 			hideTimer = 0;
 			List<Vec3> eyes = new ArrayList<>();
 			for (Threat t : threats) if (t.kind == Kind.RANGED) eyes.add(t.mob.getEyePosition());
@@ -418,6 +451,7 @@ final class Survival {
 		}
 		if (!fleeing || !walker.active() || ++fleeTimer > 25) {
 			fleeing = true;
+			chasing = false;
 			fleeTimer = 0;
 			List<Vec3> at = new ArrayList<>();
 			for (Threat t : threats) at.add(t.mob.position());
@@ -471,13 +505,37 @@ final class Survival {
 		bot.hands.attack(t.mob);
 		// 거리 조절: 앞이 안전할 때만 다가가고, 너무 붙으면 물러남
 		double flat = Math.hypot(mob.x - p.getX(), mob.z - p.getZ());
-		if (flat > 2.6 && t.dist < 12) {
-			if (safeToward(mob.x - p.getX(), mob.z - p.getZ())) bot.input.forward = true;
-			if (p.horizontalCollision && p.onGround()) bot.input.jump = true;
+		boolean straight = !p.horizontalCollision && Math.abs(mob.y - p.getY()) < 1.5 && safeToward(mob.x - p.getX(), mob.z - p.getZ());
+		if (flat > 2.6 && t.dist < 16 && (chasing && walker.active() || !straight)) {
+			chase(t);
+			return busy(what, true);
+		}
+		if (chasing) {
+			chasing = false;
+			walker.stop();
+		}
+		if (flat > 2.6 && t.dist < 16) {
+			bot.input.forward = true;
 		} else if (flat < 1.6 && safeToward(p.getX() - mob.x, p.getZ() - mob.z)) {
 			bot.input.back = true;
 		}
 		return busy(what, true);
+	}
+
+	/** 곧장 못 가면 길을 찾아서 다가감. 갈 길이 없으면 당분간 무시 */
+	private void chase(Threat t) {
+		if (!chasing || !walker.active() || ++chaseTimer > 25) {
+			chasing = true;
+			chaseTimer = 0;
+			Vec3 m = t.mob.position();
+			P cell = new P((int) Math.floor(m.x), (int) Math.floor(m.y + 0.01), (int) Math.floor(m.z));
+			walker.go(Goal.near(cell, 1.8), bot.grid, false, 3, 1500, null);
+			walker.fast();
+		}
+		if (walker.tick() == Walker.State.FAIL) {
+			chasing = false;
+			ignore(t);
+		}
 	}
 
 	/** 그 방향으로 한 걸음이 안전한지 (낭떠러지, 용암 아님) */

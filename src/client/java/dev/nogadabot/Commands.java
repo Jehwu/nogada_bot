@@ -83,7 +83,7 @@ final class Commands {
 		}
 		b.prepare();
 		if (b.inv.toolFor(ore.sample()) < 0) {
-			b.say(ore.label + "을(를) 캘 수 있는 곡괭이가 없어요");
+			b.say(ore.label + " 캘 수 있는 곡괭이가 없어요");
 			return 0;
 		}
 		if (!onGround(b)) return 0;

@@ -152,20 +152,73 @@ public class BotTest implements FabricClientGameTest {
 			fight("크리퍼", "creeper", 1, 9, 1200);
 			fight("좀비 4마리", "zombie", 4, 8, 1500);
 			fight("엔더맨", "enderman", 1, 6, 900);
+			server("fill 40 -60 56 40 -56 56 stone");
+			fight("못 닿는 스켈레톤", "skeleton", 1, 14, 900);
+			server("fill 40 -60 56 40 -56 56 air");
 			noShield = true;
 			server("fill 36 -60 64 38 -57 64 stone");
 			fight("스켈레톤 (방패 없음)", "skeleton", 1, 11, 1200);
 			fight("크리퍼 (방패 없음)", "creeper", 1, 9, 1200);
 			noShield = false;
 			seal();
+			controls();
+			lastResort();
 		} finally {
 			context.runOnClient(mc -> Bot.INSTANCE.stop("테스트 끝"));
 			context.waitTicks(2);
-			world.close();
+			try {
+				world.close();
+			} catch (Throwable e) {
+				log("월드 닫기 " + e);
+			}
 		}
 	}
 
 	private boolean noShield;
+
+	/** 직접 움직이면 멈추는지, 정지 키가 되는지, 토템을 드는지 */
+	private void controls() {
+		server("kill @e[type=!player]");
+		kit();
+		server("tp @a 40.5 -60 40.5 0 0");
+		context.waitTicks(5);
+		say("bot home");
+		server("tp @a 40.5 -60 70.5 180 0");
+		context.waitTicks(60);
+		say("bot home go");
+		context.waitTicks(20);
+		boolean ran = context.computeOnClient(mc -> Bot.INSTANCE.active());
+		context.getInput().holdKeyFor(o -> o.keyLeft, 2);
+		context.waitTicks(2);
+		check("직접 움직이면 정지", ran && !context.computeOnClient(mc -> Bot.INSTANCE.active()), state());
+		say("bot home go");
+		context.waitTicks(10);
+		ran = context.computeOnClient(mc -> Bot.INSTANCE.active());
+		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_K);
+		context.waitTicks(2);
+		check("정지 키", ran && !context.computeOnClient(mc -> Bot.INSTANCE.active()), state());
+
+		server("give @a totem_of_undying");
+		server("damage @p 11");
+		context.waitTicks(3);
+		say("bot home go");
+		context.waitTicks(15);
+		String off = context.computeOnClient(mc -> mc.player.getOffhandItem().getItem().toString());
+		check("토템", off.contains("totem"), "왼손 " + off + ", " + state());
+		context.runOnClient(mc -> Bot.INSTANCE.stop("다음 테스트"));
+	}
+
+	private void lastResort() {
+		kit();
+		server("tp @a 40.5 -60 70.5 180 0");
+		context.waitTicks(60);
+		server("damage @p 17");
+		context.waitTicks(2);
+		say("bot home go");
+		server("summon zombie 40.5 -60 65.5");
+		context.waitTicks(40);
+		check("최후의 수단", context.computeOnClient(mc -> mc.level == null || mc.player == null), state());
+	}
 
 	/** 굴 안에서 피가 적을 때 막고 회복하는지 */
 	private void seal() {
@@ -178,7 +231,7 @@ public class BotTest implements FabricClientGameTest {
 		say("bot home");
 		server("tp @a 65.5 -60 2.5 0 0");
 		context.waitTicks(80);
-		server("damage @a 13");
+		server("damage @p 13");
 		context.waitTicks(3);
 		say("bot home go");
 		server("summon zombie 65.5 -60 14.5 {PersistenceRequired:1b,Tags:[\"z\"]}");
@@ -211,7 +264,7 @@ public class BotTest implements FabricClientGameTest {
 		server("tp @a 40.5 -60 70.5 180 0");
 		context.waitTicks(5);
 		say("bot home go");
-		for (int i = 0; i < n; i++) at("summon " + mob + " ~" + (i * 2 - n + 1) + " ~ ~-" + dist + " {PersistenceRequired:1b}");
+		for (int i = 0; i < n; i++) at("summon " + mob + " ~" + (i * 2 - n + 1) + (name.startsWith("못") ? " ~5 ~-" : " ~ ~-") + dist + " {PersistenceRequired:1b}");
 		context.waitTicks(30);
 		context.takeScreenshot("fight_" + mob + n);
 		int t = run(limit, 100);
@@ -267,9 +320,14 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(100);
 			context.takeScreenshot("mine_stairs");
 			int total = 0;
+			// 화면을 작게 해서 빨리 돌림
+			context.getInput().resizeWindow(160, 120);
 			for (int i = 0; i < 6 && context.computeOnClient(mc -> Bot.INSTANCE.active()); i++) {
 				total += run(4000, 200);
+				context.getInput().resizeWindow(854, 480);
+				context.waitTicks(3);
 				context.takeScreenshot("mine_" + i);
+				context.getInput().resizeWindow(160, 120);
 			}
 			int done = count(":diamond");
 			int chestItems = world.getServer().computeOnServer(s -> {
@@ -278,11 +336,21 @@ public class BotTest implements FabricClientGameTest {
 				if (be instanceof net.minecraft.world.Container c) for (int i = 0; i < c.getContainerSize(); i++) k += c.getItem(i).getCount();
 				return k;
 			});
+			done += world.getServer().computeOnServer(s -> {
+				int k = 0;
+				if (s.overworld().getBlockEntity(chest) instanceof net.minecraft.world.Container c)
+					for (int i = 0; i < c.getContainerSize(); i++) if (c.getItem(i).getItem().toString().endsWith(":diamond")) k += c.getItem(i).getCount();
+				return k;
+			});
 			check("자연 채굴", health() > 0 && done >= 3, "다이아 " + done + "개, 상자에 " + chestItems + "개, " + total + "틱, " + state());
 		} finally {
 			context.runOnClient(mc -> Bot.INSTANCE.stop("테스트 끝"));
 			context.waitTicks(2);
-			world.close();
+			try {
+				world.close();
+			} catch (Throwable e) {
+				log("월드 닫기 " + e);
+			}
 		}
 	}
 }

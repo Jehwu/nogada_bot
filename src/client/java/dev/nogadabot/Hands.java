@@ -130,11 +130,11 @@ final class Hands {
 		if (hit.getType() == HitResult.Type.MISS) return ++missed > 60 ? Result.FAIL : Result.WORKING;
 		BlockPos at = hit.getBlockPos();
 		if (!at.equals(pos)) {
-			// 풀이나 꽃이 앞을 가리면 그것부터 치움
+			// 풀, 꽃, 덩굴이 앞을 가리면 그것부터 치움
 			BlockState front = bot.level().getBlockState(at);
-			boolean plant = front.getCollisionShape(bot.level(), at).isEmpty() && front.getDestroySpeed(bot.level(), at) == 0
+			boolean plant = front.getCollisionShape(bot.level(), at).isEmpty() && front.getDestroySpeed(bot.level(), at) <= 0.2f
 					&& (bot.grid.at(at.getX(), at.getY(), at.getZ()) & dev.nogadabot.core.Grid.BUILT) == 0;
-			if (!aimed || !plant) return ++missed > 60 ? Result.FAIL : Result.WORKING;
+			if (!aimed || !plant) return (missed += aimed ? 5 : 1) > 60 ? Result.FAIL : Result.WORKING;
 		}
 		if (bot.mc.gameMode.continueDestroyBlock(at, hit.getDirection())) swing(p);
 		minedThisTick = true;
