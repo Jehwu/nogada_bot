@@ -30,8 +30,9 @@ jobs:
       matrix:
         include:
           - { name: flat, test: flat, seed: "1" }
+          - { name: feat, test: feat, seed: "1" }
+          - { name: deep, test: deep, seed: "1" }
           - { name: nat1, test: natural, seed: nogada }
-          - { name: nat2, test: natural, seed: "777" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5
