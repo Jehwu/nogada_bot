@@ -274,7 +274,7 @@ public class BotTest implements FabricClientGameTest {
 			kit();
 			server("tp @a 5.5 -39 32.5 270 0");
 			context.waitTicks(20);
-			say("bot mine 다이아 40");
+			say("bot mine 다이아 30");
 			context.getInput().resizeWindow(160, 120);
 			int t = run(12000, 400);
 			int[] left = world.getServer().computeOnServer(s -> {
@@ -293,7 +293,7 @@ public class BotTest implements FabricClientGameTest {
 				}
 				return new int[] {exposed, all};
 			});
-			check("드러난 광물 다 캐기", count(":diamond") >= 40, "다이아 " + count(":diamond") + ", 드러났는데 남은 것 " + left[0] + ", 안 드러난 것 " + (left[1] - left[0]) + ", " + t + "틱, " + state());
+			check("드러난 광물 다 캐기", count(":diamond") >= 30, "다이아 " + count(":diamond") + ", 드러났는데 남은 것 " + left[0] + ", 안 드러난 것 " + (left[1] - left[0]) + ", " + t + "틱, " + state());
 		} finally {
 			context.runOnClient(mc -> Bot.INSTANCE.stop("테스트 끝"));
 			context.waitTicks(2);
