@@ -3,7 +3,7 @@ package dev.nogadabot;
 import net.minecraft.world.item.ItemStack;
 
 /** 봇이 하는 일 하나 */
-interface Task {
+public interface Task {
 	void tick();
 
 	/** 화면에 뜨는 작업 이름 */
