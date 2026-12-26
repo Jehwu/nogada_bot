@@ -9,7 +9,6 @@ import net.fabricmc.fabric.api.client.command.v2.ClientCommands;
 import net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource;
 
 import net.minecraft.client.Minecraft;
-import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
 
@@ -19,90 +18,62 @@ final class Commands {
 
 	private Commands() {}
 
+	private static LiteralArgumentBuilder<FabricClientCommandSource> job(String name, Job.Kind kind, Ore ore) {
+		return ClientCommands.literal(name)
+				.executes(c -> start(kind, ore, DEFAULT_COUNT))
+				.then(ClientCommands.argument("개수", IntegerArgumentType.integer(0, 9999))
+						.executes(c -> start(kind, ore, IntegerArgumentType.getInteger(c, "개수"))));
+	}
+
+	private static int start(Job.Kind kind, Ore ore, int count) {
+		return Jobs.start(new Job(kind, ore, count)) ? 1 : 0;
+	}
+
 	static void register() {
 		ClientCommandRegistrationCallback.EVENT.register((dispatcher, context) -> {
 			LiteralArgumentBuilder<FabricClientCommandSource> mine = ClientCommands.literal("mine");
-			for (Ore ore : Ore.values()) {
-				mine.then(ClientCommands.literal(ore.label)
-						.executes(c -> mine(ore, DEFAULT_COUNT))
-						.then(ClientCommands.argument("개수", IntegerArgumentType.integer(1, 9999))
-								.executes(c -> mine(ore, IntegerArgumentType.getInteger(c, "개수")))));
-			}
+			for (Ore ore : Ore.values()) mine.then(job(ore.label, Job.Kind.MINE, ore));
 			dispatcher.register(ClientCommands.literal("bot")
-					.executes(c -> help())
+					.executes(c -> openMenu())
 					.then(mine)
-					.then(ClientCommands.literal("wood")
-							.executes(c -> wood(DEFAULT_COUNT))
-							.then(ClientCommands.argument("개수", IntegerArgumentType.integer(1, 9999))
-									.executes(c -> wood(IntegerArgumentType.getInteger(c, "개수")))))
+					.then(job("wood", Job.Kind.WOOD, null))
+					.then(job("farm", Job.Kind.FARM, null))
+					.then(job("fish", Job.Kind.FISH, null))
+					.then(ClientCommands.literal("dig").executes(c -> start(Job.Kind.DIG, null, 0))
+							.then(ClientCommands.literal("1").executes(c -> corner(1)))
+							.then(ClientCommands.literal("2").executes(c -> corner(2))))
 					.then(ClientCommands.literal("home")
 							.executes(c -> setHome())
 							.then(ClientCommands.literal("go").executes(c -> goHome())))
 					.then(ClientCommands.literal("chest").executes(c -> setChest()))
+					.then(ClientCommands.literal("death").executes(c -> goDeath()))
+					.then(ClientCommands.literal("resume").executes(c -> Jobs.resume() ? 1 : 0))
 					.then(ClientCommands.literal("stop").executes(c -> stop()))
+					.then(ClientCommands.literal("menu").executes(c -> openMenu()))
+					.then(ClientCommands.literal("help").executes(c -> help()))
 					.then(ClientCommands.literal("config").executes(c -> {
-						NogadaBot.openSettings = true;
+						NogadaBot.openNext = () -> new SettingsScreen(null);
 						return 1;
 					})));
 		});
 	}
 
+	private static int openMenu() {
+		NogadaBot.openNext = MenuScreen::new;
+		return 1;
+	}
+
 	private static int help() {
 		Bot b = Bot.INSTANCE;
-		b.say("/bot mine <광물> [개수] : 채굴 (다이아, 철, 금, 석탄, 구리, 레드스톤, 청금석, 에메랄드, 고대잔해, 석영)");
-		b.say("/bot wood [개수] : 벌목");
-		b.say("/bot home : 지금 자리를 집으로 지정 · /bot home go : 집으로 가기");
-		b.say("/bot chest : 바라보는 상자를 보관 상자로 지정");
-		b.say("/bot stop : 정지 · /bot config : 설정");
+		b.say("/bot : 메뉴 열기 (단축키 " + NogadaBot.menuKey.getTranslatedKeyMessage().getString() + ")");
+		b.say("/bot mine <광물> [개수] · /bot wood · farm · fish [개수] (0이면 끝없이)");
+		b.say("/bot dig 1, /bot dig 2 : 바라보는 블록을 모서리로 · /bot dig : 구역 파기");
+		b.say("/bot home : 여기를 집으로 · /bot home go : 집으로 가기 · /bot chest : 바라보는 상자 지정");
+		b.say("/bot resume : 이어서 하기 · /bot death : 죽은 곳으로 · /bot stop : 정지 · /bot config : 설정");
 		return 1;
 	}
 
-	private static boolean survivalMode() {
-		var p = Minecraft.getInstance().player;
-		if (p.isSpectator() || p.getAbilities().flying || p.isPassenger()) {
-			Bot.INSTANCE.say("땅에 서 있을 때만 시작할 수 있어요");
-			return false;
-		}
-		return true;
-	}
-
-	/** 나뭇잎이나 울타리 위에서는 길을 못 찾음 */
-	private static boolean onGround(Bot b) {
-		P p = b.here();
-		if (b.grid.stand(p.x(), p.y(), p.z())) return true;
-		b.say("평평한 땅에 내려와서 다시 써 주세요");
-		return false;
-	}
-
-	private static int mine(Ore ore, int count) {
-		Bot b = Bot.INSTANCE;
-		if (!survivalMode()) return 0;
-		if (b.level().dimension() != (ore.nether() ? Level.NETHER : Level.OVERWORLD)) {
-			b.say(ore.label + "은 " + (ore.nether() ? "네더" : "오버월드") + "에서만 캘 수 있어요");
-			return 0;
-		}
-		b.prepare();
-		if (b.inv.toolFor(ore.sample()) < 0) {
-			b.say(ore.label + " 캘 수 있는 곡괭이가 없어요");
-			return 0;
-		}
-		if (!onGround(b)) return 0;
-		b.start(new MineTask(b, ore, count));
-		b.say(ore.label + " " + count + "개 채굴을 시작할게요" + (ore == Ore.EMERALD ? ". 에메랄드는 산에서만 나와요" : ""));
-		return 1;
-	}
-
-	private static int wood(int count) {
-		Bot b = Bot.INSTANCE;
-		if (!survivalMode()) return 0;
-		b.prepare();
-		if (!onGround(b)) return 0;
-		b.start(new WoodTask(b, count));
-		b.say("원목 " + count + "개 벌목을 시작할게요");
-		return 1;
-	}
-
-	private static int setHome() {
+	static int setHome() {
 		Bot b = Bot.INSTANCE;
 		if (!b.active()) b.prepare();
 		P p = b.here();
@@ -111,38 +82,64 @@ final class Commands {
 		return 1;
 	}
 
-	private static int goHome() {
+	private static int travel(String place, String none, java.util.function.Function<P, Task> task, String say) {
 		Bot b = Bot.INSTANCE;
-		if (!survivalMode()) return 0;
-		Config.Place home = Config.place("home");
-		if (home == null) {
-			b.say("집이 없어요. 집에서 /bot home 을 먼저 써 주세요");
+		Config.Place at = Config.place(place);
+		if (at == null) {
+			b.say(none);
 			return 0;
 		}
-		if (!home.dimension().equals(b.dimension())) {
-			b.say("집이 다른 차원에 있어요");
+		if (!at.dimension().equals(b.dimension())) {
+			b.say("다른 차원에 있어요 (" + at.pos() + ")");
 			return 0;
 		}
 		b.prepare();
-		if (!onGround(b)) return 0;
-		b.start(new GoTask(b, home.pos(), null));
-		b.say("집으로 갈게요");
+		b.start(task.apply(at.pos()), null);
+		b.say(say);
+		return 1;
+	}
+
+	static int goHome() {
+		Bot b = Bot.INSTANCE;
+		return travel("home", "집이 없어요. 집에서 /bot home 을 먼저 써 주세요", p -> new GoTask(b, p, null), "집으로 갈게요");
+	}
+
+	static int goDeath() {
+		Bot b = Bot.INSTANCE;
+		return travel("death", "기억해 둔 죽은 곳이 없어요", p -> new DeathTask(b, p), "죽은 곳으로 갈게요");
+	}
+
+	private static P lookingAt() {
+		HitResult hit = Minecraft.getInstance().hitResult;
+		if (!(hit instanceof BlockHitResult h) || hit.getType() != HitResult.Type.BLOCK) return null;
+		return new P(h.getBlockPos().getX(), h.getBlockPos().getY(), h.getBlockPos().getZ());
+	}
+
+	private static int corner(int i) {
+		Bot b = Bot.INSTANCE;
+		P p = lookingAt();
+		if (p == null) {
+			b.say("블록을 바라보고 써 주세요");
+			return 0;
+		}
+		Config.setPlace("dig" + i, b.dimension(), p);
+		b.say("모서리 " + i + " 지정 (" + p + ")" + (DigTask.size() == null ? "" : ", 크기 " + DigTask.size()));
 		return 1;
 	}
 
 	private static int setChest() {
 		Bot b = Bot.INSTANCE;
-		HitResult hit = Minecraft.getInstance().hitResult;
-		if (hit instanceof BlockHitResult h && hit.getType() == HitResult.Type.BLOCK) {
-			P p = new P(h.getBlockPos().getX(), h.getBlockPos().getY(), h.getBlockPos().getZ());
-			if (ChestRun.isStorage(McGrid.name(b.level().getBlockState(h.getBlockPos())))) {
-				Config.setPlace("chest", b.dimension(), p);
-				b.say("보관 상자를 지정했어요 (" + p + ")");
-				return 1;
-			}
-		}
+		P p = lookingAt();
+		if (p != null && ChestRun.isStorage(McGrid.name(b.level().getBlockState(new net.minecraft.core.BlockPos(p.x(), p.y(), p.z()))))) return toggleChest(p);
 		b.say("상자나 통을 바라보고 써 주세요");
 		return 0;
+	}
+
+	static int toggleChest(P p) {
+		Bot b = Bot.INSTANCE;
+		boolean added = Config.toggleChest(b.dimension(), p);
+		b.say((added ? "보관 상자를 지정했어요 (" : "보관 상자에서 뺐어요 (") + p + "). 지금 " + Config.chests().size() + "개");
+		return 1;
 	}
 
 	private static int stop() {

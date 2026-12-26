@@ -10,6 +10,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.ClipContext;
+import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
@@ -68,8 +69,13 @@ final class Hands {
 		return bot.level().clip(new ClipContext(from, to, shape, ClipContext.Fluid.NONE, bot.player()));
 	}
 
-	/** 눈에서 보이는 블록 표면의 한 점. 없으면 null */
+	/** 눈에서 보이는 블록 표면의 한 점. 풀에도 안 가리는 점을 먼저 찾음. 없으면 null */
 	Vec3 visible(P b) {
+		Vec3 p = visible(b, ClipContext.Block.OUTLINE);
+		return p != null ? p : visible(b, ClipContext.Block.COLLIDER);
+	}
+
+	private Vec3 visible(P b, ClipContext.Block see) {
 		Vec3 eye = bot.player().getEyePosition();
 		BlockPos pos = new BlockPos(b.x(), b.y(), b.z());
 		var shape = bot.level().getBlockState(pos).getShape(bot.level(), pos);
@@ -94,7 +100,7 @@ final class Hands {
 				double dist = pt.distanceTo(eye);
 				if (dist > reach() || dist >= bestD) continue;
 				Vec3 beyond = pt.add(pt.subtract(eye).normalize().scale(0.05));
-				BlockHitResult h = clip(eye, beyond, ClipContext.Block.COLLIDER);
+				BlockHitResult h = clip(eye, beyond, see);
 				if (h.getType() == HitResult.Type.MISS || h.getBlockPos().equals(pos)) {
 					best = pt;
 					bestD = dist + (i == 0 ? -0.2 : 0);
@@ -111,12 +117,44 @@ final class Hands {
 		return new P(h.getBlockPos().getX(), h.getBlockPos().getY(), h.getBlockPos().getZ());
 	}
 
+	/** 부딪히지 않는 작물 하나 캐기. 사라지면 DONE */
+	Result harvest(P b) {
+		BlockPos pos = new BlockPos(b.x(), b.y(), b.z());
+		if (bot.level().getBlockState(pos).isAir()) {
+			target = null;
+			return Result.DONE;
+		}
+		if (!b.equals(target)) {
+			target = b;
+			ticks = 0;
+		}
+		if (++ticks > 60) return Result.FAIL;
+		Vec3 point = visible(b, ClipContext.Block.OUTLINE);
+		if (point == null) return ticks > 15 ? Result.FAIL : Result.WORKING;
+		if (!bot.look.at(point)) return Result.WORKING;
+		Vec3 eye = bot.player().getEyePosition();
+		BlockHitResult hit = clip(eye, eye.add(bot.player().getViewVector(1).scale(reach())), ClipContext.Block.OUTLINE);
+		if (hit.getType() == HitResult.Type.MISS || !hit.getBlockPos().equals(pos)) return Result.WORKING;
+		if (bot.mc.gameMode.continueDestroyBlock(pos, hit.getDirection())) swing(bot.player());
+		minedThisTick = true;
+		mining = true;
+		return Result.WORKING;
+	}
+
+	/** 우클릭 한 번 (낚싯대). 누르고 있지 않음 */
+	void useOnce() {
+		LocalPlayer p = bot.player();
+		bot.mc.gameMode.useItem(p, InteractionHand.MAIN_HAND);
+		p.swing(InteractionHand.MAIN_HAND, p.getMainHandItem().getInteractAnimation(), false);
+	}
+
 	/** 블록 하나 캐기. 매 틱 부름 */
 	Result dig(P b) {
 		LocalPlayer p = bot.player();
 		BlockPos pos = new BlockPos(b.x(), b.y(), b.z());
 		BlockState s = bot.level().getBlockState(pos);
 		if (s.isAir() || s.getCollisionShape(bot.level(), pos).isEmpty()) {
+			if (b.equals(target) && mining) bot.countBroken();
 			target = null;
 			return Result.DONE;
 		}
@@ -138,15 +176,20 @@ final class Hands {
 		BlockPos at = hit.getBlockPos();
 		if (!at.equals(pos)) {
 			// 풀, 꽃, 덩굴이 앞을 가리면 그것부터 치움
-			BlockState front = bot.level().getBlockState(at);
-			boolean plant = front.getCollisionShape(bot.level(), at).isEmpty() && front.getDestroySpeed(bot.level(), at) <= 0.2f
-					&& (bot.grid.at(at.getX(), at.getY(), at.getZ()) & dev.nogadabot.core.Grid.BUILT) == 0;
-			if (!aimed || !plant) return (missed += aimed ? 5 : 1) > 60 ? Result.FAIL : Result.WORKING;
+			if (!aimed || !plant(at)) return (missed += aimed ? 5 : 1) > 60 ? Result.FAIL : Result.WORKING;
 		}
 		if (bot.mc.gameMode.continueDestroyBlock(at, hit.getDirection())) swing(p);
 		minedThisTick = true;
 		mining = true;
 		return Result.WORKING;
+	}
+
+	/** 치워도 되는 풀, 꽃, 덩굴인지 (작물과 횃불은 아님) */
+	private boolean plant(BlockPos at) {
+		BlockState s = bot.level().getBlockState(at);
+		return !s.isAir() && s.getCollisionShape(bot.level(), at).isEmpty() && s.getDestroySpeed(bot.level(), at) <= 0.2f && s.getDestroySpeed(bot.level(), at) >= 0
+				&& !(s.getBlock() instanceof CropBlock) && !McGrid.name(s).contains("torch")
+				&& (bot.grid.at(at.getX(), at.getY(), at.getZ()) & dev.nogadabot.core.Grid.BUILT) == 0;
 	}
 
 	private void swing(LocalPlayer p) {
@@ -170,7 +213,16 @@ final class Hands {
 		if (point == null || !bot.look.at(point)) return false;
 		Vec3 eye = bot.player().getEyePosition();
 		BlockHitResult hit = clip(eye, point.add(point.subtract(eye).normalize().scale(0.1)), ClipContext.Block.OUTLINE);
-		if (hit.getType() == HitResult.Type.MISS || !hit.getBlockPos().equals(new BlockPos(b.x(), b.y(), b.z()))) return false;
+		if (hit.getType() == HitResult.Type.MISS) return false;
+		if (!hit.getBlockPos().equals(new BlockPos(b.x(), b.y(), b.z()))) {
+			// 앞을 가리는 풀은 치우고 다음 틱에 다시
+			if (plant(hit.getBlockPos()) && bot.mc.gameMode.continueDestroyBlock(hit.getBlockPos(), hit.getDirection())) {
+				swing(bot.player());
+				minedThisTick = true;
+				mining = true;
+			}
+			return false;
+		}
 		return click(b, hit.getLocation(), hit.getDirection());
 	}
 

@@ -59,6 +59,7 @@ final class GoTask implements Task {
 			return;
 		}
 		bot.say(reason + ". 집으로 갈게요");
+		bot.saveProgress();
 		bot.change(new GoTask(bot, home.pos(), reason));
 	}
 }

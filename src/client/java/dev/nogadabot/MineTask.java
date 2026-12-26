@@ -12,7 +12,10 @@ import dev.nogadabot.core.Sight;
 import dev.nogadabot.core.Trail;
 import dev.nogadabot.core.Tunnel;
 
+import net.minecraft.core.Direction;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.LightLayer;
+import net.minecraft.world.phys.Vec3;
 
 /** 채굴: 계단으로 내려가서 가지치기. 굴에서 드러난 광물만 캠 */
 final class MineTask implements Task {
@@ -52,6 +55,16 @@ final class MineTask implements Task {
 	private int deposited;
 	private int depositStart;
 	private String leaveReason;
+	/** 목표를 채워서 나가는 중 (도망이 아니라 완료) */
+	private boolean finishing;
+	private boolean needTool;
+	/** 전에 판 굴로 들어가는 중. 실패하면 새로 팜 */
+	private boolean reusing;
+	private boolean torching;
+	private int torchTimer;
+	private boolean dumping;
+	private int dumpTimer;
+	private int saveTimer;
 
 	MineTask(Bot bot, Ore ore, int total) {
 		this.bot = bot;
@@ -59,7 +72,7 @@ final class MineTask implements Task {
 		this.total = total;
 		this.startCount = bot.inv.count(ore::is);
 		this.walker = new Walker(bot);
-		this.chest = new ChestRun(bot, ore::is);
+		this.chest = new ChestRun(bot, ore::is, i -> Inv.id(i).endsWith("_pickaxe") && i.isCorrectToolForDrops(ore.sample()));
 		this.pickup = new Pickup(bot, ore::is, true);
 		this.pickup.radius = 7;
 		this.soft = new Guard(bot.grid, stairs::contains);
@@ -72,7 +85,44 @@ final class MineTask implements Task {
 		double fx = -Math.sin(yaw);
 		double fz = Math.cos(yaw);
 		this.dir = Math.abs(fx) > Math.abs(fz) ? (fx > 0 ? 0 : 2) : (fz > 0 ? 1 : 3);
-		this.trail.step(here);
+		Mines.Mine old = Config.reuseMine ? Mines.find(bot.dimension(), here, targetY, 150) : null;
+		if (old != null && here.y() > targetY + 12) {
+			reusing = true;
+			for (P c : old.trail()) trail.step(c);
+			for (P c : old.trail()) stairs.add(c.add(0, -1, 0));
+			step = Mines.nearestCell(old, here) < 4 ? Step.IN : Step.TO_ENTRANCE;
+			bot.say("전에 판 굴로 내려갈게요 (" + old.entrance() + ")");
+		} else {
+			this.trail.step(here);
+		}
+	}
+
+	@Override
+	public void closed() {
+		Mines.save(bot.dimension(), trail.toFace());
+	}
+
+	/** 전에 판 굴이 막혔으면 잊고 지금 자리에서 새로 팜 */
+	private void newMine() {
+		bot.say("전에 판 굴이 막혀서 새로 팔게요");
+		if (trail.entrance() != null) Mines.forget(bot.dimension(), trail.entrance());
+		reusing = false;
+		trail.clear();
+		stairs.clear();
+		trail.step(bot.here());
+		to(Step.DESCEND);
+	}
+
+	/** 도구가 없음: 상자에 여분이 있을 수 있으니 한 번 가 보고, 없으면 집으로 */
+	private void toolGone() {
+		if (!needTool && Config.restock && ChestRun.ready(bot)) {
+			needTool = true;
+			depositStart = bot.inv.count(ore::is);
+			bot.say("곡괭이가 없어서 상자에서 찾아볼게요");
+			to(Step.OUT);
+		} else {
+			leave("쓸 수 있는 곡괭이가 없어요");
+		}
 	}
 
 	@Override
@@ -98,6 +148,8 @@ final class MineTask implements Task {
 	@Override
 	public String status() {
 		if (map != null && !map.ready() && mining()) return "주변 " + ore.label + " 찾는 중";
+		if (mining() && torching) return "횃불 놓는 중";
+		if (mining() && dumping) return "돌 버리는 중";
 		return switch (step) {
 			case DESCEND -> "계단 파는 중 (Y " + bot.here().y() + " → " + targetY + ")";
 			case TUNNEL, DETOUR -> tunnel != null && tunnel.inBranch() ? "가지 굴 파는 중" : "큰 굴 파는 중";
@@ -148,8 +200,16 @@ final class MineTask implements Task {
 		else GoTask.homeOrStop(bot, reason);
 	}
 
+	private String doneMessage() {
+		return "채굴 끝! " + ore.label + " " + done() + "개";
+	}
+
 	@Override
 	public void tick() {
+		if (++saveTimer >= 1200) {
+			saveTimer = 0;
+			Mines.save(bot.dimension(), trail.toFace());
+		}
 		P here = bot.here();
 		boolean moved = !here.equals(lastHere);
 		lastHere = here;
@@ -160,15 +220,18 @@ final class MineTask implements Task {
 		if (mining()) {
 			// 계단을 내려올 땐 공중에서 칸이 바뀌므로, 땅에 닿은 뒤에 기록
 			if (bot.player().onGround() && !here.equals(trail.last()) && bot.grid.stand(here.x(), here.y(), here.z())) trail.step(here);
-			if (done() >= total && step != Step.PICKUP) {
-				leave("채굴 끝! " + ore.label + " " + done() + "개");
+			if (total > 0 && done() >= total && step != Step.PICKUP) {
+				finishing = true;
+				if (trail.size() > 3) to(Step.LEAVE);
+				else bot.complete(doneMessage());
 				return;
 			}
 			if (walker.noTool) {
 				walker.noTool = false;
-				bot.toolGone("곡괭이");
+				toolGone();
 				return;
 			}
+			if (torch(here) || dump(here)) return;
 			if (step == Step.VEIN && moved && walker.active()) {
 				if (bot.inv.freeSlots() <= 1) {
 					fullInventory();
@@ -228,25 +291,36 @@ final class MineTask implements Task {
 				switch (chest.tick()) {
 					case DONE -> {
 						deposited += depositStart - bot.inv.count(ore::is);
+						if (needTool && bot.inv.toolFor(ore.sample()) < 0) {
+							leave("쓸 수 있는 곡괭이가 없어요");
+							return;
+						}
+						needTool = false;
 						to(Step.TO_ENTRANCE);
 					}
-					case FAIL -> bot.stop(chest.problem);
+					case FAIL -> bot.giveUp(chest.problem);
 					default -> { }
 				}
 			}
 			case TO_ENTRANCE -> {
 				if (!going) {
 					going = true;
-					walker.go(Goal.near(trail.entrance(), 1), soft, false, 3, 60000, null);
+					walker.go(Goal.near(trail.entrance(), 1), soft, false, 3, 60000, bot.avoid());
 				}
 				switch (walker.tick()) {
 					case DONE -> to(Step.IN);
-					case FAIL -> bot.stop("굴 입구로 돌아가는 길을 못 찾았어요");
+					case FAIL -> {
+						if (reusing) newMine();
+						else bot.stop("굴 입구로 돌아가는 길을 못 찾았어요");
+					}
 					default -> { }
 				}
 			}
 			case IN -> {
-				if (walkRoute(trail.toFace())) to(tunnel == null ? Step.DESCEND : Step.TUNNEL);
+				if (walkRoute(trail.toFace())) {
+					reusing = false;
+					to(tunnel == null ? Step.DESCEND : Step.TUNNEL);
+				}
 			}
 			case LEAVE -> {
 				if (!going) {
@@ -254,7 +328,10 @@ final class MineTask implements Task {
 					walker.follow(trail.toEntrance(), soft, true);
 				}
 				Walker.State s = walker.tick();
-				if (s == Walker.State.DONE || s == Walker.State.FAIL) GoTask.homeOrStop(bot, leaveReason);
+				if (s == Walker.State.DONE || s == Walker.State.FAIL) {
+					if (finishing) bot.complete(doneMessage());
+					else GoTask.homeOrStop(bot, leaveReason);
+				}
 			}
 		}
 	}
@@ -275,7 +352,10 @@ final class MineTask implements Task {
 			case DONE -> {
 				return true;
 			}
-			case FAIL -> bot.stop("굴 길이 막혀서 못 지나가요");
+			case FAIL -> {
+				if (reusing) newMine();
+				else bot.stop("굴 길이 막혀서 못 지나가요");
+			}
 			default -> { }
 		}
 		return false;
@@ -308,11 +388,59 @@ final class MineTask implements Task {
 
 	private void fullInventory() {
 		if (!ChestRun.ready(bot)) {
-			leave(Config.place("chest") == null ? "인벤이 꽉 찼어요 (/bot chest 로 상자를 지정하면 알아서 넣어요)" : "인벤이 꽉 찼어요");
+			leave(ChestRun.fullMessage());
 			return;
 		}
 		depositStart = bot.inv.count(ore::is);
 		to(Step.OUT);
+	}
+
+	// ───────── 횃불과 돌 버리기 ─────────
+
+	/** 어두운 곳에 횃불 놓기. 놓는 중이면 true */
+	private boolean torch(P here) {
+		if (torchTimer > 0) torchTimer--;
+		if (!torching) {
+			if (!Config.torch || torchTimer > 0 || !(step == Step.DESCEND || step == Step.TUNNEL || step == Step.VEIN || step == Step.BACK)) return false;
+			if (!bot.player().onGround() || bot.level().getBrightness(LightLayer.BLOCK, bot.player().blockPosition()) > 2) return false;
+			P floor = here.add(0, -1, 0);
+			if (!bot.grid.state(here).isAir() || (bot.grid.at(floor) & (Grid.FLOOR | Grid.FALLS)) != Grid.FLOOR) return false;
+			if (bot.inv.count(Inv::isTorch) == 0) return false;
+			torching = true;
+			torchTimer = 40;
+			return true;
+		}
+		int t = bot.inv.find(Inv::isTorch);
+		if (t < 0 || torchTimer == 0) {
+			torching = false;
+			torchTimer = 100;
+			return false;
+		}
+		if (!bot.inv.hold(t)) return true;
+		if (bot.hands.click(here.add(0, -1, 0), new Vec3(here.x() + 0.5, here.y(), here.z() + 0.5), Direction.UP)) {
+			torching = false;
+			torchTimer = 40;
+		}
+		return true;
+	}
+
+	/** 인벤이 거의 찼으면 지나온 쪽으로 돌을 던져 버림. 버리는 중이면 true */
+	private boolean dump(P here) {
+		if (!dumping) {
+			if (!Config.dropJunk || bot.inv.freeSlots() > 3 || bot.inv.junkSlot() < 0 || !bot.player().onGround()) return false;
+			dumping = true;
+			dumpTimer = 0;
+		}
+		int s = bot.inv.junkSlot();
+		if (s < 0 || ++dumpTimer > 300) {
+			dumping = false;
+			return false;
+		}
+		List<P> cells = trail.toFace();
+		P back = cells.size() > 1 ? cells.get(cells.size() - 2) : here.add(1, 0, 0);
+		// 뒤쪽 위로 던져야 멀리 가서 다시 안 주워짐
+		if (bot.look.at(new Vec3(back.x() + 0.5, here.y() + 1.8, back.z() + 0.5)) && !bot.inv.busy()) bot.inv.drop(s);
+		return true;
 	}
 
 	// ───────── 내려가기 ─────────
@@ -447,7 +575,7 @@ final class MineTask implements Task {
 			switch (bot.hands.dig(vein)) {
 				case FAIL -> skip.add(vein);
 				case NO_TOOL -> {
-					bot.toolGone("곡괭이");
+					toolGone();
 					return;
 				}
 				default -> { }

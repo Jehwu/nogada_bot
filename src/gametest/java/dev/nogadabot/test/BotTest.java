@@ -124,7 +124,8 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(10);
 			context.takeScreenshot("settings");
 			context.setScreen(() -> null);
-			context.waitTicks(2);
+			context.waitTicks(100);
+			menu();
 
 			// 나무 3그루와, 원목으로 지은 집
 			server("tp @a 0.5 -60 0.5 0 0");
@@ -176,6 +177,44 @@ public class BotTest implements FabricClientGameTest {
 				log("월드 닫기 " + e);
 			}
 		}
+	}
+
+	/** 메뉴를 키로 열고 마우스로 눌러 보기 */
+	private void menu() {
+		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_B);
+		context.waitTicks(5);
+		boolean open = context.computeOnClient(mc -> mc.gui.screen() instanceof dev.nogadabot.MenuScreen);
+		context.takeScreenshot("menu");
+		int[] size = context.computeOnClient(mc -> new int[] {mc.gui.screen().width, mc.gui.screen().height, mc.getWindow().getWidth()});
+		double scale = size[2] / (double) size[0];
+		int left = (size[0] - 202) / 2;
+		int top = Math.max(0, (size[1] - 210) / 2);
+		// 철 칸을 고르고, +16, 예약에 추가, 원목도 추가
+		clickAt(left + 11 + 18 + 9, top + 27, scale);
+		clickAt(left + 138, top + 68, scale);
+		clickAt(left + 146, top + 92, scale);
+		clickAt(left + 11 + 9, top + 45, scale);
+		clickAt(left + 146, top + 92, scale);
+		context.waitTicks(3);
+		context.getInput().setCursorPos((left + 11 + 18 + 9) * scale, (top + 27) * scale);
+		context.waitTicks(3);
+		context.takeScreenshot("menu_queue");
+		String queue = context.computeOnClient(mc -> dev.nogadabot.Jobs.queue().stream().map(dev.nogadabot.Job::text).toList().toString());
+		// 예약 빼기
+		clickAt(left + 11 + 9, top + 125, scale);
+		clickAt(left + 11 + 9, top + 125, scale);
+		int after = context.computeOnClient(mc -> dev.nogadabot.Jobs.queue().size());
+		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_B);
+		context.waitTicks(3);
+		boolean closed = context.computeOnClient(mc -> mc.gui.screen() == null);
+		check("메뉴", open && closed && queue.equals("[철 80개, 벌목 80개]") && after == 0, "열림=" + open + ", 예약 " + queue + ", 뺀 뒤 " + after + "개, 닫힘=" + closed);
+	}
+
+	private void clickAt(double x, double y, double scale) {
+		context.getInput().setCursorPos(x * scale, y * scale);
+		context.waitTicks(1);
+		context.getInput().pressMouse(0);
+		context.waitTicks(2);
 	}
 
 	private boolean noShield;

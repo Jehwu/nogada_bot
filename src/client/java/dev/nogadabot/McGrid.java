@@ -33,12 +33,14 @@ final class McGrid implements Grid {
 			"raw_iron_block", "raw_copper_block", "netherrack", "blackstone", "basalt", "soul_sand", "soul_soil", "ancient_debris",
 			"crimson_nylium", "warped_nylium");
 	private static final String[] BUILT_WORDS = {"planks", "cobble", "brick", "glass", "wool", "concrete", "door", "fence", "stairs",
-			"slab", "torch", "lantern", "chest", "barrel", "furnace", "smoker", "crafting_table", "rail", "_bed", "ladder", "sign",
+			"slab", "lantern", "chest", "barrel", "furnace", "smoker", "crafting_table", "rail", "_bed", "ladder", "sign",
 			"polished", "chiseled", "cut_", "smooth_stone", "smooth_quartz", "stripped", "hopper", "piston", "redstone_wire",
 			"repeater", "comparator", "observer", "dispenser", "dropper", "carpet", "banner", "bookshelf", "anvil", "beacon",
 			"shulker_box", "farmland", "dirt_path", "scaffolding", "glazed", "_wood", "bars", "chain"};
 
 	private final ClientLevel level;
+	/** 농사할 때만 밭 위를 걸음 */
+	boolean walkOnFarm;
 	/** 벌목할 땐 원목 위에 올라서지 않음 */
 	boolean logsAreFloor = true;
 	private final BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
@@ -81,6 +83,7 @@ final class McGrid implements Grid {
 			f = compute(s);
 			CACHE.put(s, f);
 		}
+		if ((f & FARM) != 0) return walkOnFarm ? f | FLOOR : f;
 		return (f & LOG) != 0 && !logsAreFloor ? f & ~FLOOR : f;
 	}
 
@@ -93,7 +96,7 @@ final class McGrid implements Grid {
 		String n = name(s);
 		if (s.getFluidState().is(FluidTags.LAVA)) return OPEN | LAVA;
 		int f = s.getFluidState().is(FluidTags.WATER) ? WATER : 0;
-		if (HURTS.contains(n)) return f | HURT;
+		if (HURTS.contains(n)) return f | HURT | (s.getCollisionShape(level, pos).isEmpty() ? OPEN : 0);
 		for (String w : BUILT_WORDS) {
 			if (n.contains(w)) {
 				f |= BUILT;
@@ -109,6 +112,7 @@ final class McGrid implements Grid {
 				&& shape.min(Direction.Axis.Z) <= 0.2 && shape.max(Direction.Axis.Z) >= 0.8;
 		// 나뭇잎 위는 안 다니고, 밭은 안 밟음
 		if (wide && top <= 1.0 && !s.is(BlockTags.LEAVES) && !n.equals("farmland")) f |= FLOOR;
+		if (n.equals("farmland")) f |= FARM;
 		if (s.is(BlockTags.LOGS)) f |= LOG;
 		if (s.getBlock() instanceof FallingBlock || n.startsWith("suspicious_")) f |= FALLS;
 		if ((f & BUILT) == 0 && !n.startsWith("infested_") && !n.startsWith("suspicious_") && (NATURAL.contains(n) || n.endsWith("_ore"))) f |= DIG;

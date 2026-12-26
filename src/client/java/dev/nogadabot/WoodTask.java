@@ -42,6 +42,8 @@ final class WoodTask implements Task {
 	private Set<P> tree = Set.of();
 	private boolean going;
 	private boolean hadAxe;
+	/** 도끼가 없어서 상자에 가지러 가는 중 */
+	private boolean needAxe;
 	private int cutTrips;
 	/** 나뭇잎에 가려서 손이 안 닿는 낮은 나무: 가리는 잎만 치우고 캠 */
 	private boolean clearLeaves;
@@ -53,10 +55,14 @@ final class WoodTask implements Task {
 		this.total = total;
 		this.startCount = bot.inv.count(WoodTask::isLog);
 		this.walker = new Walker(bot);
-		this.chest = new ChestRun(bot, WoodTask::isLog);
+		this.chest = new ChestRun(bot, WoodTask::isLog, WoodTask::isAxe);
 		this.pickup = new Pickup(bot, WoodTask::isLog, false);
-		this.hadAxe = bot.inv.find(s -> Inv.usable(s) && Inv.id(s).endsWith("_axe")) >= 0;
+		this.hadAxe = bot.inv.find(s -> Inv.usable(s) && isAxe(s)) >= 0;
 		bot.grid.logsAreFloor = false;
+	}
+
+	static boolean isAxe(ItemStack s) {
+		return Inv.id(s).endsWith("_axe");
 	}
 
 	static boolean isLog(ItemStack s) {
@@ -115,6 +121,10 @@ final class WoodTask implements Task {
 		GoTask.homeOrStop(bot, reason);
 	}
 
+	private boolean full() {
+		return total > 0 && done() >= total;
+	}
+
 	private void to(Step s) {
 		step = s;
 		going = false;
@@ -123,8 +133,8 @@ final class WoodTask implements Task {
 
 	@Override
 	public void tick() {
-		if (step != Step.CHEST && step != Step.PICKUP && done() >= total) {
-			bot.finish("벌목 끝! 원목 " + done() + "개");
+		if (step != Step.CHEST && step != Step.PICKUP && full()) {
+			bot.complete("벌목 끝! 원목 " + done() + "개");
 			return;
 		}
 		switch (step) {
@@ -133,8 +143,8 @@ final class WoodTask implements Task {
 			case CUT -> cut();
 			case PICKUP -> {
 				if (!pickup.tick()) return;
-				if (done() >= total) {
-					bot.finish("벌목 끝! 원목 " + done() + "개");
+				if (full()) {
+					bot.complete("벌목 끝! 원목 " + done() + "개");
 				} else if (bot.inv.freeSlots() <= 1) {
 					fullInventory();
 				} else {
@@ -145,9 +155,14 @@ final class WoodTask implements Task {
 				switch (chest.tick()) {
 					case DONE -> {
 						deposited += depositStart - bot.inv.count(WoodTask::isLog);
+						if (needAxe && bot.inv.find(s -> Inv.usable(s) && isAxe(s)) < 0) {
+							leave("쓸 수 있는 도끼가 없어요");
+							return;
+						}
+						needAxe = false;
 						to(Step.FIND);
 					}
-					case FAIL -> bot.stop(chest.problem);
+					case FAIL -> bot.giveUp(chest.problem);
 					default -> { }
 				}
 			}
@@ -156,9 +171,13 @@ final class WoodTask implements Task {
 
 	private void fullInventory() {
 		if (!ChestRun.ready(bot)) {
-			bot.stop(Config.place("chest") == null ? "인벤이 꽉 찼어요. /bot chest 로 상자를 지정하면 알아서 넣어요" : "인벤이 꽉 찼어요");
+			bot.giveUp(ChestRun.fullMessage());
 			return;
 		}
+		goChest();
+	}
+
+	private void goChest() {
 		depositStart = bot.inv.count(WoodTask::isLog);
 		chest.begin();
 		to(Step.CHEST);
@@ -178,7 +197,7 @@ final class WoodTask implements Task {
 				return;
 			}
 		}
-		bot.stop("근처에 캘 수 있는 나무가 없어요");
+		bot.giveUp("근처에 캘 수 있는 나무가 없어요");
 	}
 
 	private Set<P> nearestTree(int radius) {
@@ -367,7 +386,12 @@ final class WoodTask implements Task {
 		BlockState s = bot.grid.state(cutting);
 		int tool = bot.inv.toolFor(s);
 		if (hadAxe && !(tool >= 0 && Inv.id(bot.player().getInventory().getItem(tool)).endsWith("_axe"))) {
-			bot.toolGone("도끼");
+			if (!needAxe && Config.restock && ChestRun.ready(bot)) {
+				needAxe = true;
+				goChest();
+			} else {
+				leave("쓸 수 있는 도끼가 없어요");
+			}
 			return;
 		}
 		switch (bot.hands.dig(cutting)) {

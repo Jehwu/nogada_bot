@@ -1,0 +1,61 @@
+package dev.nogadabot;
+
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.ItemStack;
+
+/** 할 일 하나 (예: 다이아 64개). count가 0이면 끝없이 */
+public record Job(Kind kind, Ore ore, int count) {
+	public enum Kind {
+		MINE("채굴", "iron_pickaxe", "광물을 캐요."),
+		WOOD("벌목", "oak_log", "근처 나무에서 손이 닿는 원목만 캐요."),
+		FARM("농사", "wheat", "다 자란 밀, 당근, 감자, 비트를 캐고 다시 심어요."),
+		FISH("낚시", "fishing_rod", "물을 바라보고 시작하면 낚시를 해요."),
+		DIG("구역 파기", "iron_shovel", "두 모서리로 정한 구역을 위에서부터 파요.");
+
+		final String label;
+		final String icon;
+		final String help;
+
+		Kind(String label, String icon, String help) {
+			this.label = label;
+			this.icon = icon;
+			this.help = help;
+		}
+	}
+
+	static ItemStack item(String id) {
+		return new ItemStack(BuiltInRegistries.ITEM.getValue(Identifier.withDefaultNamespace(id)));
+	}
+
+	public String label() {
+		return kind == Kind.MINE ? ore.label : kind.label;
+	}
+
+	/** "다이아 64개" */
+	public String text() {
+		if (kind == Kind.DIG) return label();
+		return label() + (count == 0 ? " 끝없이" : " " + count + (kind == Kind.FISH ? "번" : "개"));
+	}
+
+	public ItemStack icon() {
+		return kind == Kind.MINE ? ore.icon() : item(kind.icon);
+	}
+
+	Job withCount(int n) {
+		return new Job(kind, ore, n);
+	}
+
+	String save() {
+		return kind + ":" + (ore == null ? "-" : ore) + ":" + count;
+	}
+
+	static Job load(String s) {
+		try {
+			String[] p = s.split(":");
+			return new Job(Kind.valueOf(p[0]), p[1].equals("-") ? null : Ore.valueOf(p[1]), Integer.parseInt(p[2]));
+		} catch (RuntimeException e) {
+			return null;
+		}
+	}
+}

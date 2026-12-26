@@ -38,5 +38,16 @@
 	"nogadabot.config.sound": "알림 소리",
 	"nogadabot.config.sound.tip": "끝나거나 멈출 때 소리를 내요.",
 	"nogadabot.config.findOre": "광물 찾아서 캐기",
-	"nogadabot.config.findOre.tip": "주변 청크에서 광물 위치를 알아내서 바로 파고 가요. 끄면 굴에서 드러난 광물만 캐요."
+	"nogadabot.config.findOre.tip": "주변 청크에서 광물 위치를 알아내서 바로 파고 가요. 끄면 굴에서 드러난 광물만 캐요.",
+	"nogadabot.config.restock": "상자에서 챙기기",
+	"nogadabot.config.restock.tip": "상자에 들를 때 곡괭이, 음식, 횃불이 모자라면 꺼내 와요.",
+	"nogadabot.config.torch": "굴에 횃불 놓기",
+	"nogadabot.config.torch.tip": "횃불이 있으면 어두운 곳에 놓아서 몬스터가 안 생기게 해요.",
+	"nogadabot.config.dropJunk": "돌 버리기",
+	"nogadabot.config.dropJunk.tip": "인벤이 차면 조약돌, 흙 같은 걸 버려서 상자까지 안 가도 돼요.",
+	"nogadabot.config.reuseMine": "전에 판 굴 쓰기",
+	"nogadabot.config.reuseMine.tip": "근처에 전에 판 굴이 있으면 새로 안 파고 거기로 내려가요.",
+	"nogadabot.config.homeAfter": "끝나면 집으로",
+	"nogadabot.config.homeAfter.tip": "예약까지 다 끝나면 지정한 집으로 가요.",
+	"key.nogadabot.menu": "봇 메뉴 열기"
 }

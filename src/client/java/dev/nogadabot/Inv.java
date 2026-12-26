@@ -191,15 +191,9 @@ final class Inv {
 			if (s.isEmpty()) continue;
 			var f = s.get(DataComponents.FOOD);
 			if (f == null || !s.has(DataComponents.CONSUMABLE)) continue;
-			String id = id(s);
-			boolean golden = id.endsWith("golden_apple");
+			boolean golden = id(s).endsWith("golden_apple");
 			if (golden && !emergency) continue;
-			switch (id) {
-				case "rotten_flesh", "spider_eye", "poisonous_potato", "pufferfish", "chicken", "suspicious_stew", "chorus_fruit" -> {
-					continue;
-				}
-				default -> { }
-			}
+			if (!golden && !goodFood(s)) continue;
 			if (!f.canAlwaysEat() && !bot.player().getFoodData().needsFood()) continue;
 			double v = f.nutrition() + f.saturation() + (golden ? 100 : 0) + (i < 9 ? 0.1 : 0);
 			if (v > score) {
@@ -208,6 +202,49 @@ final class Inv {
 			}
 		}
 		return best;
+	}
+
+	/** 먹어도 탈이 없고 아깝지 않은 음식 */
+	static boolean goodFood(ItemStack s) {
+		if (s.isEmpty() || !s.has(DataComponents.FOOD) || !s.has(DataComponents.CONSUMABLE)) return false;
+		return switch (id(s)) {
+			case "rotten_flesh", "spider_eye", "poisonous_potato", "pufferfish", "chicken", "suspicious_stew", "chorus_fruit",
+					"golden_apple", "enchanted_golden_apple" -> false;
+			default -> true;
+		};
+	}
+
+	static boolean isTorch(ItemStack s) {
+		return id(s).equals("torch");
+	}
+
+	/** 버려도 되는 돌, 흙 종류 */
+	static boolean isJunk(ItemStack s) {
+		return switch (id(s)) {
+			case "cobblestone", "cobbled_deepslate", "granite", "diorite", "andesite", "tuff", "dirt", "gravel", "calcite",
+					"netherrack", "blackstone", "basalt", "soul_sand", "soul_soil", "flint" -> true;
+			default -> false;
+		};
+	}
+
+	/** 버릴 돌이 있는 칸. 굴 막을 때 쓸 한 묶음은 남김 */
+	int junkSlot() {
+		int filler = count(Inv::isFiller);
+		for (int i = SLOTS - 1; i >= 0; i--) {
+			ItemStack s = inv().getItem(i);
+			if (s.isEmpty() || !isJunk(s)) continue;
+			if (isFiller(s) && filler - s.getCount() < 32) continue;
+			return i;
+		}
+		return -1;
+	}
+
+	/** 한 칸을 통째로 버림 */
+	void drop(int slot) {
+		LocalPlayer p = bot.player();
+		if (clickDelay > 0 || p.containerMenu != p.inventoryMenu) return;
+		bot.mc.gameMode.handleContainerInput(p.inventoryMenu.containerId, slot < 9 ? 36 + slot : slot, 1, ContainerInput.THROW, p);
+		clickDelay = 3;
 	}
 
 	static boolean isTotem(ItemStack s) {
