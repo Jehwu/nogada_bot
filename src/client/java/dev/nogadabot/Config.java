@@ -44,6 +44,8 @@ public final class Config {
 	public static boolean hud = true;
 	public static boolean hudRight = false;
 	public static boolean sound = true;
+	/** 처음 한 번만 단축키를 알려줌 */
+	static boolean greeted = false;
 
 	public static final int MAX_CHESTS = 8;
 	private static final Properties PLACES = new Properties();
@@ -83,6 +85,7 @@ public final class Config {
 		hud = flag(p, "hud", hud);
 		hudRight = flag(p, "hudRight", hudRight);
 		sound = flag(p, "sound", sound);
+		greeted = flag(p, "greeted", greeted);
 		read(PLACES, "nogadabot-places.properties");
 	}
 
@@ -112,6 +115,7 @@ public final class Config {
 		p.setProperty("hud", "" + hud);
 		p.setProperty("hudRight", "" + hudRight);
 		p.setProperty("sound", "" + sound);
+		p.setProperty("greeted", "" + greeted);
 		write(p, "nogadabot.properties");
 	}
 

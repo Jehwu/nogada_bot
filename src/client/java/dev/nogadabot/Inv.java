@@ -159,12 +159,21 @@ final class Inv {
 		return inv().getSelectedSlot();
 	}
 
-	int weapon() {
+	/** 때릴 때 쓸 무기. 칼은 휩쓸기로 옆 사람까지 때려서, 근처에 누가 있으면 다른 걸 고름 */
+	int weapon(net.minecraft.world.entity.Entity target) {
+		if (bot.hands.bystander(target, false)) {
+			int w = weapon(false);
+			if (w >= 0) return w;
+		}
+		return weapon(true);
+	}
+
+	private int weapon(boolean sword) {
 		int best = -1;
 		double score = 0;
 		for (int i = 0; i < SLOTS; i++) {
 			ItemStack s = inv().getItem(i);
-			if (!usable(s)) continue;
+			if (!usable(s) || !sword && id(s).endsWith("_sword")) continue;
 			double v = weaponScore(id(s));
 			if (i < 9) v += 0.01;
 			if (v > 0.5 && v > score) {

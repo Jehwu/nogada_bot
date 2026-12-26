@@ -246,10 +246,24 @@ final class Hands {
 	}
 
 	/** 조준이 몬스터에 맞고 쿨타임이 찼으면 때림. 플레이어는 절대 안 때림 */
+	/** 칼로 휩쓸면 같이 맞을 만한 곳에 몬스터가 아닌 누가 있는지 */
+	boolean bystander(Entity target, boolean onlyPlayers) {
+		var box = target.getBoundingBox().inflate(1.5, 0.5, 1.5);
+		for (Entity o : bot.level().entitiesForRendering()) {
+			if (o == target || o == bot.player() || !(o instanceof net.minecraft.world.entity.LivingEntity) || !o.isAlive()) continue;
+			if (!o.getBoundingBox().intersects(box)) continue;
+			if (o instanceof Player) return true;
+			if (onlyPlayers || net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(o.getType()).getPath().equals("armor_stand")) continue;
+			if (!(o instanceof net.minecraft.world.entity.monster.Enemy) || Survival.isPeaceful(o)) return true;
+		}
+		return false;
+	}
+
 	boolean attack(Entity e) {
 		LocalPlayer p = bot.player();
 		if (e instanceof Player || !e.isAlive()) return false;
 		if (p.getAttackStrengthScale(0.5f) < 0.97f || p.isUsingItem()) return false;
+		if (Inv.id(p.getMainHandItem()).endsWith("_sword") && bystander(e, true)) return false;
 		Vec3 eye = p.getEyePosition();
 		Vec3 end = eye.add(p.getViewVector(1).scale(p.entityInteractionRange()));
 		var at = e.getBoundingBox().inflate(e.getPickRadius()).clip(eye, end);
@@ -257,13 +271,23 @@ final class Hands {
 		double d = at.get().distanceTo(eye);
 		BlockHitResult wall = clip(eye, end, ClipContext.Block.OUTLINE);
 		if (wall.getType() != HitResult.Type.MISS && wall.getLocation().distanceTo(eye) < d) return false;
-		// 사이에 다른 플레이어나 동물이 있으면 안 때림
+		// 사이에 다른 플레이어나 동물이 있으면 안 때림. 몬스터끼리 겹쳐 있으면 맨 앞에 있는 걸 때림
+		Entity front = e;
 		for (Entity o : bot.level().entitiesForRendering()) {
 			if (o == e || o == p || !o.isPickable()) continue;
 			var hit = o.getBoundingBox().inflate(o.getPickRadius()).clip(eye, end);
-			if (hit.isPresent() && hit.get().distanceTo(eye) < d + 0.3) return false;
+			if (hit.isEmpty()) continue;
+			double od = hit.get().distanceTo(eye);
+			if (o instanceof net.minecraft.world.entity.monster.Enemy && !Survival.isPeaceful(o)) {
+				if (od < d && o.isAlive()) {
+					d = od;
+					front = o;
+				}
+			} else if (od < d + 0.3) {
+				return false;
+			}
 		}
-		bot.mc.gameMode.attack(p, e);
+		bot.mc.gameMode.attack(p, front);
 		swing(p);
 		return true;
 	}

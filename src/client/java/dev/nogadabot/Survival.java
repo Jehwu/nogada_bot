@@ -509,7 +509,7 @@ final class Survival {
 			fleeing = false;
 			hiding = false;
 		}
-		int w = bot.inv.weapon();
+		int w = bot.inv.weapon(t.mob);
 		if (w >= 0) bot.inv.hold(w);
 		Vec3 mob = t.mob.position();
 		double h = t.mob.getBoundingBox().maxY - t.mob.getBoundingBox().minY;

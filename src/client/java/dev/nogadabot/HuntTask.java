@@ -113,10 +113,15 @@ final class HuntTask implements Task {
 			}
 		}
 		if (best == null) return;
-		int w = bot.inv.weapon();
+		int w = bot.inv.weapon(best);
 		if (w >= 0 && !bot.inv.hold(w)) return;
 		bot.look.at(canHit(best));
-		if (bot.hands.attack(best)) hit.put(best.getId(), clock);
+		if (!bot.hands.attack(best)) return;
+		// 휩쓸기로 옆에 있는 것도 같이 맞음
+		var swept = best.getBoundingBox().inflate(1, 0.25, 1);
+		for (Entity e : bot.level().entitiesForRendering()) {
+			if (e instanceof Enemy && e.isAlive() && !Survival.isPeaceful(e) && e.getBoundingBox().intersects(swept)) hit.put(e.getId(), clock);
+		}
 	}
 
 	/** 눈에서 막히지 않고 보이는 몸의 한 점. 타워 틈새로 발만 보이는 경우도 있어서 여러 높이를 봄 */

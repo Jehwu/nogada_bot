@@ -72,7 +72,7 @@ public final class Jobs {
 	}
 
 	/** 다음 예약을 시작. 시작할 게 없으면 false */
-	static boolean next() {
+	public static boolean next() {
 		load();
 		while (!QUEUE.isEmpty()) {
 			Job j = QUEUE.remove(0);

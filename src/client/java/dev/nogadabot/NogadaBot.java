@@ -21,6 +21,7 @@ public final class NogadaBot implements ClientModInitializer {
 	static KeyMapping menuKey;
 	private static KeyMapping stopKey;
 	private static boolean inWorld;
+	private static int joined;
 
 	@Override
 	public void onInitializeClient() {
@@ -38,6 +39,12 @@ public final class NogadaBot implements ClientModInitializer {
 		if (inWorld != (level != null)) {
 			inWorld = level != null;
 			Jobs.reload();
+			joined = 0;
+		}
+		if (inWorld && !Config.greeted && ++joined == 100) {
+			Config.greeted = true;
+			Config.save();
+			Bot.INSTANCE.say(menuKey.getTranslatedKeyMessage().getString() + " 키를 누르면 봇 메뉴가 열려요. 멈출 땐 " + stopKey.getTranslatedKeyMessage().getString() + " 키");
 		}
 		if (openNext != null) {
 			mc.gui.setScreen(openNext.get());

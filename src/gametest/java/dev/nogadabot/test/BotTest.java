@@ -29,6 +29,8 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("flat")) flat();
 		if (only.contains("feat")) features();
 		if (only.contains("extra")) more();
+		if (only.contains("flow")) flow();
+		if (only.contains("nether")) nether();
 		if (only.contains("deep")) deep();
 		if (only.contains("ore")) ores();
 		if (only.contains("natural")) natural();
@@ -450,7 +452,111 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(30);
 			context.takeScreenshot("hunt");
 			t = run(2500, 200);
-			check("사냥", health() > 0 && !context.computeOnClient(mc -> Bot.INSTANCE.active()), t + "틱, " + state());
+			boolean hunted = !context.computeOnClient(mc -> Bot.INSTANCE.active());
+			check("사냥", hunted && health() > 0, t + "틱, " + state());
+
+			// 옆에 있는 소는 휩쓸기로도 안 맞아야 함
+			kit();
+			server("kill @e[type=!player]");
+			server("tp @a 70.5 -60 40.5 0 0");
+			context.waitTicks(10);
+			say("bot hunt 1");
+			server("summon cow 71.7 -60 42.6 {NoAI:1b}");
+			server("summon zombie 70.5 -60 42.8 {NoAI:1b,PersistenceRequired:1b}");
+			t = run(400, 200);
+			float cow = context.computeOnClient(mc -> {
+				for (var e : mc.level.entitiesForRendering()) if (e.getType().toString().contains("cow")) return ((net.minecraft.world.entity.LivingEntity) e).getHealth();
+				return -1f;
+			});
+			check("옆에 있는 소 안 때리기", cow == 10 && !context.computeOnClient(mc -> Bot.INSTANCE.active()), "소 체력 " + cow + ", " + t + "틱, " + state());
+		} finally {
+			close();
+		}
+	}
+
+	/** 예약 이어달리기, 멈췄다 이어서, 죽은 곳에서 물건 줍기 */
+	private void flow() {
+		open();
+		try {
+			kit();
+			server("fill 10 -61 10 14 -61 14 farmland[moisture=7]");
+			server("fill 10 -60 10 14 -60 14 wheat[age=7]");
+			for (int i = 0; i < 4; i++) server("place feature minecraft:birch " + (22 + i * 6) + " -60 12");
+			server("tp @a 12.5 -60 7.5 0 0");
+			context.waitTicks(10);
+			say("bot home");
+			context.runOnClient(mc -> {
+				dev.nogadabot.Jobs.add(new dev.nogadabot.Job(dev.nogadabot.Job.Kind.FARM, null, 10));
+				dev.nogadabot.Jobs.add(new dev.nogadabot.Job(dev.nogadabot.Job.Kind.WOOD, null, 8));
+				dev.nogadabot.Jobs.next();
+			});
+			int t = run(5000, 400);
+			boolean home = context.computeOnClient(mc -> mc.player.position().distanceTo(new net.minecraft.world.phys.Vec3(12.5, -60, 7.5)) < 4);
+			check("예약", count(":wheat") >= 8 && count("_log") >= 8 && home, "밀 " + count(":wheat") + ", 원목 " + count("_log") + ", 집에 옴=" + home + ", " + t + "틱");
+
+			kit();
+			server("fill 10 -60 10 14 -60 14 wheat[age=7]");
+			context.waitTicks(5);
+			say("bot farm 20");
+			context.waitTicks(120);
+			int before = context.computeOnClient(mc -> Bot.INSTANCE.active() ? Bot.INSTANCE.task().done() : -1);
+			say("bot stop");
+			String last = context.computeOnClient(mc -> dev.nogadabot.Jobs.last() == null ? "없음" : dev.nogadabot.Jobs.last().text());
+			context.waitTicks(20);
+			say("bot resume");
+			t = run(3000, 400);
+			check("이어서 하기", before > 0 && last.equals("농사 " + (20 - before) + "개") && context.computeOnClient(mc -> dev.nogadabot.Jobs.last() == null),
+					before + "개에서 멈춤, 기억한 일: " + last + ", " + t + "틱");
+
+			kit();
+			server("tp @a 40.5 -60 40.5 0 0");
+			server("spawnpoint @a 12 -60 4");
+			context.waitTicks(10);
+			say("bot wood 50");
+			context.waitTicks(20);
+			server("kill @a");
+			context.waitTicks(20);
+			context.runOnClient(mc -> mc.player.respawn());
+			context.waitTicks(40);
+			context.setScreen(() -> null);
+			context.waitTicks(5);
+			int empty = count("diamond_sword");
+			say("bot death");
+			t = run(3000, 200);
+			check("죽은 곳에서 줍기", empty == 0 && count("diamond_sword") == 1 && count("diamond_pickaxe") == 2, "검 " + count("diamond_sword") + ", 곡괭이 " + count("diamond_pickaxe") + ", 고기 " + count("cooked_beef") + ", " + t + "틱, " + state());
+		} finally {
+			close();
+		}
+	}
+
+	/** 네더에서 고대잔해 */
+	private void nether() {
+		world = context.worldBuilder().setUseConsistentSettings(false).adjustSettings(c -> {
+			c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL);
+			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
+			c.setSeed(System.getenv().getOrDefault("BOT_SEED", "nogada"));
+		}).create();
+		try {
+			context.waitTicks(100);
+			server("tick rate 60");
+			server("execute in minecraft:the_nether run tp @a 8.5 60 8.5");
+			context.waitTicks(100);
+			server("execute in minecraft:the_nether run fill 5 58 5 12 63 12 netherrack hollow");
+			server("execute in minecraft:the_nether run fill 6 59 6 11 62 11 air");
+			server("execute in minecraft:the_nether run tp @a 8.5 59 8.5");
+			context.waitTicks(100);
+			kit();
+			server("give @a golden_helmet");
+			server("give @a iron_chestplate");
+			server("give @a iron_leggings");
+			server("give @a cobblestone 64");
+			say("bot home");
+			say("bot mine 고대잔해 3");
+			context.waitTicks(200);
+			context.takeScreenshot("nether");
+			context.getInput().resizeWindow(160, 120);
+			int t = run(14000, 200);
+			check("네더 고대잔해", health() > 0 && count("ancient_debris") >= 3, "잔해 " + count("ancient_debris") + ", " + t + "틱, " + state());
 		} finally {
 			close();
 		}

@@ -31,7 +31,8 @@ jobs:
         include:
           - { name: flat, test: flat, seed: "1" }
           - { name: extra, test: extra, seed: "1" }
-          - { name: nat1, test: natural, seed: "777" }
+          - { name: flow, test: flow, seed: "1" }
+          - { name: nether, test: nether, seed: "nogada" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5
