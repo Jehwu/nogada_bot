@@ -1,0 +1,89 @@
+[21:57:22] [Render thread/INFO] (노가다 봇) B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[21:57:22] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[21:57:22] [Render thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 지연 100ms [splitter, FlowControlHandler#0, decoder, fabric:merger, bundler, prepender, encoder, fabric:splitter, hackfix, nogadabot_lag, packet_handler, DefaultChannelPipeline$TailContext#0]
+[21:57:22] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[21:57:23] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (12, -60, 7)
+[21:57:23] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (12, -60, 7)
+[21:57:23] [Render thread/INFO] (노가다 봇) 농사 10개 시작할게요
+[21:57:23] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 10개 시작할게요
+[21:57:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (12.5 -60.0 8.1) 피 20 배고픔 20 농사 0/10 | 수확하는 중
+[21:57:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 50 (11.4 -60.0 9.6) 피 20 배고픔 20 농사 7/10 | 다시 심는 중
+[21:57:27] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [A Seedy Place]
+[21:57:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 85 (11.6 -60.0 9.8) 피 20 배고픔 20 농사 7/10 | 수확하는 중
+[21:57:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 95 (12.6 -60.1 10.5) 피 20 배고픔 20 농사 8/10 | 다시 심는 중
+[21:57:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (12.6 -60.1 10.6) 피 20 배고픔 20 농사 8/10 | 수확하는 중
+[21:57:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 105 (12.6 -60.1 10.6) 피 20 배고픔 20 농사 9/10 | 다시 심는 중
+[21:57:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 110 (12.6 -60.1 10.6) 피 20 배고픔 20 농사 9/10 | 수확하는 중
+[21:57:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 115 (12.6 -60.1 10.6) 피 20 배고픔 20 농사 10/10 | 다시 심는 중
+[21:57:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (12.6 -60.1 10.6) 피 20 배고픔 20 농사 10/10 | 작물 줍는 중
+[21:57:33] [Render thread/INFO] (노가다 봇) 농사 끝! 작물 10개 수확 (9초 걸림)
+[21:57:33] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 끝! 작물 10개 수확 (9초 걸림)
+[21:57:33] [Render thread/INFO] (노가다 봇) 벌목 8개 시작할게요
+[21:57:33] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 8개 시작할게요
+[21:57:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 190 (10.4 -60.1 10.5) 피 20 배고픔 20 벌목 0/8 | 나무 찾는 중
+[21:57:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 195 (10.4 -60.1 10.5) 피 20 배고픔 20 벌목 0/8 | 나무로 가는 중
+[21:57:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 230 (18.5 -60.0 10.5) 피 20 배고픔 20 벌목 0/8 | 나무 캐는 중
+[21:57:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 295 (18.9 -60.0 10.8) 피 20 배고픔 20 벌목 0/8 | 나무로 가는 중
+[21:57:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (19.5 -60.0 11.5) 피 20 배고픔 20 벌목 0/8 | 나무 캐는 중
+[21:57:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 320 (19.7 -60.0 11.6) 피 20 배고픔 20 벌목 0/8 | 나무로 가는 중
+[21:57:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 330 (21.4 -60.0 11.5) 피 20 배고픔 20 벌목 0/8 | 나무 캐는 중
+[21:57:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 350 (21.5 -60.0 11.5) 피 20 배고픔 20 벌목 1/8 | 원목 줍는 중
+[21:57:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 380 (23.6 -60.0 12.4) 피 20 배고픔 20 벌목 6/8 | 나무로 가는 중
+[21:57:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 385 (24.4 -60.0 12.5) 피 20 배고픔 20 벌목 6/8 | 나무 캐는 중
+[21:57:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (24.5 -60.0 12.5) 피 20 배고픔 20 벌목 6/8 | 나무 캐는 중
+[21:57:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 455 (24.6 -60.0 12.5) 피 20 배고픔 20 벌목 6/8 | 나무로 가는 중
+[21:57:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 470 (27.4 -60.0 12.5) 피 20 배고픔 20 벌목 7/8 | 나무 캐는 중
+[21:57:47] [Render thread/INFO] (노가다 봇) 벌목 끝! 원목 8개 (14초 걸림, 블록 10개 캠)
+[21:57:47] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 끝! 원목 8개 (14초 걸림, 블록 10개 캠)
+[21:57:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 475 (27.5 -60.0 12.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (16칸 남음)
+[21:57:51] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:57:51] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:57:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 545 (13.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[21:57:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 예약 : 밀 10, 원목 9, 집에 옴=true, 545틱
+[21:57:52] [Render thread/INFO] (노가다 봇) 농사 20개 시작할게요
+[21:57:52] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 20개 시작할게요
+[21:57:58] [Render thread/INFO] (노가다 봇) 농사 정지: 명령어 (10/20)
+[21:57:58] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 정지: 명령어 (10/20)
+[21:57:59] [Render thread/INFO] (노가다 봇) 농사 10개 시작할게요
+[21:57:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 10개 시작할게요
+[21:57:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (11.5 -60.1 10.5) 피 20 배고픔 20 농사 1/10 | 다시 심는 중
+[21:58:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (11.5 -60.1 10.5) 피 20 배고픔 20 농사 1/10 | 수확하는 중
+[21:58:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 3/10 | 다시 심는 중
+[21:58:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 3/10 | 수확하는 중
+[21:58:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 35 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 4/10 | 다시 심는 중
+[21:58:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 4/10 | 수확하는 중
+[21:58:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 5/10 | 다시 심는 중
+[21:58:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 50 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 5/10 | 수확하는 중
+[21:58:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 7/10 | 다시 심는 중
+[21:58:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 70 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 7/10 | 수확하는 중
+[21:58:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 75 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 8/10 | 다시 심는 중
+[21:58:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 80 (12.6 -60.1 11.6) 피 20 배고픔 20 농사 8/10 | 수확하는 중
+[21:58:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 95 (11.4 -60.1 12.6) 피 20 배고픔 20 농사 9/10 | 다시 심는 중
+[21:58:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (11.4 -60.1 12.6) 피 20 배고픔 20 농사 9/10 | 수확하는 중
+[21:58:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 105 (11.4 -60.1 12.6) 피 20 배고픔 20 농사 10/10 | 다시 심는 중
+[21:58:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 110 (11.4 -60.1 12.6) 피 20 배고픔 20 농사 10/10 | 작물 줍는 중
+[21:58:10] [Render thread/INFO] (노가다 봇) 농사 끝! 작물 10개 수확 (10초 걸림)
+[21:58:10] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 농사 끝! 작물 10개 수확 (10초 걸림)
+[21:58:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 210 (10.3 -60.1 10.4) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (4칸 남음)
+[21:58:10] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:58:10] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:58:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 225 (11.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[21:58:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 이어서 하기 : 10개에서 멈춤, 기억한 일: 농사 10개, 225틱
+[21:58:12] [Render thread/INFO] (노가다 봇) 벌목 50개 시작할게요
+[21:58:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 50개 시작할게요
+[21:58:13] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 was killed
+[21:58:13] [Render thread/INFO] (노가다 봇) 벌목 정지: 죽었어요 (40, -60, 35). 부활한 뒤 메뉴에서 '죽은 곳으로'를 누르면 물건을 주우러 가요 (0/50)
+[21:58:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 정지: 죽었어요 (40, -60, 35). 부활한 뒤 메뉴에서 '죽은 곳으로'를 누르면 물건을 주우러 가요 (0/50)
+[21:58:16] [Render thread/INFO] (노가다 봇) 죽은 곳으로 갈게요
+[21:58:16] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 죽은 곳으로 갈게요
+[21:58:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (12.5 -60.0 5.8) 피 20 배고픔 20 죽은 곳으로 0/0 | 이동 중 (41칸 남음)
+[21:58:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 145 (39.5 -60.0 34.5) 피 20 배고픔 20 죽은 곳으로 0/0 | 물건 줍는 중
+[21:58:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (41.3 -60.0 36.5) 피 20 배고픔 20 죽은 곳으로 0/0 | 물건 줍는 중
+[21:58:31] [Render thread/INFO] (노가다 봇) 죽은 곳에서 물건을 주웠어요
+[21:58:31] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 죽은 곳에서 물건을 주웠어요
+[21:58:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 285 (41.5 -60.0 43.3) 피 20 배고픔 20 정지 | 
+[21:58:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 죽은 곳에서 줍기 : 검 1, 곡괭이 2, 고기 32, 285틱, (41.5 -60.0 43.3) 피 20 배고픔 20 정지 | 
+[21:58:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[21:58:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 예약 : 밀 10, 원목 9, 집에 옴=true, 545틱
+[21:58:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 이어서 하기 : 10개에서 멈춤, 기억한 일: 농사 10개, 225틱
+[21:58:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 죽은 곳에서 줍기 : 검 1, 곡괭이 2, 고기 32, 285틱, (41.5 -60.0 43.3) 피 20 배고픔 20 정지 | 
