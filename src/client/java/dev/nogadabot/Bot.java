@@ -31,6 +31,10 @@ public final class Bot {
 	private LocalPlayer body;
 	private ClientLevel world;
 	private boolean surviving;
+	private Job job;
+	/** 이번 작업에 쓴 틱과 캔 블록 수 */
+	private int ticks;
+	private int broken;
 
 	private Bot() {}
 
@@ -94,14 +98,28 @@ public final class Bot {
 
 	/** 작업 준비. 작업을 만들기 전에 불러야 함 */
 	void prepare() {
-		if (active()) halt();
+		if (active()) {
+			Jobs.remember(job, task.done());
+			halt();
+		}
 		world = level();
 		grid = new McGrid(world);
 		survival = new Survival(this);
+		watchFarm();
 	}
 
-	void start(Task t) {
+	/** 밭은 농사할 때와 이미 밭 위에 서 있을 때만 밟고 지나감 */
+	private void watchFarm() {
+		LocalPlayer p = player();
+		grid.walkOnFarm = task instanceof FarmTask
+				|| (grid.at((int) Math.floor(p.getX()), (int) Math.floor(p.getY() - 0.1), (int) Math.floor(p.getZ())) & Grid.FARM) != 0;
+	}
+
+	void start(Task t, Job job) {
 		task = t;
+		this.job = job;
+		ticks = 0;
+		broken = 0;
 		surviving = false;
 		body = player();
 		input.clear();
@@ -110,19 +128,100 @@ public final class Bot {
 
 	/** 작업을 이어받음 (생존 상태 유지) */
 	void change(Task t) {
+		task.closed();
 		task = t;
 	}
 
+	int broken() {
+		return broken;
+	}
+
+	void countBroken() {
+		broken++;
+	}
+
+	/** 지금 속도로 남은 시간(초). 아직 모르면 -1 */
+	public int secondsLeft() {
+		if (task == null || task.total() <= 0 || task.done() < 2 || task.done() >= task.total()) return -1;
+		return (int) ((long) ticks * (task.total() - task.done()) / task.done() / 20);
+	}
+
+	static String time(int seconds) {
+		if (seconds < 60) return seconds + "초";
+		int m = seconds / 60;
+		return m < 60 ? m + "분" : m / 60 + "시간 " + m % 60 + "분";
+	}
+
+	private String summary() {
+		return time(ticks / 20) + " 걸림" + (broken > 0 ? ", 블록 " + broken + "개 캠" : "");
+	}
+
+	/** 집으로 도망가기 전에 하던 일을 기억 */
+	void saveProgress() {
+		Jobs.remember(job, task.done());
+		job = null;
+	}
+
+	/** 사람이 멈추거나 더 못 할 때. 예약도 멈춤 */
 	public void stop(String reason) {
 		if (!active()) return;
 		String title = task.title();
 		int done = task.done();
 		int total = task.total();
+		Jobs.remember(job, done);
 		halt();
 		say(title + " 정지: " + reason + (total > 0 ? " (" + done + "/" + total + ")" : ""));
+		if (!Jobs.queue().isEmpty()) say("예약이 " + Jobs.queue().size() + "개 남아 있어요. 메뉴에서 시작할 수 있어요");
 		ding(false);
 	}
 
+	/** 목표를 채움: 다음 예약을 하거나 집으로 */
+	void complete(String message) {
+		say(message + " (" + summary() + ")");
+		ding(true);
+		Jobs.forget();
+		halt();
+		nextOrHome(null);
+	}
+
+	/** 이 작업은 더 못 하지만 위험하진 않음: 다음 예약으로 */
+	void giveUp(String reason) {
+		say(task.title() + ": " + reason + (task.total() > 0 ? " (" + task.done() + "/" + task.total() + ")" : ""));
+		ding(false);
+		Jobs.remember(job, task.done());
+		halt();
+		nextOrHome(reason);
+	}
+
+	private void nextOrHome(String reason) {
+		if (Config.storeAfter && ChestRun.ready(this) && StoreTask.anything(this)) {
+			prepare();
+			P at = here();
+			if (grid.stand(at.x(), at.y(), at.z())) {
+				start(new StoreTask(this, true), null);
+				return;
+			}
+		}
+		moveOn();
+	}
+
+	/** 작업을 끝내고 상자에 넣은 뒤 */
+	void afterStore() {
+		halt();
+		moveOn();
+	}
+
+	private void moveOn() {
+		if (Jobs.next()) return;
+		Config.Place home = Config.place("home");
+		if (!Config.homeAfter || home == null || !home.dimension().equals(dimension())) return;
+		prepare();
+		P at = here();
+		if (at.dist(home.pos()) < 3 || !grid.stand(at.x(), at.y(), at.z())) return;
+		start(new GoTask(this, home.pos(), null), null);
+	}
+
+	/** 이동만 하는 작업이 끝남 */
 	void finish(String message) {
 		halt();
 		say(message);
@@ -130,7 +229,9 @@ public final class Bot {
 	}
 
 	private void halt() {
+		if (task != null) task.closed();
 		task = null;
+		job = null;
 		surviving = false;
 		input.clear();
 		if (mc.player != null) {
@@ -160,11 +261,14 @@ public final class Bot {
 		if (!active()) return;
 		LocalPlayer p = player();
 		if (p == null || level() == null) {
+			Jobs.remember(job, task.done());
 			halt();
 			return;
 		}
 		if (p.isDeadOrDying()) {
-			stop("죽었어요. 죽은 곳은 " + new P(p.blockPosition().getX(), p.blockPosition().getY(), p.blockPosition().getZ()));
+			P at = new P(p.blockPosition().getX(), p.blockPosition().getY(), p.blockPosition().getZ());
+			Config.setPlace("death", dimension(), at);
+			stop("죽었어요 (" + at + "). 부활한 뒤 메뉴에서 '죽은 곳으로'를 누르면 물건을 주우러 가요");
 			return;
 		}
 		if (p != body || level() != world || p.input != input) {
@@ -177,7 +281,10 @@ public final class Bot {
 			return;
 		}
 
+		// 게임이 갑자기 꺼져도 이어서 할 수 있게
+		if (++ticks % 1200 == 0) Jobs.remember(job, task.done());
 		grid.refresh();
+		watchFarm();
 		look.begin();
 		hands.begin();
 		inv.tick();
@@ -203,8 +310,4 @@ public final class Bot {
 				|| o.keyAttack.isDown() || o.keyUse.isDown();
 	}
 
-	/** 쓸 도구가 없음: 집으로 돌아가서 정지 */
-	void toolGone(String what) {
-		task.leave("쓸 수 있는 " + what + "가 없어요");
-	}
 }

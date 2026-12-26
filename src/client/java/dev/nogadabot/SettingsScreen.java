@@ -30,12 +30,21 @@ public class SettingsScreen extends OptionsSubScreen {
 				toggle("flee", Config.flee, v -> Config.flee = v),
 				toggle("eat", Config.eat, v -> Config.eat = v),
 				toggle("totem", Config.totem, v -> Config.totem = v),
+				toggle("armor", Config.armor, v -> Config.armor = v),
 				toggle("seal", Config.seal, v -> Config.seal = v),
 				toggle("fleeHome", Config.fleeHome, v -> Config.fleeHome = v),
 				toggle("logout", Config.logout, v -> Config.logout = v));
 		list.addHeader(Component.translatable("nogadabot.config.work"));
 		list.addSmall(
+				toggle("findOre", Config.findOre, v -> Config.findOre = v),
+				toggle("otherOres", Config.otherOres, v -> Config.otherOres = v),
 				toggle("deposit", Config.deposit, v -> Config.deposit = v),
+				toggle("restock", Config.restock, v -> Config.restock = v),
+				toggle("storeAfter", Config.storeAfter, v -> Config.storeAfter = v),
+				toggle("torch", Config.torch, v -> Config.torch = v),
+				toggle("dropJunk", Config.dropJunk, v -> Config.dropJunk = v),
+				toggle("reuseMine", Config.reuseMine, v -> Config.reuseMine = v),
+				toggle("homeAfter", Config.homeAfter, v -> Config.homeAfter = v),
 				toggle("toolSwap", Config.toolSwap, v -> Config.toolSwap = v),
 				toggle("moveStops", Config.moveStops, v -> Config.moveStops = v));
 		list.addHeader(Component.translatable("nogadabot.config.display"));

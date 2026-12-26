@@ -28,6 +28,14 @@ public interface Task {
 	/** 생존 행동 때문에 끊겼다가 돌아왔을 때 */
 	void resume();
 
-	/** 집으로 가서 끝내기. 굴 안이면 먼저 나옴 */
+	/** 몬스터가 있어도 자리를 지키며 직접 상대하는 작업인지 (몬스터 사냥) */
+	default boolean holdsGround() {
+		return false;
+	}
+
+	/** 정지될 때 정리할 것 (굴 기록 저장 등) */
+	default void closed() {}
+
+	/** 위험하거나 도구가 없어서 집으로 가서 멈추기. 굴 안이면 먼저 나옴 */
 	void leave(String reason);
 }

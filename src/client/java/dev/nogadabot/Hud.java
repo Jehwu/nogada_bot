@@ -27,10 +27,13 @@ final class Hud {
 		String title = task.title();
 		String status = bot.status();
 		boolean counted = task.total() > 0;
-		String count = task.done() + "/" + task.total();
+		boolean endless = !counted && task.done() > 0;
+		String count = counted ? task.done() + "/" + task.total() : endless ? task.done() + "" : "";
+		int seconds = bot.secondsLeft();
+		String eta = seconds < 0 ? "" : "약 " + Bot.time(seconds) + " 남음";
 		int left = icon.isEmpty() ? 0 : 20;
-		int w = Math.max(100, Math.max(font.width(title) + (counted ? font.width(count) + 12 : 0) + left, font.width(status)) + 8);
-		int h = counted ? 38 : 28;
+		int w = Math.max(100, Math.max(font.width(title) + (count.isEmpty() ? 0 : font.width(count) + 12) + left, Math.max(font.width(status), font.width(eta))) + 8);
+		int h = (counted ? 38 : 32) + (eta.isEmpty() ? 0 : 10);
 		int x = Config.hudRight ? g.guiWidth() - w - 2 : 2;
 		int y = 2;
 
@@ -38,8 +41,8 @@ final class Hud {
 		g.fill(x, y, x + w, y + h, 0x4C000000);
 		if (!icon.isEmpty()) g.item(icon, x + 3, y + 2);
 		g.text(font, title, x + 4 + left, y + 6, WHITE, true);
+		if (!count.isEmpty()) g.text(font, count, x + w - 4 - font.width(count), y + 6, YELLOW, true);
 		if (counted) {
-			g.text(font, count, x + w - 4 - font.width(count), y + 6, YELLOW, true);
 			int bw = w - 8;
 			g.blitSprite(GuiPipeline.TEXTURED, BAR_BACK, x + 4, y + 20, bw, 5);
 			int fill = (int) (bw * Math.min(1.0, task.done() / (double) task.total()));
@@ -49,6 +52,8 @@ final class Hud {
 				g.disableScissor();
 			}
 		}
-		g.text(font, status, x + 4, y + h - 10, bot.inDanger() ? RED : GRAY, true);
+		int ty = y + (counted ? 28 : 22);
+		g.text(font, status, x + 4, ty, bot.inDanger() ? RED : GRAY, true);
+		if (!eta.isEmpty()) g.text(font, eta, x + 4, ty + 10, GRAY, true);
 	}
 }

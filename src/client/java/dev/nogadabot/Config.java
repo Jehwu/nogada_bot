@@ -4,6 +4,8 @@ import java.io.Reader;
 import java.io.Writer;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Properties;
 
 import dev.nogadabot.core.P;
@@ -23,18 +25,30 @@ public final class Config {
 	public static boolean flee = true;
 	public static boolean eat = true;
 	public static boolean totem = true;
+	public static boolean armor = true;
 	public static boolean seal = true;
 	public static boolean fleeHome = true;
 	public static boolean logout = true;
 	// 작업
+	public static boolean findOre = true;
+	public static boolean otherOres = false;
 	public static boolean deposit = true;
+	public static boolean restock = true;
+	public static boolean storeAfter = false;
+	public static boolean torch = true;
+	public static boolean dropJunk = false;
+	public static boolean reuseMine = true;
+	public static boolean homeAfter = true;
 	public static boolean toolSwap = true;
 	public static boolean moveStops = true;
 	// 화면
 	public static boolean hud = true;
 	public static boolean hudRight = false;
 	public static boolean sound = true;
+	/** 처음 한 번만 단축키를 알려줌 */
+	static boolean greeted = false;
 
+	public static final int MAX_CHESTS = 8;
 	private static final Properties PLACES = new Properties();
 
 	public record Place(String dimension, P pos) {}
@@ -55,15 +69,25 @@ public final class Config {
 		flee = flag(p, "flee", flee);
 		eat = flag(p, "eat", eat);
 		totem = flag(p, "totem", totem);
+		armor = flag(p, "armor", armor);
 		seal = flag(p, "seal", seal);
 		fleeHome = flag(p, "fleeHome", fleeHome);
 		logout = flag(p, "logout", logout);
+		findOre = flag(p, "findOre", findOre);
+		otherOres = flag(p, "otherOres", otherOres);
 		deposit = flag(p, "deposit", deposit);
+		restock = flag(p, "restock", restock);
+		storeAfter = flag(p, "storeAfter", storeAfter);
+		torch = flag(p, "torch", torch);
+		dropJunk = flag(p, "dropJunk", dropJunk);
+		reuseMine = flag(p, "reuseMine", reuseMine);
+		homeAfter = flag(p, "homeAfter", homeAfter);
 		toolSwap = flag(p, "toolSwap", toolSwap);
 		moveStops = flag(p, "moveStops", moveStops);
 		hud = flag(p, "hud", hud);
 		hudRight = flag(p, "hudRight", hudRight);
 		sound = flag(p, "sound", sound);
+		greeted = flag(p, "greeted", greeted);
 		read(PLACES, "nogadabot-places.properties");
 	}
 
@@ -76,15 +100,25 @@ public final class Config {
 		p.setProperty("flee", "" + flee);
 		p.setProperty("eat", "" + eat);
 		p.setProperty("totem", "" + totem);
+		p.setProperty("armor", "" + armor);
 		p.setProperty("seal", "" + seal);
 		p.setProperty("fleeHome", "" + fleeHome);
 		p.setProperty("logout", "" + logout);
+		p.setProperty("findOre", "" + findOre);
+		p.setProperty("otherOres", "" + otherOres);
 		p.setProperty("deposit", "" + deposit);
+		p.setProperty("restock", "" + restock);
+		p.setProperty("storeAfter", "" + storeAfter);
+		p.setProperty("torch", "" + torch);
+		p.setProperty("dropJunk", "" + dropJunk);
+		p.setProperty("reuseMine", "" + reuseMine);
+		p.setProperty("homeAfter", "" + homeAfter);
 		p.setProperty("toolSwap", "" + toolSwap);
 		p.setProperty("moveStops", "" + moveStops);
 		p.setProperty("hud", "" + hud);
 		p.setProperty("hudRight", "" + hudRight);
 		p.setProperty("sound", "" + sound);
+		p.setProperty("greeted", "" + greeted);
 		write(p, "nogadabot.properties");
 	}
 
@@ -113,7 +147,7 @@ public final class Config {
 		}
 	}
 
-	private static String server() {
+	static String server() {
 		Minecraft mc = Minecraft.getInstance();
 		ServerData d = mc.getCurrentServer();
 		if (d != null) return d.isRealm() ? "realm:" + d.name : "server:" + d.ip;
@@ -121,7 +155,49 @@ public final class Config {
 		return "unknown";
 	}
 
-	/** what: home 또는 chest */
+	/** 서버마다 따로 기억하는 값 */
+	static String memo(String key) {
+		return PLACES.getProperty(server() + "#" + key);
+	}
+
+	static void setMemo(String key, String value) {
+		String k = server() + "#" + key;
+		if (value == null) PLACES.remove(k);
+		else PLACES.setProperty(k, value);
+		write(PLACES, "nogadabot-places.properties");
+	}
+
+	/** 보관 상자들 (지정한 순서대로) */
+	public static List<Place> chests() {
+		List<Place> out = new ArrayList<>();
+		for (int i = 0; i < MAX_CHESTS; i++) {
+			Place p = place(i == 0 ? "chest" : "chest" + i);
+			if (p != null) out.add(p);
+		}
+		return out;
+	}
+
+	private static void saveChests(List<Place> list) {
+		for (int i = 0; i < MAX_CHESTS; i++) {
+			String key = i == 0 ? "chest" : "chest" + i;
+			if (i < list.size()) setPlace(key, list.get(i).dimension(), list.get(i).pos());
+			else setMemo(key, null);
+		}
+	}
+
+	/** 새 상자면 더하고, 이미 지정한 상자면 뺌. 더했으면 true */
+	public static boolean toggleChest(String dimension, P pos) {
+		List<Place> list = chests();
+		boolean removed = list.removeIf(c -> c.dimension().equals(dimension) && c.pos().equals(pos));
+		if (!removed) {
+			if (list.size() >= MAX_CHESTS) list.remove(0);
+			list.add(new Place(dimension, pos));
+		}
+		saveChests(list);
+		return !removed;
+	}
+
+	/** what: home, chest, death, 구역 모서리 등 */
 	public static Place place(String what) {
 		String v = PLACES.getProperty(server() + "#" + what);
 		if (v == null) return null;

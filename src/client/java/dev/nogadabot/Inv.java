@@ -6,6 +6,7 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.item.ItemStack;
@@ -99,6 +100,25 @@ final class Inv {
 		clickDelay = 5;
 	}
 
+	private static final String[] ARMOR = {"_helmet", "_chestplate", "_leggings", "_boots"};
+	private static final EquipmentSlot[] ARMOR_SLOTS = {EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET};
+
+	/** 비어 있는 갑옷 칸에 인벤에 있는 갑옷을 입음. 입었으면 true */
+	boolean wearArmor() {
+		LocalPlayer p = bot.player();
+		if (clickDelay > 0 || p.containerMenu != p.inventoryMenu) return false;
+		for (int a = 0; a < ARMOR.length; a++) {
+			if (!p.getItemBySlot(ARMOR_SLOTS[a]).isEmpty()) continue;
+			for (int i = 0; i < SLOTS; i++) {
+				ItemStack s = inv().getItem(i);
+				if (s.isEmpty() || !id(s).endsWith(ARMOR[a]) || !usable(s)) continue;
+				click(i < 9 ? 36 + i : i, 0, ContainerInput.QUICK_MOVE);
+				return true;
+			}
+		}
+		return false;
+	}
+
 	/** 핫바에서 비었거나 덜 중요한 칸 */
 	private int hotbarSpace() {
 		for (int i = 0; i < 9; i++) if (inv().getItem(i).isEmpty()) return i;
@@ -113,7 +133,8 @@ final class Inv {
 
 	/** 이 블록을 캘 도구. 도구가 꼭 필요한데 없으면 -1 */
 	int toolFor(BlockState s) {
-		boolean must = s.requiresCorrectToolForDrops();
+		// 눈 블록처럼 무른 건 삽이 없어도 손으로 치울 수 있음
+		boolean must = s.requiresCorrectToolForDrops() && s.getDestroySpeed(bot.level(), net.minecraft.core.BlockPos.ZERO) > 0.6f;
 		int best = -1;
 		float score = 0;
 		// 나뭇잎은 도구를 아끼려고 손으로
@@ -139,12 +160,21 @@ final class Inv {
 		return inv().getSelectedSlot();
 	}
 
-	int weapon() {
+	/** 때릴 때 쓸 무기. 칼은 휩쓸기로 옆 사람까지 때려서, 근처에 누가 있으면 다른 걸 고름 */
+	int weapon(net.minecraft.world.entity.Entity target) {
+		if (bot.hands.bystander(target, false)) {
+			int w = weapon(false);
+			if (w >= 0) return w;
+		}
+		return weapon(true);
+	}
+
+	private int weapon(boolean sword) {
 		int best = -1;
 		double score = 0;
 		for (int i = 0; i < SLOTS; i++) {
 			ItemStack s = inv().getItem(i);
-			if (!usable(s)) continue;
+			if (!usable(s) || !sword && id(s).endsWith("_sword")) continue;
 			double v = weaponScore(id(s));
 			if (i < 9) v += 0.01;
 			if (v > 0.5 && v > score) {
@@ -191,15 +221,9 @@ final class Inv {
 			if (s.isEmpty()) continue;
 			var f = s.get(DataComponents.FOOD);
 			if (f == null || !s.has(DataComponents.CONSUMABLE)) continue;
-			String id = id(s);
-			boolean golden = id.endsWith("golden_apple");
+			boolean golden = id(s).endsWith("golden_apple");
 			if (golden && !emergency) continue;
-			switch (id) {
-				case "rotten_flesh", "spider_eye", "poisonous_potato", "pufferfish", "chicken", "suspicious_stew", "chorus_fruit" -> {
-					continue;
-				}
-				default -> { }
-			}
+			if (!golden && !goodFood(s)) continue;
 			if (!f.canAlwaysEat() && !bot.player().getFoodData().needsFood()) continue;
 			double v = f.nutrition() + f.saturation() + (golden ? 100 : 0) + (i < 9 ? 0.1 : 0);
 			if (v > score) {
@@ -208,6 +232,49 @@ final class Inv {
 			}
 		}
 		return best;
+	}
+
+	/** 먹어도 탈이 없고 아깝지 않은 음식 */
+	static boolean goodFood(ItemStack s) {
+		if (s.isEmpty() || !s.has(DataComponents.FOOD) || !s.has(DataComponents.CONSUMABLE)) return false;
+		return switch (id(s)) {
+			case "rotten_flesh", "spider_eye", "poisonous_potato", "pufferfish", "chicken", "suspicious_stew", "chorus_fruit",
+					"golden_apple", "enchanted_golden_apple" -> false;
+			default -> true;
+		};
+	}
+
+	static boolean isTorch(ItemStack s) {
+		return id(s).equals("torch");
+	}
+
+	/** 버려도 되는 돌, 흙 종류 */
+	static boolean isJunk(ItemStack s) {
+		return switch (id(s)) {
+			case "cobblestone", "cobbled_deepslate", "granite", "diorite", "andesite", "tuff", "dirt", "gravel", "calcite",
+					"netherrack", "blackstone", "basalt", "soul_sand", "soul_soil", "flint" -> true;
+			default -> false;
+		};
+	}
+
+	/** 버릴 돌이 있는 칸. 굴 막을 때 쓸 한 묶음은 남김 */
+	int junkSlot() {
+		int filler = count(Inv::isFiller);
+		for (int i = SLOTS - 1; i >= 0; i--) {
+			ItemStack s = inv().getItem(i);
+			if (s.isEmpty() || !isJunk(s)) continue;
+			if (isFiller(s) && filler - s.getCount() < 32) continue;
+			return i;
+		}
+		return -1;
+	}
+
+	/** 한 칸을 통째로 버림 */
+	void drop(int slot) {
+		LocalPlayer p = bot.player();
+		if (clickDelay > 0 || p.containerMenu != p.inventoryMenu) return;
+		bot.mc.gameMode.handleContainerInput(p.inventoryMenu.containerId, slot < 9 ? 36 + slot : slot, 1, ContainerInput.THROW, p);
+		clickDelay = 3;
 	}
 
 	static boolean isTotem(ItemStack s) {

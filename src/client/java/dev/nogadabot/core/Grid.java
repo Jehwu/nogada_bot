@@ -20,6 +20,8 @@ public interface Grid {
 	int DOOR = 256;
 	/** 사람이 지은 것으로 보이는 블록. 바로 옆은 캐지 않음 */
 	int BUILT = 512;
+	/** 경작지. 뛰거나 떨어지면 망가지므로 평지로만 걸음 */
+	int FARM = 1024;
 
 	int at(int x, int y, int z);
 

@@ -27,6 +27,19 @@ public class BotTest implements FabricClientGameTest {
 			mc.options.enableVsync().set(false);
 		});
 		if (only.contains("flat")) flat();
+		if (only.contains("feat")) features();
+		if (only.contains("extra")) more();
+		if (only.contains("flow")) flow();
+		if (only.contains("gather")) gather();
+		if (only.contains("trip")) trip();
+		if (only.contains("night")) night();
+		if (only.contains("boss")) boss();
+		if (only.contains("plug")) plug();
+		if (only.contains("screen")) screens();
+		if (only.contains("modmenu")) modMenu();
+		if (only.contains("iron")) iron();
+		if (only.contains("nether")) nether();
+		if (only.contains("deep")) deep();
 		if (only.contains("ore")) ores();
 		if (only.contains("natural")) natural();
 		log("===== 결과 =====");
@@ -124,7 +137,11 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(10);
 			context.takeScreenshot("settings");
 			context.setScreen(() -> null);
-			context.waitTicks(2);
+			context.waitTicks(100);
+			menu();
+
+			server("give @a iron_helmet");
+			server("give @a iron_chestplate");
 
 			// 나무 3그루와, 원목으로 지은 집
 			server("tp @a 0.5 -60 0.5 0 0");
@@ -142,6 +159,9 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(60);
 			context.takeScreenshot("wood");
 			int t = run(3000, 200);
+			boolean worn = context.computeOnClient(mc -> !mc.player.getItemBySlot(net.minecraft.world.entity.EquipmentSlot.HEAD).isEmpty()
+					&& !mc.player.getItemBySlot(net.minecraft.world.entity.EquipmentSlot.CHEST).isEmpty());
+			check("갑옷 입기", worn, "투구와 흉갑 " + worn);
 			boolean house = world.getServer().computeOnServer(s -> {
 				var l = s.overworld();
 				int n = 0;
@@ -176,6 +196,50 @@ public class BotTest implements FabricClientGameTest {
 				log("월드 닫기 " + e);
 			}
 		}
+	}
+
+	/** 메뉴를 키로 열고 마우스로 눌러 보기 */
+	private void menu() {
+		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_B);
+		context.waitTicks(5);
+		boolean open = context.computeOnClient(mc -> mc.gui.screen() instanceof dev.nogadabot.MenuScreen);
+		context.takeScreenshot("menu");
+		int[] size = context.computeOnClient(mc -> new int[] {mc.gui.screen().width, mc.gui.screen().height, mc.getWindow().getWidth()});
+		double scale = size[2] / (double) size[0];
+		int left = (size[0] - 220) / 2;
+		int top = Math.max(0, (size[1] - 232) / 2);
+		// 철 칸을 고르고, +16, 예약에 추가, 원목도 추가
+		clickAt(left + 11 + 18 + 9, top + 27, scale);
+		clickAt(left + 149, top + 68, scale);
+		clickAt(left + 160, top + 92, scale);
+		clickAt(left + 11 + 9, top + 45, scale);
+		clickAt(left + 160, top + 92, scale);
+		context.waitTicks(3);
+		context.getInput().setCursorPos((left + 11 + 18 + 9) * scale, (top + 27) * scale);
+		context.waitTicks(3);
+		context.takeScreenshot("menu_queue");
+		String queue = context.computeOnClient(mc -> dev.nogadabot.Jobs.queue().stream().map(dev.nogadabot.Job::text).toList().toString());
+		// 예약 빼기
+		clickAt(left + 11 + 9, top + 125, scale);
+		clickAt(left + 11 + 9, top + 125, scale);
+		int after = context.computeOnClient(mc -> dev.nogadabot.Jobs.queue().size());
+		clickAt(left + 160, top + 214, scale);
+		context.getInput().typeChars("120");
+		context.waitTicks(3);
+		context.takeScreenshot("goto");
+		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_ESCAPE);
+		context.waitTicks(3);
+		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_B);
+		context.waitTicks(3);
+		boolean closed = context.computeOnClient(mc -> mc.gui.screen() == null);
+		check("메뉴", open && closed && queue.equals("[철 80개, 벌목 80개]") && after == 0, "열림=" + open + ", 예약 " + queue + ", 뺀 뒤 " + after + "개, 닫힘=" + closed);
+	}
+
+	private void clickAt(double x, double y, double scale) {
+		context.getInput().setCursorPos(x * scale, y * scale);
+		context.waitTicks(1);
+		context.getInput().pressMouse(com.mojang.blaze3d.platform.InputConstants.MOUSE_BUTTON_LEFT);
+		context.waitTicks(2);
 	}
 
 	private boolean noShield;
@@ -255,8 +319,632 @@ public class BotTest implements FabricClientGameTest {
 		context.runOnClient(mc -> Bot.INSTANCE.stop("다음 테스트"));
 	}
 
+	private void open() {
+		world = context.worldBuilder().adjustSettings(c -> {
+			c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL);
+			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
+		}).create();
+		context.waitTicks(100);
+		server("tick rate " + (LAG > 0 ? 20 : 60));
+		server("time set day");
+		lag();
+	}
+
+	private static final int LAG = Integer.parseInt(System.getenv().getOrDefault("BOT_LAG", "0"));
+
+	/** 인터넷 서버처럼 오가는 패킷을 양쪽 다 늦춤 */
+	private void lag() {
+		if (LAG <= 0) return;
+		context.runOnClient(mc -> {
+			try {
+				var connection = mc.player.connection.getConnection();
+				var field = net.minecraft.network.Connection.class.getDeclaredField("channel");
+				field.setAccessible(true);
+				var pipe = ((io.netty.channel.Channel) field.get(connection)).pipeline();
+				pipe.addBefore("packet_handler", "nogadabot_lag", new io.netty.channel.ChannelDuplexHandler() {
+					@Override
+					public void channelRead(io.netty.channel.ChannelHandlerContext c, Object msg) {
+						c.executor().schedule(() -> c.fireChannelRead(msg), LAG, java.util.concurrent.TimeUnit.MILLISECONDS);
+					}
+
+					@Override
+					public void write(io.netty.channel.ChannelHandlerContext c, Object msg, io.netty.channel.ChannelPromise promise) {
+						c.executor().schedule(() -> c.writeAndFlush(msg, promise), LAG, java.util.concurrent.TimeUnit.MILLISECONDS);
+					}
+				});
+				log("지연 " + LAG + "ms " + pipe.names());
+			} catch (ReflectiveOperationException e) {
+				throw new RuntimeException(e);
+			}
+		});
+	}
+
+	private void close() {
+		context.runOnClient(mc -> Bot.INSTANCE.stop("테스트 끝"));
+		context.waitTicks(2);
+		world.close();
+	}
+
+	private String stones(boolean onServer) {
+		java.util.function.Function<net.minecraft.world.level.Level, String> f = l -> {
+			StringBuilder b = new StringBuilder();
+			for (int x = 48; x <= 51; x++) for (int y = -60; y <= -57; y++) for (int z = 9; z <= 11; z++) {
+				if (!l.getBlockState(new net.minecraft.core.BlockPos(x, y, z)).isAir()) b.append("(").append(x).append(" ").append(y).append(" ").append(z).append(")");
+			}
+			return b.toString();
+		};
+		return onServer ? world.getServer().computeOnServer(s -> f.apply(s.overworld())) : context.computeOnClient(mc -> f.apply(mc.level));
+	}
+
+	private int blocks(int x1, int y1, int z1, int x2, int y2, int z2, String id) {
+		return world.getServer().computeOnServer(s -> {
+			int n = 0;
+			for (int x = x1; x <= x2; x++) for (int y = y1; y <= y2; y++) for (int z = z1; z <= z2; z++) {
+				var b = s.overworld().getBlockState(new net.minecraft.core.BlockPos(x, y, z)).getBlock();
+				if (net.minecraft.core.registries.BuiltInRegistries.BLOCK.getKey(b).getPath().equals(id)) n++;
+			}
+			return n;
+		});
+	}
+
+	/** 농사, 낚시, 구역 파기 */
+	private void features() {
+		open();
+		try {
+			kit();
+			server("fill 10 -61 10 18 -61 18 farmland[moisture=7]");
+			server("setblock 14 -61 14 water");
+			server("fill 10 -60 10 18 -60 18 wheat[age=7]");
+			server("setblock 14 -60 14 air");
+			server("fill 10 -60 10 12 -60 12 carrots[age=7]");
+			server("fill 17 -60 17 18 -60 18 wheat[age=2]");
+			server("tp @a 8.5 -60 14.5 270 0");
+			context.waitTicks(10);
+			say("bot farm 30");
+			context.waitTicks(60);
+			context.takeScreenshot("farm");
+			int t = run(4000, 400);
+			int crops = blocks(10, -60, 10, 18, -60, 18, "wheat") + blocks(10, -60, 10, 18, -60, 18, "carrots");
+			int farmland = blocks(10, -61, 10, 18, -61, 18, "farmland");
+			check("농사", count(":wheat") >= 15 && crops >= 76 && farmland >= 79, "밀 " + count(":wheat") + ", 당근 " + count(":carrot") + ", 밭에 있는 작물 " + crops + "/80, 밭 " + farmland + "/80, " + t + "틱, " + state());
+
+			kit();
+			server("fill 28 -64 8 40 -61 20 water");
+			server("give @a fishing_rod[enchantments={lure:3}]");
+			server("tp @a 26.5 -60 14.5 270 35");
+			context.waitTicks(20);
+			say("bot fish 3");
+			context.waitTicks(80);
+			context.takeScreenshot("fish");
+			t = run(5000, 400);
+			int fish = context.computeOnClient(mc -> {
+				int n = 0;
+				for (int i = 0; i < 36; i++) if (!mc.player.getInventory().getItem(i).isEmpty()) n++;
+				return n;
+			});
+			check("낚시", t < 5000, t + "틱, 찬 칸 " + fish + ", " + state());
+
+			kit();
+			server("fill 48 -60 8 62 -56 22 stone");
+			server("fill 48 -55 8 62 -55 22 grass_block");
+			server("setblock 57 -58 14 lava");
+			server("give @a iron_shovel");
+			server("tp @a 50.5 -54 10.5 270 40");
+			context.waitTicks(10);
+			say("bot home");
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.setPlace("dig1", "minecraft:overworld", new dev.nogadabot.core.P(52, -60, 12));
+				dev.nogadabot.Config.setPlace("dig2", "minecraft:overworld", new dev.nogadabot.core.P(56, -55, 16));
+			});
+			say("bot dig");
+			context.waitTicks(400);
+			context.takeScreenshot("dig");
+			t = run(6000, 400);
+			int left = blocks(52, -60, 12, 56, -55, 16, "stone") + blocks(52, -60, 12, 56, -55, 16, "grass_block");
+			boolean home = context.computeOnClient(mc -> mc.player.getY() > -55);
+			check("구역 파기 (구덩이)", left <= 8 && home, "안에 남은 블록 " + left + " (계단 6, 용암 옆 1), 위로 나옴=" + home + ", " + t + "틱, " + state());
+			server("tp @a 45.5 -60 10.5 270 0");
+			context.waitTicks(10);
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.setPlace("home", "minecraft:the_end", new dev.nogadabot.core.P(0, 0, 0));
+				dev.nogadabot.Config.setPlace("dig1", "minecraft:overworld", new dev.nogadabot.core.P(48, -60, 9));
+				dev.nogadabot.Config.setPlace("dig2", "minecraft:overworld", new dev.nogadabot.core.P(51, -57, 11));
+			});
+			say("bot dig");
+			t = run(4000, 400);
+			log("남은 돌 서버 " + stones(true) + " 클라 " + stones(false));
+			context.waitTicks(40);
+			log("2초 뒤 서버 " + stones(true) + " 클라 " + stones(false));
+			left = blocks(48, -60, 9, 51, -57, 11, "stone");
+			check("구역 파기 (옆에서)", left <= 4, "안에 남은 블록 " + left + " (계단 4), " + t + "틱, " + state());
+			context.takeScreenshot("dig_done");
+		} finally {
+			close();
+		}
+	}
+
+	/** 사냥, 굽기, 사탕수수와 호박 */
+	private void more() {
+		open();
+		try {
+			kit();
+			server("fill 10 -61 10 16 -61 10 sand");
+			server("fill 10 -61 11 16 -61 11 water");
+			for (int y = -60; y <= -58; y++) server("fill 10 " + y + " 10 16 " + y + " 10 sugar_cane");
+			server("setblock 12 -61 15 farmland[moisture=7]");
+			server("setblock 13 -60 15 pumpkin");
+			server("setblock 12 -60 15 attached_pumpkin_stem[facing=east]");
+			server("setblock 16 -60 15 pumpkin");
+			server("tp @a 13.5 -60 7.5 0 0");
+			context.waitTicks(10);
+			say("bot farm 8");
+			int t = run(2500, 400);
+			int cane = blocks(10, -60, 10, 16, -60, 10, "sugar_cane");
+			check("사탕수수와 호박", count("sugar_cane") >= 12 && cane == 7 && count(":pumpkin") == 1 && blocks(16, -60, 15, 16, -60, 15, "pumpkin") == 1,
+					"사탕수수 " + count("sugar_cane") + ", 남은 밑동 " + cane + "/7, 호박 " + count(":pumpkin") + ", " + t + "틱, " + state());
+
+			kit();
+			server("give @a raw_iron 24");
+			server("give @a beef 6");
+			server("give @a coal 10");
+			for (int i = 0; i < 3; i++) server("setblock " + (30 + i * 2) + " -60 12 furnace");
+			server("setblock 36 -60 12 smoker");
+			server("tp @a 32.5 -60 9.5 0 0");
+			context.waitTicks(10);
+			say("bot smelt");
+			context.waitTicks(100);
+			context.takeScreenshot("smelt");
+			t = run(5000, 400);
+			check("굽기", count("iron_ingot") == 24 && count("cooked_beef") == 38, "철괴 " + count("iron_ingot") + "/24, 구운 고기 " + count("cooked_beef") + "/38, 남은 석탄 " + count(":coal") + ", " + t + "틱, " + state());
+
+			kit();
+			server("time set midnight");
+			// 타워처럼: 눈높이에 한 칸 틈이 있는 벽 뒤 1x1 칸에 좀비
+			server("fill 49 -60 28 51 -56 30 stone");
+			server("fill 50 -59 29 50 -57 29 air");
+			server("setblock 50 -59 28 air");
+			server("tp @a 50.5 -60 26.9 0 0");
+			context.waitTicks(10);
+			say("bot hunt 4");
+			for (int i = 0; i < 4; i++) server("summon zombie 50.5 -59 29.5 {PersistenceRequired:1b}");
+			context.waitTicks(30);
+			context.takeScreenshot("hunt");
+			t = run(2500, 200);
+			boolean hunted = !context.computeOnClient(mc -> Bot.INSTANCE.active());
+			check("사냥", hunted && health() > 0, t + "틱, " + state());
+
+			// 옆에 있는 소는 휩쓸기로도 안 맞아야 함
+			kit();
+			server("kill @e[type=!player]");
+			server("tp @a 70.5 -60 40.5 0 0");
+			context.waitTicks(10);
+			say("bot hunt 1");
+			server("summon cow 71.7 -60 42.6 {NoAI:1b}");
+			server("summon zombie 70.5 -60 42.8 {NoAI:1b,PersistenceRequired:1b}");
+			t = run(400, 200);
+			float cow = context.computeOnClient(mc -> {
+				for (var e : mc.level.entitiesForRendering()) if (e.getType().toString().contains("cow")) return ((net.minecraft.world.entity.LivingEntity) e).getHealth();
+				return -1f;
+			});
+			check("옆에 있는 소 안 때리기", cow == 10 && !context.computeOnClient(mc -> Bot.INSTANCE.active()), "소 체력 " + cow + ", " + t + "틱, " + state());
+		} finally {
+			close();
+		}
+	}
+
+	/** 예약 이어달리기, 멈췄다 이어서, 죽은 곳에서 물건 줍기 */
+	private void flow() {
+		open();
+		try {
+			kit();
+			server("fill 10 -61 10 14 -61 14 farmland[moisture=7]");
+			server("fill 10 -60 10 14 -60 14 wheat[age=7]");
+			for (int i = 0; i < 4; i++) server("place feature minecraft:birch " + (22 + i * 6) + " -60 12");
+			server("tp @a 12.5 -60 7.5 0 0");
+			context.waitTicks(10);
+			say("bot home");
+			context.runOnClient(mc -> {
+				dev.nogadabot.Jobs.add(new dev.nogadabot.Job(dev.nogadabot.Job.Kind.FARM, null, 10));
+				dev.nogadabot.Jobs.add(new dev.nogadabot.Job(dev.nogadabot.Job.Kind.WOOD, null, 8));
+				dev.nogadabot.Jobs.next();
+			});
+			int t = run(5000, 400);
+			boolean home = context.computeOnClient(mc -> mc.player.position().distanceTo(new net.minecraft.world.phys.Vec3(12.5, -60, 7.5)) < 4);
+			check("예약", count(":wheat") >= 8 && count("_log") >= 8 && home, "밀 " + count(":wheat") + ", 원목 " + count("_log") + ", 집에 옴=" + home + ", " + t + "틱");
+
+			kit();
+			server("fill 10 -60 10 14 -60 14 wheat[age=7]");
+			context.waitTicks(5);
+			say("bot farm 20");
+			context.waitTicks(120);
+			int before = context.computeOnClient(mc -> Bot.INSTANCE.active() ? Bot.INSTANCE.task().done() : -1);
+			say("bot stop");
+			String last = context.computeOnClient(mc -> dev.nogadabot.Jobs.last() == null ? "없음" : dev.nogadabot.Jobs.last().text());
+			context.waitTicks(20);
+			say("bot resume");
+			t = run(3000, 400);
+			check("이어서 하기", before > 0 && last.equals("농사 " + (20 - before) + "개") && context.computeOnClient(mc -> dev.nogadabot.Jobs.last() == null),
+					before + "개에서 멈춤, 기억한 일: " + last + ", " + t + "틱");
+
+			kit();
+			server("tp @a 40.5 -60 40.5 0 0");
+			server("spawnpoint @a 12 -60 4");
+			context.waitTicks(10);
+			say("bot wood 50");
+			context.waitTicks(20);
+			server("kill @a");
+			context.waitTicks(20);
+			context.runOnClient(mc -> mc.player.respawn());
+			context.waitTicks(40);
+			context.setScreen(() -> null);
+			context.waitTicks(5);
+			int empty = count("diamond_sword");
+			say("bot death");
+			t = run(3000, 200);
+			check("죽은 곳에서 줍기", empty == 0 && count("diamond_sword") == 1 && count("diamond_pickaxe") == 2, "검 " + count("diamond_sword") + ", 곡괭이 " + count("diamond_pickaxe") + ", 고기 " + count("cooked_beef") + ", " + t + "틱, " + state());
+		} finally {
+			close();
+		}
+	}
+
+	/** 모래와 흙 모으기, 끝나면 상자에 넣기, 상자 여러 개, 문 열고 지나가기 */
+	private void gather() {
+		open();
+		try {
+			kit();
+			server("give @a diamond_shovel");
+			server("fill 10 -63 10 24 -61 24 sand");
+			server("fill 18 -60 18 20 -60 20 oak_planks");
+			server("tp @a 12.5 -60 7.5 0 0");
+			context.waitTicks(10);
+			say("bot home");
+			int t0 = blocks(10, -63, 10, 24, -61, 24, "sand");
+			say("bot sand 100");
+			context.waitTicks(150);
+			context.takeScreenshot("sand");
+			int t = run(5000, 400);
+			int near = 0;
+			for (int y = -63; y <= -61; y++) near += blocks(16, y, 16, 22, y, 22, "sand");
+			check("모래", count(":sand") >= 100 && near == 147, "모래 " + count(":sand") + ", 건물 둘레 " + near + "/147, 전체 " + t0 + " 중 " + blocks(10, -63, 10, 24, -61, 24, "sand") + " 남음, " + t + "틱, " + state());
+
+			// 상자 두 개, 첫 번째는 꽉 참
+			kit();
+			server("setblock 40 -60 40 chest");
+			server("setblock 44 -60 40 chest");
+			for (int i = 0; i < 27; i++) server("item replace block 40 -60 40 container." + i + " with paper 64");
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(40, -60, 40));
+				dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(44, -60, 40));
+				dev.nogadabot.Config.storeAfter = true;
+			});
+			server("tp @a 42.5 -60 44.5 0 0");
+			context.waitTicks(10);
+			say("bot dirt 20");
+			t = run(4000, 400);
+			boolean home = context.computeOnClient(mc -> mc.player.position().distanceTo(new net.minecraft.world.phys.Vec3(12.5, -60, 7.5)) < 4);
+			check("흙 캐고 상자에 넣고 집으로", count(":dirt") <= 32 && home, "남은 흙 " + count(":dirt") + ", 조약돌 " + count("cobblestone") + ", 집에 옴=" + home + ", " + t + "틱, " + state());
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.storeAfter = false;
+			});
+
+			// 문 두 개 있는 집을 지나서만 갈 수 있음
+			server("fill 60 -61 60 66 -57 66 stone_bricks hollow");
+			server("setblock 63 -60 60 oak_door[half=lower,facing=south]");
+			server("setblock 63 -59 60 oak_door[half=upper,facing=south]");
+			server("tp @a 63.5 -60 63.5 0 0");
+			context.waitTicks(10);
+			say("bot goto 63 50");
+			t = run(1500, 200);
+			int z = context.computeOnClient(mc -> mc.player.blockPosition().getZ());
+			check("문 열고 나가기", z < 54, t + "틱, " + state());
+		} finally {
+			close();
+		}
+	}
+
+	/** 자연 월드에서 먼 좌표까지 갔다가 집으로 */
+	private void trip() {
+		world = context.worldBuilder().setUseConsistentSettings(false).adjustSettings(c -> {
+			c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL);
+			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
+			c.setSeed(System.getenv().getOrDefault("BOT_SEED", "nogada"));
+		}).create();
+		try {
+			context.waitTicks(100);
+			server("tick rate 40");
+			server("time set day");
+			server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
+			context.waitTicks(20);
+			kit();
+			say("bot home");
+			var from = context.computeOnClient(mc -> mc.player.blockPosition());
+			int x = from.getX() + 300;
+			int z = from.getZ() - 200;
+			log("시작 " + state());
+			say("bot goto " + x + " " + z);
+			int t = run(8000, 400);
+			int off = context.computeOnClient(mc -> Math.abs(mc.player.blockPosition().getX() - x) + Math.abs(mc.player.blockPosition().getZ() - z));
+			check("먼 좌표로", off < 6, off + "칸 차이, " + t + "틱, " + state());
+			context.takeScreenshot("trip");
+			say("bot home go");
+			t = run(8000, 400);
+			int back = context.computeOnClient(mc -> mc.player.blockPosition().distManhattan(from));
+			check("먼 데서 집으로", back < 6, back + "칸 차이, " + t + "틱, " + state());
+		} finally {
+			close();
+		}
+	}
+
+	private void wild() {
+		world = context.worldBuilder().setUseConsistentSettings(false).adjustSettings(c -> {
+			c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL);
+			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
+			c.setSeed(System.getenv().getOrDefault("BOT_SEED", "nogada"));
+		}).create();
+		context.waitTicks(100);
+		server("tick rate 40");
+		server("time set day");
+		server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
+		context.waitTicks(20);
+		kit();
+		say("bot home");
+	}
+
+	/** 밤에 바깥에서 일하면서 살아남는지 */
+	private void night() {
+		wild();
+		try {
+			server("time set 13500");
+			server("give @a diamond_shovel");
+			say("bot wood 60");
+			int t = run(9000, 200);
+			check("밤에 벌목", health() > 0 && count("_log") >= 60, "원목 " + count("_log") + ", " + t + "틱, " + state());
+			context.takeScreenshot("night");
+			server("time set 13500");
+			say("bot dirt 60");
+			t = run(5000, 200);
+			check("밤에 흙", health() > 0 && count(":dirt") >= 60, "흙 " + count(":dirt") + ", " + t + "틱, " + state());
+			log("먹은 고기 " + (32 - count("cooked_beef")));
+		} finally {
+			close();
+		}
+	}
+
+	/** 센 몬스터와 특이한 몬스터들. 봇이 서버를 나가는 것도 살아남은 것으로 침 */
+	private void boss() {
+		for (String m : new String[] {"witch", "blaze", "pillager", "vindicator", "ravager", "phantom", "slime", "drowned", "warden"}) {
+			open();
+			try {
+				server("kill @e[type=!player]");
+				server("time set midnight");
+				kit();
+				for (String a : new String[] {"head iron_helmet", "chest iron_chestplate", "legs iron_leggings", "feet iron_boots"}) server("item replace entity @a armor." + a.replace(" ", " with "));
+				server("tp @a 40.5 -60 40.5 0 0");
+				context.waitTicks(10);
+				say("bot home");
+				server("tp @a 40.5 -60 90.5 180 0");
+				context.waitTicks(5);
+				say("bot home go");
+				for (int i = 0; i < (m.equals("blaze") ? 2 : 1); i++) at("summon " + m + " ~" + (i * 3) + " ~1 ~-12 {PersistenceRequired:1b}");
+				float min = 20;
+				int t = 0;
+				boolean out = false;
+				boolean dead = false;
+				for (; t < 1200 && !out && !dead; t += 10) {
+					context.waitTicks(10);
+					float hp = context.computeOnClient(mc -> mc.level == null || mc.player == null ? -1f : mc.player.getHealth());
+					out = hp < 0;
+					dead = hp == 0;
+					if (!out) min = Math.min(min, hp);
+					if (t % 100 == 0) log(t + " " + state());
+					if (!out && !context.computeOnClient(mc -> Bot.INSTANCE.active())) break;
+				}
+				check("센 몬스터 " + m, !dead, (out ? "서버에서 나감, " : "") + "가장 적었던 피 " + min + ", " + t + "틱, " + state());
+			} finally {
+				try {
+					close();
+				} catch (Throwable e) {
+					log("월드 닫기 " + e);
+				}
+			}
+		}
+	}
+
+	/** 굴에서 작은 구멍 너머로 공격하는 몬스터: 못 닿으면 구멍을 막고 지나감 */
+	private void plug() {
+		for (String m : new String[] {"witch", "skeleton"}) {
+			open();
+			try {
+				kit();
+				server("time set midnight");
+				server("fill 60 -60 0 76 -54 30 stone");
+				server("fill 65 -60 0 65 -59 25 air");
+				server("fill 69 -60 10 73 -58 14 air");
+				server("fill 66 -59 12 68 -59 12 air");
+				server("tp @a 65.5 -60 24.5 180 0");
+				context.waitTicks(10);
+				say("bot home");
+				server("tp @a 65.5 -60 10.5 0 0");
+				context.waitTicks(5);
+				server("summon " + m + " 70.5 -60 12.5 {PersistenceRequired:1b}");
+				context.waitTicks(10);
+				server("tp @a 65.5 -60 12.5 270 0");
+				context.runOnClient(mc -> {
+					dev.nogadabot.Config.setPlace("dig1", "minecraft:overworld", new dev.nogadabot.core.P(61, -60, 10));
+					dev.nogadabot.Config.setPlace("dig2", "minecraft:overworld", new dev.nogadabot.core.P(64, -59, 14));
+				});
+				context.waitTicks(20);
+				say("bot dig");
+				int t = run(2500, 40);
+				int hole = blocks(66, -59, 12, 68, -59, 12, "cobblestone");
+				check("구멍 막기 " + m, health() > 0 && !context.computeOnClient(mc -> Bot.INSTANCE.active()), "막은 돌 " + hole + ", " + t + "틱, " + state());
+			} finally {
+				close();
+			}
+		}
+	}
+
+	/** 채팅창이나 인벤을 열어 둔 채로도 계속 일하는지 */
+	private void screens() {
+		open();
+		try {
+			kit();
+			server("setblock 14 -60 7 chest");
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(14, -60, 7));
+				dev.nogadabot.Config.storeAfter = true;
+			});
+			server("tp @a 12.5 -60 7.5 0 0");
+			context.waitTicks(10);
+			say("bot home");
+			for (int i = 0; i < 2; i++) {
+				boolean chat = i == 0;
+				kit();
+				say("bot dirt 12");
+				context.setScreen(() -> chat ? new net.minecraft.client.gui.screens.ChatScreen("", false)
+						: new net.minecraft.client.gui.screens.inventory.InventoryScreen(net.minecraft.client.Minecraft.getInstance().player));
+				int t = run(2500, 200);
+				int stored = world.getServer().computeOnServer(s -> {
+					int n = 0;
+					if (s.overworld().getBlockEntity(new net.minecraft.core.BlockPos(14, -60, 7)) instanceof net.minecraft.world.Container c) {
+						for (int k = 0; k < c.getContainerSize(); k++) if (c.getItem(k).getItem().toString().endsWith(":dirt")) n += c.getItem(k).getCount();
+					}
+					return n;
+				});
+				check(chat ? "채팅창 켠 채로" : "인벤 켠 채로", stored >= 12 * (i + 1), "상자에 흙 " + stored + ", " + t + "틱, " + state());
+			}
+		} finally {
+			context.runOnClient(mc -> dev.nogadabot.Config.storeAfter = false);
+			close();
+		}
+	}
+
+	/** Mod Menu의 설정 버튼이 설정 화면을 여는지 */
+	private void modMenu() {
+		boolean loaded = net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("modmenu");
+		String shown = context.computeOnClient(mc -> {
+			for (var e : net.fabricmc.loader.api.FabricLoader.getInstance().getEntrypointContainers("modmenu", Object.class)) {
+				if (!e.getProvider().getMetadata().getId().equals("nogadabot")) continue;
+				try {
+					Object factory = e.getEntrypoint().getClass().getMethod("getModConfigScreenFactory").invoke(e.getEntrypoint());
+					var create = Class.forName("com.terraformersmc.modmenu.api.ConfigScreenFactory").getMethods()[0];
+					Object screen = create.invoke(factory, mc.gui.screen());
+					mc.gui.setScreen((net.minecraft.client.gui.screens.Screen) screen);
+					return screen.getClass().getSimpleName();
+				} catch (ReflectiveOperationException x) {
+					return x.toString();
+				}
+			}
+			return "없음";
+		});
+		context.waitTicks(5);
+		context.takeScreenshot("modmenu_settings");
+		check("Mod Menu 설정 버튼", loaded && shown.equals("SettingsScreen"), "Mod Menu 켜짐=" + loaded + ", 화면 " + shown);
+		context.setScreen(() -> null);
+	}
+
+	/** 철 캐면서 다른 광물도 캐고 돌은 버리기 */
+	private void iron() {
+		wild();
+		try {
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.otherOres = true;
+				dev.nogadabot.Config.dropJunk = true;
+			});
+			for (int i = 0; i < 20; i++) at("item replace entity @s container." + (12 + i) + " with minecraft:paper 1");
+			context.waitTicks(5);
+			say("bot mine 철 30");
+			context.waitTicks(300);
+			context.takeScreenshot("iron");
+			int t = run(16000, 400);
+			check("철", health() > 0 && count("raw_iron") >= 30, "철 " + count("raw_iron") + ", 석탄 " + count(":coal") + ", 구리 " + count("raw_copper") + ", 조약돌 " + count("cobblestone") + ", 종이 " + count("paper") + ", " + t + "틱, " + state());
+		} finally {
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.otherOres = false;
+				dev.nogadabot.Config.dropJunk = false;
+			});
+			close();
+		}
+	}
+
+	/** 네더에서 고대잔해 */
+	private void nether() {
+		world = context.worldBuilder().setUseConsistentSettings(false).adjustSettings(c -> {
+			c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL);
+			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
+			c.setSeed(System.getenv().getOrDefault("BOT_SEED", "nogada"));
+		}).create();
+		try {
+			context.waitTicks(100);
+			server("tick rate 60");
+			server("effect give @a resistance 30 4");
+			server("effect give @a fire_resistance 30");
+			server("execute in minecraft:the_nether run tp @a 8.5 60 8.5");
+			context.waitTicks(100);
+			server("execute in minecraft:the_nether run fill 5 58 5 12 63 12 netherrack hollow");
+			server("execute in minecraft:the_nether run fill 6 59 6 11 62 11 air");
+			server("execute in minecraft:the_nether run tp @a 8.5 59 8.5");
+			context.waitTicks(100);
+			kit();
+			server("give @a golden_helmet");
+			server("give @a iron_chestplate");
+			server("give @a iron_leggings");
+			server("give @a cobblestone 64");
+			say("bot home");
+			say("bot mine 고대잔해 3");
+			context.waitTicks(200);
+			context.takeScreenshot("nether");
+			context.getInput().resizeWindow(160, 120);
+			int t = run(14000, 200);
+			check("네더 고대잔해", health() > 0 && count("ancient_debris") >= 3, "잔해 " + count("ancient_debris") + ", " + t + "틱, " + state());
+		} finally {
+			close();
+		}
+	}
+
+	/** 광물 찾아가기, 횃불, 상자에서 곡괭이 챙기기, 전에 판 굴 다시 쓰기, 예약 */
+	private void deep() {
+		open();
+		try {
+			server("tp @a 32 -30 32");
+			for (int y = -60; y <= -32; y += 7) server("fill 2 " + y + " 2 62 " + Math.min(-32, y + 6) + " 62 stone");
+			for (int[] o : new int[][] {{20, -57, 30}, {40, -55, 45}, {12, -50, 12}, {50, -58, 20}}) {
+				server("fill " + o[0] + " " + o[1] + " " + o[2] + " " + (o[0] + 1) + " " + (o[1] + 1) + " " + (o[2]) + " deepslate_diamond_ore");
+			}
+			server("fill 38 -52 40 43 -52 50 lava");
+			kit();
+			server("clear @a diamond_pickaxe");
+			server("give @a iron_pickaxe[damage=170]");
+			server("give @a torch 32");
+			server("setblock 30 -31 34 chest");
+			server("item replace block 30 -31 34 container.3 with diamond_pickaxe");
+			server("item replace block 30 -31 34 container.4 with bread 40");
+			server("tp @a 32.5 -31 32.5 180 0");
+			context.waitTicks(20);
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(30, -31, 34));
+			});
+			say("bot home");
+			say("bot mine 다이아 8");
+			context.waitTicks(200);
+			context.takeScreenshot("deep");
+			int t = run(12000, 400);
+			int torches = blocks(2, -60, 2, 62, -31, 62, "torch");
+			check("광물 찾아가기", count(":diamond") >= 8, "다이아 " + count(":diamond") + ", 횃불 " + torches + "개, 다이아 곡괭이 " + count("diamond_pickaxe") + ", 빵 " + count(":bread") + ", " + t + "틱, " + state());
+			check("횃불", torches >= 2, torches + "개 놓음");
+			check("상자에서 곡괭이 챙기기", count("diamond_pickaxe") >= 1, "다이아 곡괭이 " + count("diamond_pickaxe"));
+			context.waitTicks(200);
+			say("bot mine 다이아 4");
+			t = run(8000, 400);
+			check("전에 판 굴 다시 쓰기", count(":diamond") >= 12, "다이아 " + count(":diamond") + ", " + t + "틱, " + state());
+		} finally {
+			close();
+		}
+	}
+
 	/** 광물을 촘촘히 박은 돌덩이에서, 굴에 드러난 광물을 빠뜨리지 않는지 */
 	private void ores() {
+		dev.nogadabot.Config.findOre = false;
 		world = context.worldBuilder().adjustSettings(c -> c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL)).create();
 		try {
 			context.waitTicks(100);
@@ -334,6 +1022,8 @@ public class BotTest implements FabricClientGameTest {
 	}
 
 	private void natural() {
+		dev.nogadabot.Config.findOre = true;
+		int goal = Integer.parseInt(System.getenv().getOrDefault("BOT_GOAL", "12"));
 		world = context.worldBuilder().setUseConsistentSettings(false).adjustSettings(c -> {
 			c.setGameMode(WorldCreationUiState.SelectedGameMode.SURVIVAL);
 			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
@@ -356,6 +1046,7 @@ public class BotTest implements FabricClientGameTest {
 
 			// 상자: 바로 앞에 놓고 지정
 			kit();
+			at("fill ~1 ~ ~ ~2 ~1 ~ air");
 			at("setblock ~2 ~ ~ chest");
 			context.waitTicks(5);
 			var chest = context.computeOnClient(mc -> mc.player.blockPosition().east(2));
@@ -366,7 +1057,7 @@ public class BotTest implements FabricClientGameTest {
 			// 인벤을 거의 채워서 상자에 넣고 돌아오는 것까지 확인
 			for (int i = 0; i < 20; i++) at("item replace entity @s container." + (12 + i) + " with minecraft:paper 1");
 			context.waitTicks(5);
-			say("bot mine 다이아 3");
+			say("bot mine 다이아 " + goal);
 			context.waitTicks(100);
 			context.takeScreenshot("mine_stairs");
 			int total = 0;
@@ -392,7 +1083,7 @@ public class BotTest implements FabricClientGameTest {
 					for (int i = 0; i < c.getContainerSize(); i++) if (c.getItem(i).getItem().toString().endsWith(":diamond")) k += c.getItem(i).getCount();
 				return k;
 			});
-			check("자연 채굴", health() > 0 && done >= 3, "다이아 " + done + "개, 상자에 " + chestItems + "개, " + total + "틱, " + state());
+			check("자연 채굴", health() > 0 && done >= goal, "다이아 " + done + "개, 상자에 " + chestItems + "개, " + total + "틱, " + state());
 		} finally {
 			context.runOnClient(mc -> Bot.INSTANCE.stop("테스트 끝"));
 			context.waitTicks(2);

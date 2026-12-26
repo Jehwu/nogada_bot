@@ -28,6 +28,12 @@ import net.minecraft.world.phys.Vec3;
 final class Survival {
 	private enum Kind { MELEE, RANGED, CREEPER, BOSS }
 
+	/** 먼저 안 건드리면 안 덤비는 몬스터이고 지금 화나지 않았는지 */
+	static boolean isPeaceful(Entity e) {
+		return e instanceof Mob m && NEUTRAL.contains(BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).getPath())
+				&& !m.isAggressive() && !BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).getPath().endsWith("spider");
+	}
+
 	private record Threat(Mob mob, Kind kind, double dist) {}
 
 	private record Sighting(Vec3 pos, int time) {}
@@ -35,7 +41,7 @@ final class Survival {
 	private static final Set<String> RANGED = Set.of("skeleton", "stray", "bogged", "parched", "pillager", "witch", "blaze");
 	/** 싸우지 않고 도망가는 것들 */
 	private static final Set<String> BOSSES = Set.of("warden", "ravager", "evoker", "vindicator", "illusioner", "piglin_brute",
-			"wither", "elder_guardian", "guardian", "breeze", "hoglin", "zoglin", "creaking", "ghast");
+			"wither", "elder_guardian", "guardian", "breeze", "creaking", "ghast");
 	/** 먼저 건드리지 않으면 안 덤비는 것들 */
 	private static final Set<String> NEUTRAL = Set.of("enderman", "zombified_piglin", "piglin", "spider", "cave_spider");
 
@@ -64,6 +70,7 @@ final class Survival {
 	private float standoffHealth;
 	private Vec3 standoffPos = Vec3.ZERO;
 	private int creeperTime;
+	private int bossTime;
 	private int crowdTime;
 	private int crowdRuns;
 	private boolean crowdRunning;
@@ -125,9 +132,10 @@ final class Survival {
 
 		if (sealing) return sealUp(hp);
 		if (!sealed.isEmpty()) return inside(hp);
+		if (plugAt != null) return plugUp();
 
 		if (near != null) {
-			eating = false;
+			if (!bot.task().holdsGround()) eating = false;
 			resting = 0;
 			watchStandoff(near);
 			Boolean did = react(hp, near);
@@ -179,8 +187,8 @@ final class Survival {
 			if (NEUTRAL.contains(id) && !m.isAggressive() && !(d < 3.5 && p.hurtTime > 0)) continue;
 			// 벽 너머에 있는 건 무시. 방금까지 보였으면 2초 동안 기억
 			if (p.hasLineOfSight(m)) seen.put(m.getId(), clock);
-			// 피가 적거나 코앞까지 오면 무시하던 것도 다시 상대함
-			if (ignored.getOrDefault(m.getId(), 0) > clock && d > 3.5 && p.getHealth() > LOW) continue;
+			// 피가 적거나, 코앞까지 와서 때리면 무시하던 것도 다시 상대함
+			if (ignored.getOrDefault(m.getId(), 0) > clock && !(d <= 3.5 && p.hurtTime > 0) && p.getHealth() > LOW) continue;
 			Integer last = seen.get(m.getId());
 			if (last == null || clock - last > 40) continue;
 			Kind k = m instanceof Creeper ? Kind.CREEPER : BOSSES.contains(id) ? Kind.BOSS : RANGED.contains(id) ? Kind.RANGED : Kind.MELEE;
@@ -189,7 +197,7 @@ final class Survival {
 		}
 		list.sort(Comparator.comparingDouble(Threat::dist));
 		threats = list;
-		if (calm > 300) creeperTime = crowdRuns = 0;
+		if (calm > 300) creeperTime = crowdRuns = bossTime = 0;
 		if (clock % 200 == 0) ignored.values().removeIf(t -> t < clock);
 		sightings.values().removeIf(v -> clock - v.time > 300);
 		if (clock % 200 == 0) seen.values().removeIf(t -> clock - t > 40);
@@ -218,6 +226,15 @@ final class Survival {
 
 	private boolean lastResort(float hp, Threat near) {
 		LocalPlayer p = bot.player();
+		if (Config.logout && near != null && !Inv.isTotem(p.getOffhandItem())) {
+			// 워든은 한 대만 맞아도 죽을 수 있어서 피가 많아도 화난 채 가까이 오면 나감
+			for (Threat t : threats) {
+				if (!(t.mob instanceof net.minecraft.world.entity.monster.warden.Warden w) || t.dist > 8 || w.getClientAngerLevel() < 80) continue;
+				bot.stop("워든이 가까이 와서 서버에서 나갔어요");
+				p.connection.getConnection().disconnect(Component.literal("[노가다 봇] 화난 워든이 가까이 와서 서버에서 나왔어요"));
+				return true;
+			}
+		}
 		if (!Config.logout || hp > CRITICAL || Inv.isTotem(p.getOffhandItem())) return false;
 		if ((near == null || near.dist > 10) && p.hurtTime == 0) return false;
 		if (!sealed.isEmpty() && p.hurtTime == 0) return false;
@@ -294,7 +311,18 @@ final class Survival {
 
 		Threat boss = nearest(Kind.BOSS, 24);
 		if (boss != null && Config.flee) {
+			// 45초 넘게 못 떼어내면 점점 멀리 끌려가기만 하므로 최후의 수단으로 나감
+			if (++bossTime > 900 && Config.logout) {
+				bot.stop(josa(name(boss), "이", "가") + " 계속 쫓아와서 서버에서 나갔어요");
+				p.connection.getConnection().disconnect(Component.literal("[노가다 봇] " + josa(name(boss), "을", "를") + " 못 떼어내서 서버에서 나왔어요"));
+				return true;
+			}
 			if (flee(24)) return busy(name(boss) + "한테서 도망 중", true);
+		}
+
+		if (bot.task().holdsGround() && hp > LOW) {
+			stopMoving();
+			return null;
 		}
 
 		if (Config.creeper) {
@@ -354,7 +382,10 @@ final class Survival {
 	private Boolean ranged(Threat r, Threat near) {
 		LocalPlayer p = bot.player();
 		if (r.dist < 4 && Config.fight) return fight(r, with(name(r)) + " 싸우는 중");
-		boolean drawing = r.mob.isUsingItem() || r.mob.isAggressive();
+		// 마녀는 활 쏘는 몬스터와 달리 공격 중인지 표시가 없고, 물약은 방패로 못 막음
+		boolean witch = r.mob.getType().toString().contains("witch");
+		boolean drawing = r.mob.isUsingItem() || r.mob.isAggressive() || witch;
+		if (witch && Config.fight && r.dist < 12) return fight(r, with(name(r)) + " 싸우는 중");
 		if (bot.inv.hasShield()) {
 			// 활을 당기면 막고, 아니면 다가가서 싸움
 			if (r.mob.isUsingItem() && r.mob.getTicksUsingItem() > 6 || p.isBlocking() && blockTimer > 0) {
@@ -406,15 +437,20 @@ final class Survival {
 			walker.tick();
 			return busy("벽 뒤로 숨으러 가는 중", true);
 		}
-		if (Config.fight && r.dist < 10) return fight(r, name(r) + "한테 다가가는 중");
+		// 숨을 곳이 없으면 등 보이고 도망가는 것보다 다가가서 잡는 게 안전함
+		if (Config.fight) return fight(r, name(r) + "한테 다가가는 중");
 		if (Config.flee && flee(18)) return busy(name(r) + "한테서 도망 중", true);
 		return null;
 	}
 
-	/** 받침에 맞춰 와/과 */
-	private static String with(String n) {
+	/** 받침이 있으면 앞의 것, 없으면 뒤의 것을 붙임 */
+	private static String josa(String n, String closed, String open) {
 		char c = n.charAt(n.length() - 1);
-		return n + (c >= '가' && c <= '힣' && (c - '가') % 28 != 0 ? "과" : "와");
+		return n + (c >= '가' && c <= '힣' && (c - '가') % 28 != 0 ? closed : open);
+	}
+
+	private static String with(String n) {
+		return josa(n, "과", "와");
 	}
 
 	private static String name(Threat t) {
@@ -497,16 +533,18 @@ final class Survival {
 			fleeing = false;
 			hiding = false;
 		}
-		int w = bot.inv.weapon();
+		int w = bot.inv.weapon(t.mob);
 		if (w >= 0) bot.inv.hold(w);
 		Vec3 mob = t.mob.position();
 		double h = t.mob.getBoundingBox().maxY - t.mob.getBoundingBox().minY;
-		bot.look.at(mob.add(0, Math.min(h * 0.7, 1.5), 0));
+		Vec3 seen = bot.hands.hittable(t.mob);
+		bot.look.at(seen != null ? seen : mob.add(0, Math.min(h * 0.7, 1.5), 0));
 		bot.hands.attack(t.mob);
 		// 거리 조절: 앞이 안전할 때만 다가가고, 너무 붙으면 물러남
 		double flat = Math.hypot(mob.x - p.getX(), mob.z - p.getZ());
 		boolean straight = !p.horizontalCollision && Math.abs(mob.y - p.getY()) < 1.5 && safeToward(mob.x - p.getX(), mob.z - p.getZ());
-		if (flat > 2.6 && t.dist < 16 && (chasing && walker.active() || !straight)) {
+		// 바로 옆이라도 벽이나 모서리에 막혀서 못 때리면 때릴 수 있는 자리로 옮김
+		if (t.dist < 18 && (flat > 2.6 ? chasing && walker.active() || !straight : seen == null)) {
 			chase(t);
 			return busy(what, true);
 		}
@@ -514,7 +552,7 @@ final class Survival {
 			chasing = false;
 			walker.stop();
 		}
-		if (flat > 2.6 && t.dist < 16) {
+		if (flat > 2.6 && t.dist < 18) {
 			bot.input.forward = true;
 		} else if (flat < 1.6 && safeToward(p.getX() - mob.x, p.getZ() - mob.z)) {
 			bot.input.back = true;
@@ -528,14 +566,90 @@ final class Survival {
 			chasing = true;
 			chaseTimer = 0;
 			Vec3 m = t.mob.position();
-			P cell = new P((int) Math.floor(m.x), (int) Math.floor(m.y + 0.01), (int) Math.floor(m.z));
-			walker.go(Goal.near(cell, 1.8), bot.grid, false, 3, 1500, null);
+			double middle = (t.mob.getBoundingBox().minY + t.mob.getBoundingBox().maxY) / 2;
+			walker.go(Goal.strike(bot.grid, m.x, middle, m.z), bot.grid, false, 3, 1500, null);
 			walker.fast();
 		}
 		if (walker.tick() == Walker.State.FAIL) {
 			chasing = false;
 			ignore(t);
+			startPlug(t);
 		}
+	}
+
+	// ───────── 못 닿는 몬스터 쪽 구멍 막기 ─────────
+
+	private P plugAt;
+	private Mob plugFor;
+	private int plugTimer;
+	private int plugCount;
+	/** 몬스터마다 두 번까지만 */
+	private final Map<Integer, Integer> plugged = new HashMap<>();
+
+	/** 굴에서 못 닿는 몬스터가 이쪽을 보고 있으면, 그 사이 구멍을 돌로 막음 */
+	private void startPlug(Threat t) {
+		if (!Config.seal || t.dist > 16 || !bot.player().onGround() || bot.inv.count(Inv::isFiller) < 4) return;
+		// 머리 위가 막힌 굴 안에서만
+		if ((bot.grid.at(bot.here().add(0, 2, 0)) & Grid.OPEN) != 0) return;
+		if (plugged.merge(t.mob.getId(), 1, Integer::sum) > 2) return;
+		P at = plugCell(t.mob);
+		if (at == null) return;
+		plugAt = at;
+		plugFor = t.mob;
+		plugTimer = plugCount = 0;
+	}
+
+	/** 몬스터가 보이는 쪽으로 처음 나오는 빈칸. 가려져 있으면 null */
+	private P plugCell(Mob mob) {
+		Vec3 eye = bot.player().getEyePosition();
+		P h = bot.here();
+		var box = mob.getBoundingBox();
+		for (double k : new double[] {0.85, 0.5, 0.15}) {
+			Vec3 to = new Vec3(box.getCenter().x, box.minY + (box.maxY - box.minY) * k, box.getCenter().z);
+			if (!bot.hands.clear(to)) continue;
+			Vec3 step = to.subtract(eye).normalize().scale(0.1);
+			Vec3 at = eye;
+			for (int i = 0; i < 36; i++) {
+				at = at.add(step);
+				P c = new P((int) Math.floor(at.x), (int) Math.floor(at.y), (int) Math.floor(at.z));
+				if (c.x() == h.x() && c.z() == h.z() && c.y() >= h.y() && c.y() <= h.y() + 1) continue;
+				if ((bot.grid.at(c) & Grid.OPEN) == 0) break;
+				if (support(c) != null) return c;
+			}
+		}
+		return null;
+	}
+
+	/** 그 칸에 놓을 때 우클릭할 옆 블록의 방향 */
+	private Direction support(P c) {
+		for (Direction d : Direction.values()) {
+			P n = c.add(d.getStepX(), d.getStepY(), d.getStepZ());
+			if ((bot.grid.at(n) & Grid.FLOOR) == 0) continue;
+			Vec3 face = new Vec3(c.x() + 0.5 + d.getStepX() * 0.48, c.y() + 0.5 + d.getStepY() * 0.48, c.z() + 0.5 + d.getStepZ() * 0.48);
+			if (bot.hands.clear(face)) return d;
+		}
+		return null;
+	}
+
+	private boolean plugUp() {
+		if (plugFor.isAlive() && (bot.grid.at(plugAt) & Grid.OPEN) == 0) {
+			bot.grid.placed(plugAt);
+			plugAt = ++plugCount < 5 ? plugCell(plugFor) : null;
+		}
+		int s = bot.inv.find(Inv::isFiller);
+		if (plugAt == null || !plugFor.isAlive() || s < 0 || ++plugTimer > 80) {
+			plugAt = null;
+			return true;
+		}
+		if (!bot.inv.hold(s)) return busy("구멍 막는 중", true);
+		Direction d = support(plugAt);
+		if (d == null) {
+			plugAt = null;
+			return true;
+		}
+		Vec3 face = new Vec3(plugAt.x() + 0.5 + d.getStepX() * 0.5, plugAt.y() + 0.5 + d.getStepY() * 0.5, plugAt.z() + 0.5 + d.getStepZ() * 0.5);
+		bot.hands.click(plugAt.add(d.getStepX(), d.getStepY(), d.getStepZ()), face, d.getOpposite());
+		return busy("구멍 막는 중", true);
 	}
 
 	/** 그 방향으로 한 걸음이 안전한지 (낭떠러지, 용암 아님) */
@@ -618,7 +732,10 @@ final class Survival {
 		P c = open.get(0);
 		// 바닥(또는 방금 놓은 블록) 윗면을 우클릭해서 놓음
 		Vec3 top = new Vec3(c.x() + 0.5, c.y(), c.z() + 0.5);
-		if (bot.hands.click(c.add(0, -1, 0), top, Direction.UP) && !sealed.contains(c)) sealed.add(c);
+		if (bot.hands.click(c.add(0, -1, 0), top, Direction.UP) && !sealed.contains(c)) {
+			sealed.add(c);
+			bot.grid.placed(c);
+		}
 		return busy("굴 입구 막는 중", true);
 	}
 
@@ -680,7 +797,8 @@ final class Survival {
 
 	private boolean recover(float hp, Threat near) {
 		LocalPlayer p = bot.player();
-		if (near != null && near.dist < 14) return false;
+		if (Config.armor && clock % 40 == 1 && calm > 20) bot.inv.wearArmor();
+		if (near != null && near.dist < 14 && !(bot.task().holdsGround() && (eating || p.getFoodData().getFoodLevel() <= 14))) return false;
 		int level = p.getFoodData().getFoodLevel();
 		if (eating && p.isUsingItem()) {
 			bot.hands.use(InteractionHand.MAIN_HAND);
@@ -688,7 +806,7 @@ final class Survival {
 		}
 		eating = false;
 		boolean hungry = level <= 14 || p.getHealth() < p.getMaxHealth() - 3 && level < 20;
-		if (hungry && calm > 20 && p.onGround() && eat(p.getHealth() <= LOW)) return busy("먹는 중", false);
+		if (hungry && (calm > 20 || bot.task().holdsGround()) && p.onGround() && eat(p.getHealth() <= LOW)) return busy("먹는 중", false);
 		// 피가 적으면 안전할 때 회복부터
 		if (hp <= 10 || resting > 0 && hp < HEALED) {
 			if (Config.seal && calm > 5 && canSeal()) return startSeal();

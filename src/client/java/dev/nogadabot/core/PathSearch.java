@@ -161,6 +161,7 @@ public final class PathSearch {
 
 	private void link(Node from, int x, int y, int z, double cost) {
 		if (dig && undermines(from, x, y, z)) return;
+		if (from.y != y && (g.at(x, y - 1, z) & Grid.FARM) != 0) return;
 		int feet = g.at(x, y, z);
 		if ((feet & Grid.WATER) != 0) cost += (g.at(x, y + 1, z) & Grid.WATER) != 0 ? 8 : 2;
 		if (hurtBeside(x, y, z)) cost += 6;
