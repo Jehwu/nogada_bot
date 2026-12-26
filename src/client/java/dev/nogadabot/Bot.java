@@ -105,6 +105,14 @@ public final class Bot {
 		world = level();
 		grid = new McGrid(world);
 		survival = new Survival(this);
+		watchFarm();
+	}
+
+	/** 밭은 농사할 때와 이미 밭 위에 서 있을 때만 밟고 지나감 */
+	private void watchFarm() {
+		LocalPlayer p = player();
+		grid.walkOnFarm = task instanceof FarmTask
+				|| (grid.at((int) Math.floor(p.getX()), (int) Math.floor(p.getY() - 0.1), (int) Math.floor(p.getZ())) & Grid.FARM) != 0;
 	}
 
 	void start(Task t, Job job) {
@@ -254,6 +262,7 @@ public final class Bot {
 		// 게임이 갑자기 꺼져도 이어서 할 수 있게
 		if (++ticks % 1200 == 0) Jobs.remember(job, task.done());
 		grid.refresh();
+		watchFarm();
 		look.begin();
 		hands.begin();
 		inv.tick();
