@@ -417,7 +417,8 @@ final class Survival {
 			walker.tick();
 			return busy("벽 뒤로 숨으러 가는 중", true);
 		}
-		if (Config.fight && r.dist < 10) return fight(r, name(r) + "한테 다가가는 중");
+		// 숨을 곳이 없으면 등 보이고 도망가는 것보다 다가가서 잡는 게 안전함
+		if (Config.fight) return fight(r, name(r) + "한테 다가가는 중");
 		if (Config.flee && flee(18)) return busy(name(r) + "한테서 도망 중", true);
 		return null;
 	}
@@ -517,7 +518,7 @@ final class Survival {
 		// 거리 조절: 앞이 안전할 때만 다가가고, 너무 붙으면 물러남
 		double flat = Math.hypot(mob.x - p.getX(), mob.z - p.getZ());
 		boolean straight = !p.horizontalCollision && Math.abs(mob.y - p.getY()) < 1.5 && safeToward(mob.x - p.getX(), mob.z - p.getZ());
-		if (flat > 2.6 && t.dist < 16 && (chasing && walker.active() || !straight)) {
+		if (flat > 2.6 && t.dist < 18 && (chasing && walker.active() || !straight)) {
 			chase(t);
 			return busy(what, true);
 		}
@@ -525,7 +526,7 @@ final class Survival {
 			chasing = false;
 			walker.stop();
 		}
-		if (flat > 2.6 && t.dist < 16) {
+		if (flat > 2.6 && t.dist < 18) {
 			bot.input.forward = true;
 		} else if (flat < 1.6 && safeToward(p.getX() - mob.x, p.getZ() - mob.z)) {
 			bot.input.back = true;

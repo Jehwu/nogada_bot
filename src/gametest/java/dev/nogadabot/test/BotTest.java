@@ -28,7 +28,7 @@ public class BotTest implements FabricClientGameTest {
 		});
 		if (only.contains("flat")) flat();
 		if (only.contains("feat")) features();
-		if (only.contains("more")) more();
+		if (only.contains("extra")) more();
 		if (only.contains("deep")) deep();
 		if (only.contains("ore")) ores();
 		if (only.contains("natural")) natural();
@@ -412,8 +412,8 @@ public class BotTest implements FabricClientGameTest {
 			server("fill 10 -61 11 16 -61 11 water");
 			for (int y = -60; y <= -58; y++) server("fill 10 " + y + " 10 16 " + y + " 10 sugar_cane");
 			server("setblock 12 -61 15 farmland[moisture=7]");
-			server("setblock 12 -60 15 attached_pumpkin_stem[facing=east]");
 			server("setblock 13 -60 15 pumpkin");
+			server("setblock 12 -60 15 attached_pumpkin_stem[facing=east]");
 			server("setblock 16 -60 15 pumpkin");
 			server("tp @a 13.5 -60 7.5 0 0");
 			context.waitTicks(10);
@@ -439,13 +439,16 @@ public class BotTest implements FabricClientGameTest {
 
 			kit();
 			server("time set midnight");
-			// 타워처럼: 앞에 반 칸 틈이 있는 벽 뒤에 좀비
-			server("fill 48 -60 28 52 -57 32 stone hollow");
-			server("fill 50 -60 28 50 -60 28 air");
-			server("tp @a 50.5 -60 26.5 0 0");
+			// 타워처럼: 눈높이에 한 칸 틈이 있는 벽 뒤 1x1 칸에 좀비
+			server("fill 49 -60 28 51 -56 30 stone");
+			server("fill 50 -59 29 50 -57 29 air");
+			server("setblock 50 -59 28 air");
+			server("tp @a 50.5 -60 26.9 0 0");
 			context.waitTicks(10);
 			say("bot hunt 4");
-			for (int i = 0; i < 4; i++) server("summon zombie 50.5 -60 30.5 {PersistenceRequired:1b}");
+			for (int i = 0; i < 4; i++) server("summon zombie 50.5 -59 29.5 {PersistenceRequired:1b}");
+			context.waitTicks(30);
+			context.takeScreenshot("hunt");
 			t = run(2500, 200);
 			check("사냥", health() > 0 && !context.computeOnClient(mc -> Bot.INSTANCE.active()), t + "틱, " + state());
 		} finally {

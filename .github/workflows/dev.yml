@@ -29,7 +29,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: more, test: more, seed: "1" }
+          - { name: flat, test: flat, seed: "1" }
+          - { name: extra, test: extra, seed: "1" }
+          - { name: nat1, test: natural, seed: "777" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5
