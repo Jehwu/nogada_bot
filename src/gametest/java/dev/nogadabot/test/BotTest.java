@@ -1148,6 +1148,7 @@ public class BotTest implements FabricClientGameTest {
 			server("fill 0 -60 4 0 -59 4 air");
 			server("setblock 0 -60 3 lectern[facing=north]");
 			server("setblock 0 -59 3 air");
+			server("fill 0 -58 3 0 -58 4 glass");
 			server("summon villager 0.5 -60 4.5 {Tags:[\"a\"]}");
 			server("tp @a 0.5 -60 1.5 0 30");
 			context.waitTicks(40);
@@ -1166,6 +1167,10 @@ public class BotTest implements FabricClientGameTest {
 			context.runOnClient(mc -> dev.nogadabot.Config.wishes = "mending=1,efficiency=1,unbreaking=1,fortune=1,sharpness=1,protection=1");
 			context.setScreen(() -> null);
 			context.runOnClient(mc -> mc.gui.setScreen(new dev.nogadabot.MenuScreen()));
+			context.waitTicks(5);
+			double scale = context.computeOnClient(mc -> mc.getWindow().getWidth() / (double) mc.gui.screen().width);
+			int[] c = context.computeOnClient(mc -> new int[] {(mc.gui.screen().width - 220) / 2 + 11 + 9 * 18 + 9, Math.max(0, (mc.gui.screen().height - 220) / 2) + 10 + 36 + 9});
+			clickAt(c[0], c[1], scale);
 			context.waitTicks(5);
 			context.takeScreenshot("trade_menu");
 			context.setScreen(() -> null);

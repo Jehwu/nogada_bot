@@ -121,7 +121,7 @@ final class TradeTask implements Task {
 			v = x;
 		}
 		if (v == null) {
-			bot.say(why != null ? why : "독서대 옆에 주민이 없어요");
+			bot.say(why != null ? why : "독서대 옆에 주민이 없어요. 주민을 가둬 두고 바로 옆에 독서대를 놓아 주세요");
 			return null;
 		}
 		TradeTask t = new TradeTask(bot, at, v);

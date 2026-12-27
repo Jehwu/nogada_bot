@@ -116,7 +116,7 @@ public class EnchantScreen extends Screen {
 
 	@Override
 	public boolean mouseClicked(MouseButtonEvent e, boolean doubleClick) {
-		if (e.button() == 1) {
+		if (!e.isLeftMouse()) {
 			for (int i = 0; i < columns * ROWS && first() + i < all.size(); i++) {
 				if (e.x() < cellX(i) || e.x() >= cellX(i) + CELL - 2 || e.y() < cellY(i) || e.y() >= cellY(i) + ROW) continue;
 				Holder<Enchantment> h = all.get(first() + i);
