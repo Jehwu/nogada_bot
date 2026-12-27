@@ -312,7 +312,7 @@ final class WoodTask implements Task {
 				@Override
 				public boolean done(int x, int y, int z) {
 					if ((bot.grid.at(x, y, z) & Grid.WATER) != 0) return false;
-					for (P l : logs) if (Sight.canReach(this::throughLeaves, x + 0.5, y + 1.62, z + 0.5, l, REACH)) return true;
+					for (P l : logs) if (Sight.canReach(WoodTask.this::throughLeaves, x + 0.5, y + 1.62, z + 0.5, l, REACH)) return true;
 					return false;
 				}
 
