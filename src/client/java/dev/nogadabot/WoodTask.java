@@ -3,8 +3,10 @@ package dev.nogadabot;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 
 import dev.nogadabot.core.Goal;
@@ -16,18 +18,24 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.chunk.LevelChunk;
 import net.minecraft.world.level.chunk.LevelChunkSection;
 import net.minecraft.world.level.chunk.status.ChunkStatus;
+import net.minecraft.world.phys.Vec3;
 
-/** 벌목: 땅에 선 채로 손이 닿는 원목만 캠 */
+/** 벌목: 땅에 선 채로 손이 닿는 원목을 캠. 가리거나 길을 막는 자연 나뭇잎은 부숨 */
 final class WoodTask implements Task {
 	private enum Step { FIND, GO, CUT, PICKUP, CHEST }
 
 	private static final double REACH = 4.3;
+	/** 나무 하나에서 부수는 나뭇잎 수 */
+	private static final int MAX_LEAVES = 400;
+	/** 이 거리 안에 떨어진 원목은 다 주우러 감 */
+	private static final int GATHER = 20;
 
 	private final Bot bot;
 	private final int total;
@@ -45,10 +53,19 @@ final class WoodTask implements Task {
 	/** 도끼가 없어서 상자에 가지러 가는 중 */
 	private boolean needAxe;
 	private int cutTrips;
-	/** 나뭇잎에 가려서 손이 안 닿는 낮은 나무: 가리는 잎만 치우고 캠 */
-	private boolean clearLeaves;
 	private int leavesCut;
 	private P leaf;
+	/** 한 그루라도 캤는지 */
+	private boolean cutAny;
+	private int pickTicks;
+	/** 나뭇잎 위에 걸려 있는 원목과 그 자리 */
+	private ItemEntity hanging;
+	private Vec3 hungAt;
+	private boolean underIt;
+	private int hangTicks;
+	private final Map<Integer, Vec3> hangSkip = new HashMap<>();
+	/** 나뭇잎만 뚫고 지나갈 수 있는 길 */
+	private final Grid leafy = this::leafy;
 
 	WoodTask(Bot bot, int total) {
 		this.bot = bot;
@@ -56,7 +73,11 @@ final class WoodTask implements Task {
 		this.startCount = bot.inv.count(WoodTask::isLog);
 		this.walker = new Walker(bot);
 		this.chest = new ChestRun(bot, WoodTask::isLog, WoodTask::isAxe);
-		this.pickup = new Pickup(bot, WoodTask::isLog, false);
+		this.pickup = new Pickup(bot, WoodTask::isLog, true);
+		pickup.grid = leafy;
+		pickup.drop = 3;
+		pickup.radius = GATHER;
+		pickup.patience = 400;
 		this.hadAxe = bot.inv.find(s -> Inv.usable(s) && isAxe(s)) >= 0;
 		bot.grid.logsAreFloor = false;
 	}
@@ -112,6 +133,8 @@ final class WoodTask implements Task {
 		going = false;
 		walker.stop();
 		pickup.reset();
+		leaf = null;
+		hanging = null;
 		if (step == Step.CHEST) chest.resume();
 		else if (step == Step.CUT) step = Step.GO;
 	}
@@ -133,16 +156,18 @@ final class WoodTask implements Task {
 
 	@Override
 	public void tick() {
-		if (step != Step.CHEST && step != Step.PICKUP && full()) {
-			bot.complete("벌목 끝! 원목 " + done() + "개");
-			return;
-		}
+		// 다 채웠어도 캐던 나무가 조금 남았으면 마저 캐고, 바닥에 남은 원목은 줍고 끝냄
+		if (step != Step.CHEST && step != Step.PICKUP && full() && (step == Step.FIND || remaining().size() > 16 || remaining().isEmpty())) collect();
 		switch (step) {
 			case FIND -> find();
 			case GO -> go();
 			case CUT -> cut();
 			case PICKUP -> {
-				if (!pickup.tick()) return;
+				if (bot.inv.freeSlots() == 0 && !full()) {
+					fullInventory();
+					return;
+				}
+				if (++pickTicks < 3600 && (hanging == null && !pickup.tick() || freeHanging())) return;
 				if (full()) {
 					bot.complete("벌목 끝! 원목 " + done() + "개");
 				} else if (bot.inv.freeSlots() <= 1) {
@@ -185,12 +210,24 @@ final class WoodTask implements Task {
 
 	// ───────── 나무 찾기 ─────────
 
+	private void collect() {
+		leaf = null;
+		hanging = null;
+		pickTicks = 0;
+		pickup.reset();
+		to(Step.PICKUP);
+	}
+
 	private void find() {
+		// 지나온 나무에서 나중에 떨어진 원목이 있으면 먼저 주움
+		if (cutAny && (pickup.near() || nextHanging() != null)) {
+			collect();
+			return;
+		}
 		for (int radius : new int[] {2, 5}) {
 			tree = nearestTree(radius);
 			if (!tree.isEmpty()) {
 				cutTrips = 0;
-				clearLeaves = false;
 				leavesCut = 0;
 				leaf = null;
 				to(Step.GO);
@@ -292,18 +329,17 @@ final class WoodTask implements Task {
 	private void go() {
 		if (!going) {
 			List<P> logs = remaining();
-			if (logs.isEmpty() || cutTrips >= 6) {
+			if (logs.isEmpty() || cutTrips >= 12) {
 				giveUpTree();
 				return;
 			}
 			going = true;
-			Grid sight = clearLeaves ? this::throughLeaves : bot.grid;
 			P base = logs.stream().min(Comparator.comparingInt(P::y)).get();
 			walker.go(new Goal() {
 				@Override
 				public boolean done(int x, int y, int z) {
 					if ((bot.grid.at(x, y, z) & Grid.WATER) != 0) return false;
-					for (P l : logs) if (Sight.canReach(sight, x + 0.5, y + 1.62, z + 0.5, l, REACH)) return true;
+					for (P l : logs) if (Sight.canReach(WoodTask.this::throughLeaves, x + 0.5, y + 1.62, z + 0.5, l, REACH)) return true;
 					return false;
 				}
 
@@ -311,21 +347,14 @@ final class WoodTask implements Task {
 				public double left(int x, int y, int z) {
 					return Math.max(0, Goal.octile(x - base.x(), z - base.z()) + 0.6 * Math.abs(y - base.y()) - 9);
 				}
-			}, bot.grid, false, 3, cutTrips == 0 ? 15000 : 1500, bot.avoid());
+			}, leafy, true, 3, cutTrips == 0 ? 15000 : 1500, bot.avoid());
 		}
 		switch (walker.tick()) {
 			case DONE -> {
 				cutTrips++;
 				to(Step.CUT);
 			}
-			case FAIL -> {
-				if (cutTrips == 0 && !clearLeaves) {
-					clearLeaves = true;
-					going = false;
-				} else {
-					giveUpTree();
-				}
-			}
+			case FAIL -> giveUpTree();
 			default -> { }
 		}
 	}
@@ -335,6 +364,11 @@ final class WoodTask implements Task {
 		return s.getBlock() instanceof LeavesBlock && !s.getValue(LeavesBlock.PERSISTENT);
 	}
 
+	private int leafy(int x, int y, int z) {
+		int f = bot.grid.at(x, y, z) & ~Grid.DIG;
+		return (f & Grid.OPEN) == 0 && naturalLeaf(new P(x, y, z)) ? f | Grid.DIG : f;
+	}
+
 	private int throughLeaves(int x, int y, int z) {
 		int f = bot.grid.at(x, y, z);
 		return (f & Grid.OPEN) == 0 && naturalLeaf(new P(x, y, z)) ? f | Grid.OPEN : f;
@@ -342,7 +376,7 @@ final class WoodTask implements Task {
 
 	/** 원목을 가리는 나뭇잎 하나. 없거나 너무 많이 치웠으면 null */
 	private P leafInFront(List<P> logs) {
-		if (!clearLeaves || leavesCut >= 10) return null;
+		if (leavesCut >= MAX_LEAVES) return null;
 		var eye = bot.player().getEyePosition();
 		for (P l : logs) {
 			if (!Sight.canReach(this::throughLeaves, eye.x, eye.y, eye.z, l, REACH)) continue;
@@ -352,10 +386,103 @@ final class WoodTask implements Task {
 		return null;
 	}
 
+	/** 떨어진 원목을 받치고 있는 나뭇잎. 땅에 닿아 있으면 null */
+	private P leafUnder(ItemEntity item) {
+		P found = null;
+		int y = (int) Math.floor(item.getY() - 0.1);
+		for (double dx : new double[] {0, -0.12, 0.12}) {
+			for (double dz : new double[] {0, -0.12, 0.12}) {
+				P p = new P((int) Math.floor(item.getX() + dx), y, (int) Math.floor(item.getZ() + dz));
+				if ((bot.grid.at(p) & Grid.OPEN) != 0) continue;
+				if (!naturalLeaf(p)) return null;
+				if (found == null) found = p;
+			}
+		}
+		return found;
+	}
+
+	/** 나뭇잎 위에 걸린 원목 중 가장 가까운 것 */
+	private ItemEntity nextHanging() {
+		ItemEntity best = null;
+		double bestD = GATHER * GATHER;
+		for (var e : bot.level().entitiesForRendering()) {
+			if (!(e instanceof ItemEntity item) || !item.isAlive() || !isLog(item.getItem()) || !item.onGround()) continue;
+			Vec3 gaveUp = hangSkip.get(e.getId());
+			double d = e.distanceToSqr(bot.player());
+			if (d >= bestD || gaveUp != null && gaveUp.distanceToSqr(e.position()) < 0.5 || leafUnder(item) == null) continue;
+			bestD = d;
+			best = item;
+		}
+		return best;
+	}
+
+	/** 걸린 원목 아래 나뭇잎을 부숴서 떨어뜨림. 하는 중이면 true */
+	private boolean freeHanging() {
+		if (hanging == null) {
+			hanging = nextHanging();
+			if (hanging == null) return false;
+			hungAt = hanging.position();
+			hangTicks = 0;
+			underIt = false;
+			leaf = null;
+			P on = leafUnder(hanging);
+			walker.go(new Goal() {
+				@Override
+				public boolean done(int x, int y, int z) {
+					return (bot.grid.at(x, y, z) & Grid.WATER) == 0 && Sight.canReach(WoodTask.this::throughLeaves, x + 0.5, y + 1.62, z + 0.5, on, REACH);
+				}
+
+				@Override
+				public double left(int x, int y, int z) {
+					return Math.max(0, Goal.octile(x - on.x(), z - on.z()) - 5);
+				}
+			}, leafy, true, 3, 4000, bot.avoid());
+		}
+		P on = hanging.isAlive() ? leafUnder(hanging) : null;
+		if (on == null || hanging.position().distanceToSqr(hungAt) > 0.3) {
+			// 떨어졌으니 주우러
+			hanging = null;
+			walker.stop();
+			pickup.reset();
+			return true;
+		}
+		if (++hangTicks > 400) return skipHanging();
+		if (!underIt) {
+			switch (walker.tick()) {
+				case DONE -> underIt = true;
+				case FAIL -> {
+					return skipHanging();
+				}
+				default -> { }
+			}
+			return true;
+		}
+		if (leaf == null) {
+			leaf = bot.hands.visible(on) != null ? on : bot.hands.inFront(on);
+			if (leaf == null || !naturalLeaf(leaf) || bot.hands.visible(leaf) == null) return skipHanging();
+		}
+		switch (bot.hands.dig(leaf)) {
+			case DONE -> leaf = null;
+			case FAIL, NO_TOOL -> {
+				return skipHanging();
+			}
+			default -> { }
+		}
+		return true;
+	}
+
+	private boolean skipHanging() {
+		hangSkip.put(hanging.getId(), hungAt);
+		hanging = null;
+		leaf = null;
+		walker.stop();
+		return true;
+	}
+
 	private void giveUpTree() {
 		skip.addAll(tree);
-		pickup.reset();
-		to(cutTrips == 0 ? Step.FIND : Step.PICKUP);
+		if (cutTrips == 0) to(Step.FIND);
+		else collect();
 	}
 
 	private P cutting;
@@ -399,7 +526,10 @@ final class WoodTask implements Task {
 				skip.add(cutting);
 				cutting = null;
 			}
-			case DONE -> cutting = null;
+			case DONE -> {
+				cutting = null;
+				cutAny = true;
+			}
 			default -> { }
 		}
 	}

@@ -40,7 +40,9 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("emerald")) emerald();
 		if (only.contains("plug")) plug();
 		if (only.contains("screen")) screens();
+		if (only.contains("leafy")) leafy();
 		if (only.contains("trade")) trade();
+		if (only.contains("woods")) woods();
 		if (only.contains("modmenu")) modMenu();
 		if (only.contains("iron")) iron();
 		if (only.contains("nether")) nether();
@@ -1137,6 +1139,40 @@ public class BotTest implements FabricClientGameTest {
 		}
 	}
 
+	/** 잎이 땅까지 덮은 나무와 잎으로 막힌 길 */
+	private void leafy() {
+		open();
+		try {
+			kit();
+			server("tp @a 0.5 -60 0.5 0 0");
+			// 잎으로 꽉 막힌 돌담 통로 너머에 잎에 파묻힌 나무
+			server("fill -3 -60 3 3 -58 5 bricks");
+			server("fill -20 -60 -3 -3 -58 3 bricks hollow");
+			server("fill -3 -60 -3 3 -58 -3 bricks");
+			server("fill 3 -60 -3 3 -58 3 bricks");
+			server("fill -3 -60 -3 -3 -58 3 bricks");
+			server("fill 0 -60 3 0 -59 5 air");
+			server("fill 0 -60 5 0 -59 8 oak_leaves[persistent=false,distance=2]");
+			server("fill -3 -60 8 3 -56 14 oak_leaves[persistent=false,distance=2]");
+			server("fill 0 -60 11 0 -55 11 oak_log");
+			// 사람이 놓은 잎 울타리는 그대로
+			server("fill 6 -60 6 12 -59 6 oak_leaves[persistent=true]");
+			context.waitTicks(10);
+			context.takeScreenshot("leafy");
+			say("bot wood 6");
+			int t = run(3000, 200);
+			int hedge = world.getServer().computeOnServer(s -> {
+				int n = 0;
+				for (int x = 6; x <= 12; x++) for (int y = -60; y <= -59; y++) if (!s.overworld().getBlockState(new net.minecraft.core.BlockPos(x, y, 6)).isAir()) n++;
+				return n;
+			});
+			context.takeScreenshot("leafy_done");
+			check("잎에 파묻힌 나무", count("_log") >= 6 && hedge == 14, "원목 " + count("_log") + "개, 사람이 놓은 잎 " + hedge + "/14, " + t + "틱, " + state());
+		} finally {
+			world.close();
+		}
+	}
+
 	/** 주민작: 진짜 주민한테서 원하는 인챈트가 나올 때까지 */
 	private void trade() {
 		open();
@@ -1206,6 +1242,81 @@ public class BotTest implements FabricClientGameTest {
 			check("독서대 없으면 안내", context.computeOnClient(mc -> !Bot.INSTANCE.active()), state());
 		} finally {
 			world.close();
+		}
+	}
+
+	/** 숲마다 벌목하고 바닥이나 나뭇잎 위에 원목을 얼마나 흘리는지 */
+	private void woods() {
+		wild();
+		try {
+			server("gamerule spawn_mobs false");
+			server("tick rate " + (LAG > 0 ? 20 : 40));
+			lag();
+			context.runOnClient(mc -> dev.nogadabot.Config.homeAfter = false);
+			for (String biome : new String[] {"forest", "dark_forest", "taiga"}) {
+				var at = world.getServer().computeOnServer(s -> {
+					var key = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BIOME, net.minecraft.resources.Identifier.withDefaultNamespace(biome));
+					var r = s.overworld().findClosestBiome3d(b -> b.is(key), new net.minecraft.core.BlockPos(0, 90, 0), 6400, 32, 64);
+					return r == null ? null : r.getFirst();
+				});
+				if (at == null) {
+					log(biome + " 없음");
+					continue;
+				}
+				server("effect give @a resistance 40 4 true");
+				server("tp @a " + at.getX() + " 200 " + at.getZ());
+				context.waitTicks(200);
+				server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
+				context.waitTicks(30);
+				kit();
+				say("bot wood 48");
+				int t = run(9000, 600);
+				int left = world.getServer().computeOnServer(s -> {
+					int n = 0;
+					for (var e : s.overworld().getAllEntities()) {
+						if (e instanceof net.minecraft.world.entity.item.ItemEntity i && i.getItem().getItem().toString().endsWith("_log")) {
+							n += i.getItem().getCount();
+							log("  흘림 " + i.getItem().getCount() + "개 " + i.blockPosition().toShortString() + " 아래 " + s.overworld().getBlockState(i.blockPosition().below()).getBlock());
+						}
+					}
+					return n;
+				});
+				// 밑동이 없어서 떠 있는 원목
+				int floating = world.getServer().computeOnServer(s -> {
+					var l = s.overworld();
+					var me = s.getPlayerList().getPlayers().get(0).blockPosition();
+					var seen = new java.util.HashSet<net.minecraft.core.BlockPos>();
+					int n = 0;
+					for (var b : net.minecraft.core.BlockPos.betweenClosed(me.offset(-40, -20, -40), me.offset(40, 35, 40))) {
+						if (seen.contains(b) || !l.getBlockState(b).is(net.minecraft.tags.BlockTags.LOGS)) continue;
+						var q = new java.util.ArrayDeque<net.minecraft.core.BlockPos>();
+						var c = new ArrayList<net.minecraft.core.BlockPos>();
+						q.add(b.immutable());
+						seen.add(b.immutable());
+						boolean ground = false;
+						while (!q.isEmpty()) {
+							var a = q.poll();
+							c.add(a);
+							ground |= l.getBlockState(a.below()).is(net.minecraft.tags.BlockTags.DIRT) || l.getBlockState(a.below()).is(net.minecraft.world.level.block.Blocks.GRASS_BLOCK) || l.getBlockState(a.below()).is(net.minecraft.world.level.block.Blocks.PODZOL);
+							for (var d : net.minecraft.core.BlockPos.betweenClosed(a.offset(-1, -1, -1), a.offset(1, 1, 1)))
+								if (!seen.contains(d) && l.getBlockState(d).is(net.minecraft.tags.BlockTags.LOGS)) {
+									seen.add(d.immutable());
+									q.add(d.immutable());
+								}
+						}
+						if (!ground) {
+							n += c.size();
+							log("  떠 있음 " + c.size() + "개 " + c.get(0).toShortString() + " 땅에서 " + (c.get(0).getY() - l.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.OCEAN_FLOOR_WG, c.get(0).getX(), c.get(0).getZ())));
+						}
+					}
+					return n;
+				});
+				check("숲 " + biome, count("_log") >= 48 && left <= 3 && floating <= 6, "주운 원목 " + count("_log") + "개, 흘린 원목 " + left + "개, 떠 있는 원목 " + floating + "개, " + t + "틱, " + state());
+				context.takeScreenshot("woods_" + biome);
+				server("kill @e[type=item]");
+			}
+		} finally {
+			close();
 		}
 	}
 
