@@ -209,7 +209,7 @@ final class TradeTask implements Task {
 			if (pickup.tick() || tooLong(400)) collected = true;
 			return;
 		}
-		if (bot.here().dist(spot) > 1.2) {
+		if (goingBack || bot.here().dist(spot) > 0.9) {
 			if (!goingBack) {
 				goingBack = true;
 				walker.go(Goal.near(spot, 0.5), bot.grid, false, 3, 4000, null);
@@ -347,6 +347,11 @@ final class TradeTask implements Task {
 			return;
 		}
 		if (!bot.inv.hold(slot)) return;
+		// 독서대 놓을 칸에 몸이 걸쳐 있으면 서 있는 칸 가운데로
+		if (bot.player().getBoundingBox().inflate(0.03).intersects(lectern.x(), lectern.y(), lectern.z(), lectern.x() + 1, lectern.y() + 1, lectern.z() + 1)) {
+			if (bot.look.walkTo(spot.x() + 0.5, spot.z() + 0.5) < 40) bot.input.forward = true;
+			return;
+		}
 		for (Direction d : new Direction[] {Direction.DOWN, Direction.NORTH, Direction.SOUTH, Direction.WEST, Direction.EAST, Direction.UP}) {
 			P n = lectern.add(d.getStepX(), d.getStepY(), d.getStepZ());
 			if ((bot.grid.at(n) & Grid.OPEN) != 0) continue;
