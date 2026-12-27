@@ -1,0 +1,88 @@
+[01:41:59] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[01:41:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[01:42:02] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:42:03] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (2, 75, -9)
+[01:42:03] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (2, 75, -9)
+[01:42:04] [Render thread/INFO] (노가다 봇) 석탄 12개 시작할게요
+[01:42:04] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 석탄 12개 시작할게요
+[01:42:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (2.5 75.0 -8.5) 피 20 배고픔 20 석탄 채굴 0/12 | 주변 석탄 찾는 중
+[01:42:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (2.5 75.0 -8.5) 피 20 배고픔 20 석탄 채굴 0/12 | 석탄 쪽으로 파는 중 (16칸, 근처에 33439개)
+[01:42:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 290 (-0.7 71.0 -9.4) 피 20 배고픔 20 석탄 채굴 0/12 | 석탄 쪽으로 파는 중 (11칸, 근처에 35893개)
+[01:42:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 585 (-2.5 67.0 -12.4) 피 20 배고픔 20 석탄 채굴 0/12 | 광맥 캐는 중
+[01:42:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (-3.5 61.0 -14.5) 피 20 배고픔 20 석탄 채굴 6/12 | 광맥 캐는 중
+[01:43:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1095 (-4.7 60.0 -14.5) 피 20 배고픔 20 석탄 채굴 12/12 | 굴에서 나가는 중
+[01:43:14] [Render thread/INFO] (노가다 봇) 채굴 끝! 석탄 12개 (1분 걸림, 블록 60개 캠)
+[01:43:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 채굴 끝! 석탄 12개 (1분 걸림, 블록 60개 캠)
+[01:43:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1365 (2.6 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:43:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 석탄 : 12개, 1365틱, (2.6 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:43:15] [Render thread/INFO] (노가다 봇) 전에 판 굴로 내려갈게요 (2, 75, -9)
+[01:43:15] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 전에 판 굴로 내려갈게요 (2, 75, -9)
+[01:43:15] [Render thread/INFO] (노가다 봇) 구리 12개 시작할게요
+[01:43:15] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구리 12개 시작할게요
+[01:43:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (2.5 75.0 -8.5) 피 20 배고픔 20 구리 채굴 0/12 | 굴로 다시 가는 중
+[01:43:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 195 (-4.5 60.0 -14.5) 피 20 배고픔 20 구리 채굴 0/12 | 구리 쪽으로 파는 중 (8칸, 근처에 43351개)
+[01:43:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 275 (-2.1 62.1 -14.5) 피 20 배고픔 20 구리 채굴 0/12 | 광맥 캐는 중
+[01:43:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 510 (0.7 65.0 -16.5) 피 20 배고픔 20 구리 채굴 15/12 | 굴에서 나가는 중
+[01:43:53] [Render thread/INFO] (노가다 봇) 채굴 끝! 구리 15개 (37초 걸림, 블록 19개 캠)
+[01:43:53] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 채굴 끝! 구리 15개 (37초 걸림, 블록 19개 캠)
+[01:43:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 745 (2.7 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:43:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구리 : 15개, 745틱, (2.7 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:43:54] [Render thread/INFO] (노가다 봇) 청금석 12개 시작할게요
+[01:43:54] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 청금석 12개 시작할게요
+[01:43:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (2.7 75.0 -8.5) 피 20 배고픔 20 청금석 채굴 0/12 | 주변 청금석 찾는 중
+[01:43:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (2.7 75.0 -8.5) 피 20 배고픔 20 청금석 채굴 0/12 | 청금석 쪽으로 파는 중 (19칸, 근처에 6498개)
+[01:44:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (-0.5 71.0 -10.2) 피 20 배고픔 20 청금석 채굴 0/12 | 청금석 쪽으로 파는 중 (16칸, 근처에 6796개)
+[01:44:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 105 (-0.4 70.2 -10.7) 피 20 배고픔 20 청금석 채굴 0/12 | 청금석 쪽으로 파는 중 (15칸, 근처에 6915개)
+[01:44:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 440 (5.6 61.8 -11.5) 피 20 배고픔 20 청금석 채굴 0/12 | 광맥 캐는 중
+[01:44:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 700 (7.4 57.8 -9.5) 피 20 배고픔 20 청금석 채굴 19/12 | 굴에서 나가는 중
+[01:44:38] [Render thread/INFO] (노가다 봇) 채굴 끝! 청금석 19개 (43초 걸림, 블록 36개 캠)
+[01:44:38] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 채굴 끝! 청금석 19개 (43초 걸림, 블록 36개 캠)
+[01:44:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 875 (2.7 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:44:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 청금석 : 19개, 875틱, (2.7 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:44:39] [Render thread/INFO] (노가다 봇) 금 8개 시작할게요
+[01:44:39] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 금 8개 시작할게요
+[01:44:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (2.7 75.0 -8.5) 피 20 배고픔 20 금 채굴 0/8 | 주변 금 찾는 중
+[01:44:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (2.7 75.0 -8.5) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (65칸, 근처에 6821개)
+[01:45:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (6.4 58.0 0.7) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (46칸, 근처에 6969개)
+[01:45:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 965 (6.4 58.0 0.7) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (46칸, 근처에 7248개)
+[01:45:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (7.7 57.0 0.4) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (45칸, 근처에 7248개)
+[01:46:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1845 (16.7 39.0 9.4) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (24칸, 근처에 7325개)
+[01:46:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1865 (16.7 39.0 9.4) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (24칸, 근처에 7605개)
+[01:46:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (17.4 36.0 11.7) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (20칸, 근처에 7605개)
+[01:46:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2410 (22.5 29.0 16.6) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (11칸, 근처에 7690개)
+[01:46:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2430 (23.1 29.0 16.6) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (11칸, 근처에 7847개)
+[01:46:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2435 (23.6 29.0 16.5) 피 20 배고픔 20 금 채굴 0/8 | 금 쪽으로 파는 중 (11칸, 근처에 7975개)
+[01:46:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2635 (26.5 29.0 20.4) 피 20 배고픔 20 금 채굴 0/8 | 광맥 캐는 중
+[01:47:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3000 (29.6 28.0 23.4) 피 20 배고픔 20 금 채굴 0/8 | 광맥 캐는 중
+[01:47:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3050 (29.6 28.0 23.4) 피 20 배고픔 20 금 채굴 0/8 | 줍는 중
+[01:47:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3235 (30.0 25.0 24.4) 피 20 배고픔 20 금 채굴 9/8 | 광맥 캐는 중
+[01:47:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3240 (30.1 25.0 24.4) 피 20 배고픔 20 금 채굴 9/8 | 굴에서 나가는 중
+[01:47:53] [Render thread/INFO] (노가다 봇) 채굴 끝! 금 9개 (3분 걸림, 블록 185개 캠)
+[01:47:53] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 채굴 끝! 금 9개 (3분 걸림, 블록 185개 캠)
+[01:47:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3855 (2.4 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:47:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 금 : 9개, 3855틱, (2.4 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:47:54] [Render thread/INFO] (노가다 봇) 레드스톤 16개 시작할게요
+[01:47:54] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 레드스톤 16개 시작할게요
+[01:47:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (2.5 75.0 -8.5) 피 20 배고픔 20 레드스톤 채굴 0/16 | 주변 레드스톤 찾는 중
+[01:47:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (2.5 75.0 -8.5) 피 20 배고픔 20 레드스톤 채굴 0/16 | 레드스톤 쪽으로 파는 중 (76칸, 근처에 9360개)
+[01:48:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 225 (6.5 59.0 0.4) 피 20 배고픔 20 레드스톤 채굴 0/16 | 레드스톤 쪽으로 파는 중 (61칸, 근처에 9609개)
+[01:48:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 250 (6.4 58.0 0.7) 피 20 배고픔 20 레드스톤 채굴 0/16 | 레드스톤 쪽으로 파는 중 (60칸, 근처에 10018개)
+[01:48:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 985 (-0.7 42.0 9.4) 피 20 배고픔 20 레드스톤 채굴 0/16 | 레드스톤 쪽으로 파는 중 (41칸, 근처에 10547개)
+[01:48:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (-0.7 42.0 9.4) 피 20 배고픔 20 레드스톤 채굴 0/16 | 레드스톤 쪽으로 파는 중 (41칸, 근처에 10547개)
+[01:49:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1590 (-6.4 29.0 16.7) 피 20 배고픔 20 레드스톤 채굴 0/16 | 레드스톤 쪽으로 파는 중 (25칸, 근처에 10759개)
+[01:49:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1595 (-6.4 29.0 16.7) 피 20 배고픔 20 레드스톤 채굴 0/16 | 레드스톤 쪽으로 파는 중 (25칸, 근처에 11033개)
+[01:49:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (-10.4 21.0 20.7) 피 20 배고픔 20 레드스톤 채굴 0/16 | 레드스톤 쪽으로 파는 중 (17칸, 근처에 11033개)
+[01:49:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2390 (-16.6 17.0 25.5) 피 20 배고픔 20 레드스톤 채굴 0/16 | 레드스톤 쪽으로 파는 중 (8칸, 근처에 11574개)
+[01:49:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2455 (-17.5 17.0 27.4) 피 20 배고픔 20 레드스톤 채굴 0/16 | 광맥 캐는 중
+[01:50:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2800 (-21.4 14.0 31.7) 피 20 배고픔 20 레드스톤 채굴 18/16 | 굴에서 나가는 중
+[01:50:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3000 (-8.5 26.2 18.2) 피 20 배고픔 20 레드스톤 채굴 18/16 | 굴에서 나가는 중
+[01:50:51] [Render thread/INFO] (노가다 봇) 채굴 끝! 레드스톤 18개 (2분 걸림, 블록 164개 캠)
+[01:50:51] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 채굴 끝! 레드스톤 18개 (2분 걸림, 블록 164개 캠)
+[01:50:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3530 (2.5 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:50:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 레드스톤 : 18개, 3530틱, (2.5 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:50:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[01:50:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 석탄 : 12개, 1365틱, (2.6 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:50:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구리 : 15개, 745틱, (2.7 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:50:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 청금석 : 19개, 875틱, (2.7 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:50:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 금 : 9개, 3855틱, (2.4 75.0 -8.5) 피 20 배고픔 20 정지 | 
+[01:50:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 레드스톤 : 18개, 3530틱, (2.5 75.0 -8.5) 피 20 배고픔 20 정지 | 
