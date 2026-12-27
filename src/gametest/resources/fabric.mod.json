@@ -6,7 +6,7 @@
 	"environment": "client",
 	"entrypoints": {
 		"fabric-client-gametest": [
-			"dev.nogadabot.test.BotTest"
+			"dev.nogadabot.test.PackTest"
 		]
 	}
 }
