@@ -29,7 +29,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: sort, test: sort, lag: "100" }
+          - { name: sort, test: sort }
+          - { name: lag1, test: sort, lag: "100" }
+          - { name: flat, test: "flat,keys" }
+          - { name: gather, test: "gather,deep,screen" }
+          - { name: nat1, test: natural, seed: "777" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5

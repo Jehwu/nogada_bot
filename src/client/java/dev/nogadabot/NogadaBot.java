@@ -8,6 +8,7 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
+import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
@@ -31,6 +32,7 @@ public final class NogadaBot implements ClientModInitializer {
 		menuKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.nogadabot.open", InputConstants.KEY_SEMICOLON, category));
 		stopKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.nogadabot.halt", InputConstants.KEY_APOSTROPHE, category));
 		Commands.register();
+		UseBlockCallback.EVENT.register(Picker::use);
 		ClientTickEvents.START_CLIENT_TICK.register(NogadaBot::tick);
 		HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("nogadabot", "status"), Hud::render);
 	}
@@ -64,8 +66,13 @@ public final class NogadaBot implements ClientModInitializer {
 			mc.gui.setScreen(openNext.get());
 			openNext = null;
 		}
-		while (menuKey.consumeClick()) if (level != null) mc.gui.setScreen(new MenuScreen());
-		while (stopKey.consumeClick()) Bot.INSTANCE.stop("단축키");
+		// 상자를 지정하던 중이면 상자 화면으로 돌아감
+		while (menuKey.consumeClick()) if (level != null) mc.gui.setScreen(Picker.active() ? new ChestScreen(null) : new MenuScreen());
+		while (stopKey.consumeClick()) {
+			Picker.stop();
+			Bot.INSTANCE.stop("단축키");
+		}
+		Picker.tick();
 		Bot.INSTANCE.tick();
 	}
 }

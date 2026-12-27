@@ -33,6 +33,13 @@ final class Commands {
 		ClientCommandRegistrationCallback.EVENT.register((dispatcher, context) -> {
 			LiteralArgumentBuilder<FabricClientCommandSource> mine = ClientCommands.literal("mine");
 			for (Ore ore : Ore.values()) mine.then(job(ore.label, Job.Kind.MINE, ore));
+			LiteralArgumentBuilder<FabricClientCommandSource> chest = ClientCommands.literal("chest").executes(c -> openChests());
+			for (Shelf shelf : Shelf.values()) {
+				chest.then(ClientCommands.literal(shelf.label).executes(c -> {
+					Picker.start(shelf);
+					return 1;
+				}));
+			}
 			dispatcher.register(ClientCommands.literal("bot")
 					.executes(c -> openMenu())
 					.then(mine)
@@ -50,7 +57,7 @@ final class Commands {
 					.then(ClientCommands.literal("home")
 							.executes(c -> setHome())
 							.then(ClientCommands.literal("go").executes(c -> goHome())))
-					.then(ClientCommands.literal("chest").executes(c -> setChest()))
+					.then(chest)
 					.then(ClientCommands.literal("store").executes(c -> store()))
 					.then(ClientCommands.literal("sort").executes(c -> sort(lookingAt())))
 					.then(ClientCommands.literal("goto").then(ClientCommands.argument("x", IntegerArgumentType.integer())
@@ -80,7 +87,7 @@ final class Commands {
 		b.say("/bot dig 1, /bot dig 2 : 바라보는 블록을 모서리로 · /bot dig : 구역 파기");
 		b.say("/bot smelt : 갖고 있는 원석과 날고기 굽기");
 		b.say("/bot home : 여기를 집으로 · /bot home go : 집으로 가기 · /bot goto <x> <z> : 좌표로 가기");
-		b.say("/bot chest : 바라보는 상자 지정 · /bot store : 캔 것들 상자에 넣기 · /bot sort : 상자 정리");
+		b.say("/bot chest : 상자 지정하기 · /bot store : 캔 것들 상자에 넣기 · /bot sort : 상자 정리");
 		b.say("/bot resume : 이어서 하기 · /bot death : 죽은 곳으로 · /bot stop : 정지 · /bot config : 설정");
 		return 1;
 	}
@@ -135,7 +142,7 @@ final class Commands {
 	static int store() {
 		Bot b = Bot.INSTANCE;
 		if (Config.chests().stream().noneMatch(c -> c.dimension().equals(b.dimension()))) {
-			b.say("보관 상자가 없어요. 상자를 바라보고 /bot chest 를 먼저 써 주세요");
+			b.say("보관 상자가 없어요. /bot chest 로 먼저 지정해 주세요");
 			return 0;
 		}
 		if (!Jobs.onGround()) return 0;
@@ -156,7 +163,7 @@ final class Commands {
 		}
 		if (!Jobs.onGround()) return 0;
 		b.prepare();
-		int need = chests.size() > 1 && Config.byShelf ? 3 : 1;
+		int need = chests.size() > 1 ? 3 : 1;
 		if (b.inv.freeSlots() < need) {
 			b.say("물건을 옮기려면 인벤에 빈칸이 " + need + "칸 있어야 해요");
 			return 0;
@@ -188,21 +195,8 @@ final class Commands {
 		return 1;
 	}
 
-	private static int setChest() {
-		Bot b = Bot.INSTANCE;
-		P p = lookingAt();
-		if (p != null && storage(p)) return toggleChest(p);
-		b.say("상자나 통을 바라보고 써 주세요");
-		return 0;
-	}
-
-	static int toggleChest(P p) {
-		Bot b = Bot.INSTANCE;
-		P known = Shelves.known(b.level(), b.dimension(), p);
-		if (known != null) p = known;
-		Shelves.setPin(b.dimension(), p, null);
-		boolean added = Config.toggleChest(b.dimension(), p);
-		b.say((added ? "보관 상자를 지정했어요 (" : "보관 상자에서 뺐어요 (") + p + "). 지금 " + Config.chests().size() + "개");
+	private static int openChests() {
+		NogadaBot.openNext = () -> new ChestScreen(null);
 		return 1;
 	}
 

@@ -19,6 +19,7 @@ final class Hud {
 	private Hud() {}
 
 	static void render(GuiGraphicsExtractor g) {
+		Picker.render(g);
 		Bot bot = Bot.INSTANCE;
 		Task task = bot.task();
 		if (!Config.hud || task == null) return;

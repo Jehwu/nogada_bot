@@ -44,8 +44,6 @@
 	"nogadabot.config.torch": "굴에 횃불 놓기",
 	"nogadabot.config.torch.tip": "횃불이 있으면 어두운 곳에 놓아서 몬스터가 안 생기게 해요.",
 	"nogadabot.config.keys": "단축키",
-	"nogadabot.config.byShelf": "종류별로 나눠 담기",
-	"nogadabot.config.byShelf.tip": "상자가 여러 개면 도구, 광물, 나무처럼 종류마다 상자를 나눠서 넣고 정리해요. 끄면 지정한 순서대로 채우고, 정리도 상자마다 따로 해요.",
 	"nogadabot.config.storeAfter": "끝나면 상자에 넣기",
 	"nogadabot.config.storeAfter.tip": "작업이 끝날 때마다 캔 것들을 보관 상자에 넣고 다음으로 넘어가요.",
 	"nogadabot.config.dropJunk": "돌 버리기",

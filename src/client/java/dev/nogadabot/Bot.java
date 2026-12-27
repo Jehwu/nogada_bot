@@ -116,6 +116,7 @@ public final class Bot {
 	}
 
 	void start(Task t, Job job) {
+		Picker.stop();
 		task = t;
 		this.job = job;
 		ticks = 0;

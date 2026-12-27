@@ -23,7 +23,7 @@ import net.minecraft.world.phys.HitResult;
 public class MenuScreen extends Screen {
 	private static final Identifier SELECTION = Identifier.withDefaultNamespace("hud/hotbar_selection");
 	private static final int W = 220;
-	private static final int H = 232;
+	private static final int H = 210;
 	private static final int DARK = 0xFF404040;
 
 	/** 마지막에 고른 것을 기억 */
@@ -32,7 +32,6 @@ public class MenuScreen extends Screen {
 	private final List<Job> choices = new ArrayList<>();
 	/** 메뉴를 열 때 바라보던 블록 */
 	private P looking;
-	private boolean lookingChest;
 	private int left;
 	private int top;
 
@@ -43,7 +42,6 @@ public class MenuScreen extends Screen {
 		Minecraft mc = Minecraft.getInstance();
 		if (mc.level != null && mc.hitResult instanceof BlockHitResult h && h.getType() == HitResult.Type.BLOCK) {
 			looking = new P(h.getBlockPos().getX(), h.getBlockPos().getY(), h.getBlockPos().getZ());
-			lookingChest = ChestRun.isStorage(McGrid.name(mc.level.getBlockState(h.getBlockPos())));
 		}
 	}
 
@@ -58,6 +56,7 @@ public class MenuScreen extends Screen {
 
 	@Override
 	protected void init() {
+		Picker.stop();
 		left = (width - W) / 2;
 		top = Math.max(0, (height - H) / 2);
 		Bot bot = Bot.INSTANCE;
@@ -95,43 +94,22 @@ public class MenuScreen extends Screen {
 			Commands.goHome();
 		});
 		button("좌표로", "X, Z를 적으면 거기로 걸어가요.", 144, 138, 65, true, () -> minecraft.gui.setScreen(new GoScreen(this)));
-		boolean known = looking != null && lookingChest && isKnownChest();
-		int n = Config.chests().size();
-		button(known ? "상자 빼기" : "상자 지정", lookingChest ? "바라보는 상자: " + looking + ". 여러 개 지정하면 종류별로 나눠 담아요."
-				: "상자나 통을 바라보고 메뉴를 열어 주세요.", 11, 160, 65, lookingChest, () -> {
-					Commands.toggleChest(looking);
-					rebuildWidgets();
-				});
-		button("상자 " + n + "개", "지정한 상자 목록이에요. 상자마다 넣을 종류를 정할 수 있어요.", 78, 160, 64, n > 0, () -> minecraft.gui.setScreen(new ChestScreen(this)));
-		Config.Place death = Config.place("death");
-		button("죽은 곳으로", death == null ? "봇이 하다가 죽은 곳을 기억해 둬요." : "죽은 곳: " + death.pos() + ". 물건은 5분이면 사라져요.", 144, 160, 65, death != null, () -> {
-			onClose();
-			Commands.goDeath();
-		});
 		Job last = Jobs.last();
-		button("이어서", last == null ? "멈춘 작업이 있으면 남은 만큼 이어서 해요." : last.text() + " 이어서 하기", 11, 182, 65, !bot.active() && last != null, () -> {
+		button("이어서", last == null ? "멈춘 작업이 있으면 남은 만큼 이어서 해요." : last.text() + " 이어서 하기", 11, 160, 65, !bot.active() && last != null, () -> {
 			onClose();
 			Jobs.resume();
 		});
-		button("정지", null, 78, 182, 64, bot.active(), () -> {
+		Config.Place death = Config.place("death");
+		button("죽은 곳으로", death == null ? "봇이 하다가 죽은 곳을 기억해 둬요." : "죽은 곳: " + death.pos() + ". 물건은 5분이면 사라져요.", 78, 160, 64, death != null, () -> {
+			onClose();
+			Commands.goDeath();
+		});
+		button("설정", null, 144, 160, 65, true, () -> minecraft.gui.setScreen(new SettingsScreen(this)));
+		button("상자", "상자를 지정하고, 넣고, 정리해요.", 11, 182, 98, true, () -> minecraft.gui.setScreen(new ChestScreen(this)));
+		button("정지", null, 111, 182, 98, bot.active(), () -> {
 			onClose();
 			bot.stop("메뉴");
 		});
-		button("상자에 넣기", n == 0 ? "먼저 상자를 지정해 주세요." : "캔 것들을 지금 상자에 넣어요. 도구와 음식은 그대로 둬요.", 11, 204, 98, n > 0, () -> {
-			onClose();
-			Commands.store();
-		});
-		boolean single = lookingChest && !known;
-		button("상자 정리", single ? "바라보는 상자 하나만 종류별로 정리해요." : n == 0 ? "정리할 상자를 바라보고 메뉴를 열거나, 상자를 먼저 지정해 주세요."
-				: "지정한 상자들을 종류별로 나눠 담고 순서대로 맞춰요.", 111, 204, 98, single || n > 0, () -> {
-					onClose();
-					Commands.sort(looking);
-				});
-		button("설정", null, 144, 182, 65, true, () -> minecraft.gui.setScreen(new SettingsScreen(this)));
-	}
-
-	private boolean isKnownChest() {
-		return Shelves.known(minecraft.level, Bot.INSTANCE.dimension(), looking) != null;
 	}
 
 	private String corner(int i) {
