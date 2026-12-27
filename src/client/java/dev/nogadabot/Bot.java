@@ -237,6 +237,7 @@ public final class Bot {
 		input.clear();
 		if (mc.player != null) {
 			hands.release();
+			if (mc.player.containerMenu != mc.player.inventoryMenu) mc.player.closeContainer();
 			if (mc.player.input == input) mc.player.input = new KeyboardInput(mc.options);
 		}
 		Hooks.keepMining = false;

@@ -951,6 +951,7 @@ public class BotTest implements FabricClientGameTest {
 			context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_SEMICOLON);
 			context.waitTicks(3);
 			context.takeScreenshot("chests");
+			choose("나머지", "21.5 -60 7.5 0 25");
 			context.setScreen(() -> null);
 			server("tp @a 23.5 -60 7.5 0 0");
 			kit();
@@ -979,7 +980,11 @@ public class BotTest implements FabricClientGameTest {
 					server("time set midnight");
 					server("summon zombie 23.5 -60 5.5");
 				} else {
-					say("bot stop");
+					// 상자가 열린 채로 정지 키
+					for (int i = 0; i < 100 && context.computeOnClient(mc -> mc.gui.screen() == null); i++) context.waitTick();
+					context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_APOSTROPHE);
+					context.waitTicks(3);
+					check("상자 열린 채로 정지 키", context.computeOnClient(mc -> !Bot.INSTANCE.active() && mc.gui.screen() == null), state());
 				}
 				t = run(4000, 200);
 				var end = new ArrayList<String>();

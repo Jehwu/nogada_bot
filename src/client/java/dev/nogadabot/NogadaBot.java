@@ -8,11 +8,14 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
+import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
+import net.fabricmc.fabric.api.client.screen.v1.ScreenKeyboardEvents;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -33,6 +36,17 @@ public final class NogadaBot implements ClientModInitializer {
 		stopKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.nogadabot.halt", InputConstants.KEY_APOSTROPHE, category));
 		Commands.register();
 		UseBlockCallback.EVENT.register(Picker::use);
+		// 봇이 상자를 열어 둔 동안에도 정지 키나 ESC로 멈출 수 있게
+		ScreenEvents.AFTER_INIT.register((mc, screen, w, h) -> {
+			if (!(screen instanceof AbstractContainerScreen<?>)) return;
+			ScreenKeyboardEvents.allowKeyPress(screen).register((s, key) -> {
+				// 내가 연 인벤을 ESC로 닫는 건 그냥 닫기만
+				boolean esc = key.key() == InputConstants.KEY_ESCAPE && mc.player.containerMenu != mc.player.inventoryMenu;
+				if (!Bot.INSTANCE.active() || !esc && !stopKey.matches(key)) return true;
+				Bot.INSTANCE.stop("단축키");
+				return false;
+			});
+		});
 		ClientTickEvents.START_CLIENT_TICK.register(NogadaBot::tick);
 		HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("nogadabot", "status"), Hud::render);
 	}
