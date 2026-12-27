@@ -156,8 +156,8 @@ final class WoodTask implements Task {
 
 	@Override
 	public void tick() {
-		// 다 채웠어도 바닥에 남은 원목은 줍고 끝냄
-		if (step != Step.CHEST && step != Step.PICKUP && full()) collect();
+		// 다 채웠어도 캐던 나무가 조금 남았으면 마저 캐고, 바닥에 남은 원목은 줍고 끝냄
+		if (step != Step.CHEST && step != Step.PICKUP && full() && (step == Step.FIND || remaining().size() > 16 || remaining().isEmpty())) collect();
 		switch (step) {
 			case FIND -> find();
 			case GO -> go();

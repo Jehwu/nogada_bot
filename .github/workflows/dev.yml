@@ -42,7 +42,9 @@ jobs:
       matrix:
         include:
           - { name: woods, test: woods, lag: 100 }
-          - { name: woodsold, test: woods, lag: 100, base: 20ce3c3 }
+          - { name: flat, test: "flat,trade" }
+          - { name: gather, test: gather }
+          - { name: natural, test: natural, seed: 777 }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }

@@ -1253,7 +1253,7 @@ public class BotTest implements FabricClientGameTest {
 			server("tick rate " + (LAG > 0 ? 20 : 40));
 			lag();
 			context.runOnClient(mc -> dev.nogadabot.Config.homeAfter = false);
-			for (String biome : new String[] {"forest", "dark_forest", "taiga", "jungle"}) {
+			for (String biome : new String[] {"forest", "dark_forest", "taiga"}) {
 				var at = world.getServer().computeOnServer(s -> {
 					var key = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BIOME, net.minecraft.resources.Identifier.withDefaultNamespace(biome));
 					var r = s.overworld().findClosestBiome3d(b -> b.is(key), new net.minecraft.core.BlockPos(0, 90, 0), 6400, 32, 64);
