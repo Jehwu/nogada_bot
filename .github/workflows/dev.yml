@@ -41,8 +41,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: woods, test: woods }
-          - { name: woodsold, test: woods, base: 20ce3c3 }
+          - { name: woods, test: woods, lag: 100 }
+          - { name: woodsold, test: woods, lag: 100, base: 20ce3c3 }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }

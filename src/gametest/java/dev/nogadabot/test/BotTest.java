@@ -1250,7 +1250,10 @@ public class BotTest implements FabricClientGameTest {
 		wild();
 		try {
 			server("gamerule spawn_mobs false");
-			for (String biome : new String[] {"forest", "birch_forest", "dark_forest", "taiga"}) {
+			server("tick rate " + (LAG > 0 ? 20 : 40));
+			lag();
+			context.runOnClient(mc -> dev.nogadabot.Config.homeAfter = false);
+			for (String biome : new String[] {"forest", "dark_forest", "taiga", "jungle"}) {
 				var at = world.getServer().computeOnServer(s -> {
 					var key = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BIOME, net.minecraft.resources.Identifier.withDefaultNamespace(biome));
 					var r = s.overworld().findClosestBiome3d(b -> b.is(key), new net.minecraft.core.BlockPos(0, 90, 0), 6400, 32, 64);
@@ -1278,7 +1281,37 @@ public class BotTest implements FabricClientGameTest {
 					}
 					return n;
 				});
-				check("숲 " + biome, count("_log") >= 48 && left <= 3, "주운 원목 " + count("_log") + "개, 흘린 원목 " + left + "개, " + t + "틱, " + state());
+				// 밑동이 없어서 떠 있는 원목
+				int floating = world.getServer().computeOnServer(s -> {
+					var l = s.overworld();
+					var me = s.getPlayerList().getPlayers().get(0).blockPosition();
+					var seen = new java.util.HashSet<net.minecraft.core.BlockPos>();
+					int n = 0;
+					for (var b : net.minecraft.core.BlockPos.betweenClosed(me.offset(-40, -20, -40), me.offset(40, 35, 40))) {
+						if (seen.contains(b) || !l.getBlockState(b).is(net.minecraft.tags.BlockTags.LOGS)) continue;
+						var q = new java.util.ArrayDeque<net.minecraft.core.BlockPos>();
+						var c = new ArrayList<net.minecraft.core.BlockPos>();
+						q.add(b.immutable());
+						seen.add(b.immutable());
+						boolean ground = false;
+						while (!q.isEmpty()) {
+							var a = q.poll();
+							c.add(a);
+							ground |= l.getBlockState(a.below()).is(net.minecraft.tags.BlockTags.DIRT) || l.getBlockState(a.below()).is(net.minecraft.world.level.block.Blocks.GRASS_BLOCK) || l.getBlockState(a.below()).is(net.minecraft.world.level.block.Blocks.PODZOL);
+							for (var d : net.minecraft.core.BlockPos.betweenClosed(a.offset(-1, -1, -1), a.offset(1, 1, 1)))
+								if (!seen.contains(d) && l.getBlockState(d).is(net.minecraft.tags.BlockTags.LOGS)) {
+									seen.add(d.immutable());
+									q.add(d.immutable());
+								}
+						}
+						if (!ground) {
+							n += c.size();
+							log("  떠 있음 " + c.size() + "개 " + c.get(0).toShortString() + " 땅에서 " + (c.get(0).getY() - l.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.OCEAN_FLOOR_WG, c.get(0).getX(), c.get(0).getZ())));
+						}
+					}
+					return n;
+				});
+				check("숲 " + biome, count("_log") >= 48 && left <= 3 && floating <= 6, "주운 원목 " + count("_log") + "개, 흘린 원목 " + left + "개, 떠 있는 원목 " + floating + "개, " + t + "틱, " + state());
 				context.takeScreenshot("woods_" + biome);
 				server("kill @e[type=item]");
 			}
