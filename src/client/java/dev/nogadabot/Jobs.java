@@ -145,6 +145,7 @@ public final class Jobs {
 			case DIG -> DigTask.create(b);
 			case HUNT -> new HuntTask(b, job.count());
 			case SMELT -> SmeltTask.create(b);
+			case TRADE -> TradeTask.create(b);
 		};
 		if (t == null) return false;
 		b.start(t, job);

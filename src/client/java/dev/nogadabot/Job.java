@@ -16,7 +16,8 @@ public record Job(Kind kind, Ore ore, int count) {
 		FISH("낚시", "fishing_rod", "물을 바라보고 시작하면 낚시를 해요."),
 		DIG("구역 파기", "iron_shovel", "두 모서리로 정한 구역을 위에서부터 파요."),
 		HUNT("사냥", "iron_sword", "제자리에서 손이 닿는 몬스터를 잡아요. 몬스터 타워용이에요."),
-		SMELT("굽기", "furnace", "갖고 있는 원석과 날고기를 근처 화로에 나눠 넣고 꺼내요.");
+		SMELT("굽기", "furnace", "갖고 있는 원석과 날고기를 근처 화로에 나눠 넣고 꺼내요."),
+		TRADE("주민작", "lectern", "원하는 인챈트가 나올 때까지 독서대를 부쉈다가 다시 놓아요.");
 
 		final String label;
 		final String icon;
@@ -45,7 +46,7 @@ public record Job(Kind kind, Ore ore, int count) {
 
 	/** 개수를 정하는 작업인지 */
 	public boolean counted() {
-		return kind != Kind.DIG && kind != Kind.SMELT;
+		return kind != Kind.DIG && kind != Kind.SMELT && kind != Kind.TRADE;
 	}
 
 	public ItemStack icon() {

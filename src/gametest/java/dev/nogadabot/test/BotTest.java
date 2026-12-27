@@ -40,6 +40,7 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("emerald")) emerald();
 		if (only.contains("plug")) plug();
 		if (only.contains("screen")) screens();
+		if (only.contains("trade")) trade();
 		if (only.contains("modmenu")) modMenu();
 		if (only.contains("iron")) iron();
 		if (only.contains("nether")) nether();
@@ -1133,6 +1134,78 @@ public class BotTest implements FabricClientGameTest {
 		for (var x : c.children()) {
 			if (x instanceof net.minecraft.client.gui.components.AbstractWidget w && which.test(w)) out.add(w);
 			if (x instanceof net.minecraft.client.gui.components.events.ContainerEventHandler h) find(h, which, out);
+		}
+	}
+
+	/** 주민작: 진짜 주민한테서 원하는 인챈트가 나올 때까지 */
+	private void trade() {
+		open();
+		try {
+			kit();
+			server("give @a lectern");
+			// 1칸에 가둔 주민, 그 앞에 독서대. 옆에는 다른 사서
+			server("fill -1 -60 3 1 -59 5 glass");
+			server("fill 0 -60 4 0 -59 4 air");
+			server("setblock 0 -60 3 lectern[facing=north]");
+			server("setblock 0 -59 3 air");
+			server("fill 0 -58 3 0 -58 4 glass");
+			server("summon villager 0.5 -60 4.5 {Tags:[\"a\"]}");
+			server("tp @a 0.5 -60 1.5 0 30");
+			context.waitTicks(40);
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.wishes = "";
+				dev.nogadabot.Config.wishPrice = 64;
+			});
+			say("bot trade");
+			context.waitTicks(5);
+			context.takeScreenshot("enchants_empty");
+			check("인챈트를 안 고르면 고르는 화면", context.computeOnClient(mc -> !Bot.INSTANCE.active() && mc.gui.screen() instanceof dev.nogadabot.EnchantScreen), state());
+			pressAt(b -> b instanceof net.minecraft.client.gui.components.Button, 0);
+			pressAt(b -> b instanceof net.minecraft.client.gui.components.Button, 1);
+			context.takeScreenshot("enchants");
+			check("눌러서 고르기", context.computeOnClient(mc -> dev.nogadabot.Config.wishes.equals("mending=1,efficiency=5")), context.computeOnClient(mc -> dev.nogadabot.Config.wishes));
+			context.runOnClient(mc -> dev.nogadabot.Config.wishes = "mending=1,efficiency=1,unbreaking=1,fortune=1,sharpness=1,protection=1");
+			context.setScreen(() -> null);
+			context.runOnClient(mc -> mc.gui.setScreen(new dev.nogadabot.MenuScreen()));
+			context.waitTicks(5);
+			double scale = context.computeOnClient(mc -> mc.getWindow().getWidth() / (double) mc.gui.screen().width);
+			int[] c = context.computeOnClient(mc -> new int[] {(mc.gui.screen().width - 220) / 2 + 11 + 9 * 18 + 9, Math.max(0, (mc.gui.screen().height - 220) / 2) + 10 + 36 + 9});
+			clickAt(c[0], c[1], scale);
+			context.waitTicks(5);
+			context.takeScreenshot("trade_menu");
+			context.setScreen(() -> null);
+
+			say("bot trade");
+			context.waitTicks(60);
+			context.takeScreenshot("trading");
+			int t = run(12000, 400);
+			String offers = world.getServer().computeOnServer(s -> {
+				for (var e : s.overworld().getAllEntities()) {
+					if (e instanceof net.minecraft.world.entity.npc.villager.Villager v) return v.getOffers().stream().map(o -> o.getResult().toString() + " " + o.getResult().getComponents().get(net.minecraft.core.component.DataComponents.STORED_ENCHANTMENTS)).toList().toString();
+				}
+				return "없음";
+			});
+			boolean ok = java.util.stream.Stream.of("mending", "efficiency", "unbreaking", "fortune", "sharpness", "protection").anyMatch(offers::contains);
+			check("주민작", ok, t + "틱, " + offers + " " + state());
+
+			// 이미 거래한 사서는 독서대를 안 부수고 멈춤
+			server("kill @e[type=villager]");
+			server("setblock 0 -60 3 lectern[facing=north]");
+			server("summon villager 0.5 -60 4.5 {VillagerData:{profession:\"minecraft:librarian\",level:1,type:\"minecraft:plains\"},Xp:5}");
+			context.waitTicks(40);
+			context.runOnClient(mc -> dev.nogadabot.Config.wishes = "lure=3");
+			say("bot trade");
+			t = run(400, 100);
+			String block = world.getServer().computeOnServer(s -> s.overworld().getBlockState(new net.minecraft.core.BlockPos(0, -60, 3)).toString());
+			check("거래한 사서는 그대로", t < 395 && block.contains("lectern"), t + "틱, " + block);
+
+			// 독서대 없이
+			server("setblock 0 -60 3 air");
+			context.waitTicks(10);
+			say("bot trade");
+			check("독서대 없으면 안내", context.computeOnClient(mc -> !Bot.INSTANCE.active()), state());
+		} finally {
+			world.close();
 		}
 	}
 
