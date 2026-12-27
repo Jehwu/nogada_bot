@@ -13,8 +13,8 @@ def colormap(corners,name):
             k=math.exp(-((t-.78)**2/.03+(w-.45)**2/.06))
             c=mix(cold,warm,min(1,t/0.85)**0.9); a[y,x]=mix(c,mid,k*.8)
     save(a,'colormap/'+name)
-colormap(['#d9b95a','#3fae45','#7fb8a6','#98c455'],'grass')
-colormap(['#c2a83f','#2f9a38','#5f9f86','#76ad3c'],'foliage')
+colormap(['#d9b95a','#69b545','#86bba0','#98c455'],'grass')
+colormap(['#c2a83f','#559c36','#659f7c','#7aad3c'],'foliage')
 colormap(['#c98a3c','#a8702f','#a07a58','#c4843a'],'dry_foliage')
 
 # ── 잎

@@ -172,6 +172,23 @@ public class PackTest implements FabricClientGameTest {
 			shot("third");
 			context.runOnClient(mc -> mc.options.setCameraType(CameraType.FIRST_PERSON));
 
+			int k = 0;
+			for (String a : new String[] {"diamond_pickaxe", "golden_axe", "netherite_spear", "copper_sword"}) cmd("item replace entity @a hotbar." + k++ + " with " + a);
+			for (int i = 0; i < 4; i++) {
+				int slot = i;
+				context.runOnClient(mc -> mc.player.getInventory().setSelectedSlot(slot));
+				context.waitTicks(25);
+				shot("tool_" + i);
+			}
+			cmd("item replace entity @a hotbar.3 with iron_sword");
+			context.runOnClient(mc -> mc.player.getInventory().setSelectedSlot(7));
+			cmd("give @a arrow 10");
+			context.waitTicks(25);
+			context.getInput().holdKey(o -> o.keyUse);
+			context.waitTicks(26);
+			shot("bow");
+			context.getInput().releaseKey(o -> o.keyUse);
+			context.runOnClient(mc -> mc.player.getInventory().setSelectedSlot(5));
 			String[] t = {"pickaxe", "axe", "shovel", "hoe", "spear"};
 			int n = 0;
 			for (String a : t) for (String b : new String[] {"copper", "iron", "golden", "diamond", "netherite"}) cmd("item replace entity @a inventory." + n++ + " with " + b + "_" + a);

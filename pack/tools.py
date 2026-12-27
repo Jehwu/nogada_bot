@@ -68,14 +68,14 @@ def sword(k):
         grip(s,3.4,10.4,[hexc(c) for c in('#4a0f22','#7c1a33','#a92a46','#d4536a')]); orb(s,2.4,0,2.1,f)
         orb(s,12.2,0,1.75,[p[5]*.45,p[5]*.75,p[5],hexc('#ffc6cf')])
     if k=='diamond':
-        w=np.where(t<.62,2.3+t*1.9,(1-t)/.38*3.5); m=(U>12)&(U<L+.6)&(abs(V)<=w); facet=((np.floor((U+V*1.3)/4.4)+np.floor((U-V*1.3)/4.4))%2)*.17
+        w=np.where(t<.62,2.0+t*1.7,(1-t)/.38*3.05); m=(U>12)&(U<L+.6)&(abs(V)<=w); facet=((np.floor((U+V*1.3)/4.4)+np.floor((U-V*1.3)/4.4))%2)*.17
         s.ramp(m,np.where(V<0,.80,.42)-facet+np.where(abs(V)>w-.95,.22,0),[p[1],p[2],p[3],p[3],p[4]]); s.fill((abs(V)<.5)&(U>14.5)&(U<33),p[4])
         guard=(U>9.9+abs(V)*.3)&(U<12.4+abs(V)*.75)&(abs(V)<6.6); s.ramp(guard,.66-V*.06,f)
         for sg in(-1,1): s.fill(np.hypot(U-15.4,V-sg*6)<1.0,p[4])
         grip(s,3.4,10.0,[hexc(c) for c in('#1b1838','#2f2a63','#4a4391','#6f67bd')]); orb(s,2.4,0,2,f); orb(s,11.6,0,1.7,[p[5]*.5,p[5]*.78,p[5],hexc('#f2e9ff')])
     if k=='netherite':
-        notch=np.where((V>0)&((np.floor(U/3.3)%2)==0),-.9,0); w=np.where(t<.8,3.5+notch,(1-t)/.2*3.5+notch*0); w=np.where(t<.06,2.2,w)
-        m=(U>12)&(U<L+.6)&(V<=w)&(V>=-np.where(t<.8,3.5,(1-t)/.2*3.5)); s.ramp(m,np.where(V<-2.2,.92,np.where(V<-.6,.62,np.where(V<.8,.2,.42))),[p[1],p[2],p[3],p[4]])
+        notch=np.where((V>0)&((np.floor(U/3.3)%2)==0),-.9,0); w=np.where(t<.76,3.0+notch,(1-t)/.24*3.0); w=np.where(t<.06,2.2,w)
+        m=(U>12)&(U<L+.6)&(V<=w)&(V>=-np.where(t<.76,3.0,(1-t)/.24*3.0)); s.ramp(m,np.where(V<-1.9,.92,np.where(V<-.6,.62,np.where(V<.8,.2,.42))),[p[1],p[2],p[3],p[4]])
         guard=(U>9.8+abs(V)*-.05)&(U<12.6-abs(V)*.42+(abs(V)>4.4)*3.4)&(abs(V)<6.9); s.ramp(guard,.7-V*.06,f)
         grip(s,3.4,10.0,[hexc(c) for c in('#160b0b','#331616','#552222','#7c3330')]); s.fill((abs(U-2.6)+abs(V)<2.5),p[2]); s.fill((abs(U-2.8)+abs(V+.4)<1.2),p[4])
     s.outline(p[0]); return s
@@ -135,7 +135,7 @@ for k in M:
 # 칼은 손에 들면 더 크고 길게
 js({"parent":"minecraft:item/handheld","display":{
  "thirdperson_righthand":{"rotation":[0,-90,55],"translation":[0,6.0,1.4],"scale":[1.18,1.18,1.0]},"thirdperson_lefthand":{"rotation":[0,90,-55],"translation":[0,6.0,1.4],"scale":[1.18,1.18,1.0]},
- "firstperson_righthand":{"rotation":[0,-90,25],"translation":[1.13,3.3,1.13],"scale":[.70,.70,.68]},"firstperson_lefthand":{"rotation":[0,90,-25],"translation":[1.13,3.3,1.13],"scale":[.70,.70,.68]}}},'models/item/wild_sword')
+ "firstperson_righthand":{"rotation":[0,-90,25],"translation":[-0.5,3.4,0.2],"scale":[.62,.62,.62]},"firstperson_lefthand":{"rotation":[0,90,-25],"translation":[-0.5,3.4,0.2],"scale":[.62,.62,.62]}}},'models/item/wild_sword')
 # 활
 def bow(pull):
     s=Art(); g=M['golden']; tipv=1.4+pull*2.6; u0,u1=4.2+pull*1.6,37.0-pull*1.6; um=20.6; hw=(u1-u0)/2; x=(U-um)/hw
@@ -154,7 +154,7 @@ for i,n in enumerate(('bow','bow_pulling_0','bow_pulling_1','bow_pulling_2')): s
 # 철퇴
 s=Art(); grip(s,2.2,24,LEATH,1.2); g=M['golden'];n_=M['iron']; orb(s,2.4,0,2.1,g[1:5])
 d=np.hypot(U-29.5,V); an=np.arctan2(V,U-29.5); spike=(d<8.6-3.0*np.abs(np.sin(an*4))**.6); s.ramp(spike,.58-V*.05+(np.abs(np.sin(an*4))<.35)*.16,[hexc(c) for c in('#3b4256','#59627a','#8088a0','#adb5c9')])
-orb(s,29.5,0,3.6,g[1:5]); orb(s,29.5,0,1.9,[hexc(c) for c in('#1a6b8f','#2fa8d8','#7fe0ff','#efffff')]); s.ramp((abs(U-22.5)<1.2)&(abs(V)<2.4),.6-V*.15,g[1:5]); s.outline(hexc('#191c28')); save(s.a,'item/mace')
+orb(s,29.5,0,3.6,g[1:5]); orb(s,29.5,0,1.9,[hexc(c) for c in('#1a6b8f','#2fa8d8','#7fe0ff','#efffff')]); s.ramp((abs(U-22.5)<1.2)&(abs(V)<2.4),.6-V*.15,g[1:5]); s.outline(hexc('#191c28')); save(s.a,'item/mace'); js({"parent":"minecraft:item/wild_sword","textures":{"layer0":"minecraft:item/mace"}},'models/item/mace')
 # 휩쓸기 자국: 초승달 빛
 ys2,xs2=np.mgrid[0:64,0:64]; X=(xs2-31.5)/32;Y=(ys2-31.5)/32
 for f in range(8):
