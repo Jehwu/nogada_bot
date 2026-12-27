@@ -20,6 +20,18 @@ jobs:
           chmod +x gradlew; mkdir out; ./gradlew compileClientJava > /dev/null 2>&1 || true
           CP=$(find ~/.gradle/caches .gradle -name '*.jar' | grep -iE 'minecraft|mojang|joml|brigadier|fastutil|datafixer|authlib' | tr '\n' ':')
           while read o c; do echo "=== $c"; javap $o -cp "$CP" "$c" 2>&1 | sed 's/net\.minecraft\.//g;s/java\.lang\.//g'; done < probe.txt > out/api.txt
+          python3 - <<'P'
+          import zipfile,glob,os
+          js=[j for j in glob.glob(os.path.expanduser('~/.gradle/caches/**/*.jar'),recursive=True)+glob.glob('.gradle/**/*.jar',recursive=True) if 'minecraft' in j.lower()]
+          o=open('out/data.txt','w'); seen=set()
+          for j in js:
+              try: z=zipfile.ZipFile(j)
+              except Exception: continue
+              for n in z.namelist():
+                  if n in seen or not n.startswith('data/minecraft/'): continue
+                  if 'librarian' in n or n.endswith('tags/enchantment/tradeable.json') or n.endswith('tags/enchantment/non_treasure.json') or n.endswith('point_of_interest_type/acquirable_job_site.json'):
+                      seen.add(n); o.write('## '+n+'\n'+' '.join(z.read(n).decode().split())[:900]+'\n')
+          P
           git config user.name ci; git config user.email ci@users.noreply.github.com
           git checkout -q --orphan tmp; git rm -rfq --cached .; git add -f out; git commit -qm "$GITHUB_SHA"; git push -qf origin tmp:refs/heads/ci-logs
   test:

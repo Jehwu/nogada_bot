@@ -1,0 +1,14 @@
+-public net.minecraft.world.entity.npc.villager.Villager
+-public net.minecraft.world.entity.npc.villager.AbstractVillager
+-public net.minecraft.world.entity.npc.villager.VillagerData
+-public net.minecraft.world.entity.npc.Villager
+-public net.minecraft.world.entity.npc.VillagerData
+-public net.minecraft.world.inventory.MerchantMenu
+-public net.minecraft.world.item.trading.MerchantOffer
+-public net.minecraft.world.item.enchantment.ItemEnchantments
+-public net.minecraft.world.item.enchantment.Enchantment
+-public net.minecraft.tags.EnchantmentTags
+-public net.minecraft.client.multiplayer.MultiPlayerGameMode
+-public net.minecraft.client.gui.screens.inventory.MerchantScreen
+-public net.minecraft.world.phys.EntityHitResult
+-public net.minecraft.client.gui.components.Button
