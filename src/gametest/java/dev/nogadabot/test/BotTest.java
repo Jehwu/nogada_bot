@@ -922,6 +922,7 @@ public class BotTest implements FabricClientGameTest {
 			fillChest(27, -59, 10, "iron_pickaxe", "spruce_log 64", "bone 9", "andesite 33", "redstone 44", "bricks 21", "bow", "rotten_flesh 40", "paper 12");
 			int[][] at = {{20, -60, 10}, {24, -60, 10}, {27, -59, 10}};
 			for (int[] c : at) context.runOnClient(mc -> dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			server("tp @a 23.5 -60 7.5 180 0");
 			sortAll("상자 세 개", at, true);
 
 			// 흙을 캐면 돌·흙 상자로 가는지

@@ -139,8 +139,16 @@ final class ChestRun {
 						slot = 0;
 					}
 					case FAIL -> {
+						// 없어졌거나 못 가는 상자는 건너뛰고 다음 상자로
 						problem = opener.problem;
-						return Result.FAIL;
+						opener.close();
+						full.add(chest);
+						visited.put(chest, full.size());
+						P other = next();
+						if (other == null) return Result.FAIL;
+						bot.say(problem + ". 다른 상자로 갈게요");
+						chest = other;
+						opener.go(chest);
 					}
 					default -> { }
 				}
