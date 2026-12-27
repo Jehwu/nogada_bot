@@ -1005,7 +1005,7 @@ public class BotTest implements FabricClientGameTest {
 			kit();
 
 			// 나머지 상자가 없으면 갈 데 없는 물건은 그대로
-			for (int[] c : at) context.runOnClient(mc -> dev.nogadabot.Config.removeChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			context.runOnClient(mc -> dev.nogadabot.Config.chests().forEach(c -> dev.nogadabot.Config.removeChest(c.dimension(), c.pos())));
 			server("setblock 34 -60 10 chest[facing=north]");
 			server("setblock 36 -60 10 chest[facing=north]");
 			fillChest(34, -60, 10, "diamond 3", "cobblestone 5", "oak_log 2");
@@ -1018,10 +1018,10 @@ public class BotTest implements FabricClientGameTest {
 			var a = total(look(34, -60, 10)).toString();
 			var b = total(look(36, -60, 10)).toString();
 			check("나머지 상자 없이", a.equals("{cobblestone=5, oak_log=12}") && b.equals("{bone=2, coal=7, diamond=3}"), a + " " + b + ", " + t + "틱");
-			for (int[] c : new int[][] {{34, -60, 10}, {36, -60, 10}}) context.runOnClient(mc -> dev.nogadabot.Config.removeChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			context.runOnClient(mc -> dev.nogadabot.Config.chests().forEach(c -> dev.nogadabot.Config.removeChest(c.dimension(), c.pos())));
 
 			// 꽉 찬 상자 두 개
-			for (int[] c : at) context.runOnClient(mc -> dev.nogadabot.Config.removeChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			context.runOnClient(mc -> dev.nogadabot.Config.chests().forEach(c -> dev.nogadabot.Config.removeChest(c.dimension(), c.pos())));
 			server("setblock 40 -60 10 chest[facing=north]");
 			server("setblock 42 -60 10 chest[facing=north]");
 			String[] kinds = {"oak_log 64", "cobblestone 64", "iron_ingot 64", "bone 64", "bread 64", "white_wool 64"};
