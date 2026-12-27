@@ -8,7 +8,7 @@ import net.minecraft.world.item.ItemStack;
 public record Job(Kind kind, Ore ore, int count) {
 	public enum Kind {
 		MINE("채굴", "iron_pickaxe", "광물을 캐요."),
-		WOOD("벌목", "oak_log", "근처 나무에서 손이 닿는 원목만 캐요."),
+		WOOD("벌목", "oak_log", "근처 나무를 캐고 떨어진 원목을 주워요. 막는 나뭇잎은 부숴요."),
 		SAND("모래", "sand", "근처 땅 위의 모래를 겉에서부터 얕게 캐요."),
 		GRAVEL("자갈", "gravel", "근처 땅 위의 자갈을 겉에서부터 얕게 캐요."),
 		DIRT("흙", "dirt", "근처 땅의 흙을 겉에서부터 얕게 캐요. 건물 근처는 안 건드려요."),

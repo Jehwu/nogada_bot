@@ -1260,8 +1260,9 @@ public class BotTest implements FabricClientGameTest {
 					log(biome + " 없음");
 					continue;
 				}
+				server("effect give @a resistance 40 4 true");
 				server("tp @a " + at.getX() + " 200 " + at.getZ());
-				context.waitTicks(150);
+				context.waitTicks(200);
 				server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
 				context.waitTicks(30);
 				kit();

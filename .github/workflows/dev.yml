@@ -42,8 +42,12 @@ jobs:
       matrix:
         include:
           - { name: woods, test: woods }
+          - { name: woodsold, test: woods, base: 20ce3c3 }
     steps:
       - uses: actions/checkout@v6
+        with: { fetch-depth: 0 }
+      - if: matrix.base
+        run: git checkout ${{ matrix.base }} -- src/client
       - uses: actions/setup-java@v5
         with: { java-version: '25', distribution: 'microsoft' }
       - uses: actions/cache@v4
