@@ -1,0 +1,213 @@
+[05:17:58] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[05:17:58] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[05:18:01] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[05:18:02] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (8, 72, 1)
+[05:18:02] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (8, 72, 1)
+[05:18:02] [Render thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 지연 100ms [splitter, FlowControlHandler#0, decoder, fabric:merger, bundler, prepender, encoder, fabric:splitter, hackfix, nogadabot_lag, packet_handler, DefaultChannelPipeline$TailContext#0]
+[05:18:18] [Render thread/INFO] (노가다 봇) 벌목 48개 시작할게요
+[05:18:18] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 48개 시작할게요
+[05:18:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.6 73.0 1.4) 피 20 배고픔 20 벌목 0/48 | 나무로 가는 중
+[05:18:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20 (1.3 72.0 2.7) 피 20 배고픔 20 벌목 0/48 | 나무 캐는 중
+[05:18:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 55 (1.3 72.0 2.7) 피 20 배고픔 20 벌목 0/48 | 원목 줍는 중
+[05:18:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 170 (0.5 74.0 -2.0) 피 20 배고픔 20 벌목 0/48 | 나무로 가는 중
+[05:18:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (0.5 74.0 -3.5) 피 20 배고픔 20 벌목 0/48 | 나무 캐는 중
+[05:18:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 215 (0.5 74.0 -3.5) 피 20 배고픔 20 벌목 0/48 | 나무로 가는 중
+[05:18:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 220 (0.5 74.0 -3.5) 피 20 배고픔 20 벌목 0/48 | 원목 줍는 중
+[05:18:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (0.4 74.0 -3.5) 피 20 배고픔 20 벌목 0/48 | 나무로 가는 중
+[05:18:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 270 (-2.5 73.0 -1.4) 피 20 배고픔 20 벌목 0/48 | 나무 캐는 중
+[05:18:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 325 (-2.5 73.0 -1.5) 피 20 배고픔 20 벌목 0/48 | 나무로 가는 중
+[05:18:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 350 (-5.5 73.0 1.5) 피 20 배고픔 20 벌목 3/48 | 나무 캐는 중
+[05:18:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 380 (-5.5 73.0 1.5) 피 20 배고픔 20 벌목 4/48 | 원목 줍는 중
+[05:18:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (-5.5 73.0 1.5) 피 20 배고픔 20 벌목 5/48 | 나무로 가는 중
+[05:18:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-5.5 72.0 3.5) 피 20 배고픔 20 벌목 5/48 | 나무 캐는 중
+[05:18:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 475 (-6.0 72.0 4.0) 피 20 배고픔 20 벌목 5/48 | 나무로 가는 중
+[05:18:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 495 (-8.6 72.0 6.6) 피 20 배고픔 20 벌목 8/48 | 나무 캐는 중
+[05:18:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 530 (-8.6 72.0 6.6) 피 20 배고픔 20 벌목 9/48 | 원목 줍는 중
+[05:18:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 545 (-8.6 72.0 6.6) 피 20 배고픔 20 벌목 10/48 | 나무로 가는 중
+[05:18:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 555 (-8.5 72.0 7.6) 피 20 배고픔 20 벌목 10/48 | 나무 캐는 중
+[05:18:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-8.5 72.0 7.6) 피 20 배고픔 20 벌목 10/48 | 나무 캐는 중
+[05:18:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 610 (-8.5 72.0 7.9) 피 20 배고픔 20 벌목 10/48 | 나무로 가는 중
+[05:18:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 635 (-10.5 72.0 11.5) 피 20 배고픔 20 벌목 13/48 | 나무 캐는 중
+[05:18:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 665 (-10.6 72.0 11.5) 피 20 배고픔 20 벌목 14/48 | 나무로 가는 중
+[05:18:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 670 (-10.6 72.0 11.5) 피 20 배고픔 20 벌목 14/48 | 원목 줍는 중
+[05:18:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 685 (-10.3 72.0 11.5) 피 20 배고픔 20 벌목 15/48 | 나무로 가는 중
+[05:18:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 690 (-9.6 72.0 11.5) 피 20 배고픔 20 벌목 15/48 | 나무 캐는 중
+[05:19:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 745 (-8.9 72.0 11.5) 피 20 배고픔 20 벌목 15/48 | 나무로 가는 중
+[05:19:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 750 (-8.4 72.0 11.5) 피 20 배고픔 20 벌목 15/48 | 나무 캐는 중
+[05:19:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 785 (-8.2 72.0 11.5) 피 20 배고픔 20 벌목 15/48 | 나무로 가는 중
+[05:19:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 790 (-7.6 72.0 11.5) 피 20 배고픔 20 벌목 15/48 | 나무 캐는 중
+[05:19:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 860 (-7.6 72.0 11.5) 피 20 배고픔 20 벌목 17/48 | 원목 줍는 중
+[05:19:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 890 (-5.4 72.0 13.6) 피 20 배고픔 20 벌목 24/48 | 나무 찾는 중
+[05:19:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 895 (-5.4 72.0 14.3) 피 20 배고픔 20 벌목 24/48 | 나무로 가는 중
+[05:19:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (-6.6 70.0 23.4) 피 20 배고픔 20 벌목 24/48 | 나무 캐는 중
+[05:19:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (-6.5 70.0 23.4) 피 20 배고픔 20 벌목 24/48 | 나무로 가는 중
+[05:19:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1005 (-6.5 70.0 23.4) 피 20 배고픔 20 벌목 24/48 | 원목 줍는 중
+[05:19:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1065 (-5.6 71.0 17.4) 피 20 배고픔 20 벌목 24/48 | 나무로 가는 중
+[05:19:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (-6.6 71.0 16.4) 피 20 배고픔 20 벌목 24/48 | 나무 캐는 중
+[05:19:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1150 (-6.7 71.8 16.4) 피 20 배고픔 20 벌목 24/48 | 나무로 가는 중
+[05:19:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1160 (-7.5 72.0 16.5) 피 20 배고픔 20 벌목 24/48 | 나무 캐는 중
+[05:19:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-7.6 72.0 16.5) 피 20 배고픔 20 벌목 24/48 | 나무 캐는 중
+[05:19:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1215 (-7.6 72.0 16.5) 피 20 배고픔 20 벌목 24/48 | 원목 줍는 중
+[05:19:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1255 (-10.7 72.0 18.2) 피 20 배고픔 20 벌목 31/48 | 나무 찾는 중
+[05:19:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (-11.1 72.0 18.4) 피 20 배고픔 20 벌목 31/48 | 나무로 가는 중
+[05:19:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1355 (-12.4 70.0 26.4) 피 20 배고픔 20 벌목 31/48 | 나무 캐는 중
+[05:19:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1395 (-12.5 70.0 26.4) 피 20 배고픔 20 벌목 31/48 | 나무로 가는 중
+[05:19:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1400 (-12.5 70.0 26.4) 피 20 배고픔 20 벌목 31/48 | 원목 줍는 중
+[05:19:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1415 (-12.5 70.0 26.4) 피 20 배고픔 20 벌목 31/48 | 나무 찾는 중
+[05:19:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1420 (-12.2 70.0 26.4) 피 20 배고픔 20 벌목 31/48 | 나무로 가는 중
+[05:19:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1495 (-10.7 67.0 32.5) 피 20 배고픔 20 벌목 31/48 | 나무 캐는 중
+[05:19:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1530 (-10.6 67.0 32.5) 피 20 배고픔 20 벌목 31/48 | 나무로 가는 중
+[05:19:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1535 (-10.6 67.0 32.5) 피 20 배고픔 20 벌목 31/48 | 원목 줍는 중
+[05:19:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1560 (-11.6 67.0 31.9) 피 20 배고픔 20 벌목 32/48 | 나무로 가는 중
+[05:19:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1570 (-11.6 67.0 31.9) 피 20 배고픔 20 벌목 32/48 | 나무 캐는 중
+[05:19:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1730 (-11.6 67.0 31.9) 피 20 배고픔 20 벌목 32/48 | 원목 줍는 중
+[05:20:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1760 (-13.4 67.0 33.6) 피 20 배고픔 20 벌목 35/48 | 나무로 가는 중
+[05:20:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (-10.5 67.0 36.3) 피 20 배고픔 20 벌목 35/48 | 나무로 가는 중
+[05:20:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1805 (-10.5 67.0 37.6) 피 20 배고픔 20 벌목 35/48 | 나무 캐는 중
+[05:20:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1855 (-10.5 67.0 37.7) 피 20 배고픔 20 벌목 35/48 | 나무로 가는 중
+[05:20:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1865 (-11.5 67.0 37.5) 피 20 배고픔 20 벌목 35/48 | 나무 캐는 중
+[05:20:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1880 (-11.6 67.0 37.5) 피 20 배고픔 20 벌목 35/48 | 나무로 가는 중
+[05:20:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1895 (-13.9 68.0 37.5) 피 20 배고픔 20 벌목 38/48 | 나무 캐는 중
+[05:20:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1930 (-14.0 68.0 37.5) 피 20 배고픔 20 벌목 40/48 | 원목 줍는 중
+[05:20:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1945 (-14.0 68.0 37.5) 피 20 배고픔 20 벌목 40/48 | 나무로 가는 중
+[05:20:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1970 (-11.3 67.0 38.5) 피 20 배고픔 20 벌목 41/48 | 나무 캐는 중
+[05:20:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2010 (-11.3 67.0 38.5) 피 20 배고픔 20 벌목 41/48 | 원목 줍는 중
+[05:20:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2040 (-10.5 67.0 41.6) 피 20 배고픔 20 벌목 43/48 | 나무로 가는 중
+[05:20:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2075 (-13.4 68.0 39.6) 피 20 배고픔 20 벌목 43/48 | 나무 캐는 중
+[05:20:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2130 (-13.5 68.0 39.7) 피 20 배고픔 20 벌목 43/48 | 나무로 가는 중
+[05:20:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2155 (-15.5 68.0 43.5) 피 20 배고픔 20 벌목 46/48 | 나무 캐는 중
+[05:20:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2190 (-15.5 68.0 43.5) 피 20 배고픔 20 벌목 47/48 | 원목 줍는 중
+[05:20:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2205 (-15.5 68.0 43.5) 피 20 배고픔 20 벌목 48/48 | 나무로 가는 중
+[05:20:24] [Render thread/INFO] (노가다 봇) 벌목 끝! 원목 48개 (1분 걸림, 블록 64개 캠)
+[05:20:24] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 끝! 원목 48개 (1분 걸림, 블록 64개 캠)
+[05:20:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2210 (-15.5 68.0 43.5) 피 20 배고픔 20 정지 | 
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 1개 2, 73, -2 아래 Block{minecraft:grass_block}
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 1개 3, 73, -2 아래 Block{minecraft:grass_block}
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 1개 -2, 75, -8 아래 Block{minecraft:grass_block}
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 1개 -1, 75, -8 아래 Block{minecraft:dirt}
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 2개 -8, 71, 19 아래 Block{minecraft:grass_block}
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 1개 -12, 71, 24 아래 Block{minecraft:grass_block}
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 1개 -13, 71, 23 아래 Block{minecraft:dirt}
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 1개 -13, 68, 30 아래 Block{minecraft:dirt}
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 1개 -6, 78, 12 땅에서 -5
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 17개 -14, 80, 13 땅에서 -5
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 2개 -8, 73, 19 땅에서 -10
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 1개 -9, 78, 19 땅에서 -8
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 2개 -13, 73, 23 땅에서 -3
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 2개 -13, 70, 30 땅에서 -3
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 1개 -14, 70, 34 땅에서 -2
+[05:20:24] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 2개 -11, 70, 42 땅에서 -3
+[05:20:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 숲 forest : 주운 원목 48개, 흘린 원목 9개, 떠 있는 원목 28개, 2210틱, (-15.5 68.0 43.5) 피 20 배고픔 20 정지 | 
+[05:20:37] [Render thread/INFO] (노가다 봇) 벌목 48개 시작할게요
+[05:20:37] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 48개 시작할게요
+[05:20:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (1024.5 104.0 -607.5) 피 20 배고픔 20 벌목 0/48 | 나무 캐는 중
+[05:20:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (1024.5 104.0 -607.7) 피 20 배고픔 20 벌목 0/48 | 나무로 가는 중
+[05:20:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 75 (1024.5 104.0 -609.6) 피 20 배고픔 20 벌목 1/48 | 나무 캐는 중
+[05:20:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 95 (1024.5 104.0 -609.7) 피 20 배고픔 20 벌목 2/48 | 원목 줍는 중
+[05:20:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 130 (1022.3 105.0 -611.4) 피 20 배고픔 20 벌목 5/48 | 나무 찾는 중
+[05:20:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 135 (1022.5 105.0 -611.5) 피 20 배고픔 20 벌목 5/48 | 나무로 가는 중
+[05:20:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 190 (1027.6 103.0 -610.4) 피 20 배고픔 20 벌목 5/48 | 나무 캐는 중
+[05:20:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 330 (1028.2 103.0 -610.4) 피 20 배고픔 20 벌목 5/48 | 나무로 가는 중
+[05:20:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 345 (1028.6 102.0 -610.6) 피 20 배고픔 20 벌목 5/48 | 나무 캐는 중
+[05:21:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 450 (1029.2 102.0 -610.5) 피 20 배고픔 20 벌목 5/48 | 나무로 가는 중
+[05:21:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 455 (1029.6 102.0 -610.5) 피 20 배고픔 20 벌목 5/48 | 나무 캐는 중
+[05:21:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (1029.6 102.0 -610.5) 피 20 배고픔 20 벌목 5/48 | 나무 캐는 중
+[05:21:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 610 (1029.7 102.0 -610.4) 피 20 배고픔 20 벌목 5/48 | 나무로 가는 중
+[05:21:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 620 (1030.5 102.0 -609.5) 피 20 배고픔 20 벌목 5/48 | 나무 캐는 중
+[05:21:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 725 (1030.6 103.0 -609.3) 피 20 배고픔 20 벌목 17/48 | 나무로 가는 중
+[05:21:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 735 (1030.5 103.0 -608.5) 피 20 배고픔 20 벌목 18/48 | 나무 캐는 중
+[05:21:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (1030.5 103.0 -608.4) 피 20 배고픔 20 벌목 25/48 | 원목 줍는 중
+[05:21:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (1031.5 103.0 -606.0) 피 20 배고픔 20 벌목 40/48 | 나무 캐는 중
+[05:21:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1165 (1031.5 103.0 -606.0) 피 20 배고픔 20 벌목 40/48 | 나무로 가는 중
+[05:21:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1175 (1032.6 103.0 -604.6) 피 20 배고픔 20 벌목 41/48 | 나무 캐는 중
+[05:21:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (1032.6 103.0 -604.4) 피 20 배고픔 20 벌목 45/48 | 나무 캐는 중
+[05:21:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1245 (1032.6 103.0 -604.4) 피 20 배고픔 20 벌목 45/48 | 나무로 가는 중
+[05:21:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (1031.4 104.0 -604.5) 피 20 배고픔 20 벌목 47/48 | 나무 캐는 중
+[05:21:47] [Render thread/INFO] (노가다 봇) 벌목 끝! 원목 48개 (1분 걸림, 블록 60개 캠)
+[05:21:47] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 끝! 원목 48개 (1분 걸림, 블록 60개 캠)
+[05:21:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1265 (1031.4 104.0 -604.5) 피 20 배고픔 20 정지 | 
+[05:21:47] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 7개 1029, 104, -604 아래 Block{minecraft:grass_block}
+[05:21:47] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 5개 1031, 104, -603 아래 Block{minecraft:dirt}
+[05:21:47] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 10개 1010, 107, -606 땅에서 -11
+[05:21:47] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 24개 1030, 109, -604 땅에서 -5
+[05:21:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 숲 dark_forest : 주운 원목 48개, 흘린 원목 12개, 떠 있는 원목 34개, 1265틱, (1031.4 104.0 -604.5) 피 20 배고픔 20 정지 | 
+[05:22:00] [Render thread/INFO] (노가다 봇) 벌목 48개 시작할게요
+[05:22:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 48개 시작할게요
+[05:22:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (160.5 97.0 96.3) 피 20 배고픔 20 벌목 0/48 | 나무로 가는 중
+[05:22:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 75 (158.4 101.0 96.5) 피 20 배고픔 20 벌목 0/48 | 나무 캐는 중
+[05:22:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 125 (158.2 102.2 96.5) 피 20 배고픔 20 벌목 0/48 | 나무로 가는 중
+[05:22:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 150 (154.6 103.0 95.4) 피 20 배고픔 20 벌목 3/48 | 나무 캐는 중
+[05:22:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 185 (154.5 103.0 95.4) 피 20 배고픔 20 벌목 4/48 | 원목 줍는 중
+[05:22:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (154.5 103.0 95.4) 피 20 배고픔 20 벌목 5/48 | 나무로 가는 중
+[05:22:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 295 (158.5 102.0 89.5) 피 20 배고픔 20 벌목 5/48 | 나무 캐는 중
+[05:22:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 350 (158.5 103.0 89.3) 피 20 배고픔 20 벌목 5/48 | 나무로 가는 중
+[05:22:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (158.5 103.0 88.5) 피 20 배고픔 20 벌목 5/48 | 나무 캐는 중
+[05:22:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 375 (158.5 103.0 88.4) 피 20 배고픔 20 벌목 5/48 | 나무로 가는 중
+[05:22:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 390 (160.5 103.0 87.5) 피 20 배고픔 20 벌목 7/48 | 나무 캐는 중
+[05:22:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 425 (160.5 103.0 87.5) 피 20 배고픔 20 벌목 8/48 | 원목 줍는 중
+[05:22:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 550 (162.6 100.0 87.5) 피 20 배고픔 20 벌목 10/48 | 나무로 가는 중
+[05:22:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (163.5 103.0 83.6) 피 20 배고픔 20 벌목 11/48 | 나무로 가는 중
+[05:22:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 620 (163.4 104.0 80.5) 피 20 배고픔 20 벌목 11/48 | 나무 캐는 중
+[05:22:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 635 (163.4 104.0 80.5) 피 20 배고픔 20 벌목 11/48 | 나무로 가는 중
+[05:22:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 655 (164.4 103.0 80.5) 피 20 배고픔 20 벌목 11/48 | 나무 캐는 중
+[05:22:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 690 (164.4 103.0 80.4) 피 20 배고픔 20 벌목 11/48 | 나무로 가는 중
+[05:22:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 715 (164.5 102.0 77.4) 피 20 배고픔 20 벌목 14/48 | 나무 캐는 중
+[05:22:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 735 (164.4 102.0 77.5) 피 20 배고픔 20 벌목 14/48 | 나무로 가는 중
+[05:22:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 755 (163.4 103.0 76.4) 피 20 배고픔 20 벌목 15/48 | 나무 캐는 중
+[05:22:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 770 (163.4 103.0 76.4) 피 20 배고픔 20 벌목 15/48 | 원목 줍는 중
+[05:22:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 790 (163.4 103.0 76.4) 피 20 배고픔 20 벌목 16/48 | 나무로 가는 중
+[05:22:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 865 (159.5 105.0 75.6) 피 20 배고픔 20 벌목 16/48 | 나무 캐는 중
+[05:22:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (159.5 105.0 75.7) 피 20 배고픔 20 벌목 16/48 | 나무로 가는 중
+[05:22:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1030 (155.4 109.0 75.5) 피 20 배고픔 20 벌목 16/48 | 나무 캐는 중
+[05:22:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1065 (155.4 109.0 75.6) 피 20 배고픔 20 벌목 16/48 | 나무로 가는 중
+[05:23:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1105 (158.6 109.0 77.5) 피 20 배고픔 20 벌목 19/48 | 나무 캐는 중
+[05:23:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (158.6 109.0 77.5) 피 20 배고픔 20 벌목 20/48 | 원목 줍는 중
+[05:23:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1165 (159.7 109.0 79.2) 피 20 배고픔 20 벌목 22/48 | 나무 캐는 중
+[05:23:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (159.8 109.0 79.2) 피 20 배고픔 20 벌목 22/48 | 나무 캐는 중
+[05:23:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1205 (159.6 109.8 79.5) 피 20 배고픔 20 벌목 22/48 | 나무로 가는 중
+[05:23:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1230 (159.5 109.0 81.4) 피 20 배고픔 20 벌목 22/48 | 나무 캐는 중
+[05:23:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1265 (159.3 109.8 81.4) 피 20 배고픔 20 벌목 22/48 | 나무로 가는 중
+[05:23:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1280 (157.4 110.0 81.5) 피 20 배고픔 20 벌목 24/48 | 나무 캐는 중
+[05:23:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1295 (157.4 110.0 81.5) 피 20 배고픔 20 벌목 26/48 | 나무로 가는 중
+[05:23:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1310 (156.4 111.0 81.5) 피 20 배고픔 20 벌목 26/48 | 나무 캐는 중
+[05:23:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1325 (156.4 111.0 81.5) 피 20 배고픔 20 벌목 27/48 | 나무로 가는 중
+[05:23:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1330 (156.4 111.0 81.5) 피 20 배고픔 20 벌목 27/48 | 원목 줍는 중
+[05:23:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1345 (156.4 111.0 81.5) 피 20 배고픔 20 벌목 28/48 | 나무로 가는 중
+[05:23:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1355 (155.4 111.0 81.5) 피 20 배고픔 20 벌목 28/48 | 나무 캐는 중
+[05:23:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1445 (155.4 111.0 81.5) 피 20 배고픔 20 벌목 28/48 | 나무로 가는 중
+[05:23:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1465 (154.4 111.0 84.6) 피 20 배고픔 20 벌목 28/48 | 나무 캐는 중
+[05:23:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1500 (154.4 111.0 84.6) 피 20 배고픔 20 벌목 30/48 | 원목 줍는 중
+[05:23:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (153.4 111.0 84.5) 피 20 배고픔 20 벌목 31/48 | 나무 찾는 중
+[05:23:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1605 (152.7 111.0 84.5) 피 20 배고픔 20 벌목 31/48 | 나무로 가는 중
+[05:23:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1610 (152.5 111.0 84.5) 피 20 배고픔 20 벌목 31/48 | 나무 캐는 중
+[05:23:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1680 (152.2 111.0 84.5) 피 20 배고픔 20 벌목 31/48 | 나무로 가는 중
+[05:23:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1695 (149.6 111.0 85.6) 피 20 배고픔 20 벌목 31/48 | 나무 캐는 중
+[05:23:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1730 (149.4 111.0 85.6) 피 20 배고픔 20 벌목 33/48 | 원목 줍는 중
+[05:23:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1755 (148.5 111.0 86.5) 피 20 배고픔 20 벌목 37/48 | 나무로 가는 중
+[05:23:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1760 (148.5 111.0 86.5) 피 20 배고픔 20 벌목 37/48 | 나무 캐는 중
+[05:23:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (148.5 111.0 86.5) 피 20 배고픔 20 벌목 37/48 | 나무 캐는 중
+[05:23:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1815 (148.5 111.0 86.5) 피 20 배고픔 20 벌목 37/48 | 나무로 가는 중
+[05:23:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1830 (148.5 112.0 84.3) 피 20 배고픔 20 벌목 37/48 | 나무 캐는 중
+[05:23:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1865 (148.3 112.0 84.1) 피 20 배고픔 20 벌목 37/48 | 나무로 가는 중
+[05:23:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1870 (147.6 112.0 83.5) 피 20 배고픔 20 벌목 37/48 | 나무 캐는 중
+[05:23:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1890 (147.5 112.0 83.5) 피 20 배고픔 20 벌목 42/48 | 원목 줍는 중
+[05:23:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1910 (147.5 112.0 83.5) 피 20 배고픔 20 벌목 43/48 | 나무 캐는 중
+[05:23:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1980 (147.5 112.0 83.2) 피 20 배고픔 20 벌목 43/48 | 나무로 가는 중
+[05:23:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1995 (147.5 112.0 80.5) 피 20 배고픔 20 벌목 44/48 | 나무 캐는 중
+[05:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2030 (147.5 112.0 80.4) 피 20 배고픔 20 벌목 46/48 | 원목 줍는 중
+[05:23:48] [Render thread/INFO] (노가다 봇) 벌목 끝! 원목 49개 (1분 걸림, 블록 53개 캠)
+[05:23:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 끝! 원목 49개 (1분 걸림, 블록 53개 캠)
+[05:23:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2055 (146.4 112.0 79.4) 피 20 배고픔 20 정지 | 
+[05:23:48] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 3개 154, 110, 85 아래 Block{minecraft:grass_block}
+[05:23:48] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   흘림 1개 153, 110, 85 아래 Block{minecraft:dirt}
+[05:23:48] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   떠 있음 1개 146, 118, 82 땅에서 -2
+[05:23:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 숲 taiga : 주운 원목 49개, 흘린 원목 4개, 떠 있는 원목 1개, 2055틱, (146.4 112.0 79.4) 피 20 배고픔 20 정지 | 
+[05:24:07] [Render thread/INFO] (노가다 봇) 평평한 땅에 내려와서 다시 써 주세요
+[05:24:07] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 평평한 땅에 내려와서 다시 써 주세요
+[05:24:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (864.5 80.0 -1759.5) 피 20 배고픔 20 정지 | 
+[05:24:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 숲 jungle : 주운 원목 0개, 흘린 원목 0개, 떠 있는 원목 0개, 0틱, (864.5 80.0 -1759.5) 피 20 배고픔 20 정지 | 
+[05:24:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[05:24:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 숲 forest : 주운 원목 48개, 흘린 원목 9개, 떠 있는 원목 28개, 2210틱, (-15.5 68.0 43.5) 피 20 배고픔 20 정지 | 
+[05:24:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 숲 dark_forest : 주운 원목 48개, 흘린 원목 12개, 떠 있는 원목 34개, 1265틱, (1031.4 104.0 -604.5) 피 20 배고픔 20 정지 | 
+[05:24:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 숲 taiga : 주운 원목 49개, 흘린 원목 4개, 떠 있는 원목 1개, 2055틱, (146.4 112.0 79.4) 피 20 배고픔 20 정지 | 
+[05:24:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 숲 jungle : 주운 원목 0개, 흘린 원목 0개, 떠 있는 원목 0개, 0틱, (864.5 80.0 -1759.5) 피 20 배고픔 20 정지 | 
