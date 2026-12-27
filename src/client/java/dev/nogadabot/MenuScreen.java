@@ -3,13 +3,14 @@ package dev.nogadabot;
 import java.util.ArrayList;
 import java.util.List;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import dev.nogadabot.core.P;
 
-import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -23,7 +24,9 @@ import net.minecraft.world.phys.HitResult;
 public class MenuScreen extends Screen {
 	private static final Identifier SELECTION = Identifier.withDefaultNamespace("hud/hotbar_selection");
 	private static final int W = 220;
-	private static final int H = 210;
+	private static final int H = 220;
+	/** 위쪽 큰 글씨 이름 자리 */
+	private static final int NAME = 10;
 	private static final int DARK = 0xFF404040;
 
 	/** 마지막에 고른 것을 기억 */
@@ -34,6 +37,8 @@ public class MenuScreen extends Screen {
 	private P looking;
 	private int left;
 	private int top;
+	private Button start;
+	private Button reserve;
 
 	public MenuScreen() {
 		super(Component.literal("노가다 봇"));
@@ -47,18 +52,40 @@ public class MenuScreen extends Screen {
 
 	// ───────── 버튼 ─────────
 
-	private void button(String text, String tip, int x, int y, int w, boolean active, Runnable action) {
+	private Button button(String text, String tip, int x, int y, int w, boolean active, Runnable action) {
 		Button b = Button.builder(Component.literal(text), p -> action.run()).pos(left + x, top + y).size(w, 20).build();
 		if (tip != null) b.setTooltip(net.minecraft.client.gui.components.Tooltip.create(Component.literal(tip)));
 		b.active = active;
-		addRenderableWidget(b);
+		return addRenderableWidget(b);
+	}
+
+	/** 개수를 직접 적는 칸. 숫자만 들어가고, 비워 두면 시작할 수 없음 */
+	private void countBox() {
+		EditBox box = new EditBox(font, left + 63, top + 59, 48, 18, Component.literal("개수"));
+		box.setMaxLength(4);
+		box.setCentered(true);
+		if (picked.count() == 0) box.setHint(Component.literal("∞"));
+		else box.setValue("" + picked.count());
+		box.setResponder(s -> {
+			String digits = s.replaceAll("[^0-9]", "");
+			if (!digits.equals(s)) {
+				box.setValue(digits);
+				return;
+			}
+			box.setHint(Component.empty());
+			int n = digits.isEmpty() ? 0 : Integer.parseInt(digits);
+			if (n > 0) picked = picked.withCount(n);
+			start.active = n > 0;
+			reserve.active = n > 0 && Jobs.queue().size() < Jobs.MAX_QUEUE;
+		});
+		addRenderableWidget(box);
 	}
 
 	@Override
 	protected void init() {
 		Picker.stop();
 		left = (width - W) / 2;
-		top = Math.max(0, (height - H) / 2);
+		top = Math.max(0, (height - H) / 2) + NAME;
 		Bot bot = Bot.INSTANCE;
 
 		if (picked.kind() == Job.Kind.DIG) {
@@ -67,15 +94,13 @@ public class MenuScreen extends Screen {
 		} else if (picked.counted()) {
 			button("-16", null, 11, 58, 28, true, () -> count(-16));
 			button("-1", null, 40, 58, 22, true, () -> count(-1));
+			countBox();
 			button("+1", null, 112, 58, 22, true, () -> count(1));
 			button("+16", null, 135, 58, 28, true, () -> count(16));
 			button("끝없이", "멈출 때까지 계속 해요.", 165, 58, 44, true, () -> pick(picked.withCount(picked.count() == 0 ? 64 : 0)));
 		}
-		button("시작", bot.active() ? "지금 하는 작업을 멈추고 이걸 시작해요." : null, 11, 82, 98, true, () -> {
-			onClose();
-			Jobs.start(picked);
-		});
-		button("예약에 추가", "지금 작업이 끝나면 차례대로 해요.", 111, 82, 98, Jobs.queue().size() < Jobs.MAX_QUEUE, () -> {
+		start = button("시작", bot.active() ? "지금 하는 작업을 멈추고 이걸 시작해요." : null, 11, 82, 98, true, this::begin);
+		reserve = button("예약에 추가", "지금 작업이 끝나면 차례대로 해요.", 111, 82, 98, Jobs.queue().size() < Jobs.MAX_QUEUE, () -> {
 			Jobs.add(picked);
 			rebuildWidgets();
 		});
@@ -110,6 +135,11 @@ public class MenuScreen extends Screen {
 			onClose();
 			bot.stop("메뉴");
 		});
+	}
+
+	private void begin() {
+		onClose();
+		Jobs.start(picked);
 	}
 
 	private String corner(int i) {
@@ -184,7 +214,14 @@ public class MenuScreen extends Screen {
 
 	@Override
 	public boolean keyPressed(KeyEvent e) {
-		if (NogadaBot.menuKey.matches(e)) {
+		boolean typing = getFocused() instanceof EditBox;
+		if (typing && (e.key() == InputConstants.KEY_RETURN || e.key() == InputConstants.KEY_NUMPADENTER)) {
+			if (start.active) begin();
+			return true;
+		}
+		// 메뉴 키를 숫자로 바꿔 뒀으면 적는 동안엔 글자로
+		boolean digit = e.key() >= InputConstants.KEY_0 && e.key() <= InputConstants.KEY_9;
+		if (NogadaBot.menuKey.matches(e) && !(typing && digit)) {
 			onClose();
 			return true;
 		}
@@ -216,16 +253,17 @@ public class MenuScreen extends Screen {
 
 	@Override
 	public void extractRenderState(GuiGraphicsExtractor g) {
-		panel(g, left, top, W, H);
+		panel(g, left, top - NAME, W, H);
 		super.extractRenderState(g);
 		int mx = g.mouseX();
 		int my = g.mouseY();
 		Bot bot = Bot.INSTANCE;
-		g.text(font, "노가다 봇 - " + picked.text(), left + 11, top + 6, DARK, false);
 		String now = bot.active() ? "일하는 중" : "쉬는 중";
-		g.text(font, now, left + W - 11 - font.width(now), top + 6, DARK, false);
+		g.text(font, now, left + W - 11 - font.width(now), top - NAME + 8, DARK, false);
 
+		Job shown = picked;
 		List<Component> tip = null;
+		int tipY = my;
 		for (int i = 0; i < choices.size(); i++) {
 			Job c = choices.get(i);
 			int x = slotX(i);
@@ -234,7 +272,10 @@ public class MenuScreen extends Screen {
 			g.item(c.icon(), x + 1, y + 1);
 			if (over(mx, my, x, y)) {
 				g.fill(x + 1, y + 1, x + 17, y + 17, 0x80FFFFFF);
-				tip = List.of(Component.literal(c.label()), Component.literal(help(c)).withStyle(ChatFormatting.GRAY));
+				shown = c;
+				// 다른 칸을 안 가리게 아래쪽에
+				tip = List.of(Component.literal(help(c)));
+				tipY = top + 72;
 			}
 		}
 		for (int i = 0; i < choices.size(); i++) {
@@ -244,12 +285,15 @@ public class MenuScreen extends Screen {
 			}
 		}
 
+		g.pose().pushMatrix();
+		g.pose().translate(left + 11, top - NAME + 6);
+		g.pose().scale(2, 2);
+		g.text(font, shown.label(), 0, 0, DARK, false);
+		g.pose().popMatrix();
+
 		if (picked.kind() == Job.Kind.DIG) {
 			String size = DigTask.size();
 			g.text(font, size == null ? "크기 미정" : size, left + 144, top + 64, DARK, false);
-		} else if (picked.counted()) {
-			String n = picked.count() == 0 ? "∞" : "" + picked.count();
-			g.centeredText(font, n, left + 87, top + 64, 0xFFFFFFFF);
 		}
 
 		List<Job> queue = Jobs.queue();
@@ -268,7 +312,7 @@ public class MenuScreen extends Screen {
 				tip = List.of(Component.literal(j.text()));
 			}
 		}
-		if (tip != null) g.setComponentTooltipForNextFrame(font, tip, mx, my);
+		if (tip != null) g.setComponentTooltipForNextFrame(font, tip, mx, tipY);
 	}
 
 	private static String help(Job c) {
