@@ -1,0 +1,46 @@
+[01:34:44] [Render thread/INFO] (노가다 봇) B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[01:34:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[01:34:47] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:34:48] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (-2, 109, -10)
+[01:34:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (-2, 109, -10)
+[01:34:49] [Render thread/INFO] (노가다 봇) 철 30개 시작할게요
+[01:34:49] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 철 30개 시작할게요
+[01:35:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (-3.4 107.0 -15.4) 피 20 배고픔 20 철 채굴 0/30 | 철 쪽으로 파는 중 (6칸, 근처에 22870개)
+[01:35:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (-3.5 107.0 -14.6) 피 20 배고픔 20 철 채굴 0/30 | 광맥 캐는 중
+[01:35:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (-0.6 107.0 -11.4) 피 20 배고픔 20 철 채굴 0/30 | 광맥 캐는 중
+[01:35:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (0.4 105.0 -11.3) 피 20 배고픔 20 철 채굴 3/30 | 광맥 캐는 중
+[01:36:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 925 (0.4 105.0 -11.3) 피 20 배고픔 20 철 채굴 3/30 | 줍는 중
+[01:36:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (-0.4 105.0 -10.4) 피 20 배고픔 20 철 채굴 3/30 | 철 쪽으로 파는 중 (11칸, 근처에 21380개)
+[01:36:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1150 (1.6 101.2 -12.7) 피 20 배고픔 20 철 채굴 6/30 | 광맥 캐는 중
+[01:36:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (2.7 100.0 -12.4) 피 20 배고픔 20 철 채굴 6/30 | 광맥 캐는 중
+[01:36:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (4.7 95.0 -15.5) 피 20 배고픔 20 철 채굴 12/30 | 광맥 캐는 중
+[01:36:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1650 (4.7 95.0 -15.5) 피 20 배고픔 20 철 채굴 14/30 | 줍는 중
+[01:36:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1665 (4.7 95.0 -15.5) 피 20 배고픔 20 철 채굴 16/30 | 철 쪽으로 파는 중 (13칸, 근처에 21370개)
+[01:36:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1930 (10.5 91.0 -14.5) 피 20 배고픔 20 철 채굴 16/30 | 광맥 캐는 중
+[01:36:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (12.4 91.0 -14.5) 피 20 배고픔 20 철 채굴 16/30 | 광맥 캐는 중
+[01:37:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2220 (14.5 88.0 -11.5) 피 20 배고픔 20 철 채굴 17/30 | 줍는 중
+[01:37:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2230 (14.5 88.0 -11.4) 피 20 배고픔 20 철 채굴 18/30 | 철 쪽으로 파는 중 (11칸, 근처에 21368개)
+[01:37:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2395 (14.5 91.0 -6.9) 피 20 배고픔 20 철 채굴 18/30 | 광맥 캐는 중
+[01:37:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (14.5 91.0 -6.5) 피 20 배고픔 20 철 채굴 18/30 | 광맥 캐는 중
+[01:37:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2705 (13.5 94.0 -3.5) 피 20 배고픔 20 철 채굴 23/30 | 줍는 중
+[01:37:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2785 (13.3 95.0 -2.1) 피 20 배고픔 20 철 채굴 26/30 | 철 쪽으로 파는 중 (11칸, 근처에 21360개)
+[01:37:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2800 (13.5 94.0 -2.7) 피 20 배고픔 20 철 채굴 26/30 | 철 쪽으로 파는 중 (10칸, 근처에 21360개)
+[01:37:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2850 (11.3 93.0 -2.5) 피 20 배고픔 20 철 채굴 26/30 | 광맥 캐는 중
+[01:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3200 (10.4 94.0 -2.5) 피 20 배고픔 20 철 채굴 26/30 | 광맥 캐는 중
+[01:38:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3285 (10.4 94.0 -2.5) 피 20 배고픔 20 철 채굴 26/30 | 줍는 중
+[01:38:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3315 (9.6 95.0 -3.6) 피 20 배고픔 20 철 채굴 26/30 | 철 쪽으로 파는 중 (8칸, 근처에 21360개)
+[01:38:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3380 (8.3 93.2 -2.6) 피 20 배고픔 20 철 채굴 26/30 | 광맥 캐는 중
+[01:38:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3495 (6.3 91.0 -2.6) 피 20 배고픔 20 철 채굴 26/30 | 돌 버리는 중
+[01:38:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3515 (6.3 91.0 -2.6) 피 20 배고픔 20 철 채굴 26/30 | 광맥 캐는 중
+[01:38:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3600 (4.3 90.0 -2.5) 피 20 배고픔 20 철 채굴 26/30 | 광맥 캐는 중
+[01:38:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3795 (3.3 88.0 -2.5) 피 20 배고픔 20 철 채굴 29/30 | 줍는 중
+[01:38:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3835 (6.5 89.0 -2.6) 피 20 배고픔 20 철 채굴 30/30 | 광맥 캐는 중
+[01:38:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3840 (6.5 89.0 -2.6) 피 20 배고픔 20 철 채굴 30/30 | 굴에서 나가는 중
+[01:38:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4000 (8.5 93.4 -2.4) 피 20 배고픔 20 철 채굴 30/30 | 굴에서 나가는 중
+[01:39:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4400 (-0.9 105.0 -11.6) 피 20 배고픔 20 철 채굴 30/30 | 굴에서 나가는 중
+[01:39:11] [Render thread/INFO] (노가다 봇) 채굴 끝! 철 30개 (4분 걸림, 블록 221개 캠)
+[01:39:11] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 채굴 끝! 철 30개 (4분 걸림, 블록 221개 캠)
+[01:39:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4570 (-1.4 109.0 -9.5) 피 20 배고픔 20 정지 | 
+[01:39:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 철 : 철 30, 석탄 48, 구리 0, 조약돌 143, 종이 20, 4570틱, (-1.4 109.0 -9.5) 피 20 배고픔 20 정지 | 
+[01:39:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[01:39:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 철 : 철 30, 석탄 48, 구리 0, 조약돌 143, 종이 20, 4570틱, (-1.4 109.0 -9.5) 피 20 배고픔 20 정지 | 
