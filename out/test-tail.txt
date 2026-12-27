@@ -1,0 +1,515 @@
+c-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, nogadabot
+[02:34:02] [Download-1/INFO] (Minecraft) Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: FabricMC
+[02:34:03] [Worker-Main-3/INFO] (Minecraft) Found unifont_pua-17.0.01.hex, loading
+[02:34:03] [Worker-Main-2/INFO] (Minecraft) Found unifont_all_no_pua-17.0.01.hex, loading
+[02:34:03] [Worker-Main-2/INFO] (Minecraft) Found unifont_jp_patch-17.0.01.hex, loading
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+[02:34:05] [Render thread/ERROR] (Minecraft) Error starting SoundSystem. Turning off sounds & music
+
+java.lang.IllegalStateException: Failed to open OpenAL device
+	at knot//com.mojang.blaze3d.audio.Library.openDeviceOrFallback(Library.java:274)
+	at knot//com.mojang.blaze3d.audio.Library.init(Library.java:149)
+	at knot//net.minecraft.client.sounds.SoundEngine.loadLibrary(SoundEngine.java:120)
+	at knot//net.minecraft.client.sounds.SoundEngine.reload(SoundEngine.java:109)
+	at knot//net.minecraft.client.sounds.SoundManager.apply(SoundManager.java:113)
+	at knot//net.minecraft.client.sounds.SoundManager.apply(SoundManager.java:40)
+	at knot//net.minecraft.server.packs.resources.SimplePreparableReloadListener.lambda$reload$1(SimplePreparableReloadListener.java:15)
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$3(SimpleReloadInstance.java:59)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:174)
+	at knot//net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:148)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:128)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java:1260)
+	at knot//net.minecraft.client.Minecraft.run$mixinextras$wrapped$275(Minecraft.java:983)
+	at knot//net.minecraft.client.Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276(Minecraft.java)
+	at knot//net.minecraft.client.Minecraft.wrapMethod$zzm000$fabric-client-gametest-api-v1$onRun(Minecraft.java:3769)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java)
+	at knot//net.minecraft.client.main.Main.main(Main.java:290)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86)
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[02:34:05] [Render thread/INFO] (Minecraft) Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[02:34:05] [Download-1/INFO] (Minecraft) Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: FabricMC
+[02:34:08] [Test thread/INFO] (fabric-client-gametest-api-v1) Running client gametest dev.nogadabot.test.BotTest
+[02:34:09] [Worker-Main-2/INFO] (Minecraft) Loaded 1919 advancements
+[02:34:09] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@2972e3b
+[02:34:09] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 983.3 μs
+[02:34:09] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[02:34:09] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[02:34:09] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[02:34:09] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[02:34:09] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[02:34:09] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[02:34:09] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Server thread/INFO] (Minecraft) Loading 48 chunks for player spawn...
+[02:34:10] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:10] [Server thread/INFO] (Minecraft) Time elapsed: 1282 ms
+[02:34:11] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:11] [Server thread/INFO] (Minecraft) Player0[local:E:43f4ecd4] logged in with entity id 1 at (0.5, -60.0, 0.5)
+[02:34:11] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[02:34:11] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[02:34:11] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[02:34:11] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:11] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[02:34:11] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:11] [Render thread/WARN] (Minecraft) Requested post effect does not exist: minecraft:end_of_frame
+[02:34:11] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[02:34:11] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:11] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[02:34:11] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:11] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[02:34:11] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:11] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[02:34:11] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[02:34:11] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:11] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[02:34:11] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[02:34:12] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:12] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:12] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:12] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:12] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@2c7f3513
+[02:34:12] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[02:34:12] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[02:34:12] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[02:34:12] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[02:34:12] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[02:34:13] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[02:34:13] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[02:34:15] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[02:34:15] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[02:34:16] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[02:34:16] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 20.0 per second
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[02:34:17] [Render thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 지연 100ms [splitter, FlowControlHandler#0, decoder, fabric:merger, bundler, prepender, encoder, fabric:splitter, hackfix, nogadabot_lag, packet_handler, DefaultChannelPipeline$TailContext#0]
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[02:34:17] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[02:34:17] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[02:34:17] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Changed the block at 10, -60, 10
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Oak Fence]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Stone Sword]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Oak Log]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Bread]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Diamond]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Oak Planks]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Oak Trapdoor]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Iron Pickaxe]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Cobblestone]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Birch Planks]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Oak Log]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Bone]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Wooden Pickaxe]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Raw Iron]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Oak Planks]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [String]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Diamond Pickaxe]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Iron Helmet]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Cobblestone]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Stripped Oak Log]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Birch Log]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Glass]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Name Tag]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 10, -60, 10 with [Wheat Seeds]
+[02:34:18] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 10.500000, -60.000000, 8.500000
+[02:34:19] [Render thread/INFO] (노가다 봇) 상자를 정리할게요 (10, -60, 10)
+[02:34:19] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자를 정리할게요 (10, -60, 10)
+[02:34:23] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[02:34:23] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[02:34:23] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[02:34:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (10.5 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중
+[02:34:24] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 
+[02:34:24] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 
+[02:34:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25 (10.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[02:34:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 상자 하나
+[02:34:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | diamond_pickaxe 1 | iron_pickaxe 1 | wooden_pickaxe 1 | stone_sword 1 | iron_helmet 1 | diamond 5 | raw_iron 33 | oak_log 64 | oak_log 6
+[02:34:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | stripped_oak_log 9 | birch_log 5 | oak_planks 64 | oak_planks 20 | birch_planks 12 | oak_fence 10 | oak_trapdoor 3 | cobblestone 64 | cobblestone 6
+[02:34:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | glass 16 | bread 12 | wheat_seeds 40 | bone 7 | string 3 | name_tag 1 |  |  | 
+[02:34:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 하나 정리 : 25틱, (10.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Changed the block at 20, -60, 10
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Changed the block at 21, -60, 10
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Changed the block at 24, -60, 10
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Changed the block at 27, -59, 10
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 20, -60, 10 with [Oak Log]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 20, -60, 10 with [Iron Ingot]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 20, -60, 10 with [Cobblestone]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 20, -60, 10 with [Iron Axe]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 20, -60, 10 with [Bread]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 20, -60, 10 with [Oak Stairs]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 20, -60, 10 with [Gunpowder]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 20, -60, 10 with [Cobblestone]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 20, -60, 10 with [Dirt]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Cobblestone]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Coal]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Coal]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Diamond Sword]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Oak Log]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [White Wool]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Oak Door]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Carrot]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Iron Ingot]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Iron Pickaxe]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Spruce Log]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Bone]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Andesite]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Redstone Dust]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Bricks]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Bow]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Rotten Flesh]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Paper]
+[02:34:24] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 23.500000, -60.000000, 7.500000
+[02:34:24] [Render thread/INFO] (노가다 봇) 상자 3개를 정리할게요
+[02:34:24] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 3개를 정리할게요
+[02:34:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (22.7 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[02:34:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (22.4 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 1/3)
+[02:34:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (22.4 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 2/3)
+[02:34:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20 (22.4 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 2/3)
+[02:34:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (22.4 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 3/3)
+[02:34:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 3/3)
+[02:34:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 55 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[02:34:28] [Render thread/INFO] (Minecraft) Loaded 26 advancements
+[02:34:28] [Render thread/INFO] (Minecraft) Loaded 36 advancements
+[02:34:28] [Render thread/INFO] (Minecraft) Loaded 45 advancements
+[02:34:28] [Render thread/INFO] (Minecraft) Loaded 52 advancements
+[02:34:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 70 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[02:34:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 80 (23.4 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/3)
+[02:34:30] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Acquire Hardware]
+[02:34:30] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Acquire Hardware]
+[02:34:30] [Render thread/INFO] (Minecraft) Loaded 84 advancements
+[02:34:30] [Render thread/INFO] (Minecraft) Loaded 86 advancements
+[02:34:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (23.3 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/3)
+[02:34:33] [Render thread/INFO] (Minecraft) Loaded 88 advancements
+[02:34:33] [Render thread/INFO] (Minecraft) Loaded 94 advancements
+[02:34:33] [Render thread/INFO] (Minecraft) Loaded 95 advancements
+[02:34:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 170 (23.3 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/3)
+[02:34:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 195 (23.3 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 3/3)
+[02:34:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (23.8 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 3/3)
+[02:34:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 205 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[02:34:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 230 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 3/3)
+[02:34:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 255 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[02:34:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 265 (23.4 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 1/3)
+[02:34:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 315 (23.3 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 2/3)
+[02:34:42] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 상자 3개
+[02:34:42] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 상자 3개
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 355 (23.3 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 상자 세 개 1
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_log 64 | oak_log 13 | spruce_log 64 |  |  |  |  |  | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_stairs 7 | oak_door 2 |  |  |  |  |  |  | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | white_wool 30 | bricks 21 |  |  |  |  |  |  | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | bread 3 | carrot 40 |  |  |  |  |  |  | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 상자 세 개 2
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_ingot 25 | coal 64 | coal 12 | redstone 44 |  |  |  |  | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | cobblestone 64 | cobblestone 64 | cobblestone 10 | andesite 33 | dirt 30 |  |  |  | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 상자 세 개 3
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_pickaxe 1 | iron_axe 1 | diamond_sword 1 | bow 1 |  |  |  |  | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | rotten_flesh 40 | bone 9 | gunpowder 4 |  |  |  |  |  | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | paper 12 |  |  |  |  |  |  |  | 
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 세 개 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 355틱, (23.3 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[02:34:43] [Render thread/INFO] (노가다 봇) 흙 10개 시작할게요
+[02:34:43] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 흙 10개 시작할게요
+[02:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (23.3 -60.0 8.5) 피 20 배고픔 20 흙 0/10 | 캐는 중
+[02:34:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (23.3 -60.0 8.5) 피 20 배고픔 20 흙 0/10 | 줍는 중
+[02:35:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (25.4 -60.8 6.3) 피 20 배고픔 20 흙 0/10 | 줍는 중
+[02:35:03] [Server thread/INFO] (Minecraft) Player Player0 standing on air - force-sending blocks below
+[02:35:05] [Render thread/INFO] (노가다 봇) 흙 끝! 10개 (22초 걸림, 블록 10개 캠)
+[02:35:05] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 흙 끝! 10개 (22초 걸림, 블록 10개 캠)
+[02:35:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 435 (20.5 -61.0 6.3) 피 20 배고픔 20 상자에 넣기 0/0 | 상자로 가는 중
+[02:35:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 455 (21.5 -60.0 8.6) 피 20 배고픔 20 상자에 넣기 0/0 | 상자에 넣는 중
+[02:35:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 475 (21.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:35:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 캔 흙이 맞는 상자로 : 돌·흙 상자 2, 흙 30 -> 40, 475틱, (21.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:35:07] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 27.500000, -60.000000, 7.500000
+[02:35:09] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 24.500000, -60.000000, 7.500000
+[02:35:10] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 24.500000, -60.000000, 7.500000
+[02:35:11] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 21.500000, -60.000000, 7.500000
+[02:35:12] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 21.500000, -60.000000, 7.500000
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 23.500000, -60.000000, 7.500000
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Removed 69 item(s) from player Player0
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[02:35:13] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[02:35:14] [Render thread/INFO] (노가다 봇) 상자 3개를 정리할게요
+[02:35:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 3개를 정리할게요
+[02:35:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (23.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 1/3)
+[02:35:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10 (23.9 -60.0 8.0) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 2/3)
+[02:35:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (24.5 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 2/3)
+[02:35:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 3/3)
+[02:35:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[02:35:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/3)
+[02:35:19] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Isn't It Iron Pick?]
+[02:35:19] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Isn't It Iron Pick?]
+[02:35:19] [Render thread/INFO] (Minecraft) Loaded 97 advancements
+[02:35:19] [Render thread/INFO] (Minecraft) Loaded 98 advancements
+[02:35:20] [Render thread/INFO] (Minecraft) Loaded 99 advancements
+[02:35:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 115 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/3)
+[02:35:20] [Render thread/INFO] (Minecraft) Loaded 102 advancements
+[02:35:21] [Render thread/INFO] (Minecraft) Loaded 104 advancements
+[02:35:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 170 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[02:35:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[02:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 225 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 3/3)
+[02:35:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 275 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 1/3)
+[02:35:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 305 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 2/3)
+[02:35:31] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 상자 3개
+[02:35:31] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 상자 3개
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 340 (24.6 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 나무는 통에, 도구는 가운데 1
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_ingot 25 | coal 64 | coal 12 | redstone 44 |  |  |  |  | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | cobblestone 64 | cobblestone 64 | cobblestone 10 | andesite 33 | dirt 40 |  |  |  | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | white_wool 30 | bricks 21 |  |  |  |  |  |  | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | bread 3 | carrot 40 |  |  |  |  |  |  | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | rotten_flesh 40 | bone 9 | gunpowder 4 |  |  |  |  |  | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | paper 12 |  |  |  |  |  |  |  | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 나무는 통에, 도구는 가운데 2
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_pickaxe 1 | iron_axe 1 | diamond_sword 1 | bow 1 |  |  |  |  | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 나무는 통에, 도구는 가운데 3
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_log 64 | oak_log 13 | spruce_log 64 |  |  |  |  |  | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_stairs 7 | oak_door 2 |  |  |  |  |  |  | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 나무는 통에, 도구는 가운데 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 340틱, (24.6 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 우클릭으로 지정 : 상자 안 열림=true, 도구 상자 {bow=1, diamond_sword=1, iron_axe=1, iron_pickaxe=1}
+[02:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 직접 정한 상자 : {oak_door=2, oak_log=77, oak_stairs=7, spruce_log=64}
+[02:35:31] [Server thread/INFO] (Minecraft) System chat: The target does not have slot container.40
+[02:35:31] [Server thread/INFO] (Minecraft) System chat: The target does not have slot container.41
+[02:35:31] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Birch Log]
+[02:35:31] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Rotten Flesh]
+[02:35:31] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Cobblestone]
+[02:35:31] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Diamond]
+[02:35:31] [Render thread/INFO] (노가다 봇) 상자 3개를 정리할게요
+[02:35:31] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 3개를 정리할게요
+[02:35:34] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:midnight
+[02:35:34] [Server thread/INFO] (Minecraft) System chat: Summoned new Zombie
+[02:35:34] [Render thread/INFO] (Minecraft) Loaded 106 advancements
+[02:35:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (24.4 -60.0 8.8) 피 20 배고픔 20 상자 정리 0/0 | Zombie와 싸우는 중
+[02:35:36] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Monster Hunter]
+[02:35:36] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[02:35:36] [Render thread/INFO] (Minecraft) Loaded 149 advancements
+[02:35:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (23.6 -60.0 7.7) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/3)
+[02:35:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (23.6 -60.0 7.8) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 2/3)
+[02:35:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 75 (24.5 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/3)
+[02:35:39] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Diamonds!]
+[02:35:39] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Diamonds!]
+[02:35:39] [Render thread/INFO] (Minecraft) Loaded 161 advancements
+[02:35:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 95 (24.5 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[02:35:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (24.5 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 3/3)
+[02:35:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 135 (24.5 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[02:35:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 140 (24.5 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 1/3)
+[02:35:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 150 (24.5 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 2/3)
+[02:35:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 155 (24.5 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 2/3)
+[02:35:42] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 상자 3개
+[02:35:42] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 상자 3개
+[02:35:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 165 (24.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:35:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 정리 중에 좀비 : 165틱, (24.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:35:43] [Server thread/INFO] (Minecraft) System chat: The target does not have slot container.40
+[02:35:43] [Server thread/INFO] (Minecraft) System chat: The target does not have slot container.41
+[02:35:43] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Birch Log]
+[02:35:43] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 24, -60, 10 with [Rotten Flesh]
+[02:35:43] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Cobblestone]
+[02:35:43] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 27, -59, 10 with [Diamond]
+[02:35:43] [Render thread/INFO] (노가다 봇) 상자 3개를 정리할게요
+[02:35:43] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 3개를 정리할게요
+[02:35:46] [Render thread/INFO] (노가다 봇) 상자 정리 정지: 단축키
+[02:35:46] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 정지: 단축키
+[02:35:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 열린 채로 정지 키 : (24.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:35:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (24.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:35:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 정리 중에 정지 : 0틱, (24.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Killed Rotten Flesh
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Removed 69 item(s) from player Player0
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Changed the block at 34, -60, 10
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Changed the block at 36, -60, 10
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 34, -60, 10 with [Diamond]
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 34, -60, 10 with [Cobblestone]
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 34, -60, 10 with [Oak Log]
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 36, -60, 10 with [Oak Log]
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 36, -60, 10 with [Bone]
+[02:35:46] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 36, -60, 10 with [Coal]
+[02:35:47] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 34.500000, -60.000000, 7.500000
+[02:35:48] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 36.500000, -60.000000, 7.500000
+[02:35:49] [Render thread/INFO] (노가다 봇) 상자 2개를 정리할게요
+[02:35:49] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 2개를 정리할게요
+[02:35:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (36.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 1/2)
+[02:35:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10 (36.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 2/2)
+[02:35:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25 (36.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/2)
+[02:35:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (36.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/2)
+[02:35:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 50 (36.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/2)
+[02:35:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (36.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 2/2)
+[02:35:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 75 (36.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 1/2)
+[02:35:54] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 상자 2개
+[02:35:54] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 상자 2개
+[02:35:54] [Render thread/INFO] (노가다 봇) 지정한 상자가 없어서 그대로 둔 것: 돌·흙, 몹 재료
+[02:35:54] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 지정한 상자가 없어서 그대로 둔 것: 돌·흙, 몹 재료
+[02:35:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 95 (36.5 -60.0 7.5) 피 20 배고픔 20 정지 | 
+[02:35:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 나머지 상자 없이 : {cobblestone=5, oak_log=12} {bone=2, coal=7, diamond=3}, 95틱
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Changed the block at 40, -60, 10
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Changed the block at 42, -60, 10
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Iron Ingot]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [White Wool]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Bone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Bread]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Bread]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Bone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [White Wool]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Iron Ingot]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Iron Ingot]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [White Wool]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Bone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Bread]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Bread]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Bone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [White Wool]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Iron Ingot]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Iron Ingot]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [White Wool]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Bone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Bread]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Bread]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Bone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [White Wool]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Iron Ingot]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Iron Ingot]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [White Wool]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Bone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Bread]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Bread]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Bone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [White Wool]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Iron Ingot]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Cobblestone]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [Oak Log]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 40, -60, 10 with [Iron Ingot]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at 42, -60, 10 with [White Wool]
+[02:35:54] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 41.500000, -60.000000, 7.500000
+[02:35:54] [Render thread/INFO] (노가다 봇) 상자 2개를 정리할게요
+[02:35:54] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 2개를 정리할게요
+[02:35:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 1/2)
+[02:35:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 2/2)
+[02:35:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 2/2)
+[02:35:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/2)
+[02:35:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/2)
+[02:36:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 155 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/2)
+[02:36:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/2)
+[02:36:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 205 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 2/2)
+[02:36:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 250 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 1/2)
+[02:36:10] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 상자 2개
+[02:36:10] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 상자 2개
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 305 (41.5 -60.0 7.5) 피 20 배고픔 20 정지 | 
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 꽉 찬 상자 두 개 1
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_log 64 | bread 64 | bread 64 | bread 64 | bread 64 | bread 64 | bread 64 | bread 64 | bread 64
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 꽉 찬 상자 두 개 2
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | cobblestone 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | white_wool 64 | bone 64 | bone 64 | bone 64 | bone 64 | bone 64 | bone 64 | bone 64 | bone 64
+[02:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 꽉 찬 상자 두 개 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 305틱, (41.5 -60.0 7.5) 피 20 배고픔 20 정지 | 
+[02:36:10] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[02:36:10] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[02:36:10] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[02:36:10] [Server thread/INFO] (Minecraft) Stopping server
+[02:36:10] [Server thread/INFO] (Minecraft) Saving players
+[02:36:10] [Server thread/INFO] (Minecraft) Saving worlds
+[02:36:11] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[02:36:11] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[02:36:11] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 하나 정리 : 25틱, (10.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 세 개 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 355틱, (23.3 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 캔 흙이 맞는 상자로 : 돌·흙 상자 2, 흙 30 -> 40, 475틱, (21.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 나무는 통에, 도구는 가운데 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 340틱, (24.6 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 우클릭으로 지정 : 상자 안 열림=true, 도구 상자 {bow=1, diamond_sword=1, iron_axe=1, iron_pickaxe=1}
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 직접 정한 상자 : {oak_door=2, oak_log=77, oak_stairs=7, spruce_log=64}
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 정리 중에 좀비 : 165틱, (24.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 열린 채로 정지 키 : (24.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 정리 중에 정지 : 0틱, (24.5 -60.0 8.6) 피 20 배고픔 20 정지 | 
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 나머지 상자 없이 : {cobblestone=5, oak_log=12} {bone=2, coal=7, diamond=3}, 95틱
+[02:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 꽉 찬 상자 두 개 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 305틱, (41.5 -60.0 7.5) 피 20 배고픔 20 정지 | 
+[02:36:11] [Render thread/INFO] (Minecraft) Stopping!
+
+BUILD SUCCESSFUL in 2m 23s
+10 actionable tasks: 6 executed, 4 up-to-date
+Configuration cache entry stored.
