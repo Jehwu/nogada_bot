@@ -55,7 +55,7 @@ public class PackTest implements FabricClientGameTest {
 		if (p == null) return false;
 		cmd("tp @a " + p.getX() + " 200 " + p.getZ());
 		context.waitTicks(60);
-		world.getClientLevel().waitForChunksRender();
+		context.waitTicks(80);
 		int y = world.getServer().computeOnServer(s -> s.overworld().getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, p.getX(), p.getZ()));
 		cmd("tp @a " + (p.getX() + .5) + " " + y + " " + (p.getZ() + .5));
 		context.waitTicks(20);
