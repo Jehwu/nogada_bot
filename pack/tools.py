@@ -135,7 +135,7 @@ for k in M:
 # 칼은 손에 들면 더 크고 길게
 js({"parent":"minecraft:item/handheld","display":{
  "thirdperson_righthand":{"rotation":[0,-90,55],"translation":[0,6.0,1.4],"scale":[1.18,1.18,1.0]},"thirdperson_lefthand":{"rotation":[0,90,-55],"translation":[0,6.0,1.4],"scale":[1.18,1.18,1.0]},
- "firstperson_righthand":{"rotation":[0,-90,25],"translation":[1.13,4.2,1.13],"scale":[.88,.88,.80]},"firstperson_lefthand":{"rotation":[0,90,-25],"translation":[1.13,4.2,1.13],"scale":[.88,.88,.80]}}},'models/item/wild_sword')
+ "firstperson_righthand":{"rotation":[0,-90,25],"translation":[1.13,3.3,1.13],"scale":[.70,.70,.68]},"firstperson_lefthand":{"rotation":[0,90,-25],"translation":[1.13,3.3,1.13],"scale":[.70,.70,.68]}}},'models/item/wild_sword')
 # 활
 def bow(pull):
     s=Art(); g=M['golden']; tipv=1.4+pull*2.6; u0,u1=4.2+pull*1.6,37.0-pull*1.6; um=20.6; hw=(u1-u0)/2; x=(U-um)/hw

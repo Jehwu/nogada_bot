@@ -31,7 +31,7 @@ def leafsheet(size,density,rng,edge,shape):
         else: x=rng.random()*size; y=rng.random()*size
         # 위쪽에서 빛
         light=(1-y/size)*.35 if edge else .16
-        v=74+92*t+light*62+(g[min(size-1,int(max(y,0)))][min(size-1,int(max(x,0)))]-.4)*78+rng.uniform(-9,9)
+        v=(112 if edge else 100)+62*t+light*(46 if edge else 20)+(g[min(size-1,int(max(y,0)))][min(size-1,int(max(x,0)))]-.4)*58+rng.uniform(-7,7)
         for dx,dy,s in shape[rng.randrange(len(shape))]:
             X=int(x+dx);Y=int(y+dy)
             if not edge: X%=size;Y%=size
@@ -65,27 +65,32 @@ for k,(shape,ramp,bl) in kinds.items():
     rng=random.Random(k)
     cube=leafsheet(16,1.15 if k!='spruce' else 1.0,rng,False,shape); bush=leafsheet(32,.52 if shape is not small else .7,rng,True,shape)
     # 속이 비치지 않게 안쪽은 어둡게 채움
-    hole=cube[...,3]==0; cube[hole]=[70,70,70,255]
+    hole=cube[...,3]==0; cube[hole]=[96,96,96,255]
     if ramp: cube,bush=tint(cube,ramp),tint(bush,ramp)
     if bl: blossoms(cube,bl,5,rng,True); blossoms(bush,bl,16,rng,False)
     m={"texture":{"mipmap_strategy":"dark_cutout"}}
     save(cube,f'block/{k}_leaves',m); save(bush,f'block/{k}_leaves_bush',m)
     faces=lambda *f:{d:{"uv":[0,0,16,16],"texture":"#bush","tintindex":0} for d in f}
-    js({"parent":"minecraft:block/block","textures":{"particle":"#all","all":f"minecraft:block/{k}_leaves","bush":f"minecraft:block/{k}_leaves_bush"},
-      "elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{d:{"uv":[0,0,16,16],"texture":"#all","tintindex":0,"cullface":d} for d in("down","up","north","south","west","east")}},
-       {"from":[-6,-6,8],"to":[22,22,8],"shade_direction_override":"up","rotation":{"origin":[8,8,8],"axis":"y","angle":45},"faces":faces("north","south")},
-       {"from":[8,-6,-6],"to":[8,22,22],"shade_direction_override":"up","rotation":{"origin":[8,8,8],"axis":"y","angle":45},"faces":faces("west","east")}]},f'models/block/{k}_leaves')
-    js({"variants":{"":[{"model":f"minecraft:block/{k}_leaves","y":y} if y else {"model":f"minecraft:block/{k}_leaves"} for y in(0,90,180,270)]}},f'blockstates/{k}_leaves')
+    vs=[]
+    for i,(ang,off,sz) in enumerate(((45,0,19),(28,1.5,18.5),(-32,-1.5,19.5))):
+        lo,hi=8-sz,8+sz; o=[8+off,8,8-off]
+        js({"parent":"minecraft:block/block","textures":{"particle":"#all","all":f"minecraft:block/{k}_leaves","bush":f"minecraft:block/{k}_leaves_bush"},
+          "elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{d:{"uv":[0,0,16,16],"texture":"#all","tintindex":0,"cullface":d} for d in("down","up","north","south","west","east")}},
+           {"from":[max(-16,lo),lo+off,8-off],"to":[min(32,hi),hi+off,8-off],"shade_direction_override":"up","rotation":{"origin":o,"axis":"y","angle":ang},"faces":faces("north","south")},
+           {"from":[8+off,lo-off,max(-16,lo)],"to":[8+off,hi-off,min(32,hi)],"shade_direction_override":"up","rotation":{"origin":o,"axis":"y","angle":ang},"faces":faces("west","east")}]},f'models/block/{k}_leaves'+(f'_{i}' if i else ''))
+        for y in(0,90,180,270): vs.append({"model":f"minecraft:block/{k}_leaves"+(f'_{i}' if i else ''),**({"y":y} if y else {})})
+    js({"variants":{"":vs}},f'blockstates/{k}_leaves')
 
 # ── 풀
-def blades(n,rng,hmin,hmax,size=16,lean=.35,base=70,top=235,bottom=16):
-    a=blank(size); bl=[]
-    for i in range(n): bl.append((rng.uniform(1,size-1),rng.uniform(hmin,hmax),rng.uniform(-lean,lean),rng.uniform(-18,18)))
-    for x0,h,l,dv in sorted(bl,key=lambda b:-b[1]):
-        for j in range(int(h)):
-            t=j/h; x=x0+l*h*t*t; v=mix(base,top,t**.8)+dv
-            put(a,x,bottom-1-j,[np.clip(v,40,255)]*3)
-            if t<.45 and j%1==0: put(a,x+1,bottom-1-j,[np.clip(v-24,35,255)]*3)
+def blades(n,rng,hmin,hmax,w=32,h=32,lean=.35,base=112,top=246):
+    a=blank(w,h); bl=[]
+    for i in range(n):
+        x=w/2+rng.gauss(0,w*.24) if i%3 else rng.uniform(3,w-3); hh=rng.uniform(hmin,hmax)*(1-abs(x-w/2)/w*.55); bl.append((min(w-3,max(2,x)),hh,(x-w/2)/w*lean*1.6+rng.uniform(-lean,lean)*.55,rng.uniform(-16,16)))
+    for x0,hh,l,dv in sorted(bl,key=lambda b:-b[1]):
+        for j in range(int(hh)):
+            t=j/hh; x=x0+l*hh*t**1.8; v=mix(base,top,t**.75)+dv
+            put(a,x,h-1-j,[np.clip(v,60,255)]*3)
+            if t<.62: put(a,x+1,h-1-j,[np.clip(v-26,55,255)]*3)
     return a
 def flowers(rng,cols,n,ys):
     a=blank(16)
@@ -112,13 +117,13 @@ W=[('#ffffff','#ffd95a'),('#fff4b0','#f2a62e'),('#d9c6ff','#fff2a8'),('#ffc4dc',
 vs=[]
 for i in range(4):
     nm='short_grass' if i==0 else f'short_grass_{i}'
-    save(blades(17-i*2,rng,6+i%2*2,[12,15,10,14][i]),'block/'+nm); js(cross(nm),'models/block/'+nm); vs.append({"model":"minecraft:block/"+nm,"weight":5})
+    save(blades(20-i*2,rng,11+i%2*4,[25,31,20,28][i]),'block/'+nm); js(cross(nm),'models/block/'+nm); vs.append({"model":"minecraft:block/"+nm,"weight":5})
 for i in range(3):
     save(flowers(rng,[W[0:1],W[1:2],W[2:4]][i],3,(4,9)),f'block/short_grass_flower_{i}',cut)
     js(cross('short_grass_%d'%(i+1),f'short_grass_flower_{i}'),f'models/block/short_grass_f{i}'); vs.append({"model":f"minecraft:block/short_grass_f{i}","weight":1})
 js({"variants":{"":vs}},'blockstates/short_grass')
-t=blades(15,rng,20,31,32,.16,60,240,32)[:,8:24]
-save(t[:16],'block/tall_grass_top'); save(t[16:],'block/tall_grass_bottom')
+t=blades(22,rng,34,63,32,64,.17)
+save(t[:32],'block/tall_grass_top'); save(t[32:],'block/tall_grass_bottom')
 for h in('top','bottom'): js(cross('tall_grass_'+h),'models/block/tall_grass_'+h)
 def fern(h,size_h):
     a=np.zeros((size_h,16,4))
@@ -203,7 +208,7 @@ def water(w,h,frames,flow):
         s=np.zeros((h,w)); 
         for (kx,ky,s_),p in zip(waves,ph): s+=np.sin(math.tau*(kx*xs/w+ky*ys/h+(s_*f/frames if not flow else -abs(ky)*f/frames*2))+p)
         c=1-np.abs(s)/3.2; c=np.clip(c,0,1)**5
-        a=np.zeros((h,w,4)); a[...,:3]=(168+c*87)[...,None]; a[...,3]=150+c*58; out.append(a)
+        a=np.zeros((h,w,4)); a[...,:3]=(168+c*87)[...,None]; a[...,3]=122+c*70; out.append(a)
     return np.vstack(out)
 save(water(16,16,32,False),'block/water_still',{"animation":{"frametime":3,"interpolate":True}})
 save(water(32,32,32,True),'block/water_flow',{"animation":{"frametime":2}})
@@ -228,7 +233,7 @@ for name,ph in dict(full_moon=0,waning_gibbous=1,third_quarter=2,waning_crescent
     th=ph*math.pi/4; lx,lz=-math.sin(th),math.cos(th); lit=np.clip((dx/Rm*lx+z*lz)*3.2+.15,0,1)
     if ph==0: lit=np.ones_like(lit)
     frac=(1+math.cos(th))/2
-    m=(disc*surf*(lit*.97+.05))[...,None]*hexc('#f4f1ff'); g=(np.clip(1-r,0,1)**3*.34*frac*(1-disc))[...,None]*hexc('#9db8ff')
+    m=(disc*surf*(lit*.97+.05))[...,None]*hexc('#f4f1ff'); g=(np.clip(1-r,0,1)**2.4*.5*frac*(1-disc))[...,None]*hexc('#9db8ff')
     save(soft(m+g)*(np.clip(1-r,0,1)>0)[...,None],'environment/celestial/moon/'+name)
 c=noise(256,256,14,14,N)*.62+noise(256,256,34,34,N)*.28+noise(256,256,80,80,N)*.14
 a=np.zeros((256,256,4)); a[c>np.quantile(c,.70)]=255; save(a,'environment/clouds')

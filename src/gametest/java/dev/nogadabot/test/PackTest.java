@@ -54,10 +54,29 @@ public class PackTest implements FabricClientGameTest {
 		log(name + " " + p);
 		if (p == null) return false;
 		cmd("tp @a " + p.getX() + " 200 " + p.getZ());
-		context.waitTicks(60);
-		context.waitTicks(80);
-		int y = world.getServer().computeOnServer(s -> s.overworld().getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, p.getX(), p.getZ()));
-		cmd("tp @a " + (p.getX() + .5) + " " + y + " " + (p.getZ() + .5));
+		context.waitTicks(140);
+		// 앞(동쪽)이 트인 풀밭 찾기
+		BlockPos best = world.getServer().computeOnServer(s -> {
+			var level = s.overworld();
+			BlockPos found = null;
+			int score = -999;
+			for (int dx = -64; dx <= 64; dx += 3) for (int dz = -64; dz <= 64; dz += 3) {
+				int x = p.getX() + dx, z = p.getZ() + dz, y = level.getHeight(Heightmap.Types.MOTION_BLOCKING, x, z);
+				if (!level.getBlockState(new BlockPos(x, y - 1, z)).is(net.minecraft.world.level.block.Blocks.GRASS_BLOCK)) continue;
+				int n = level.getBiome(new BlockPos(x, y, z)).is(ResourceKey.create(Registries.BIOME, Identifier.withDefaultNamespace(name))) ? 14 : 0;
+				for (int d = 2; d < 34; d += 2) {
+					int h = level.getHeight(Heightmap.Types.MOTION_BLOCKING, x + d, z);
+					n += h <= y + d / 7 ? 1 : h > y + 4 && d < 10 ? -4 : 0;
+				}
+				if (n > score) {
+					score = n;
+					found = new BlockPos(x, y, z);
+				}
+			}
+			return found;
+		});
+		if (best == null) return false;
+		cmd("tp @a " + (best.getX() + .5) + " " + best.getY() + " " + (best.getZ() + .5));
 		context.waitTicks(20);
 		return true;
 	}
@@ -73,6 +92,7 @@ public class PackTest implements FabricClientGameTest {
 		context.runOnClient(mc -> {
 			mc.options.renderDistance().set(10);
 			mc.options.enableVsync().set(false);
+			mc.options.cloudStatus().set(net.minecraft.client.CloudStatus.FANCY);
 			try {
 				Path dir = mc.getResourcePackDirectory();
 				Files.createDirectories(dir);
@@ -100,7 +120,7 @@ public class PackTest implements FabricClientGameTest {
 		}).create();
 		try {
 			context.waitTicks(100);
-			for (String r : new String[] {"advance_time false", "advance_weather false", "spawn_mobs false"}) cmd("gamerule " + r);
+			for (String r : new String[] {"advance_time false", "advance_weather false", "spawn_mobs false", "send_command_feedback false", "show_advancement_messages false"}) cmd("gamerule " + r);
 			String[] w = {"wooden", "stone", "copper", "iron", "golden", "diamond", "netherite"};
 
 			context.runOnClient(mc -> mc.gui.hud.toggle());
@@ -114,6 +134,8 @@ public class PackTest implements FabricClientGameTest {
 				shot(b + "_day");
 				look(140, 10);
 				shot(b + "_day2");
+				look(20, -14);
+				shot(b + "_sky");
 			}
 			cmd("time set 12700");
 			look(90, -8);
@@ -139,7 +161,7 @@ public class PackTest implements FabricClientGameTest {
 			for (int i : new int[] {3, 4, 5, 6, 8}) {
 				int slot = i;
 				context.runOnClient(mc -> mc.player.getInventory().setSelectedSlot(slot));
-				context.waitTicks(12);
+				context.waitTicks(25);
 				shot("hand_" + i);
 			}
 			context.runOnClient(mc -> {

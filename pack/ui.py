@@ -142,6 +142,7 @@ for i in range(9,91):
 for cx,cy,fx,fy in((9,9,1,1),(90,9,-1,1),(9,90,1,-1),(90,90,-1,-1)): put(s,cx,cy,G3)
 save(s,'gui/sprites/tooltip/frame')
 s=np.zeros((32,160,4)); wood(s,0,0,160,32,0); rect(s,3,3,154,25,W0); rect(s,4,4,152,23,C('#2a1a0f')); rect(s,5,5,22,21,W1); save(s,'gui/sprites/toast/advancement')
+s=blank(160); frame(s,0,0,160,32,R); save(s[:32],'gui/sprites/toast/recipe')
 # ── HUD
 H='gui/sprites/hud/'
 s=np.zeros((22,182,4)); rect(s,0,0,182,22,OUT); grain(s,1,1,180,20,W2,R); rect(s,1,1,180,1,W4); rect(s,1,20,180,1,W1)
