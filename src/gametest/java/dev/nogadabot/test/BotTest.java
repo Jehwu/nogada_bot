@@ -42,6 +42,7 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("screen")) screens();
 		if (only.contains("leafy")) leafy();
 		if (only.contains("trade")) trade();
+		if (only.contains("woods")) woods();
 		if (only.contains("modmenu")) modMenu();
 		if (only.contains("iron")) iron();
 		if (only.contains("nether")) nether();
@@ -1241,6 +1242,47 @@ public class BotTest implements FabricClientGameTest {
 			check("독서대 없으면 안내", context.computeOnClient(mc -> !Bot.INSTANCE.active()), state());
 		} finally {
 			world.close();
+		}
+	}
+
+	/** 숲마다 벌목하고 바닥이나 나뭇잎 위에 원목을 얼마나 흘리는지 */
+	private void woods() {
+		wild();
+		try {
+			server("gamerule spawn_mobs false");
+			for (String biome : new String[] {"forest", "birch_forest", "dark_forest", "taiga"}) {
+				var at = world.getServer().computeOnServer(s -> {
+					var key = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BIOME, net.minecraft.resources.Identifier.withDefaultNamespace(biome));
+					var r = s.overworld().findClosestBiome3d(b -> b.is(key), new net.minecraft.core.BlockPos(0, 90, 0), 6400, 32, 64);
+					return r == null ? null : r.getFirst();
+				});
+				if (at == null) {
+					log(biome + " 없음");
+					continue;
+				}
+				server("tp @a " + at.getX() + " 200 " + at.getZ());
+				context.waitTicks(150);
+				server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
+				context.waitTicks(30);
+				kit();
+				say("bot wood 48");
+				int t = run(9000, 600);
+				int left = world.getServer().computeOnServer(s -> {
+					int n = 0;
+					for (var e : s.overworld().getAllEntities()) {
+						if (e instanceof net.minecraft.world.entity.item.ItemEntity i && i.getItem().getItem().toString().endsWith("_log")) {
+							n += i.getItem().getCount();
+							log("  흘림 " + i.getItem().getCount() + "개 " + i.blockPosition().toShortString() + " 아래 " + s.overworld().getBlockState(i.blockPosition().below()).getBlock());
+						}
+					}
+					return n;
+				});
+				check("숲 " + biome, count("_log") >= 48 && left <= 3, "주운 원목 " + count("_log") + "개, 흘린 원목 " + left + "개, " + t + "틱, " + state());
+				context.takeScreenshot("woods_" + biome);
+				server("kill @e[type=item]");
+			}
+		} finally {
+			close();
 		}
 	}
 
