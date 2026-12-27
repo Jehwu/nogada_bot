@@ -1,0 +1,11 @@
+[04:44:56] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[04:44:56] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[04:44:57] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[04:44:59] [Render thread/INFO] (노가다 봇) 벌목 6개 시작할게요
+[04:44:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 6개 시작할게요
+[04:44:59] [Render thread/INFO] (노가다 봇) 벌목: 근처에 캘 수 있는 나무가 없어요 (0/6)
+[04:44:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목: 근처에 캘 수 있는 나무가 없어요 (0/6)
+[04:44:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.5 -60.0 0.5) 피 20 배고픔 20 정지 | 
+[04:44:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 잎에 파묻힌 나무 : 원목 0개, 사람이 놓은 잎 14/14, 0틱, (0.5 -60.0 0.5) 피 20 배고픔 20 정지 | 
+[04:45:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[04:45:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 잎에 파묻힌 나무 : 원목 0개, 사람이 놓은 잎 14/14, 0틱, (0.5 -60.0 0.5) 피 20 배고픔 20 정지 | 
