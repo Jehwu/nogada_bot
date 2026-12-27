@@ -12,9 +12,11 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.OptionInstance;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.Tooltip;
+import net.minecraft.client.gui.layouts.LinearLayout;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.options.OptionsSubScreen;
 import net.minecraft.client.input.KeyEvent;
+import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 
 /** 바닐라 설정 화면을 그대로 써서 만든 설정 */
@@ -92,8 +94,18 @@ public class SettingsScreen extends OptionsSubScreen {
 				toggle("moveStops", Config.moveStops, v -> Config.moveStops = v),
 				toggle("hud", Config.hud, v -> Config.hud = v),
 				toggle("sound", Config.sound, v -> Config.sound = v));
-		list.addBig(Button.builder(Component.translatable("nogadabot.config.detail").append("..."),
-				b -> minecraft.gui.setScreen(new SettingsScreen(this, true))).size(310, 20).build());
+	}
+
+	@Override
+	protected void addFooter() {
+		if (detail) {
+			super.addFooter();
+			return;
+		}
+		LinearLayout row = layout.addToFooter(LinearLayout.horizontal().spacing(8));
+		row.addChild(Button.builder(Component.translatable("nogadabot.config.detail").append("..."),
+				b -> minecraft.gui.setScreen(new SettingsScreen(this, true))).width(150).build());
+		row.addChild(Button.builder(CommonComponents.GUI_DONE, b -> onClose()).width(150).build());
 	}
 
 	private void addDetail() {
