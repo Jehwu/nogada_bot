@@ -951,6 +951,45 @@ public class BotTest implements FabricClientGameTest {
 			var barrel = total(look(27, -59, 10));
 			check("직접 정한 상자", barrel.containsKey("oak_log") && barrel.containsKey("spruce_log") && barrel.containsKey("oak_door"), barrel.toString());
 
+			// 정리하다가 좀비한테 맞아도, 중간에 멈춰도 물건이 안 없어지는지
+			var all = new ArrayList<String>();
+			for (int k = 0; k < 2; k++) {
+				server("item replace block 20 -60 10 container.40 with spruce_log 50");
+				server("item replace block 20 -60 10 container.41 with diamond_sword");
+				server("item replace block 24 -60 10 container.20 with birch_log 50");
+				server("item replace block 24 -60 10 container.21 with rotten_flesh 20");
+				server("item replace block 27 -59 10 container.24 with cobblestone 31");
+				server("item replace block 27 -59 10 container.25 with diamond 9");
+				all.clear();
+				for (int[] c : at) all.addAll(look(c[0], c[1], c[2]));
+				all.addAll(mine());
+				say("bot sort");
+				for (int i = 0; i < 600 && !context.computeOnClient(mc -> Bot.INSTANCE.status().startsWith("종류별")); i++) context.waitTick();
+				context.waitTicks(14);
+				if (k == 0) {
+					server("time set midnight");
+					server("summon zombie 23.5 -60 5.5");
+				} else {
+					say("bot stop");
+				}
+				t = run(4000, 200);
+				var end = new ArrayList<String>();
+				for (int[] c : at) end.addAll(look(c[0], c[1], c[2]));
+				end.addAll(mine());
+				var was = total(all);
+				var is = total(end);
+				// 먹은 고기와 주운 좀비 고기는 빼고
+				for (var m : List.of(was, is)) {
+					m.remove("cooked_beef");
+					m.remove("rotten_flesh");
+				}
+				check(k == 0 ? "정리 중에 좀비" : "정리 중에 정지", was.equals(is), t + "틱, " + state());
+				if (!was.equals(is)) log(was + " / " + is);
+			}
+			server("time set day");
+			server("kill @e[type=!player]");
+			kit();
+
 			// 꽉 찬 상자 두 개
 			for (int[] c : at) context.runOnClient(mc -> dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
 			server("setblock 40 -60 10 chest[facing=north]");

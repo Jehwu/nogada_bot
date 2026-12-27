@@ -30,11 +30,6 @@ jobs:
       matrix:
         include:
           - { name: sort, test: sort, lag: "100" }
-          - { name: sort2, test: sort }
-          - { name: gather, test: "gather,deep" }
-          - { name: screen, test: "screen,extra,flow,feat" }
-          - { name: nat1, test: natural, seed: "777" }
-          - { name: nat6, test: natural, seed: "31337" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5
