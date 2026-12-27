@@ -1,0 +1,140 @@
+[01:34:23] [Render thread/INFO] (노가다 봇) B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[01:34:23] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] B 키를 누르면 봇 메뉴가 열려요. 멈출 땐 K 키
+[01:34:23] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:34:24] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:34:24] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:34:24] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:34:25] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:34:25] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:34:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 87.5) 피 20 배고픔 20 집으로 가기 0/0 | Witch와 싸우는 중
+[01:34:28] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[01:34:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (32.6 -60.0 65.6) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (26칸 남음)
+[01:34:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (37.7 -60.0 43.2) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (4칸 남음)
+[01:34:36] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:34:36] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:34:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 witch : 가장 적었던 피 20.0, 210틱, (39.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[01:34:44] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:34:45] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:34:45] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:34:45] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:34:46] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:34:46] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 87.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (47칸 남음)
+[01:34:50] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[01:34:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (43.3 -60.0 78.7) 피 19 배고픔 20 집으로 가기 0/0 | 이동 중 (38칸 남음)
+[01:34:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (26.5 -60.0 75.6) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (38칸 남음)
+[01:35:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (34.5 -60.0 51.0) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (13칸 남음)
+[01:35:04] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:35:04] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:35:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 blaze : 가장 적었던 피 17.5, 350틱, (39.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[01:35:12] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:35:13] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:35:13] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:35:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:35:14] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:35:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:35:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 87.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (47칸 남음)
+[01:35:18] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[01:35:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (37.0 -60.0 76.0) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (36칸 남음)
+[01:35:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (24.5 -60.0 64.7) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (29칸 남음)
+[01:35:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (38.5 -60.0 42.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (3칸 남음)
+[01:35:29] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:35:29] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:35:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 pillager : 가장 적었던 피 20.0, 310틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:35:38] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:35:39] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:35:39] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:35:39] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:35:39] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:35:39] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:35:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.4 -60.0 90.5) 피 20 배고픔 20 집으로 가기 0/0 | Vindicator한테서 도망 중
+[01:35:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (40.6 -60.0 102.1) 피 20 배고픔 20 집으로 가기 0/0 | Vindicator한테서 도망 중
+[01:35:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (39.5 -60.0 102.4) 피 20 배고픔 20 집으로 가기 0/0 | Vindicator한테서 도망 중
+[01:35:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (29.5 -60.0 80.0) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (41칸 남음)
+[01:36:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (30.5 -60.0 52.4) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (16칸 남음)
+[01:36:03] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:36:03] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:36:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 vindicator : 가장 적었던 피 20.0, 460틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:36:11] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:36:11] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:36:12] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:36:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:36:12] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:36:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:36:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.4 -60.0 90.5) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (40.5 -60.0 118.5) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (39.5 -60.0 145.6) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (38.2 -60.0 172.8) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (33.5 -60.0 195.6) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 500 (33.5 -60.0 223.1) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (33.5 -60.0 250.6) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 700 (32.5 -60.0 276.7) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (29.4 -60.0 301.1) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:57] [Render thread/INFO] (노가다 봇) 집으로 가기 정지: Ravager가 계속 쫓아와서 서버에서 나갔어요
+[01:36:57] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 가기 정지: Ravager가 계속 쫓아와서 서버에서 나갔어요
+[01:36:58] [Render thread/WARN] (Minecraft) Client disconnected with reason: [노가다 봇] Ravager를 못 떼어내서 서버에서 나왔어요
+[01:36:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 나감 DisconnectedScreen
+[01:36:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 ravager : 서버에서 나감, 가장 적었던 피 20.0, 910틱, 나감 DisconnectedScreen
+[01:36:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 월드 닫기 java.lang.IllegalStateException: Exited the world before closing singleplayer context
+[01:37:05] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:37:06] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:37:06] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:37:06] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:37:07] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:37:07] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:37:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 87.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (47칸 남음)
+[01:37:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (47.9 -60.0 73.1) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (34칸 남음)
+[01:37:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (47.0 -60.0 46.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (8칸 남음)
+[01:37:19] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[01:37:19] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:37:19] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:37:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 phantom : 가장 적었던 피 19.12, 240틱, (40.5 -60.0 40.9) 피 20 배고픔 20 정지 | 
+[01:37:27] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:37:27] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:37:28] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:37:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:37:28] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:37:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:37:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 87.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (47칸 남음)
+[01:37:30] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[01:37:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (28.5 -60.0 65.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (28칸 남음)
+[01:37:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (39.3 -60.0 41.7) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (1칸 남음)
+[01:37:39] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:37:39] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:37:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 slime : 가장 적었던 피 20.0, 210틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:37:47] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:37:47] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:37:48] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:37:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:37:48] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:37:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:37:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 87.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (47칸 남음)
+[01:37:51] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[01:37:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (30.3 -60.0 66.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (28칸 남음)
+[01:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (38.5 -60.0 43.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (4칸 남음)
+[01:37:59] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:37:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 drowned : 가장 적었던 피 20.0, 210틱, (39.5 -60.0 41.4) 피 20 배고픔 20 정지 | 
+[01:38:07] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:38:07] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:38:08] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:38:08] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:38:08] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:38:08] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:38:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.4 -60.0 90.5) 피 20 배고픔 20 집으로 가기 0/0 | Warden한테서 도망 중
+[01:38:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (40.6 -60.0 101.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (61칸 남음)
+[01:38:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (56.5 -60.0 80.4) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (43칸 남음)
+[01:38:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (50.4 -60.0 54.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (17칸 남음)
+[01:38:27] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:38:27] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:38:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 warden : 가장 적었던 피 20.0, 370틱, (41.3 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 witch : 가장 적었던 피 20.0, 210틱, (39.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 blaze : 가장 적었던 피 17.5, 350틱, (39.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 pillager : 가장 적었던 피 20.0, 310틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 vindicator : 가장 적었던 피 20.0, 460틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 ravager : 서버에서 나감, 가장 적었던 피 20.0, 910틱, 나감 DisconnectedScreen
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 phantom : 가장 적었던 피 19.12, 240틱, (40.5 -60.0 40.9) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 slime : 가장 적었던 피 20.0, 210틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 drowned : 가장 적었던 피 20.0, 210틱, (39.5 -60.0 41.4) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 warden : 가장 적었던 피 20.0, 370틱, (41.3 -60.0 41.3) 피 20 배고픔 20 정지 | 

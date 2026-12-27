@@ -1,0 +1,525 @@
+erver thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: No entity was found
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:midnight
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:35:38] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:35:38] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:35:38] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[01:35:39] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Suit Up]
+[01:35:39] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Helmet]
+[01:35:39] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Chestplate]
+[01:35:39] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Leggings]
+[01:35:39] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Boots]
+[01:35:39] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 40.500000
+[01:35:39] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:35:39] [Render thread/INFO] (Minecraft) Loaded 26 advancements
+[01:35:39] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:35:39] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:35:39] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 90.500000
+[01:35:39] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:35:39] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:35:39] [Server thread/INFO] (Minecraft) System chat: Summoned new Vindicator
+[01:35:40] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 1342ms or 80 ticks behind
+[01:35:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.4 -60.0 90.5) 피 20 배고픔 20 집으로 가기 0/0 | Vindicator한테서 도망 중
+[01:35:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (40.6 -60.0 102.1) 피 20 배고픔 20 집으로 가기 0/0 | Vindicator한테서 도망 중
+[01:35:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (39.5 -60.0 102.4) 피 20 배고픔 20 집으로 가기 0/0 | Vindicator한테서 도망 중
+[01:35:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (29.5 -60.0 80.0) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (41칸 남음)
+[01:36:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (30.5 -60.0 52.4) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (16칸 남음)
+[01:36:03] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:36:03] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:36:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 vindicator : 가장 적었던 피 20.0, 460틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:36:03] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[01:36:03] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[01:36:03] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[01:36:03] [Server thread/INFO] (Minecraft) Stopping server
+[01:36:03] [Server thread/INFO] (Minecraft) Saving players
+[01:36:03] [Server thread/INFO] (Minecraft) Saving worlds
+[01:36:03] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:36:04] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:36:04] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:36:04] [Worker-Main-2/INFO] (Minecraft) Loaded 1919 advancements
+[01:36:04] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@59959c73
+[01:36:04] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 322.0 μs
+[01:36:04] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[01:36:04] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[01:36:04] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[01:36:04] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[01:36:04] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:36:04] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:36:04] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:36:04] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Server thread/INFO] (Minecraft) Loading 48 chunks for player spawn...
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Server thread/INFO] (Minecraft) Preparing spawn area: 100%
+[01:36:05] [Server thread/INFO] (Minecraft) Time elapsed: 516 ms
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Server thread/INFO] (Minecraft) Player0[local:E:2ceebf92] logged in with entity id 52 at (0.5, -60.0, 0.5)
+[01:36:05] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[01:36:05] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[01:36:05] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@4d02f21c
+[01:36:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 60.0 per second
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: No entity was found
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:midnight
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:36:11] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:36:11] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Suit Up]
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Helmet]
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Chestplate]
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Leggings]
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Boots]
+[01:36:11] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 40.500000
+[01:36:11] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:36:11] [Render thread/INFO] (Minecraft) Loaded 26 advancements
+[01:36:12] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:36:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:36:12] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 90.500000
+[01:36:12] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:36:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:36:12] [Server thread/INFO] (Minecraft) System chat: Summoned new Ravager
+[01:36:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.4 -60.0 90.5) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:13] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 1378ms or 82 ticks behind
+[01:36:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (40.5 -60.0 118.5) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (39.5 -60.0 145.6) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (38.2 -60.0 172.8) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (33.5 -60.0 195.6) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 500 (33.5 -60.0 223.1) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (33.5 -60.0 250.6) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 700 (32.5 -60.0 276.7) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:48] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 23363ms or 1401 ticks behind
+[01:36:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (29.4 -60.0 301.1) 피 20 배고픔 20 집으로 가기 0/0 | Ravager한테서 도망 중
+[01:36:57] [Render thread/INFO] (노가다 봇) 집으로 가기 정지: Ravager가 계속 쫓아와서 서버에서 나갔어요
+[01:36:57] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 가기 정지: Ravager가 계속 쫓아와서 서버에서 나갔어요
+[01:36:57] [Server thread/INFO] (Minecraft) Stopping server
+[01:36:57] [Server thread/INFO] (Minecraft) Saving players
+[01:36:57] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[01:36:57] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[01:36:57] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[01:36:57] [Server thread/INFO] (Minecraft) Saving worlds
+[01:36:57] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:36:58] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:36:58] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:36:58] [Render thread/WARN] (Minecraft) Client disconnected with reason: [노가다 봇] Ravager를 못 떼어내서 서버에서 나왔어요
+[01:36:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 나감 DisconnectedScreen
+[01:36:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 ravager : 서버에서 나감, 가장 적었던 피 20.0, 910틱, 나감 DisconnectedScreen
+[01:36:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 월드 닫기 java.lang.IllegalStateException: Exited the world before closing singleplayer context
+[01:36:59] [Worker-Main-3/INFO] (Minecraft) Loaded 1919 advancements
+[01:36:59] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@1bcb853e
+[01:36:59] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 190.4 μs
+[01:36:59] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[01:36:59] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[01:36:59] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[01:36:59] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[01:36:59] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:36:59] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:36:59] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:36:59] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:36:59] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:36:59] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:36:59] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:36:59] [Server thread/INFO] (Minecraft) Loading 48 chunks for player spawn...
+[01:36:59] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:36:59] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:36:59] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:36:59] [Server thread/INFO] (Minecraft) Time elapsed: 472 ms
+[01:36:59] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:36:59] [Server thread/INFO] (Minecraft) Player0[local:E:12ab89a5] logged in with entity id 60 at (0.5, -60.0, 0.5)
+[01:36:59] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[01:37:00] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[01:37:00] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[01:37:00] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@16167d52
+[01:37:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 60.0 per second
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: No entity was found
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:midnight
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:37:05] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:37:05] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:37:05] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[01:37:06] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Suit Up]
+[01:37:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Helmet]
+[01:37:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Chestplate]
+[01:37:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Leggings]
+[01:37:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Boots]
+[01:37:06] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 40.500000
+[01:37:06] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:37:06] [Render thread/INFO] (Minecraft) Loaded 26 advancements
+[01:37:06] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:37:06] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:37:06] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 90.500000
+[01:37:07] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:37:07] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:37:07] [Server thread/INFO] (Minecraft) System chat: Summoned new Phantom
+[01:37:07] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 1343ms or 80 ticks behind
+[01:37:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 87.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (47칸 남음)
+[01:37:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (47.9 -60.0 73.1) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (34칸 남음)
+[01:37:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (47.0 -60.0 46.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (8칸 남음)
+[01:37:18] [Server thread/INFO] (Minecraft) Player Player0 standing on air - force-sending blocks below
+[01:37:19] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Monster Hunter]
+[01:37:19] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[01:37:19] [Render thread/INFO] (Minecraft) Loaded 69 advancements
+[01:37:19] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:37:19] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:37:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 phantom : 가장 적었던 피 19.12, 240틱, (40.5 -60.0 40.9) 피 20 배고픔 20 정지 | 
+[01:37:19] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[01:37:19] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[01:37:19] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[01:37:19] [Server thread/INFO] (Minecraft) Stopping server
+[01:37:19] [Server thread/INFO] (Minecraft) Saving players
+[01:37:19] [Server thread/INFO] (Minecraft) Saving worlds
+[01:37:20] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:37:20] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:37:20] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:37:20] [Worker-Main-1/INFO] (Minecraft) Loaded 1919 advancements
+[01:37:20] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@35f0d245
+[01:37:20] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 224.0 μs
+[01:37:20] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[01:37:20] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[01:37:20] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[01:37:20] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[01:37:20] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:37:20] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:37:20] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:37:20] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:20] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Server thread/INFO] (Minecraft) Loading 48 chunks for player spawn...
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Server thread/INFO] (Minecraft) Time elapsed: 463 ms
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Server thread/INFO] (Minecraft) Player0[local:E:d901fa8a] logged in with entity id 71 at (0.5, -60.0, 0.5)
+[01:37:21] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[01:37:21] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[01:37:21] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[01:37:21] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:21] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:22] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@34b0695e
+[01:37:22] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 60.0 per second
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: No entity was found
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:midnight
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:37:27] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:37:27] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Suit Up]
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Helmet]
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Chestplate]
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Leggings]
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Boots]
+[01:37:27] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 40.500000
+[01:37:27] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:37:27] [Render thread/INFO] (Minecraft) Loaded 26 advancements
+[01:37:28] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:37:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:37:28] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 90.500000
+[01:37:28] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:37:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:37:28] [Server thread/INFO] (Minecraft) System chat: Summoned new Slime
+[01:37:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 87.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (47칸 남음)
+[01:37:29] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 1338ms or 80 ticks behind
+[01:37:30] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Monster Hunter]
+[01:37:30] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[01:37:30] [Render thread/INFO] (Minecraft) Loaded 69 advancements
+[01:37:30] [Render thread/INFO] (Minecraft) Loaded 71 advancements
+[01:37:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (28.5 -60.0 65.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (28칸 남음)
+[01:37:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (39.3 -60.0 41.7) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (1칸 남음)
+[01:37:39] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:37:39] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:37:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 slime : 가장 적었던 피 20.0, 210틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:37:39] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[01:37:39] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[01:37:39] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[01:37:39] [Server thread/INFO] (Minecraft) Stopping server
+[01:37:39] [Server thread/INFO] (Minecraft) Saving players
+[01:37:39] [Server thread/INFO] (Minecraft) Saving worlds
+[01:37:39] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:37:40] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:37:40] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:37:40] [Worker-Main-2/INFO] (Minecraft) Loaded 1919 advancements
+[01:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@5a53875d
+[01:37:40] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 250.0 μs
+[01:37:40] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[01:37:40] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[01:37:40] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[01:37:40] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[01:37:40] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:37:40] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:37:40] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Server thread/INFO] (Minecraft) Loading 48 chunks for player spawn...
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Server thread/INFO] (Minecraft) Time elapsed: 685 ms
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Server thread/INFO] (Minecraft) Player0[local:E:49f556a1] logged in with entity id 81 at (0.5, -60.0, 0.5)
+[01:37:41] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[01:37:41] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[01:37:41] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[01:37:41] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@3e428efa
+[01:37:42] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 60.0 per second
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: No entity was found
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:midnight
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:37:47] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:37:47] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Suit Up]
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Helmet]
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Chestplate]
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Leggings]
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Boots]
+[01:37:47] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 40.500000
+[01:37:47] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:37:47] [Render thread/INFO] (Minecraft) Loaded 26 advancements
+[01:37:48] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:37:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:37:48] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 90.500000
+[01:37:48] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:37:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:37:48] [Server thread/INFO] (Minecraft) System chat: Summoned new Drowned
+[01:37:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 87.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (47칸 남음)
+[01:37:49] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 1376ms or 82 ticks behind
+[01:37:51] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Monster Hunter]
+[01:37:51] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Monster Hunter]
+[01:37:51] [Render thread/INFO] (Minecraft) Loaded 69 advancements
+[01:37:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (30.3 -60.0 66.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (28칸 남음)
+[01:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (38.5 -60.0 43.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (4칸 남음)
+[01:37:59] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:37:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 drowned : 가장 적었던 피 20.0, 210틱, (39.5 -60.0 41.4) 피 20 배고픔 20 정지 | 
+[01:37:59] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[01:37:59] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[01:37:59] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[01:37:59] [Server thread/INFO] (Minecraft) Stopping server
+[01:37:59] [Server thread/INFO] (Minecraft) Saving players
+[01:37:59] [Server thread/INFO] (Minecraft) Saving worlds
+[01:37:59] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:38:00] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:38:00] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:38:00] [Worker-Main-1/INFO] (Minecraft) Loaded 1919 advancements
+[01:38:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@67ae0458
+[01:38:00] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 214.9 μs
+[01:38:00] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[01:38:00] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[01:38:00] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[01:38:00] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[01:38:00] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:38:00] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:38:00] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:38:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:00] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Server thread/INFO] (Minecraft) Loading 48 chunks for player spawn...
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Server thread/INFO] (Minecraft) Preparing spawn area: 100%
+[01:38:01] [Server thread/INFO] (Minecraft) Time elapsed: 522 ms
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Server thread/INFO] (Minecraft) Player0[local:E:a2ee4bcb] logged in with entity id 93 at (0.5, -60.0, 0.5)
+[01:38:01] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[01:38:01] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[01:38:01] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[01:38:01] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:01] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:02] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@66c198ba
+[01:38:02] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 60.0 per second
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: No entity was found
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:midnight
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[01:38:07] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:38:07] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Suit Up]
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Helmet]
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Chestplate]
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Leggings]
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Boots]
+[01:38:07] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 40.500000
+[01:38:07] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Suit Up]
+[01:38:07] [Render thread/INFO] (Minecraft) Loaded 26 advancements
+[01:38:08] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[01:38:08] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[01:38:08] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 40.500000, -60.000000, 90.500000
+[01:38:08] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[01:38:08] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[01:38:08] [Server thread/INFO] (Minecraft) System chat: Summoned new Warden
+[01:38:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.4 -60.0 90.5) 피 20 배고픔 20 집으로 가기 0/0 | Warden한테서 도망 중
+[01:38:09] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 1341ms or 80 ticks behind
+[01:38:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (40.6 -60.0 101.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (61칸 남음)
+[01:38:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (56.5 -60.0 80.4) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (43칸 남음)
+[01:38:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (50.4 -60.0 54.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (17칸 남음)
+[01:38:27] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[01:38:27] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[01:38:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 warden : 가장 적었던 피 20.0, 370틱, (41.3 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:38:27] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[01:38:27] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[01:38:27] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[01:38:27] [Server thread/INFO] (Minecraft) Stopping server
+[01:38:27] [Server thread/INFO] (Minecraft) Saving players
+[01:38:27] [Server thread/INFO] (Minecraft) Saving worlds
+[01:38:27] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[01:38:28] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[01:38:28] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 witch : 가장 적었던 피 20.0, 210틱, (39.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 blaze : 가장 적었던 피 17.5, 350틱, (39.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 pillager : 가장 적었던 피 20.0, 310틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 vindicator : 가장 적었던 피 20.0, 460틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 ravager : 서버에서 나감, 가장 적었던 피 20.0, 910틱, 나감 DisconnectedScreen
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 phantom : 가장 적었던 피 19.12, 240틱, (40.5 -60.0 40.9) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 slime : 가장 적었던 피 20.0, 210틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 drowned : 가장 적었던 피 20.0, 210틱, (39.5 -60.0 41.4) 피 20 배고픔 20 정지 | 
+[01:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 센 몬스터 warden : 가장 적었던 피 20.0, 370틱, (41.3 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[01:38:28] [Render thread/INFO] (Minecraft) Stopping!
+
+BUILD SUCCESSFUL in 4m 33s
+10 actionable tasks: 6 executed, 4 up-to-date
+Configuration cache entry stored.
