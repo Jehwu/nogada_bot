@@ -1,0 +1,146 @@
+[01:52:49] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[01:52:49] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[01:52:49] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:52:51] [Render thread/INFO] (노가다 봇) 상자를 정리할게요 (10, -60, 10)
+[01:52:51] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자를 정리할게요 (10, -60, 10)
+[01:52:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (10.5 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중
+[01:52:56] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 
+[01:52:56] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 
+[01:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25 (10.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 상자 하나
+[01:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | diamond_pickaxe 1 | iron_pickaxe 1 | wooden_pickaxe 1 | stone_sword 1 | iron_helmet 1 | diamond 5 | raw_iron 33 | oak_log 64 | oak_log 6
+[01:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | stripped_oak_log 9 | birch_log 5 | oak_planks 64 | oak_planks 20 | birch_planks 12 | oak_fence 10 | oak_trapdoor 3 | cobblestone 64 | cobblestone 6
+[01:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | glass 16 | bread 12 | wheat_seeds 40 | bone 7 | string 3 | name_tag 1 |  |  | 
+[01:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 하나 정리 : 25틱, (10.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:52:57] [Render thread/INFO] (노가다 봇) 상자 3개를 정리할게요
+[01:52:57] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 3개를 정리할게요
+[01:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (22.7 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[01:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (22.4 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 1/3)
+[01:52:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (22.4 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 2/3)
+[01:52:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25 (22.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 3/3)
+[01:52:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 3/3)
+[01:53:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 50 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[01:53:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[01:53:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 70 (23.5 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/3)
+[01:53:01] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Acquire Hardware]
+[01:53:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 105 (23.3 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/3)
+[01:53:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 150 (23.3 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[01:53:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 155 (23.3 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/3)
+[01:53:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 175 (23.3 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 3/3)
+[01:53:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 185 (24.5 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[01:53:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[01:53:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 205 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 3/3)
+[01:53:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 230 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[01:53:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (23.5 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 1/3)
+[01:53:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 290 (23.3 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 2/3)
+[01:53:13] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 상자 3개
+[01:53:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 상자 3개
+[01:53:13] [Render thread/INFO] (노가다 봇) 상자 1 (20, -60, 10): 나무, 블록, 음식·농사
+[01:53:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 1 (20, -60, 10): 나무, 블록, 음식·농사
+[01:53:13] [Render thread/INFO] (노가다 봇) 상자 2 (24, -60, 10): 광물, 돌·흙
+[01:53:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 2 (24, -60, 10): 광물, 돌·흙
+[01:53:13] [Render thread/INFO] (노가다 봇) 상자 3 (27, -59, 10): 도구·갑옷, 몹 재료, 나머지
+[01:53:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 3 (27, -59, 10): 도구·갑옷, 몹 재료, 나머지
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 325 (23.3 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 상자 세 개 1
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_log 64 | oak_log 13 | spruce_log 64 |  |  |  |  |  | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_stairs 7 | oak_door 2 |  |  |  |  |  |  | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | white_wool 30 | bricks 21 |  |  |  |  |  |  | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | bread 3 | carrot 40 |  |  |  |  |  |  | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 상자 세 개 2
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_ingot 25 | coal 64 | coal 12 | redstone 44 |  |  |  |  | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | cobblestone 64 | cobblestone 64 | cobblestone 10 | andesite 33 | dirt 30 |  |  |  | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 상자 세 개 3
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_pickaxe 1 | iron_axe 1 | diamond_sword 1 | bow 1 |  |  |  |  | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | rotten_flesh 40 | bone 9 | gunpowder 4 |  |  |  |  |  | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | paper 12 |  |  |  |  |  |  |  | 
+[01:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 세 개 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 325틱, (23.3 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:53:13] [Render thread/INFO] (노가다 봇) 흙 10개 시작할게요
+[01:53:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 흙 10개 시작할게요
+[01:53:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (23.3 -60.0 8.5) 피 20 배고픔 20 흙 0/10 | 캐는 중
+[01:53:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (23.3 -60.0 8.5) 피 20 배고픔 20 흙 0/10 | 줍는 중
+[01:53:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (25.5 -60.0 7.5) 피 20 배고픔 20 흙 0/10 | 줍는 중
+[01:53:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 485 (21.5 -61.0 6.5) 피 20 배고픔 20 흙 9/10 | 캐는 중
+[01:53:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 510 (21.5 -61.0 6.5) 피 20 배고픔 20 흙 9/10 | 줍는 중
+[01:53:40] [Render thread/INFO] (노가다 봇) 흙 끝! 10개 (26초 걸림, 블록 11개 캠)
+[01:53:40] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 흙 끝! 10개 (26초 걸림, 블록 11개 캠)
+[01:53:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 530 (20.2 -61.0 6.5) 피 20 배고픔 20 상자에 넣기 0/0 | 상자로 가는 중
+[01:53:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 550 (21.4 -60.0 8.5) 피 20 배고픔 20 상자에 넣기 0/0 | 상자에 넣는 중
+[01:53:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 565 (21.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:53:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 캔 흙이 맞는 상자로 : 돌·흙 상자 2, 흙 30 -> 40, 565틱, (21.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:53:44] [Render thread/INFO] (노가다 봇) 상자 3개를 정리할게요
+[01:53:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 3개를 정리할게요
+[01:53:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (22.7 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[01:53:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (22.4 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 1/3)
+[01:53:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (22.4 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 2/3)
+[01:53:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25 (22.4 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 3/3)
+[01:53:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 3/3)
+[01:53:47] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Isn't It Iron Pick?]
+[01:53:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 50 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[01:53:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 75 (24.6 -60.0 8.6) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[01:53:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 85 (23.4 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/3)
+[01:53:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 140 (23.4 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 3/3)
+[01:53:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 150 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 3/3)
+[01:53:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 175 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/3)
+[01:53:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 195 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 2/3)
+[01:53:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 3/3)
+[01:53:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 205 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 3/3)
+[01:53:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 220 (24.6 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/3)
+[01:53:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 230 (23.5 -60.0 8.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 1/3)
+[01:53:59] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 상자 3개
+[01:53:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 상자 3개
+[01:53:59] [Render thread/INFO] (노가다 봇) 상자 1 (20, -60, 10): 도구·갑옷, 블록, 몹 재료, 나머지
+[01:53:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 1 (20, -60, 10): 도구·갑옷, 블록, 몹 재료, 나머지
+[01:53:59] [Render thread/INFO] (노가다 봇) 상자 2 (24, -60, 10): 광물, 돌·흙, 음식·농사
+[01:53:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 2 (24, -60, 10): 광물, 돌·흙, 음식·농사
+[01:53:59] [Render thread/INFO] (노가다 봇) 상자 3 (27, -59, 10): 나무
+[01:53:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 3 (27, -59, 10): 나무
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 280 (23.4 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 나무는 통에 1
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_pickaxe 1 | iron_axe 1 | diamond_sword 1 | bow 1 |  |  |  |  | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | white_wool 30 | bricks 21 |  |  |  |  |  |  | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | rotten_flesh 40 | bone 9 | gunpowder 4 |  |  |  |  |  | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | paper 12 |  |  |  |  |  |  |  | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 나무는 통에 2
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_ingot 25 | coal 64 | coal 12 | redstone 44 |  |  |  |  | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | cobblestone 64 | cobblestone 64 | cobblestone 10 | andesite 33 | dirt 40 |  |  |  | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | bread 3 | carrot 40 |  |  |  |  |  |  | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 나무는 통에 3
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_log 64 | oak_log 13 | spruce_log 64 |  |  |  |  |  | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_stairs 7 | oak_door 2 |  |  |  |  |  |  | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 나무는 통에 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 280틱, (23.4 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 직접 정한 상자 : {oak_door=2, oak_log=77, oak_stairs=7, spruce_log=64}
+[01:53:59] [Render thread/INFO] (노가다 봇) 상자 2개를 정리할게요
+[01:53:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 2개를 정리할게요
+[01:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 1/2)
+[01:54:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 뭐가 있는지 보는 중 (상자 2/2)
+[01:54:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/2)
+[01:54:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 55 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 1/2)
+[01:54:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 145 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 종류별로 나누는 중 (상자 2/2)
+[01:54:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 190 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 2/2)
+[01:54:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 2/2)
+[01:54:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 235 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 상자로 가는 중 (상자 1/2)
+[01:54:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (41.5 -60.0 7.5) 피 20 배고픔 20 상자 정리 0/0 | 순서대로 맞추는 중 (상자 1/2)
+[01:54:14] [Render thread/INFO] (노가다 봇) 상자 정리 끝! 상자 2개
+[01:54:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 정리 끝! 상자 2개
+[01:54:14] [Render thread/INFO] (노가다 봇) 상자 1 (40, -60, 10): 광물, 나무, 음식·농사
+[01:54:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 1 (40, -60, 10): 광물, 나무, 음식·농사
+[01:54:14] [Render thread/INFO] (노가다 봇) 상자 2 (42, -60, 10): 돌·흙, 블록, 몹 재료
+[01:54:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 상자 2 (42, -60, 10): 돌·흙, 블록, 몹 재료
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 290 (41.5 -60.0 7.5) 피 20 배고픔 20 정지 | 
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 꽉 찬 상자 두 개 1
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64 | iron_ingot 64
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64 | oak_log 64
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | oak_log 64 | bread 64 | bread 64 | bread 64 | bread 64 | bread 64 | bread 64 | bread 64 | bread 64
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 꽉 찬 상자 두 개 2
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64 | cobblestone 64
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | cobblestone 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64 | white_wool 64
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   | white_wool 64 | bone 64 | bone 64 | bone 64 | bone 64 | bone 64 | bone 64 | bone 64 | bone 64
+[01:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 꽉 찬 상자 두 개 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 290틱, (41.5 -60.0 7.5) 피 20 배고픔 20 정지 | 
+[01:54:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[01:54:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 하나 정리 : 25틱, (10.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:54:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 상자 세 개 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 325틱, (23.3 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:54:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 캔 흙이 맞는 상자로 : 돌·흙 상자 2, 흙 30 -> 40, 565틱, (21.5 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:54:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 나무는 통에 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 280틱, (23.4 -60.0 8.5) 피 20 배고픔 20 정지 | 
+[01:54:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 직접 정한 상자 : {oak_door=2, oak_log=77, oak_stairs=7, spruce_log=64}
+[01:54:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 꽉 찬 상자 두 개 : 물건 그대로=true, 두 상자에 나뉜 물건 0, 290틱, (41.5 -60.0 7.5) 피 20 배고픔 20 정지 | 
