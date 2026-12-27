@@ -1,0 +1,201 @@
+노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[03:49:56] [Server thread/INFO] (Minecraft) System chat: Game rule advance_time is now set to false
+[03:49:56] [Server thread/INFO] (Minecraft) System chat: Game rule advance_weather is now set to false
+[03:49:56] [Server thread/INFO] (Minecraft) System chat: Game rule spawn_mobs is now set to false
+[03:49:56] [Server thread/INFO] (Minecraft) System chat: Game rule send_command_feedback is now set to false
+[03:49:56] [Server thread/INFO] (Minecraft) System chat: Game rule show_advancement_messages is now set to false
+[03:49:56] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 23400 tick(s)
+[03:49:56] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] flower_forest BlockPos{x=1248, y=90, z=-1024}
+[03:49:56] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 1248.500000, 200.000000, -1023.500000
+[03:49:56] [Render thread/INFO] (Minecraft) [System] [CHAT] [Server: Game rule advance_time is now set to false]
+[03:49:56] [Render thread/INFO] (Minecraft) [System] [CHAT] [Server: Game rule advance_weather is now set to false]
+[03:49:56] [Render thread/INFO] (Minecraft) [System] [CHAT] [Server: Game rule spawn_mobs is now set to false]
+[03:50:02] [Render thread/INFO] (Minecraft) Loaded 13 advancements
+[03:50:07] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 1265.500000, 65.000000, -1048.500000
+[03:50:08] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 512 reached during a single frame. New capacity will be 1024.
+[03:50:08] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 512 reached during a single frame. New capacity will be 1024.
+[03:50:09] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 1265.500000, 65.000000, -1048.500000
+[03:50:10] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[03:50:11] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 flower_forest_sunrise
+[03:50:11] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 3000 tick(s)
+[03:50:11] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 1265.500000, 65.000000, -1048.500000
+[03:50:12] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 1024 reached during a single frame. New capacity will be 2048.
+[03:50:12] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 1024 reached during a single frame. New capacity will be 2048.
+[03:50:12] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 flower_forest_day
+[03:50:12] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 1265.500000, 65.000000, -1048.500000
+[03:50:12] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 19721ms or 394 ticks behind
+[03:50:13] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 flower_forest_day2
+[03:50:13] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 1265.500000, 65.000000, -1048.500000
+[03:50:14] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 flower_forest_sky
+[03:50:14] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 23400 tick(s)
+[03:50:14] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] cherry_grove BlockPos{x=-1024, y=90, z=-1120}
+[03:50:14] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -1023.500000, 200.000000, -1119.500000
+[03:50:26] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -1009.500000, 117.000000, -1138.500000
+[03:50:28] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -1009.500000, 117.000000, -1138.500000
+[03:50:29] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 cherry_grove_sunrise
+[03:50:29] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 3000 tick(s)
+[03:50:29] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -1009.500000, 117.000000, -1138.500000
+[03:50:30] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 cherry_grove_day
+[03:50:30] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -1009.500000, 117.000000, -1138.500000
+[03:50:31] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 cherry_grove_day2
+[03:50:31] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -1009.500000, 117.000000, -1138.500000
+[03:50:32] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 cherry_grove_sky
+[03:50:32] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 23400 tick(s)
+[03:50:32] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] forest BlockPos{x=0, y=90, z=32}
+[03:50:32] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 0.500000, 200.000000, 32.500000
+[03:50:37] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 9996ms or 199 ticks behind
+[03:50:43] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -3.500000, 74.000000, 46.500000
+[03:50:44] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -3.500000, 74.000000, 46.500000
+[03:50:46] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 forest_sunrise
+[03:50:46] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 3000 tick(s)
+[03:50:46] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -3.500000, 74.000000, 46.500000
+[03:50:47] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 forest_day
+[03:50:47] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -3.500000, 74.000000, 46.500000
+[03:50:48] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 forest_day2
+[03:50:48] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -3.500000, 74.000000, 46.500000
+[03:50:49] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 forest_sky
+[03:50:49] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 23400 tick(s)
+[03:50:49] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] river BlockPos{x=64, y=90, z=32}
+[03:50:49] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 64.500000, 200.000000, 32.500000
+[03:50:59] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 6.500000, 72.000000, 43.500000
+[03:51:01] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 6.500000, 72.000000, 43.500000
+[03:51:02] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 10152ms or 203 ticks behind
+[03:51:02] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 river_sunrise
+[03:51:02] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 3000 tick(s)
+[03:51:02] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 6.500000, 72.000000, 43.500000
+[03:51:04] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 river_day
+[03:51:04] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 6.500000, 72.000000, 43.500000
+[03:51:05] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 river_day2
+[03:51:05] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 6.500000, 72.000000, 43.500000
+[03:51:06] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 river_sky
+[03:51:06] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 23400 tick(s)
+[03:51:06] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] plains BlockPos{x=-96, y=90, z=128}
+[03:51:06] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -95.500000, 200.000000, 128.500000
+[03:51:17] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:51:19] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:51:20] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 plains_sunrise
+[03:51:20] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 3000 tick(s)
+[03:51:20] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:51:22] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 plains_day
+[03:51:22] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:51:23] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 plains_day2
+[03:51:23] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:51:24] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 plains_sky
+[03:51:24] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 12700 tick(s)
+[03:51:24] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:51:25] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 sunset
+[03:51:25] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 18000 tick(s)
+[03:51:25] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:51:26] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 moon
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to 1500 tick(s)
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Set Player0's game mode to Survival Mode
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Gave 12 [Steak] to Player0
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Wooden Sword]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Stone Sword]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Copper Sword]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Sword]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Golden Sword]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Diamond Sword]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Netherite Sword]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Bow]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Mace]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Helmet]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Diamond Chestplate]
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Gave 230 experience points to Player0
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: Only one entity is allowed, but the provided selector allows more than one
+[03:51:26] [Server thread/INFO] (Minecraft) System chat: damage @a 5 out_of_world<--[HERE]
+[03:51:26] [Render thread/INFO] (Minecraft) Loaded 30 advancements
+[03:51:30] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 12407ms or 248 ticks behind
+[03:51:31] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 hand_3
+[03:51:34] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 hand_4
+[03:51:37] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 hand_5
+[03:51:40] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 hand_6
+[03:51:43] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 hand_8
+[03:51:45] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 third
+[03:51:45] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Diamond Pickaxe]
+[03:51:45] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Golden Axe]
+[03:51:45] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Netherite Spear]
+[03:51:45] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Copper Sword]
+[03:51:48] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 tool_0
+[03:51:51] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 tool_1
+[03:51:54] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 tool_2
+[03:51:57] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 tool_3
+[03:51:57] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Sword]
+[03:51:57] [Server thread/INFO] (Minecraft) System chat: Gave 10 [Arrow] to Player0
+[03:51:58] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 13617ms or 272 ticks behind
+[03:52:02] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 bow
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Copper Pickaxe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Pickaxe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Golden Pickaxe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Diamond Pickaxe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Netherite Pickaxe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Copper Axe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Axe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Golden Axe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Diamond Axe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Netherite Axe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Copper Shovel]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Shovel]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Golden Shovel]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Diamond Shovel]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Netherite Shovel]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Copper Hoe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Hoe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Golden Hoe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Diamond Hoe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Netherite Hoe]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Copper Spear]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Iron Spear]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Golden Spear]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Diamond Spear]
+[03:52:02] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Netherite Spear]
+[03:52:02] [Render thread/INFO] (Minecraft) Loaded 34 advancements
+[03:52:04] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 inventory
+[03:52:04] [Server thread/INFO] (Minecraft) Saving and pausing game...
+[03:52:04] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[03:52:04] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[03:52:04] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[03:52:05] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 pause
+[03:52:06] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 options
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Successfully filled 2 block(s)
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Changed the block at -160, 64, 102
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Wooden Axe]
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Stone Axe]
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Copper Axe]
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Iron Axe]
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Golden Axe]
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Diamond Axe]
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Netherite Axe]
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Diamond]
+[03:52:06] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Diamond]
+[03:52:09] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 open_chest
+[03:52:10] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:52:10] [Server thread/INFO] (Minecraft) System chat: Successfully filled 1 block(s)
+[03:52:10] [Server thread/INFO] (Minecraft) System chat: Changed the block at -160, 64, 102
+[03:52:13] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 open_crafting_table
+[03:52:13] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -159.500000, 63.000000, 100.500000
+[03:52:13] [Server thread/INFO] (Minecraft) System chat: Successfully filled 1 block(s)
+[03:52:13] [Server thread/INFO] (Minecraft) System chat: Changed the block at -160, 64, 102
+[03:52:13] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Raw Iron]
+[03:52:13] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -160, 64, 102 with [Coal]
+[03:52:28] [Test thread/INFO] (Minecraft) [STDOUT]: [PACKTEST] 찍음 open_furnace
+[03:52:29] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[03:52:29] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[03:52:29] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[03:52:29] [Server thread/INFO] (Minecraft) Stopping server
+[03:52:29] [Server thread/INFO] (Minecraft) Saving players
+[03:52:29] [Server thread/INFO] (Minecraft) Saving worlds
+[03:52:29] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[03:52:30] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[03:52:30] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[03:52:30] [Render thread/INFO] (Minecraft) Stopping!
+
+[Incubating] Problems report is available at: file:///home/runner/work/nogada_bot/nogada_bot/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 3m 48s
+10 actionable tasks: 9 executed, 1 up-to-date
+Configuration cache entry stored.
