@@ -51,6 +51,11 @@ final class Commands {
 					.then(job("fish", Job.Kind.FISH, null))
 					.then(job("hunt", Job.Kind.HUNT, null))
 					.then(ClientCommands.literal("smelt").executes(c -> start(Job.Kind.SMELT, null, 0)))
+					.then(ClientCommands.literal("trade").executes(c -> start(Job.Kind.TRADE, null, 0))
+							.then(ClientCommands.literal("pick").executes(c -> {
+								NogadaBot.openNext = () -> new EnchantScreen(null);
+								return 1;
+							})))
 					.then(ClientCommands.literal("dig").executes(c -> start(Job.Kind.DIG, null, 0))
 							.then(ClientCommands.literal("1").executes(c -> corner(1)))
 							.then(ClientCommands.literal("2").executes(c -> corner(2))))
@@ -86,6 +91,7 @@ final class Commands {
 		b.say("/bot mine <광물> [개수] · /bot wood · sand · gravel · dirt · farm · fish · hunt [개수] (0이면 끝없이)");
 		b.say("/bot dig 1, /bot dig 2 : 바라보는 블록을 모서리로 · /bot dig : 구역 파기");
 		b.say("/bot smelt : 갖고 있는 원석과 날고기 굽기");
+		b.say("/bot trade : 주민작 · /bot trade pick : 뽑을 인챈트 고르기");
 		b.say("/bot home : 여기를 집으로 · /bot home go : 집으로 가기 · /bot goto <x> <z> : 좌표로 가기");
 		b.say("/bot chest : 상자 지정하기 · /bot store : 캔 것들 상자에 넣기 · /bot sort : 상자 정리");
 		b.say("/bot resume : 이어서 하기 · /bot death : 죽은 곳으로 · /bot stop : 정지 · /bot config : 설정");

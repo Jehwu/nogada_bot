@@ -41,9 +41,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - { name: trade, test: trade }
+          - { name: tradelag, test: trade, lag: 100 }
           - { name: flat, test: "flat,keys" }
-          - { name: sort, test: sort }
-          - { name: modmenu, test: modmenu }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5

@@ -45,6 +45,9 @@ public final class Config {
 	public static boolean hud = true;
 	public static boolean hudRight = false;
 	public static boolean sound = true;
+	/** 주민작으로 뽑을 인챈트 (id=최소 레벨,...)와 최대 가격 */
+	public static String wishes = "";
+	public static int wishPrice = Wishes.MAX_PRICE;
 	/** 처음 한 번만 단축키를 알려줌 */
 	static boolean greeted = false;
 
@@ -88,6 +91,12 @@ public final class Config {
 		hudRight = flag(p, "hudRight", hudRight);
 		sound = flag(p, "sound", sound);
 		greeted = flag(p, "greetedKeys", greeted);
+		wishes = p.getProperty("wishes", wishes).replaceAll("[^a-z0-9_:/.=,-]", "");
+		try {
+			wishPrice = Math.clamp(Integer.parseInt(p.getProperty("wishPrice", "" + wishPrice)), 1, Wishes.MAX_PRICE);
+		} catch (NumberFormatException e) {
+			// 숫자가 아니면 기본값
+		}
 		read(PLACES, "nogadabot-places.properties");
 	}
 
@@ -118,6 +127,8 @@ public final class Config {
 		p.setProperty("hud", "" + hud);
 		p.setProperty("hudRight", "" + hudRight);
 		p.setProperty("sound", "" + sound);
+		p.setProperty("wishes", wishes);
+		p.setProperty("wishPrice", "" + wishPrice);
 		p.setProperty("greetedKeys", "" + greeted);
 		write(p, "nogadabot.properties");
 	}
