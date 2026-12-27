@@ -124,7 +124,7 @@ final class SortTask implements Task {
 				remember();
 				if (which + 1 < chests.size()) {
 					visit(which + 1);
-				} else if (chests.size() == 1 || !Config.byShelf) {
+				} else if (chests.size() == 1) {
 					step = Step.TIDY;
 				} else {
 					homes = Shelves.assign(bot.dimension(), chests, contents, sizes);
@@ -150,14 +150,12 @@ final class SortTask implements Task {
 		}
 	}
 
-	/** 어디에 뭐가 있는지 채팅으로 알려줌 */
+	/** 갈 상자가 없던 종류를 알려줌 */
 	private void tell() {
-		if (homes.isEmpty()) return;
-		for (int i = 0; i < chests.size(); i++) {
-			List<String> in = new ArrayList<>();
-			for (Shelf s : Shelf.values()) if (contents.get(i).stream().anyMatch(x -> Shelf.of(x) == s)) in.add(s.label);
-			bot.say("상자 " + (i + 1) + " (" + chests.get(i) + "): " + (in.isEmpty() ? "비었음" : String.join(", ", in)));
-		}
+		if (chests.size() == 1) return;
+		List<String> stay = new ArrayList<>();
+		for (Shelf s : Shelf.values()) if (!homes.containsKey(s) && contents.stream().anyMatch(c -> c.stream().anyMatch(x -> Shelf.of(x) == s))) stay.add(s.label);
+		if (!stay.isEmpty()) bot.say("지정한 상자가 없어서 그대로 둔 것: " + String.join(", ", stay));
 	}
 
 	private void visit(int i) {
@@ -171,7 +169,8 @@ final class SortTask implements Task {
 	// ───────── 나눠 담기 ─────────
 
 	private boolean belongs(ItemStack s, int chest) {
-		return homes.getOrDefault(Shelf.of(s), List.of()).contains(chests.get(chest));
+		List<P> home = homes.get(Shelf.of(s));
+		return home == null || home.contains(chests.get(chest));
 	}
 
 	private void carry() {

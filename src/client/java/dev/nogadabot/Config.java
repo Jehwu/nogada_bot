@@ -35,7 +35,6 @@ public final class Config {
 	public static boolean deposit = true;
 	public static boolean restock = true;
 	public static boolean storeAfter = false;
-	public static boolean byShelf = true;
 	public static boolean torch = true;
 	public static boolean dropJunk = false;
 	public static boolean reuseMine = true;
@@ -49,7 +48,7 @@ public final class Config {
 	/** 처음 한 번만 단축키를 알려줌 */
 	static boolean greeted = false;
 
-	public static final int MAX_CHESTS = 8;
+	public static final int MAX_CHESTS = 40;
 	private static final Properties PLACES = new Properties();
 
 	public record Place(String dimension, P pos) {}
@@ -79,7 +78,6 @@ public final class Config {
 		deposit = flag(p, "deposit", deposit);
 		restock = flag(p, "restock", restock);
 		storeAfter = flag(p, "storeAfter", storeAfter);
-		byShelf = flag(p, "byShelf", byShelf);
 		torch = flag(p, "torch", torch);
 		dropJunk = flag(p, "dropJunk", dropJunk);
 		reuseMine = flag(p, "reuseMine", reuseMine);
@@ -111,7 +109,6 @@ public final class Config {
 		p.setProperty("deposit", "" + deposit);
 		p.setProperty("restock", "" + restock);
 		p.setProperty("storeAfter", "" + storeAfter);
-		p.setProperty("byShelf", "" + byShelf);
 		p.setProperty("torch", "" + torch);
 		p.setProperty("dropJunk", "" + dropJunk);
 		p.setProperty("reuseMine", "" + reuseMine);
@@ -182,22 +179,28 @@ public final class Config {
 
 	private static void saveChests(List<Place> list) {
 		for (int i = 0; i < MAX_CHESTS; i++) {
-			String key = i == 0 ? "chest" : "chest" + i;
-			if (i < list.size()) setPlace(key, list.get(i).dimension(), list.get(i).pos());
-			else setMemo(key, null);
+			String key = server() + "#" + (i == 0 ? "chest" : "chest" + i);
+			if (i < list.size()) PLACES.setProperty(key, text(list.get(i).dimension(), list.get(i).pos()));
+			else PLACES.remove(key);
 		}
+		write(PLACES, "nogadabot-places.properties");
 	}
 
-	/** 새 상자면 더하고, 이미 지정한 상자면 뺌. 더했으면 true */
-	public static boolean toggleChest(String dimension, P pos) {
+	public static void addChest(String dimension, P pos) {
 		List<Place> list = chests();
-		boolean removed = list.removeIf(c -> c.dimension().equals(dimension) && c.pos().equals(pos));
-		if (!removed) {
-			if (list.size() >= MAX_CHESTS) list.remove(0);
-			list.add(new Place(dimension, pos));
-		}
+		if (list.size() >= MAX_CHESTS) list.remove(0);
+		list.add(new Place(dimension, pos));
 		saveChests(list);
-		return !removed;
+	}
+
+	public static void removeChest(String dimension, P pos) {
+		List<Place> list = chests();
+		list.removeIf(c -> c.dimension().equals(dimension) && c.pos().equals(pos));
+		saveChests(list);
+	}
+
+	private static String text(String dimension, P p) {
+		return dimension + ";" + p.x() + ";" + p.y() + ";" + p.z();
 	}
 
 	/** what: home, chest, death, 구역 모서리 등 */
@@ -213,7 +216,7 @@ public final class Config {
 	}
 
 	public static void setPlace(String what, String dimension, P p) {
-		PLACES.setProperty(server() + "#" + what, dimension + ";" + p.x() + ";" + p.y() + ";" + p.z());
+		PLACES.setProperty(server() + "#" + what, text(dimension, p));
 		write(PLACES, "nogadabot-places.properties");
 	}
 }

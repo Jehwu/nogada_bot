@@ -116,6 +116,7 @@ public final class Bot {
 	}
 
 	void start(Task t, Job job) {
+		Picker.stop();
 		task = t;
 		this.job = job;
 		ticks = 0;
@@ -236,6 +237,7 @@ public final class Bot {
 		input.clear();
 		if (mc.player != null) {
 			hands.release();
+			if (mc.player.containerMenu != mc.player.inventoryMenu) mc.player.closeContainer();
 			if (mc.player.input == input) mc.player.input = new KeyboardInput(mc.options);
 		}
 		Hooks.keepMining = false;

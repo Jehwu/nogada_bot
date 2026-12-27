@@ -211,7 +211,7 @@ public class BotTest implements FabricClientGameTest {
 		int[] size = context.computeOnClient(mc -> new int[] {mc.gui.screen().width, mc.gui.screen().height, mc.getWindow().getWidth()});
 		double scale = size[2] / (double) size[0];
 		int left = (size[0] - 220) / 2;
-		int top = Math.max(0, (size[1] - 232) / 2);
+		int top = Math.max(0, (size[1] - 210) / 2);
 		// 철 칸을 고르고, +16, 예약에 추가, 원목도 추가
 		clickAt(left + 11 + 18 + 9, top + 27, scale);
 		clickAt(left + 149, top + 68, scale);
@@ -617,8 +617,8 @@ public class BotTest implements FabricClientGameTest {
 			server("setblock 44 -60 40 chest");
 			for (int i = 0; i < 27; i++) server("item replace block 40 -60 40 container." + i + " with paper 64");
 			context.runOnClient(mc -> {
-				dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(40, -60, 40));
-				dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(44, -60, 40));
+				dev.nogadabot.Config.addChest("minecraft:overworld", new dev.nogadabot.core.P(40, -60, 40));
+				dev.nogadabot.Config.addChest("minecraft:overworld", new dev.nogadabot.core.P(44, -60, 40));
 				dev.nogadabot.Config.storeAfter = true;
 			});
 			server("tp @a 42.5 -60 44.5 0 0");
@@ -795,7 +795,7 @@ public class BotTest implements FabricClientGameTest {
 			kit();
 			server("setblock 14 -60 7 chest");
 			context.runOnClient(mc -> {
-				dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(14, -60, 7));
+				dev.nogadabot.Config.addChest("minecraft:overworld", new dev.nogadabot.core.P(14, -60, 7));
 				dev.nogadabot.Config.storeAfter = true;
 			});
 			server("tp @a 12.5 -60 7.5 0 0");
@@ -921,7 +921,7 @@ public class BotTest implements FabricClientGameTest {
 			fillChest(24, -60, 10, "cobblestone 10", "coal 64", "coal 12", "diamond_sword", "oak_log 13", "white_wool 30", "oak_door 2", "carrot 40", "iron_ingot 5");
 			fillChest(27, -59, 10, "iron_pickaxe", "spruce_log 64", "bone 9", "andesite 33", "redstone 44", "bricks 21", "bow", "rotten_flesh 40", "paper 12");
 			int[][] at = {{20, -60, 10}, {24, -60, 10}, {27, -59, 10}};
-			for (int[] c : at) context.runOnClient(mc -> dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			for (int[] c : at) context.runOnClient(mc -> dev.nogadabot.Config.addChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
 			server("tp @a 23.5 -60 7.5 180 0");
 			sortAll("상자 세 개", at, true);
 
@@ -936,18 +936,28 @@ public class BotTest implements FabricClientGameTest {
 			check("캔 흙이 맞는 상자로", dirt >= had + 10, "돌·흙 상자 " + (stone + 1) + ", 흙 " + had + " -> " + dirt + ", " + t + "틱, " + state());
 			context.runOnClient(mc -> dev.nogadabot.Config.storeAfter = false);
 
-			// 나무를 통에 넣기로 직접 정하기: 목록 화면에서 눌러서
-			server("tp @a 23.5 -60 7.5 0 0");
+			// 화면에서 '나무'를 누르고 통을 우클릭, '도구'와 '갑옷'은 가운데 상자를 우클릭
+			choose("나무", "27.5 -60 7.5 0 3");
+			context.takeScreenshot("picking");
+			boolean opened = context.computeOnClient(mc -> mc.gui.screen() != null);
 			context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_SEMICOLON);
-			context.waitTicks(5);
-			context.takeScreenshot("menu2");
-			press("상자 3개");
+			context.waitTicks(3);
+			choose("도구", "24.5 -60 7.5 0 25");
+			choose("갑옷", "24.5 -60 7.5 0 25");
+			// 큰 상자를 몹 재료로 눌렀다가 다시 눌러서 빼기
+			choose("몹 재료", "21.5 -60 7.5 0 25");
+			context.getInput().pressKey(o -> o.keyUse);
+			context.waitTicks(3);
+			context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_SEMICOLON);
+			context.waitTicks(3);
 			context.takeScreenshot("chests");
-			for (int i = 0; i < 3; i++) pressNth(2, i == 0 ? "자동" : null);
-			context.takeScreenshot("chests_pinned");
+			choose("나머지", "21.5 -60 7.5 0 25");
 			context.setScreen(() -> null);
+			server("tp @a 23.5 -60 7.5 0 0");
 			kit();
-			sortAll("나무는 통에", at, true);
+			sortAll("나무는 통에, 도구는 가운데", at, true);
+			var middle = total(look(24, -60, 10));
+			check("우클릭으로 지정", !opened && middle.keySet().equals(java.util.Set.of("iron_pickaxe", "iron_axe", "diamond_sword", "bow")), "상자 안 열림=" + !opened + ", 도구 상자 " + middle);
 			var barrel = total(look(27, -59, 10));
 			check("직접 정한 상자", barrel.containsKey("oak_log") && barrel.containsKey("spruce_log") && barrel.containsKey("oak_door"), barrel.toString());
 
@@ -970,7 +980,11 @@ public class BotTest implements FabricClientGameTest {
 					server("time set midnight");
 					server("summon zombie 23.5 -60 5.5");
 				} else {
-					say("bot stop");
+					// 상자가 열린 채로 정지 키
+					for (int i = 0; i < 100 && context.computeOnClient(mc -> mc.gui.screen() == null); i++) context.waitTick();
+					context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_APOSTROPHE);
+					context.waitTicks(3);
+					check("상자 열린 채로 정지 키", context.computeOnClient(mc -> !Bot.INSTANCE.active() && mc.gui.screen() == null), state());
 				}
 				t = run(4000, 200);
 				var end = new ArrayList<String>();
@@ -990,8 +1004,24 @@ public class BotTest implements FabricClientGameTest {
 			server("kill @e[type=!player]");
 			kit();
 
+			// 나머지 상자가 없으면 갈 데 없는 물건은 그대로
+			context.runOnClient(mc -> dev.nogadabot.Config.chests().forEach(c -> dev.nogadabot.Config.removeChest(c.dimension(), c.pos())));
+			server("setblock 34 -60 10 chest[facing=north]");
+			server("setblock 36 -60 10 chest[facing=north]");
+			fillChest(34, -60, 10, "diamond 3", "cobblestone 5", "oak_log 2");
+			fillChest(36, -60, 10, "oak_log 10", "bone 2", "coal 7");
+			choose("나무", "34.5 -60 7.5 0 25");
+			choose("광물", "36.5 -60 7.5 0 25");
+			context.setScreen(() -> null);
+			say("bot sort");
+			t = run(2000, 200);
+			var a = total(look(34, -60, 10)).toString();
+			var b = total(look(36, -60, 10)).toString();
+			check("나머지 상자 없이", a.equals("{cobblestone=5, oak_log=12}") && b.equals("{bone=2, coal=7, diamond=3}"), a + " " + b + ", " + t + "틱");
+			context.runOnClient(mc -> dev.nogadabot.Config.chests().forEach(c -> dev.nogadabot.Config.removeChest(c.dimension(), c.pos())));
+
 			// 꽉 찬 상자 두 개
-			for (int[] c : at) context.runOnClient(mc -> dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			context.runOnClient(mc -> dev.nogadabot.Config.chests().forEach(c -> dev.nogadabot.Config.removeChest(c.dimension(), c.pos())));
 			server("setblock 40 -60 10 chest[facing=north]");
 			server("setblock 42 -60 10 chest[facing=north]");
 			String[] kinds = {"oak_log 64", "cobblestone 64", "iron_ingot 64", "bone 64", "bread 64", "white_wool 64"};
@@ -1000,7 +1030,7 @@ public class BotTest implements FabricClientGameTest {
 				server("item replace block 42 -60 10 container." + i + " with " + kinds[(i * 5 + 1) % 6]);
 			}
 			int[][] two = {{40, -60, 10}, {42, -60, 10}};
-			for (int[] c : two) context.runOnClient(mc -> dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			for (int[] c : two) context.runOnClient(mc -> dev.nogadabot.Config.addChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
 			server("tp @a 41.5 -60 7.5 0 0");
 			sortAll("꽉 찬 상자 두 개", two, false);
 		} finally {
@@ -1036,9 +1066,18 @@ public class BotTest implements FabricClientGameTest {
 		pressAt(b -> b.getMessage().getString().equals(text), 0);
 	}
 
-	/** 상자 목록 화면에서 n번째 상자의 종류 버튼 */
-	private void pressNth(int n, String expect) {
-		pressAt(b -> b.getWidth() == 68, n);
+	/** 메뉴 → 상자 → 종류를 누르고, 그 자리로 가서 우클릭 */
+	private void choose(String shelf, String at) {
+		if (context.computeOnClient(mc -> mc.gui.screen() == null)) {
+			context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_SEMICOLON);
+			context.waitTicks(3);
+		}
+		if (context.computeOnClient(mc -> mc.gui.screen() instanceof dev.nogadabot.MenuScreen)) press("상자");
+		press(shelf);
+		server("tp @a " + at);
+		context.waitTicks(8);
+		context.getInput().pressKey(o -> o.keyUse);
+		context.waitTicks(4);
 	}
 
 	private void pressAt(java.util.function.Predicate<net.minecraft.client.gui.components.AbstractWidget> which, int n) {
@@ -1211,7 +1250,7 @@ public class BotTest implements FabricClientGameTest {
 			server("tp @a 32.5 -31 32.5 180 0");
 			context.waitTicks(20);
 			context.runOnClient(mc -> {
-				dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(30, -31, 34));
+				dev.nogadabot.Config.addChest("minecraft:overworld", new dev.nogadabot.core.P(30, -31, 34));
 			});
 			say("bot home");
 			say("bot mine 다이아 8");

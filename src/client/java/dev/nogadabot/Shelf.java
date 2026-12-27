@@ -15,21 +15,24 @@ import net.minecraft.world.item.ItemStack;
 
 /** 상자 정리할 때 쓰는 물건 종류. 적힌 순서대로 상자에 들어감 */
 public enum Shelf {
-	TOOLS("도구·갑옷", "iron_pickaxe"),
-	MINERALS("광물", "diamond"),
-	WOOD("나무", "oak_log"),
-	STONE("돌·흙", "cobblestone"),
-	BLOCKS("블록", "bricks"),
-	FOOD("음식·농사", "bread"),
-	DROPS("몹 재료", "bone"),
-	ETC("나머지", "name_tag");
+	TOOLS("도구", "iron_pickaxe", "곡괭이, 도끼, 칼, 활, 양동이"),
+	ARMOR("갑옷", "iron_chestplate", "투구, 흉갑, 겉날개"),
+	MINERALS("광물", "diamond", "원석, 주괴, 석탄, 레드스톤"),
+	WOOD("나무", "oak_log", "원목, 판자, 계단, 울타리, 문"),
+	STONE("돌·흙", "cobblestone", "조약돌, 흙, 모래, 자갈"),
+	BLOCKS("블록", "bricks", "벽돌, 유리, 양털, 화로"),
+	FOOD("음식·농사", "bread", "음식, 씨앗, 밀, 사탕수수"),
+	DROPS("몹 재료", "bone", "뼈, 실, 화약, 가죽"),
+	ETC("나머지", "chest", "상자를 따로 안 정한 종류는 전부 여기로 가요");
 
 	public final String label;
 	final String icon;
+	final String examples;
 
-	Shelf(String label, String icon) {
+	Shelf(String label, String icon, String examples) {
 		this.label = label;
 		this.icon = icon;
+		this.examples = examples;
 	}
 
 	/** 종류, 그 안의 묶음 (원목 0, 판자 1, 나머지 2처럼), 묶음 안의 순서 */
@@ -128,7 +131,7 @@ public enum Shelf {
 		t = TOOL_NAMES.indexOf(id);
 		if (t >= 0) return new Spot(TOOLS, 0, 1000 + t);
 		t = suffix(ARMOR_TYPES, id);
-		if (t >= 0) return new Spot(TOOLS, 1, t * 100 + material(id));
+		if (t >= 0) return new Spot(ARMOR, 0, t * 100 + material(id));
 		if (s.isDamageableItem()) return new Spot(TOOLS, 0, 2000);
 
 		if (MINERAL_NAMES.contains(id) || id.endsWith("_ore") || id.endsWith("_ingot") || id.endsWith("_nugget")) {
