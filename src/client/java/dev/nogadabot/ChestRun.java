@@ -2,11 +2,12 @@ package dev.nogadabot;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.Predicate;
 
-import dev.nogadabot.core.Goal;
 import dev.nogadabot.core.P;
 
 import net.minecraft.client.player.LocalPlayer;
@@ -16,34 +17,34 @@ import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 
-/** 보관 상자까지 가서 캔 것들을 넣음. 원래 갖고 있던 물건과 도구, 음식은 그대로 둠 */
+/** 보관 상자까지 가서 캔 것들을 넣음. 원래 갖고 있던 물건과 도구, 음식은 그대로 둠. 상자가 여러 개면 종류에 맞는 상자부터 */
 final class ChestRun {
 	enum Result { WORKING, DONE, FAIL }
 
-	private enum Step { GO, OPEN, MOVE, TAKE, CLOSE }
+	private enum Step { OPEN, MOVE, TAKE, CLOSE }
 
 	private final Bot bot;
 	private final Predicate<ItemStack> target;
 	/** 이 작업에 필요한 도구 (상자에서 챙길 것) */
 	private final Predicate<ItemStack> tool;
 	private final List<P> chests = new ArrayList<>();
-	private int which;
+	private Map<Shelf, List<P>> homes = Map.of();
+	private P chest;
+	/** 다녀온 상자와 그때까지 꽉 찬 상자 수. 그 뒤로 꽉 찬 상자가 늘었을 때만 다시 감 */
+	private final Map<P, Integer> visited = new HashMap<>();
+	private final Set<P> full = new HashSet<>();
 	private final Map<String, Integer> keep = new HashMap<>();
-	private final Walker walker;
-	private Step step = Step.GO;
-	private boolean started;
+	private final Opener opener;
+	private Step step = Step.OPEN;
 	private int wait;
-	private int tries;
 	private int slot;
-	private boolean full;
-	private boolean closer;
 	String problem = "";
 
 	ChestRun(Bot bot, Predicate<ItemStack> target, Predicate<ItemStack> tool) {
 		this.bot = bot;
 		this.target = target;
 		this.tool = tool;
-		this.walker = new Walker(bot);
+		this.opener = new Opener(bot);
 		var inv = bot.player().getInventory();
 		for (int i = 0; i < 36; i++) {
 			ItemStack s = inv.getItem(i);
@@ -61,24 +62,55 @@ final class ChestRun {
 	}
 
 	void begin() {
-		step = Step.GO;
-		started = false;
-		tries = 0;
-		full = false;
-		closer = false;
-		which = 0;
+		step = Step.OPEN;
+		visited.clear();
+		full.clear();
 		chests.clear();
-		for (Config.Place c : Config.chests()) if (c.dimension().equals(bot.dimension())) chests.add(c.pos());
+		chests.addAll(Shelves.chests(bot.dimension()));
+		homes = Shelves.homes(bot.dimension());
+		chest = next();
+		if (chest == null && !chests.isEmpty()) chest = chests.get(0);
+		if (chest != null) opener.go(chest);
 	}
 
 	void resume() {
-		if (step != Step.GO) closeScreen();
-		step = Step.GO;
-		started = false;
+		opener.close();
+		step = Step.OPEN;
+		if (chest != null) opener.go(chest);
 	}
 
 	String status() {
-		return step == Step.GO ? "상자로 가는 중" : step == Step.TAKE ? "상자에서 챙기는 중" : "상자에 넣는 중";
+		return step == Step.OPEN && opener.walking() ? "상자로 가는 중" : step == Step.TAKE ? "상자에서 챙기는 중" : "상자에 넣는 중";
+	}
+
+	/** 이 물건을 이 상자에 넣어도 되는지. 맡은 상자가 따로 있으면 그게 꽉 찼을 때만 */
+	private boolean belongs(ItemStack s, P at) {
+		List<P> home = homes.getOrDefault(Shelf.of(s), List.of());
+		return home.isEmpty() || home.contains(at) || full.containsAll(home);
+	}
+
+	/** 다음에 갈 상자. 넣을 것도 챙길 것도 없으면 null */
+	private P next() {
+		var inv = bot.player().getInventory();
+		// 맡은 상자가 있는 물건부터
+		for (int pass = 0; pass < 2; pass++) {
+			for (P c : chests) {
+				if (full.contains(c) || visited.getOrDefault(c, -1) == full.size()) continue;
+				for (int i = 0; i < 36; i++) {
+					ItemStack s = inv.getItem(i);
+					if (!stores(s)) continue;
+					if (pass == 0 ? homes.getOrDefault(Shelf.of(s), List.of()).contains(c) : belongs(s, c)) return c;
+				}
+			}
+		}
+		if (!Config.restock) return null;
+		// 도구나 음식이 없으면 그게 있을 만한 상자부터 하나씩 열어 봄
+		boolean noTool = tool != null && bot.inv.count(i -> tool.test(i) && Inv.usable(i)) == 0;
+		boolean noFood = bot.inv.count(Inv::goodFood) == 0;
+		for (P c : chests) if (noTool && !visited.containsKey(c) && homes.getOrDefault(Shelf.TOOLS, List.of()).contains(c)) return c;
+		for (P c : chests) if (noFood && !visited.containsKey(c) && homes.getOrDefault(Shelf.FOOD, List.of()).contains(c)) return c;
+		for (P c : chests) if (noTool && !visited.containsKey(c)) return c;
+		return null;
 	}
 
 	private boolean stores(ItemStack s) {
@@ -93,54 +125,32 @@ final class ChestRun {
 	}
 
 	Result tick() {
-		if (which >= chests.size()) {
-			problem = chests.isEmpty() ? "보관 상자가 없어요" : "상자가 전부 꽉 찼어요";
+		if (chest == null) {
+			problem = "보관 상자가 없어요";
 			return Result.FAIL;
 		}
-		P chest = chests.get(which);
 		LocalPlayer p = bot.player();
 		if (wait > 0) wait--;
 		switch (step) {
-			case GO -> {
-				if (!started) {
-					started = true;
-					// 못 열었으면 더 바짝 붙어서 다시
-					walker.go(Goal.reach(bot.grid, chest, closer ? 2.2 : 3.6), bot.grid, false, 3, 60000, null);
-				}
-				switch (walker.tick()) {
+			case OPEN -> {
+				switch (opener.tick()) {
 					case DONE -> {
-						step = Step.OPEN;
-						wait = 0;
+						step = Step.MOVE;
+						slot = 0;
 					}
 					case FAIL -> {
-						problem = "상자까지 길을 못 찾았어요";
-						return Result.FAIL;
+						// 없어졌거나 못 가는 상자는 건너뛰고 다음 상자로
+						problem = opener.problem;
+						opener.close();
+						full.add(chest);
+						visited.put(chest, full.size());
+						P other = next();
+						if (other == null) return Result.FAIL;
+						bot.say(problem + ". 다른 상자로 갈게요");
+						chest = other;
+						opener.go(chest);
 					}
 					default -> { }
-				}
-			}
-			case OPEN -> {
-				if (p.containerMenu != p.inventoryMenu) {
-					step = Step.MOVE;
-					slot = 0;
-					wait = 4;
-				} else if (wait == 0) {
-					String name = McGrid.name(bot.grid.state(chest));
-					if (!isStorage(name)) {
-						problem = "지정한 자리에 상자가 없어요";
-						return Result.FAIL;
-					}
-					if (++tries == 40 && !closer) {
-						closer = true;
-						started = false;
-						step = Step.GO;
-						return Result.WORKING;
-					}
-					if (tries > 100) {
-						problem = "상자를 못 열었어요";
-						return Result.FAIL;
-					}
-					if (bot.hands.clickVisible(chest)) wait = 20;
 				}
 			}
 			case MOVE -> {
@@ -148,21 +158,23 @@ final class ChestRun {
 				if (menu == p.inventoryMenu) {
 					// 화면이 닫혔으면 다시 엶
 					step = Step.OPEN;
+					opener.go(chest);
 					return Result.WORKING;
 				}
 				if (wait > 0) return Result.WORKING;
 				while (slot < menu.slots.size()) {
 					Slot s = menu.slots.get(slot);
-					if (s.container == p.getInventory() && s.hasItem() && stores(s.getItem())) {
+					if (s.container == p.getInventory() && s.hasItem() && stores(s.getItem()) && belongs(s.getItem(), chest)) {
 						int before = s.getItem().getCount();
 						bot.mc.gameMode.handleContainerInput(menu.containerId, slot, 0, ContainerInput.QUICK_MOVE, p);
 						slot++;
 						wait = 3;
-						if (s.hasItem() && s.getItem().getCount() == before) full = true;
+						if (s.hasItem() && s.getItem().getCount() == before) full.add(chest);
 						return Result.WORKING;
 					}
 					slot++;
 				}
+				visited.put(chest, full.size());
 				step = Step.TAKE;
 				slot = 0;
 			}
@@ -187,17 +199,18 @@ final class ChestRun {
 			}
 			case CLOSE -> {
 				if (wait > 0) return Result.WORKING;
-				closeScreen();
-				if (full) {
-					// 다음 상자로. 마지막 상자까지 찼어도 자리가 좀 생겼으면 계속
-					full = false;
-					if (which + 1 < chests.size() || bot.inv.freeSlots() <= 4) {
-						which++;
-						step = Step.GO;
-						started = false;
-						tries = 0;
-						return Result.WORKING;
-					}
+				opener.close();
+				P more = next();
+				if (more != null) {
+					chest = more;
+					step = Step.OPEN;
+					opener.go(chest);
+					return Result.WORKING;
+				}
+				// 다 찼어도 자리가 좀 생겼으면 계속
+				if (full.containsAll(chests) && bot.inv.freeSlots() <= 4) {
+					problem = "상자가 전부 꽉 찼어요";
+					return Result.FAIL;
 				}
 				return Result.DONE;
 			}
@@ -215,10 +228,5 @@ final class ChestRun {
 
 	static boolean isStorage(String name) {
 		return name.endsWith("chest") && !name.equals("ender_chest") || name.equals("barrel") || name.endsWith("shulker_box");
-	}
-
-	private void closeScreen() {
-		LocalPlayer p = bot.player();
-		if (p.containerMenu != p.inventoryMenu) p.closeContainer();
 	}
 }

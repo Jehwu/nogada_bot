@@ -52,6 +52,7 @@ final class Commands {
 							.then(ClientCommands.literal("go").executes(c -> goHome())))
 					.then(ClientCommands.literal("chest").executes(c -> setChest()))
 					.then(ClientCommands.literal("store").executes(c -> store()))
+					.then(ClientCommands.literal("sort").executes(c -> sort(lookingAt())))
 					.then(ClientCommands.literal("goto").then(ClientCommands.argument("x", IntegerArgumentType.integer())
 							.then(ClientCommands.argument("z", IntegerArgumentType.integer())
 									.executes(c -> go(IntegerArgumentType.getInteger(c, "x"), IntegerArgumentType.getInteger(c, "z"))))))
@@ -79,7 +80,7 @@ final class Commands {
 		b.say("/bot dig 1, /bot dig 2 : 바라보는 블록을 모서리로 · /bot dig : 구역 파기");
 		b.say("/bot smelt : 갖고 있는 원석과 날고기 굽기");
 		b.say("/bot home : 여기를 집으로 · /bot home go : 집으로 가기 · /bot goto <x> <z> : 좌표로 가기");
-		b.say("/bot chest : 바라보는 상자 지정 · /bot store : 캔 것들 상자에 넣기");
+		b.say("/bot chest : 바라보는 상자 지정 · /bot store : 캔 것들 상자에 넣기 · /bot sort : 상자 정리");
 		b.say("/bot resume : 이어서 하기 · /bot death : 죽은 곳으로 · /bot stop : 정지 · /bot config : 설정");
 		return 1;
 	}
@@ -144,6 +145,31 @@ final class Commands {
 		return 1;
 	}
 
+	/** 지정한 상자들을 정리. 지정 안 한 상자를 바라보고 있으면 그 상자만 */
+	static int sort(P looking) {
+		Bot b = Bot.INSTANCE;
+		java.util.List<P> chests = Shelves.chests(b.dimension());
+		if (looking != null && storage(looking) && Shelves.known(b.level(), b.dimension(), looking) == null) chests = java.util.List.of(looking);
+		if (chests.isEmpty()) {
+			b.say("정리할 상자를 바라보고 쓰거나, 상자를 먼저 지정해 주세요");
+			return 0;
+		}
+		if (!Jobs.onGround()) return 0;
+		b.prepare();
+		int need = chests.size() > 1 && Config.byShelf ? 3 : 1;
+		if (b.inv.freeSlots() < need) {
+			b.say("물건을 옮기려면 인벤에 빈칸이 " + need + "칸 있어야 해요");
+			return 0;
+		}
+		b.start(new SortTask(b, chests), null);
+		b.say(chests.size() == 1 ? "상자를 정리할게요 (" + chests.get(0) + ")" : "상자 " + chests.size() + "개를 정리할게요");
+		return 1;
+	}
+
+	static boolean storage(P p) {
+		return ChestRun.isStorage(McGrid.name(Bot.INSTANCE.level().getBlockState(new net.minecraft.core.BlockPos(p.x(), p.y(), p.z()))));
+	}
+
 	private static P lookingAt() {
 		HitResult hit = Minecraft.getInstance().hitResult;
 		if (!(hit instanceof BlockHitResult h) || hit.getType() != HitResult.Type.BLOCK) return null;
@@ -165,13 +191,16 @@ final class Commands {
 	private static int setChest() {
 		Bot b = Bot.INSTANCE;
 		P p = lookingAt();
-		if (p != null && ChestRun.isStorage(McGrid.name(b.level().getBlockState(new net.minecraft.core.BlockPos(p.x(), p.y(), p.z()))))) return toggleChest(p);
+		if (p != null && storage(p)) return toggleChest(p);
 		b.say("상자나 통을 바라보고 써 주세요");
 		return 0;
 	}
 
 	static int toggleChest(P p) {
 		Bot b = Bot.INSTANCE;
+		P known = Shelves.known(b.level(), b.dimension(), p);
+		if (known != null) p = known;
+		Shelves.setPin(b.dimension(), p, null);
 		boolean added = Config.toggleChest(b.dimension(), p);
 		b.say((added ? "보관 상자를 지정했어요 (" : "보관 상자에서 뺐어요 (") + p + "). 지금 " + Config.chests().size() + "개");
 		return 1;

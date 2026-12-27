@@ -86,23 +86,25 @@ public class MenuScreen extends Screen {
 		});
 
 		Config.Place home = Config.place("home");
-		button("여기를 집으로", home == null ? "끝나거나 위험할 때 돌아올 곳이에요." : "지금 집: " + home.pos(), 11, 138, 98, true, () -> {
+		button("집 지정", (home == null ? "" : "지금 집: " + home.pos() + ". ") + "서 있는 곳을 집으로 정해요. 끝나거나 위험할 때 돌아와요.", 11, 138, 65, true, () -> {
 			Commands.setHome();
 			rebuildWidgets();
 		});
-		button("집으로 가기", null, 111, 138, 98, home != null, () -> {
+		button("집으로", home == null ? "먼저 집을 지정해 주세요." : "집으로 걸어가요.", 78, 138, 64, home != null, () -> {
 			onClose();
 			Commands.goHome();
 		});
+		button("좌표로", "X, Z를 적으면 거기로 걸어가요.", 144, 138, 65, true, () -> minecraft.gui.setScreen(new GoScreen(this)));
 		boolean known = looking != null && lookingChest && isKnownChest();
 		int n = Config.chests().size();
-		button(known ? "이 상자 빼기" : "상자 지정 (" + n + ")", lookingChest ? "바라보는 상자: " + looking + ". 여러 개 지정하면 차례대로 채워요."
-				: "상자나 통을 바라보고 메뉴를 열어 주세요. 지금 " + n + "개 지정됨", 11, 160, 98, lookingChest, () -> {
+		button(known ? "상자 빼기" : "상자 지정", lookingChest ? "바라보는 상자: " + looking + ". 여러 개 지정하면 종류별로 나눠 담아요."
+				: "상자나 통을 바라보고 메뉴를 열어 주세요.", 11, 160, 65, lookingChest, () -> {
 					Commands.toggleChest(looking);
 					rebuildWidgets();
 				});
+		button("상자 " + n + "개", "지정한 상자 목록이에요. 상자마다 넣을 종류를 정할 수 있어요.", 78, 160, 64, n > 0, () -> minecraft.gui.setScreen(new ChestScreen(this)));
 		Config.Place death = Config.place("death");
-		button("죽은 곳으로", death == null ? "봇이 하다가 죽은 곳을 기억해 둬요." : "죽은 곳: " + death.pos() + ". 물건은 5분이면 사라져요.", 111, 160, 98, death != null, () -> {
+		button("죽은 곳으로", death == null ? "봇이 하다가 죽은 곳을 기억해 둬요." : "죽은 곳: " + death.pos() + ". 물건은 5분이면 사라져요.", 144, 160, 65, death != null, () -> {
 			onClose();
 			Commands.goDeath();
 		});
@@ -119,12 +121,17 @@ public class MenuScreen extends Screen {
 			onClose();
 			Commands.store();
 		});
-		button("좌표로 가기", null, 111, 204, 98, true, () -> minecraft.gui.setScreen(new GoScreen(this)));
+		boolean single = lookingChest && !known;
+		button("상자 정리", single ? "바라보는 상자 하나만 종류별로 정리해요." : n == 0 ? "정리할 상자를 바라보고 메뉴를 열거나, 상자를 먼저 지정해 주세요."
+				: "지정한 상자들을 종류별로 나눠 담고 순서대로 맞춰요.", 111, 204, 98, single || n > 0, () -> {
+					onClose();
+					Commands.sort(looking);
+				});
 		button("설정", null, 144, 182, 65, true, () -> minecraft.gui.setScreen(new SettingsScreen(this)));
 	}
 
 	private boolean isKnownChest() {
-		return Config.chests().stream().anyMatch(c -> c.pos().equals(looking) && c.dimension().equals(Bot.INSTANCE.dimension()));
+		return Shelves.known(minecraft.level, Bot.INSTANCE.dimension(), looking) != null;
 	}
 
 	private String corner(int i) {

@@ -35,6 +35,7 @@ public final class Config {
 	public static boolean deposit = true;
 	public static boolean restock = true;
 	public static boolean storeAfter = false;
+	public static boolean byShelf = true;
 	public static boolean torch = true;
 	public static boolean dropJunk = false;
 	public static boolean reuseMine = true;
@@ -78,6 +79,7 @@ public final class Config {
 		deposit = flag(p, "deposit", deposit);
 		restock = flag(p, "restock", restock);
 		storeAfter = flag(p, "storeAfter", storeAfter);
+		byShelf = flag(p, "byShelf", byShelf);
 		torch = flag(p, "torch", torch);
 		dropJunk = flag(p, "dropJunk", dropJunk);
 		reuseMine = flag(p, "reuseMine", reuseMine);
@@ -87,7 +89,7 @@ public final class Config {
 		hud = flag(p, "hud", hud);
 		hudRight = flag(p, "hudRight", hudRight);
 		sound = flag(p, "sound", sound);
-		greeted = flag(p, "greeted", greeted);
+		greeted = flag(p, "greetedKeys", greeted);
 		read(PLACES, "nogadabot-places.properties");
 	}
 
@@ -109,6 +111,7 @@ public final class Config {
 		p.setProperty("deposit", "" + deposit);
 		p.setProperty("restock", "" + restock);
 		p.setProperty("storeAfter", "" + storeAfter);
+		p.setProperty("byShelf", "" + byShelf);
 		p.setProperty("torch", "" + torch);
 		p.setProperty("dropJunk", "" + dropJunk);
 		p.setProperty("reuseMine", "" + reuseMine);
@@ -118,7 +121,7 @@ public final class Config {
 		p.setProperty("hud", "" + hud);
 		p.setProperty("hudRight", "" + hudRight);
 		p.setProperty("sound", "" + sound);
-		p.setProperty("greeted", "" + greeted);
+		p.setProperty("greetedKeys", "" + greeted);
 		write(p, "nogadabot.properties");
 	}
 

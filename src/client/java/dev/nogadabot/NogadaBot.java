@@ -13,13 +13,14 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
 public final class NogadaBot implements ClientModInitializer {
 	/** 채팅창이 닫힌 다음 틱에 열 화면 (바로 열면 같이 닫힘) */
 	static Supplier<Screen> openNext;
 	static KeyMapping menuKey;
-	private static KeyMapping stopKey;
+	static KeyMapping stopKey;
 	private static boolean inWorld;
 	private static int joined;
 
@@ -27,11 +28,20 @@ public final class NogadaBot implements ClientModInitializer {
 	public void onInitializeClient() {
 		Config.load();
 		KeyMapping.Category category = KeyMapping.Category.register(Identifier.fromNamespaceAndPath("nogadabot", "main"));
-		menuKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.nogadabot.menu", InputConstants.KEY_B, category));
-		stopKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.nogadabot.stop", InputConstants.KEY_K, category));
+		menuKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.nogadabot.open", InputConstants.KEY_SEMICOLON, category));
+		stopKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.nogadabot.halt", InputConstants.KEY_APOSTROPHE, category));
 		Commands.register();
 		ClientTickEvents.START_CLIENT_TICK.register(NogadaBot::tick);
 		HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("nogadabot", "status"), Hud::render);
+	}
+
+	/** 같은 키를 쓰는 다른 기능 이름. 안 겹치면 null */
+	static String clash(KeyMapping key) {
+		if (key.isUnbound()) return null;
+		for (KeyMapping k : Minecraft.getInstance().options.keyMappings) {
+			if (k != key && k.same(key)) return Component.translatable(k.getName()).getString();
+		}
+		return null;
 	}
 
 	private static void tick(Minecraft mc) {
@@ -44,7 +54,11 @@ public final class NogadaBot implements ClientModInitializer {
 		if (inWorld && !Config.greeted && ++joined == 100) {
 			Config.greeted = true;
 			Config.save();
-			Bot.INSTANCE.say(menuKey.getTranslatedKeyMessage().getString() + " 키를 누르면 봇 메뉴가 열려요. 멈출 땐 " + stopKey.getTranslatedKeyMessage().getString() + " 키");
+			Bot.INSTANCE.say("메뉴는 " + menuKey.getTranslatedKeyMessage().getString() + " 키, 정지는 " + stopKey.getTranslatedKeyMessage().getString() + " 키예요. 봇 설정에서 바꿀 수 있어요");
+			for (KeyMapping k : new KeyMapping[] {menuKey, stopKey}) {
+				String other = clash(k);
+				if (other != null) Bot.INSTANCE.say(k.getTranslatedKeyMessage().getString() + " 키가 다른 기능과 겹쳐요: " + other);
+			}
 		}
 		if (openNext != null) {
 			mc.gui.setScreen(openNext.get());

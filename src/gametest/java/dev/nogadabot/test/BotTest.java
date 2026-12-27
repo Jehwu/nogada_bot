@@ -34,6 +34,10 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("trip")) trip();
 		if (only.contains("night")) night();
 		if (only.contains("boss")) boss();
+		if (only.contains("sort")) sort();
+		if (only.contains("keys")) keys();
+		if (only.contains("mineral")) minerals();
+		if (only.contains("emerald")) emerald();
 		if (only.contains("plug")) plug();
 		if (only.contains("screen")) screens();
 		if (only.contains("modmenu")) modMenu();
@@ -200,7 +204,7 @@ public class BotTest implements FabricClientGameTest {
 
 	/** 메뉴를 키로 열고 마우스로 눌러 보기 */
 	private void menu() {
-		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_B);
+		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_SEMICOLON);
 		context.waitTicks(5);
 		boolean open = context.computeOnClient(mc -> mc.gui.screen() instanceof dev.nogadabot.MenuScreen);
 		context.takeScreenshot("menu");
@@ -223,13 +227,13 @@ public class BotTest implements FabricClientGameTest {
 		clickAt(left + 11 + 9, top + 125, scale);
 		clickAt(left + 11 + 9, top + 125, scale);
 		int after = context.computeOnClient(mc -> dev.nogadabot.Jobs.queue().size());
-		clickAt(left + 160, top + 214, scale);
+		clickAt(left + 176, top + 148, scale);
 		context.getInput().typeChars("120");
 		context.waitTicks(3);
 		context.takeScreenshot("goto");
 		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_ESCAPE);
 		context.waitTicks(3);
-		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_B);
+		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_SEMICOLON);
 		context.waitTicks(3);
 		boolean closed = context.computeOnClient(mc -> mc.gui.screen() == null);
 		check("메뉴", open && closed && queue.equals("[철 80개, 벌목 80개]") && after == 0, "열림=" + open + ", 예약 " + queue + ", 뺀 뒤 " + after + "개, 닫힘=" + closed);
@@ -262,7 +266,7 @@ public class BotTest implements FabricClientGameTest {
 		say("bot home go");
 		context.waitTicks(10);
 		ran = context.computeOnClient(mc -> Bot.INSTANCE.active());
-		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_K);
+		context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_APOSTROPHE);
 		context.waitTicks(2);
 		check("정지 키", ran && !context.computeOnClient(mc -> Bot.INSTANCE.active()), state());
 
@@ -843,6 +847,288 @@ public class BotTest implements FabricClientGameTest {
 		context.setScreen(() -> null);
 	}
 
+	private void fillChest(int x, int y, int z, String... items) {
+		for (int i = 0; i < items.length; i++) if (!items[i].isEmpty()) server("item replace block " + x + " " + y + " " + z + " container." + i + " with " + items[i]);
+	}
+
+	/** 상자 안을 줄마다 한 줄로 */
+	private List<String> look(int x, int y, int z) {
+		return world.getServer().computeOnServer(s -> {
+			List<String> out = new ArrayList<>();
+			var l = s.overworld();
+			var at = new net.minecraft.core.BlockPos(x, y, z);
+			var state = l.getBlockState(at);
+			net.minecraft.world.Container c = state.getBlock() instanceof net.minecraft.world.level.block.ChestBlock b
+					? net.minecraft.world.level.block.ChestBlock.getContainer(b, state, l, at, true) : (net.minecraft.world.Container) l.getBlockEntity(at);
+			for (int i = 0; i < c.getContainerSize(); i++) {
+				var it = c.getItem(i);
+				out.add(it.isEmpty() ? "" : it.getItem().toString().replace("minecraft:", "") + " " + it.getCount());
+			}
+			return out;
+		});
+	}
+
+	private static void rows(String title, List<String> items) {
+		log(title);
+		for (int r = 0; r < items.size(); r += 9) if (items.subList(r, r + 9).stream().anyMatch(i -> !i.isEmpty())) log("  | " + String.join(" | ", items.subList(r, r + 9)));
+	}
+
+	private static java.util.Map<String, Integer> total(List<String> items) {
+		var out = new java.util.TreeMap<String, Integer>();
+		for (String i : items) if (!i.isEmpty()) out.merge(i.split(" ")[0], Integer.parseInt(i.split(" ")[1]), Integer::sum);
+		return out;
+	}
+
+	private List<String> mine() {
+		return world.getServer().computeOnServer(s -> {
+			List<String> out = new ArrayList<>();
+			var inv = s.getPlayerList().getPlayers().get(0).getInventory();
+			for (int i = 0; i < 36; i++) out.add(inv.getItem(i).isEmpty() ? "" : inv.getItem(i).getItem().toString().replace("minecraft:", "") + " " + inv.getItem(i).getCount());
+			return out;
+		});
+	}
+
+	/** 상자 정리 */
+	private void sort() {
+		open();
+		try {
+			kit();
+			// 상자 하나 (지정 안 하고 바라보기만)
+			server("setblock 10 -60 10 chest[facing=north]");
+			fillChest(10, -60, 10, "oak_fence 10", "", "stone_sword", "oak_log 40", "bread 12", "diamond 5", "oak_planks 64", "", "oak_trapdoor 3",
+					"iron_pickaxe[damage=30]", "cobblestone 20", "birch_planks 12", "oak_log 30", "bone 7", "wooden_pickaxe", "raw_iron 33", "oak_planks 20", "string 3",
+					"", "diamond_pickaxe", "iron_helmet", "cobblestone 50", "stripped_oak_log 9", "birch_log 5", "glass 16", "name_tag 1", "wheat_seeds 40");
+			var before = total(look(10, -60, 10));
+			var mineBefore = total(mine());
+			server("tp @a 10.5 -60 8.5 0 25");
+			context.waitTicks(20);
+			say("bot sort");
+			context.waitTicks(80);
+			context.takeScreenshot("sorting");
+			int t = run(2000, 200);
+			var now = look(10, -60, 10);
+			rows("상자 하나", now);
+			String seen = now.stream().filter(i -> !i.isEmpty()).map(i -> i.split(" ")[0]).toList().toString();
+			boolean order = seen.startsWith("[diamond_pickaxe, iron_pickaxe, wooden_pickaxe, stone_sword, iron_helmet, diamond, raw_iron, oak_log, oak_log, stripped_oak_log, birch_log, oak_planks, oak_planks, birch_planks, oak_fence, oak_trapdoor, cobblestone, cobblestone");
+			check("상자 하나 정리", order && total(now).equals(before) && total(mine()).equals(mineBefore), t + "틱, " + state());
+
+			// 상자 세 개 (하나는 큰 상자), 종류별로 나누기
+			server("setblock 20 -60 10 chest[facing=north,type=left]");
+			server("setblock 21 -60 10 chest[facing=north,type=right]");
+			server("setblock 24 -60 10 chest[facing=north]");
+			server("setblock 27 -59 10 barrel");
+			fillChest(20, -60, 10, "oak_log 64", "iron_ingot 20", "cobblestone 64", "iron_axe", "bread 3", "oak_stairs 7", "gunpowder 4", "cobblestone 64", "dirt 30");
+			fillChest(24, -60, 10, "cobblestone 10", "coal 64", "coal 12", "diamond_sword", "oak_log 13", "white_wool 30", "oak_door 2", "carrot 40", "iron_ingot 5");
+			fillChest(27, -59, 10, "iron_pickaxe", "spruce_log 64", "bone 9", "andesite 33", "redstone 44", "bricks 21", "bow", "rotten_flesh 40", "paper 12");
+			int[][] at = {{20, -60, 10}, {24, -60, 10}, {27, -59, 10}};
+			for (int[] c : at) context.runOnClient(mc -> dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			server("tp @a 23.5 -60 7.5 180 0");
+			sortAll("상자 세 개", at, true);
+
+			// 흙을 캐면 돌·흙 상자로 가는지
+			context.runOnClient(mc -> dev.nogadabot.Config.storeAfter = true);
+			int stone = -1;
+			for (int i = 0; i < at.length; i++) if (total(look(at[i][0], at[i][1], at[i][2])).containsKey("cobblestone")) stone = i;
+			int had = total(look(at[stone][0], at[stone][1], at[stone][2])).getOrDefault("dirt", 0);
+			say("bot dirt 10");
+			t = run(3000, 400);
+			int dirt = total(look(at[stone][0], at[stone][1], at[stone][2])).getOrDefault("dirt", 0);
+			check("캔 흙이 맞는 상자로", dirt >= had + 10, "돌·흙 상자 " + (stone + 1) + ", 흙 " + had + " -> " + dirt + ", " + t + "틱, " + state());
+			context.runOnClient(mc -> dev.nogadabot.Config.storeAfter = false);
+
+			// 나무를 통에 넣기로 직접 정하기: 목록 화면에서 눌러서
+			server("tp @a 23.5 -60 7.5 0 0");
+			context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_SEMICOLON);
+			context.waitTicks(5);
+			context.takeScreenshot("menu2");
+			press("상자 3개");
+			context.takeScreenshot("chests");
+			for (int i = 0; i < 3; i++) pressNth(2, i == 0 ? "자동" : null);
+			context.takeScreenshot("chests_pinned");
+			context.setScreen(() -> null);
+			kit();
+			sortAll("나무는 통에", at, true);
+			var barrel = total(look(27, -59, 10));
+			check("직접 정한 상자", barrel.containsKey("oak_log") && barrel.containsKey("spruce_log") && barrel.containsKey("oak_door"), barrel.toString());
+
+			// 정리하다가 좀비한테 맞아도, 중간에 멈춰도 물건이 안 없어지는지
+			var all = new ArrayList<String>();
+			for (int k = 0; k < 2; k++) {
+				server("item replace block 20 -60 10 container.40 with spruce_log 50");
+				server("item replace block 20 -60 10 container.41 with diamond_sword");
+				server("item replace block 24 -60 10 container.20 with birch_log 50");
+				server("item replace block 24 -60 10 container.21 with rotten_flesh 20");
+				server("item replace block 27 -59 10 container.24 with cobblestone 31");
+				server("item replace block 27 -59 10 container.25 with diamond 9");
+				all.clear();
+				for (int[] c : at) all.addAll(look(c[0], c[1], c[2]));
+				all.addAll(mine());
+				say("bot sort");
+				for (int i = 0; i < 600 && !context.computeOnClient(mc -> Bot.INSTANCE.status().startsWith("종류별")); i++) context.waitTick();
+				context.waitTicks(14);
+				if (k == 0) {
+					server("time set midnight");
+					server("summon zombie 23.5 -60 5.5");
+				} else {
+					say("bot stop");
+				}
+				t = run(4000, 200);
+				var end = new ArrayList<String>();
+				for (int[] c : at) end.addAll(look(c[0], c[1], c[2]));
+				end.addAll(mine());
+				var was = total(all);
+				var is = total(end);
+				// 먹은 고기와 주운 좀비 고기는 빼고
+				for (var m : List.of(was, is)) {
+					m.remove("cooked_beef");
+					m.remove("rotten_flesh");
+				}
+				check(k == 0 ? "정리 중에 좀비" : "정리 중에 정지", was.equals(is), t + "틱, " + state());
+				if (!was.equals(is)) log(was + " / " + is);
+			}
+			server("time set day");
+			server("kill @e[type=!player]");
+			kit();
+
+			// 꽉 찬 상자 두 개
+			for (int[] c : at) context.runOnClient(mc -> dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			server("setblock 40 -60 10 chest[facing=north]");
+			server("setblock 42 -60 10 chest[facing=north]");
+			String[] kinds = {"oak_log 64", "cobblestone 64", "iron_ingot 64", "bone 64", "bread 64", "white_wool 64"};
+			for (int i = 0; i < 27; i++) {
+				server("item replace block 40 -60 10 container." + i + " with " + kinds[i % 6]);
+				server("item replace block 42 -60 10 container." + i + " with " + kinds[(i * 5 + 1) % 6]);
+			}
+			int[][] two = {{40, -60, 10}, {42, -60, 10}};
+			for (int[] c : two) context.runOnClient(mc -> dev.nogadabot.Config.toggleChest("minecraft:overworld", new dev.nogadabot.core.P(c[0], c[1], c[2])));
+			server("tp @a 41.5 -60 7.5 0 0");
+			sortAll("꽉 찬 상자 두 개", two, false);
+		} finally {
+			context.runOnClient(mc -> dev.nogadabot.Config.storeAfter = false);
+			close();
+		}
+	}
+
+	/** 정리하고, 물건이 그대로 있는지와 종류가 안 섞였는지 확인 */
+	private void sortAll(String name, int[][] at, boolean apart) {
+		var before = new ArrayList<String>();
+		for (int[] c : at) before.addAll(look(c[0], c[1], c[2]));
+		var mineBefore = total(mine());
+		context.waitTicks(5);
+		say("bot sort");
+		int t = run(6000, 200);
+		var after = new ArrayList<String>();
+		int split = 0;
+		var where = new java.util.HashMap<String, Integer>();
+		for (int i = 0; i < at.length; i++) {
+			var in = look(at[i][0], at[i][1], at[i][2]);
+			rows(name + " " + (i + 1), in);
+			after.addAll(in);
+			for (String item : total(in).keySet()) if (where.put(item, i) != null) split++;
+		}
+		boolean same = total(before).equals(total(after)) && total(mine()).equals(mineBefore);
+		check(name, same && (!apart || split == 0), "물건 그대로=" + same + ", 두 상자에 나뉜 물건 " + split + ", " + t + "틱, " + state());
+		if (!same) log(total(before) + " / " + total(after) + " / " + mineBefore + " / " + total(mine()));
+	}
+
+	/** 화면에서 그 글자의 버튼을 마우스로 누름 */
+	private void press(String text) {
+		pressAt(b -> b.getMessage().getString().equals(text), 0);
+	}
+
+	/** 상자 목록 화면에서 n번째 상자의 종류 버튼 */
+	private void pressNth(int n, String expect) {
+		pressAt(b -> b.getWidth() == 68, n);
+	}
+
+	private void pressAt(java.util.function.Predicate<net.minecraft.client.gui.components.AbstractWidget> which, int n) {
+		double[] at = context.computeOnClient(mc -> {
+			List<net.minecraft.client.gui.components.AbstractWidget> found = new ArrayList<>();
+			find(mc.gui.screen(), which, found);
+			var w = found.get(n);
+			double scale = mc.getWindow().getWidth() / (double) mc.gui.screen().width;
+			return new double[] {w.getX() + w.getWidth() / 2.0, w.getY() + w.getHeight() / 2.0, scale};
+		});
+		clickAt(at[0], at[1], at[2]);
+		context.waitTicks(2);
+	}
+
+	private static void find(net.minecraft.client.gui.components.events.ContainerEventHandler c, java.util.function.Predicate<net.minecraft.client.gui.components.AbstractWidget> which,
+			List<net.minecraft.client.gui.components.AbstractWidget> out) {
+		for (var x : c.children()) {
+			if (x instanceof net.minecraft.client.gui.components.AbstractWidget w && which.test(w)) out.add(w);
+			if (x instanceof net.minecraft.client.gui.components.events.ContainerEventHandler h) find(h, which, out);
+		}
+	}
+
+	/** 단축키가 바닐라와 안 겹치는지, 설정에서 바꿀 수 있는지 */
+	private void keys() {
+		open();
+		try {
+			String vanilla = context.computeOnClient(mc -> {
+				StringBuilder b = new StringBuilder();
+				for (var k : mc.options.keyMappings) b.append(k.getName()).append('=').append(k.getTranslatedKeyMessage().getString()).append(' ');
+				return b.toString();
+			});
+			log("키 목록 " + vanilla);
+			long clash = context.computeOnClient(mc -> {
+				var mine = java.util.Arrays.stream(mc.options.keyMappings).filter(k -> k.getName().contains("nogadabot")).toList();
+				return java.util.Arrays.stream(mc.options.keyMappings).filter(k -> !mine.contains(k) && mine.stream().anyMatch(m -> m.same(k))).count();
+			});
+			say("bot config");
+			context.waitTicks(10);
+			context.takeScreenshot("keys");
+			pressAt(b -> b.getMessage().getString().startsWith("봇 메뉴") || b.getMessage().getString().startsWith("Bot"), 0);
+			context.takeScreenshot("keys_waiting");
+			context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_E);
+			context.waitTicks(3);
+			context.takeScreenshot("keys_clash");
+			pressAt(b -> b.getMessage().getString().startsWith("봇 메뉴"), 0);
+			context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_F9);
+			context.waitTicks(3);
+			context.setScreen(() -> null);
+			context.waitTicks(3);
+			context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_F9);
+			context.waitTicks(5);
+			boolean open = context.computeOnClient(mc -> mc.gui.screen() instanceof dev.nogadabot.MenuScreen);
+			context.setScreen(() -> null);
+			check("단축키 바꾸기", clash == 0 && open, "처음 키가 바닐라와 겹침 " + clash + "개, F9로 바꿔서 열림=" + open);
+			context.runOnClient(mc -> {
+				for (var k : mc.options.keyMappings) if (k.getName().contains("nogadabot")) k.setKey(k.getDefaultKey());
+				net.minecraft.client.KeyMapping.resetMapping();
+			});
+		} finally {
+			close();
+		}
+	}
+
+	/** 다이아, 철 말고 다른 광물들 */
+	private void minerals() {
+		wild();
+		try {
+			String[][] all = {{"석탄", ":coal", "12"}, {"구리", "raw_copper", "12"}, {"청금석", "lapis_lazuli", "12"}, {"금", "raw_gold", "8"}, {"레드스톤", ":redstone", "16"}};
+			for (String[] o : all) {
+				kit();
+				say("bot mine " + o[0] + " " + o[2]);
+				int t = run(9000, 1000);
+				check(o[0], health() > 0 && count(o[1]) >= Integer.parseInt(o[2]), count(o[1]) + "개, " + t + "틱, " + state());
+			}
+		} finally {
+			close();
+		}
+	}
+
+	private void emerald() {
+		wild();
+		try {
+			say("bot mine 에메랄드 5");
+			int t = run(12000, 400);
+			check("에메랄드", health() > 0 && count("emerald") >= 5, count("emerald") + "개, " + t + "틱, " + state());
+		} finally {
+			close();
+		}
+	}
+
 	/** 철 캐면서 다른 광물도 캐고 돌은 버리기 */
 	private void iron() {
 		wild();
@@ -897,6 +1183,9 @@ public class BotTest implements FabricClientGameTest {
 			context.getInput().resizeWindow(160, 120);
 			int t = run(14000, 200);
 			check("네더 고대잔해", health() > 0 && count("ancient_debris") >= 3, "잔해 " + count("ancient_debris") + ", " + t + "틱, " + state());
+			say("bot mine 석영 20");
+			t = run(6000, 400);
+			check("석영", health() > 0 && count(":quartz") >= 20, "석영 " + count(":quartz") + ", " + t + "틱, " + state());
 		} finally {
 			close();
 		}
