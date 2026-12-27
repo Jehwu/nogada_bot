@@ -1,0 +1,36 @@
+name: pack
+on:
+  push:
+    branches: [pack]
+permissions:
+  contents: write
+concurrency: { group: pack, cancel-in-progress: true }
+jobs:
+  names:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          pip install -q pillow; mkdir out
+          python3 - <<'P'
+          import json,urllib.request as u,zipfile,io
+          from PIL import Image
+          m=json.load(u.urlopen('https://piston-meta.mojang.com/mc/game/version_manifest_v2.json'))
+          v=[x for x in m['versions'] if x['id']=='26.4.1'][0]
+          d=json.load(u.urlopen(v['url']))
+          z=zipfile.ZipFile(io.BytesIO(u.urlopen(d['downloads']['client']['url']).read()))
+          o=open('out/names.txt','w')
+          o.write(z.read('version.json').decode()+'\n')
+          for n in sorted(z.namelist()):
+              if not n.startswith('assets/minecraft/'): continue
+              s=''
+              if n.endswith('.png'): s=' %dx%d %s'%(*Image.open(io.BytesIO(z.read(n))).size,Image.open(io.BytesIO(z.read(n))).mode)
+              if n.endswith('.mcmeta'): s=' '+' '.join(z.read(n).decode().split())
+              o.write(n[17:]+s+'\n')
+          want=['blockstates/oak_leaves','blockstates/short_grass','blockstates/tall_grass','blockstates/grass_block','blockstates/dandelion','blockstates/fern','models/block/leaves','models/block/oak_leaves','models/block/short_grass','models/block/tinted_cross','models/block/cross','models/block/grass_block','models/block/tall_grass_top','models/item/handheld','models/item/diamond_sword','models/item/mace','models/item/bow','items/diamond_sword','items/bow','items/mace','items/trident','items/oak_leaves','items/diamond_spear','models/item/diamond_spear','models/item/diamond_spear_in_hand','models/item/handheld_mace','models/item/generated','particles/cherry_leaves','particles/firefly','particles/pale_oak_leaves','particles/tinted_leaves','blockstates/water','atlases/blocks','atlases/items','atlases/gui']
+          for w in want:
+              n='assets/minecraft/'+w+'.json'
+              o.write('### '+w+'\n'+(' '.join(z.read(n).decode().split()) if n in z.namelist() else '없음')+'\n')
+          P
+          git config user.name ci; git config user.email ci@users.noreply.github.com
+          git checkout -q --orphan tmp; git rm -rfq --cached .; git add -f out; git commit -qm "$GITHUB_SHA"; git push -qf origin tmp:refs/heads/ci-pack
