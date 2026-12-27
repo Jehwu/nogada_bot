@@ -1,0 +1,3 @@
+[04:26:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 Mod Menu 설정 버튼 : Mod Menu 켜짐=true, 화면 SettingsScreen
+[04:26:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[04:26:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 Mod Menu 설정 버튼 : Mod Menu 켜짐=true, 화면 SettingsScreen
