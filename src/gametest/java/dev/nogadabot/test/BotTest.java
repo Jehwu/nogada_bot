@@ -140,6 +140,16 @@ public class BotTest implements FabricClientGameTest {
 			say("bot config");
 			context.waitTicks(10);
 			context.takeScreenshot("settings");
+			pressAt(b -> b.getMessage().getString().startsWith("자세한"), 0);
+			context.takeScreenshot("settings_detail");
+			int toggles = context.computeOnClient(mc -> {
+				List<net.minecraft.client.gui.components.AbstractWidget> found = new ArrayList<>();
+				find(mc.gui.screen(), b -> true, found);
+				return found.size();
+			});
+			context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_ESCAPE);
+			context.waitTicks(3);
+			check("자세한 설정", toggles >= 17 && context.computeOnClient(mc -> mc.gui.screen() instanceof dev.nogadabot.SettingsScreen), "버튼 " + toggles + "개, 닫으면 처음 설정으로");
 			context.setScreen(() -> null);
 			context.waitTicks(100);
 			menu();
@@ -211,7 +221,7 @@ public class BotTest implements FabricClientGameTest {
 		int[] size = context.computeOnClient(mc -> new int[] {mc.gui.screen().width, mc.gui.screen().height, mc.getWindow().getWidth()});
 		double scale = size[2] / (double) size[0];
 		int left = (size[0] - 220) / 2;
-		int top = Math.max(0, (size[1] - 210) / 2);
+		int top = Math.max(0, (size[1] - 220) / 2) + 10;
 		// 철 칸을 고르고, +16, 예약에 추가, 원목도 추가
 		clickAt(left + 11 + 18 + 9, top + 27, scale);
 		clickAt(left + 149, top + 68, scale);
@@ -227,6 +237,24 @@ public class BotTest implements FabricClientGameTest {
 		clickAt(left + 11 + 9, top + 125, scale);
 		clickAt(left + 11 + 9, top + 125, scale);
 		int after = context.computeOnClient(mc -> dev.nogadabot.Jobs.queue().size());
+		// 개수 칸에 직접 적기: 글자는 안 들어가고, 비우면 시작 버튼이 꺼짐
+		clickAt(left + 87, top + 68, scale);
+		for (int i = 0; i < 4; i++) context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_BACKSPACE);
+		context.waitTicks(2);
+		boolean off = !startActive();
+		context.getInput().typeChars("3a00");
+		context.waitTicks(3);
+		context.takeScreenshot("menu_typed");
+		boolean on = startActive();
+		clickAt(left + 160, top + 92, scale);
+		String typed = context.computeOnClient(mc -> dev.nogadabot.Jobs.queue().stream().map(dev.nogadabot.Job::text).toList().toString());
+		clickAt(left + 11 + 9, top + 125, scale);
+		clickAt(left + 187, top + 68, scale);
+		context.takeScreenshot("menu_endless");
+		clickAt(left + 160, top + 92, scale);
+		String endless = context.computeOnClient(mc -> dev.nogadabot.Jobs.queue().stream().map(dev.nogadabot.Job::text).toList().toString());
+		clickAt(left + 11 + 9, top + 125, scale);
+		check("개수 직접 입력", off && on && typed.equals("[벌목 300개]") && endless.equals("[벌목 끝없이]"), "비우면 꺼짐=" + off + ", " + typed + " " + endless);
 		clickAt(left + 176, top + 148, scale);
 		context.getInput().typeChars("120");
 		context.waitTicks(3);
@@ -237,6 +265,14 @@ public class BotTest implements FabricClientGameTest {
 		context.waitTicks(3);
 		boolean closed = context.computeOnClient(mc -> mc.gui.screen() == null);
 		check("메뉴", open && closed && queue.equals("[철 80개, 벌목 80개]") && after == 0, "열림=" + open + ", 예약 " + queue + ", 뺀 뒤 " + after + "개, 닫힘=" + closed);
+	}
+
+	private boolean startActive() {
+		return context.computeOnClient(mc -> {
+			List<net.minecraft.client.gui.components.AbstractWidget> found = new ArrayList<>();
+			find(mc.gui.screen(), b -> b.getMessage().getString().equals("시작"), found);
+			return found.get(0).active;
+		});
 	}
 
 	private void clickAt(double x, double y, double scale) {

@@ -29,8 +29,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - { name: flat, test: "flat,keys" }
           - { name: sort, test: sort }
-          - { name: lag1, test: sort, lag: "100" }
+          - { name: modmenu, test: modmenu }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5

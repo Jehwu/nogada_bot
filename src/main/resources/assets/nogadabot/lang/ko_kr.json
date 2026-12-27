@@ -43,6 +43,8 @@
 	"nogadabot.config.restock.tip": "상자에 들를 때 곡괭이, 음식, 횃불이 모자라면 꺼내 와요.",
 	"nogadabot.config.torch": "굴에 횃불 놓기",
 	"nogadabot.config.torch.tip": "횃불이 있으면 어두운 곳에 놓아서 몬스터가 안 생기게 해요.",
+	"nogadabot.config.basic": "자주 쓰는 설정",
+	"nogadabot.config.detail": "자세한 설정",
 	"nogadabot.config.keys": "단축키",
 	"nogadabot.config.storeAfter": "끝나면 상자에 넣기",
 	"nogadabot.config.storeAfter.tip": "작업이 끝날 때마다 캔 것들을 보관 상자에 넣고 다음으로 넘어가요.",
