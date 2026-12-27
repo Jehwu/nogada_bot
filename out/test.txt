@@ -1,0 +1,35 @@
+[01:41:44] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[01:41:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[01:41:48] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[01:41:49] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (9, 117, 4)
+[01:41:49] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (9, 117, 4)
+[01:41:50] [Render thread/INFO] (노가다 봇) 에메랄드 5개 시작할게요. 에메랄드는 산에서만 나와요
+[01:41:50] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 에메랄드 5개 시작할게요. 에메랄드는 산에서만 나와요
+[01:41:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (9.5 117.0 4.5) 피 20 배고픔 20 에메랄드 채굴 0/5 | 주변 에메랄드 찾는 중
+[01:41:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 35 (9.5 117.0 4.5) 피 20 배고픔 20 에메랄드 채굴 0/5 | 에메랄드 쪽으로 파는 중 (12칸, 근처에 1147개)
+[01:41:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (9.5 117.0 4.5) 피 20 배고픔 20 에메랄드 채굴 0/5 | 에메랄드 쪽으로 파는 중 (12칸, 근처에 1277개)
+[01:41:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (9.5 117.0 4.5) 피 20 배고픔 20 에메랄드 채굴 0/5 | 에메랄드 쪽으로 파는 중 (12칸, 근처에 1281개)
+[01:41:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (10.3 117.0 4.5) 피 20 배고픔 20 에메랄드 채굴 0/5 | 에메랄드 쪽으로 파는 중 (12칸, 근처에 1287개)
+[01:42:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 345 (15.7 113.2 6.4) 피 20 배고픔 20 에메랄드 채굴 0/5 | 광맥 캐는 중
+[01:42:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (16.7 112.0 5.9) 피 20 배고픔 20 에메랄드 채굴 0/5 | 광맥 캐는 중
+[01:42:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 430 (16.3 111.0 5.3) 피 20 배고픔 20 에메랄드 채굴 0/5 | 줍는 중
+[01:42:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 455 (19.0 110.0 5.5) 피 20 배고픔 20 에메랄드 채굴 1/5 | 광맥 캐는 중
+[01:42:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 755 (18.3 105.0 8.3) 피 20 배고픔 20 에메랄드 채굴 1/5 | 줍는 중
+[01:42:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 765 (18.3 105.0 8.3) 피 20 배고픔 20 에메랄드 채굴 2/5 | 광맥 캐는 중
+[01:42:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (19.6 105.0 8.5) 피 20 배고픔 20 에메랄드 채굴 2/5 | 광맥 캐는 중
+[01:42:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 950 (22.7 103.0 8.5) 피 20 배고픔 20 에메랄드 채굴 2/5 | 줍는 중
+[01:42:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 965 (22.7 103.0 8.5) 피 20 배고픔 20 에메랄드 채굴 3/5 | 에메랄드 쪽으로 파는 중 (9칸, 근처에 1259개)
+[01:42:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1075 (22.5 103.0 12.6) 피 20 배고픔 20 에메랄드 채굴 3/5 | 광맥 캐는 중
+[01:43:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (21.4 103.0 15.5) 피 20 배고픔 20 에메랄드 채굴 3/5 | 광맥 캐는 중
+[01:43:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1280 (20.5 104.0 16.5) 피 20 배고픔 20 에메랄드 채굴 3/5 | 줍는 중
+[01:43:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1295 (20.6 104.0 16.5) 피 20 배고픔 20 에메랄드 채굴 4/5 | 에메랄드 쪽으로 파는 중 (9칸, 근처에 1262개)
+[01:43:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1390 (24.5 103.0 16.5) 피 20 배고픔 20 에메랄드 채굴 4/5 | 광맥 캐는 중
+[01:43:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (28.5 102.0 17.7) 피 20 배고픔 20 에메랄드 채굴 4/5 | 광맥 캐는 중
+[01:43:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1615 (28.5 102.0 17.7) 피 20 배고픔 20 에메랄드 채굴 5/5 | 굴에서 나가는 중
+[01:43:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (10.5 116.4 4.5) 피 20 배고픔 20 에메랄드 채굴 5/5 | 굴에서 나가는 중
+[01:43:45] [Render thread/INFO] (노가다 봇) 채굴 끝! 에메랄드 5개 (1분 걸림, 블록 76개 캠)
+[01:43:45] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 채굴 끝! 에메랄드 5개 (1분 걸림, 블록 76개 캠)
+[01:43:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2010 (9.0 117.0 4.5) 피 20 배고픔 20 정지 | 
+[01:43:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 에메랄드 : 5개, 2010틱, (9.0 117.0 4.5) 피 20 배고픔 20 정지 | 
+[01:43:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[01:43:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 에메랄드 : 5개, 2010틱, (9.0 117.0 4.5) 피 20 배고픔 20 정지 | 
