@@ -29,12 +29,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: gather, test: "gather,extra" }
-          - { name: screen, test: "screen,plug" }
-          - { name: lag3, test: "deep,feat", lag: "100" }
-          - { name: boss, test: boss }
-          - { name: nat1, test: natural, seed: "nogada" }
-          - { name: iron1, test: iron, seed: "8" }
+          - { name: sort, test: sort }
+          - { name: keys, test: "keys,flat" }
+          - { name: gather, test: "gather,deep" }
+          - { name: min1, test: mineral, seed: "nogada" }
+          - { name: emer, test: emerald, seed: "31337" }
+          - { name: neth1, test: nether, seed: "9" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5
