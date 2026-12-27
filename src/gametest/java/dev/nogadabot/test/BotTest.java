@@ -40,6 +40,7 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("emerald")) emerald();
 		if (only.contains("plug")) plug();
 		if (only.contains("screen")) screens();
+		if (only.contains("leafy")) leafy();
 		if (only.contains("trade")) trade();
 		if (only.contains("modmenu")) modMenu();
 		if (only.contains("iron")) iron();
@@ -1134,6 +1135,40 @@ public class BotTest implements FabricClientGameTest {
 		for (var x : c.children()) {
 			if (x instanceof net.minecraft.client.gui.components.AbstractWidget w && which.test(w)) out.add(w);
 			if (x instanceof net.minecraft.client.gui.components.events.ContainerEventHandler h) find(h, which, out);
+		}
+	}
+
+	/** 잎이 땅까지 덮은 나무와 잎으로 막힌 길 */
+	private void leafy() {
+		open();
+		try {
+			kit();
+			server("tp @a 0.5 -60 0.5 0 0");
+			// 잎으로 꽉 막힌 돌담 통로 너머에 잎에 파묻힌 나무
+			server("fill -3 -60 3 3 -58 5 bricks");
+			server("fill -20 -60 -3 -3 -58 3 bricks hollow");
+			server("fill -3 -60 -3 3 -58 -3 bricks");
+			server("fill 3 -60 -3 3 -58 3 bricks");
+			server("fill -3 -60 -3 -3 -58 3 bricks");
+			server("fill 0 -60 3 0 -59 5 air");
+			server("fill 0 -60 5 0 -59 8 oak_leaves[persistent=false,distance=2]");
+			server("fill -3 -60 8 3 -56 14 oak_leaves[persistent=false,distance=2]");
+			server("fill 0 -60 11 0 -55 11 oak_log");
+			// 사람이 놓은 잎 울타리는 그대로
+			server("fill 6 -60 6 12 -59 6 oak_leaves[persistent=true]");
+			context.waitTicks(10);
+			context.takeScreenshot("leafy");
+			say("bot wood 6");
+			int t = run(3000, 200);
+			int hedge = world.getServer().computeOnServer(s -> {
+				int n = 0;
+				for (int x = 6; x <= 12; x++) for (int y = -60; y <= -59; y++) if (!s.overworld().getBlockState(new net.minecraft.core.BlockPos(x, y, 6)).isAir()) n++;
+				return n;
+			});
+			context.takeScreenshot("leafy_done");
+			check("잎에 파묻힌 나무", count("_log") >= 6 && hedge == 14, "원목 " + count("_log") + "개, 사람이 놓은 잎 " + hedge + "/14, " + t + "틱, " + state());
+		} finally {
+			world.close();
 		}
 	}
 
