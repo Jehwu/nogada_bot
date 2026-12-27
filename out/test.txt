@@ -1,0 +1,40 @@
+[04:41:05] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[04:41:05] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[04:41:06] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[04:41:08] [Render thread/INFO] (노가다 봇) 먼저 원하는 인챈트를 골라 주세요
+[04:41:08] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 먼저 원하는 인챈트를 골라 주세요
+[04:41:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 인챈트를 안 고르면 고르는 화면 : (0.5 -60.0 1.5) 피 20 배고픔 20 정지 | 
+[04:41:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 눌러서 고르기 : mending=1,efficiency=5
+[04:41:10] [Render thread/INFO] (노가다 봇) 주민작 시작할게요
+[04:41:10] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 주민작 시작할게요
+[04:41:11] [Render thread/INFO] (노가다 봇) 주민작 1번째: 책 없음
+[04:41:13] [Render thread/INFO] (노가다 봇) 주민작 2번째: Projectile Protection I 15개
+[04:41:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.5 -60.0 1.5) 피 20 배고픔 20 주민작 0/0 | 2번째 · 방금 Projectile Protection I 15개
+[04:41:17] [Render thread/INFO] (노가다 봇) 주민작 3번째: Depth Strider I 19개
+[04:41:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (0.5 -60.0 1.4) 피 20 배고픔 20 주민작 0/0 | 3번째 · 방금 Depth Strider I 19개
+[04:41:19] [Render thread/INFO] (노가다 봇) 주민작 4번째: Sweeping Edge I 7개
+[04:41:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 110 (0.5 -60.0 1.4) 피 20 배고픔 20 주민작 0/0 | 4번째 · 방금 Sweeping Edge I 7개
+[04:41:24] [Render thread/INFO] (노가다 봇) 주민작 5번째: 책 없음
+[04:41:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (0.6 -60.0 1.4) 피 20 배고픔 20 주민작 0/0 | 5번째 · 방금 책 없음
+[04:41:27] [Render thread/INFO] (노가다 봇) 주민작 6번째: Unbreaking II 8개
+[04:41:27] [Render thread/INFO] (노가다 봇) Unbreaking II 나왔어요! 에메랄드 8개, 6번 만에 나옴. 이 주민이랑 한 번 거래해야 고정돼요. 독서대는 부수지 마세요
+[04:41:27] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] Unbreaking II 나왔어요! 에메랄드 8개, 6번 만에 나옴. 이 주민이랑 한 번 거래해야 고정돼요. 독서대는 부수지 마세요
+[04:41:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 270 (0.6 -60.0 1.4) 피 20 배고픔 20 정지 | 
+[04:41:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 주민작 : 270틱, [1 minecraft:enchanted_book ItemEnchantments{enchantments={Reference{ResourceKey[minecraft:enchantment / minecraft:unbreaking]=Enchantment Unbreaking}=>2}}, 1 minecraft:bookshelf null] (0.6 -60.0 1.4) 피 20 배고픔 20 정지 | 
+[04:41:29] [Render thread/INFO] (노가다 봇) 주민작 시작할게요
+[04:41:29] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 주민작 시작할게요
+[04:41:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.6 -60.0 1.4) 피 20 배고픔 20 주민작 0/0 | 거래 보는 중
+[04:41:30] [Render thread/INFO] (노가다 봇) 주민작 1번째: 책 없음
+[04:41:30] [Render thread/INFO] (노가다 봇) 주민작 정지: 이미 거래한 사서라 거래가 안 바뀌어요. 거래한 적 없는 주민으로 해 주세요
+[04:41:30] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 주민작 정지: 이미 거래한 사서라 거래가 안 바뀌어요. 거래한 적 없는 주민으로 해 주세요
+[04:41:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (0.6 -60.0 1.4) 피 20 배고픔 20 정지 | 
+[04:41:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 거래한 사서는 그대로 : 5틱, Block{minecraft:lectern}[facing=north,has_book=false,powered=false]
+[04:41:30] [Render thread/INFO] (노가다 봇) 손이 닿는 곳에 독서대가 없어요. 가둬 둔 주민 옆에 독서대를 놓고 그 앞에서 시작해 주세요
+[04:41:30] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 손이 닿는 곳에 독서대가 없어요. 가둬 둔 주민 옆에 독서대를 놓고 그 앞에서 시작해 주세요
+[04:41:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 독서대 없으면 안내 : (0.6 -60.0 1.4) 피 20 배고픔 20 정지 | 
+[04:41:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[04:41:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 인챈트를 안 고르면 고르는 화면 : (0.5 -60.0 1.5) 피 20 배고픔 20 정지 | 
+[04:41:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 눌러서 고르기 : mending=1,efficiency=5
+[04:41:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 주민작 : 270틱, [1 minecraft:enchanted_book ItemEnchantments{enchantments={Reference{ResourceKey[minecraft:enchantment / minecraft:unbreaking]=Enchantment Unbreaking}=>2}}, 1 minecraft:bookshelf null] (0.6 -60.0 1.4) 피 20 배고픔 20 정지 | 
+[04:41:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 거래한 사서는 그대로 : 5틱, Block{minecraft:lectern}[facing=north,has_book=false,powered=false]
+[04:41:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 독서대 없으면 안내 : (0.6 -60.0 1.4) 피 20 배고픔 20 정지 | 
