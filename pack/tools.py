@@ -154,7 +154,7 @@ for i,n in enumerate(('bow','bow_pulling_0','bow_pulling_1','bow_pulling_2')): s
 # 철퇴
 s=Art(); grip(s,2.2,24,LEATH,1.2); g=M['golden'];n_=M['iron']; orb(s,2.4,0,2.1,g[1:5])
 d=np.hypot(U-29.5,V); an=np.arctan2(V,U-29.5); spike=(d<8.6-3.0*np.abs(np.sin(an*4))**.6); s.ramp(spike,.58-V*.05+(np.abs(np.sin(an*4))<.35)*.16,[hexc(c) for c in('#3b4256','#59627a','#8088a0','#adb5c9')])
-orb(s,29.5,0,3.6,g[1:5]); orb(s,29.5,0,1.9,[hexc(c) for c in('#1a6b8f','#2fa8d8','#7fe0ff','#efffff')]); s.ramp((abs(U-22.5)<1.2)&(abs(V)<2.4),.6-V*.15,g[1:5]); s.outline(hexc('#191c28')); save(s.a,'item/mace'); js({"parent":"minecraft:item/wild_sword","textures":{"layer0":"minecraft:item/mace"}},'models/item/mace')
+orb(s,29.5,0,3.6,g[1:5]); orb(s,29.5,0,1.9,[hexc(c) for c in('#1a6b8f','#2fa8d8','#7fe0ff','#efffff')]); s.ramp((abs(U-22.5)<1.2)&(abs(V)<2.4),.6-V*.15,g[1:5]); s.outline(hexc('#191c28')); save(s.a,'item/mace'); js({"parent":"minecraft:item/wild_sword","textures":{"layer0":"minecraft:item/mace"},"display":{"firstperson_righthand":{"rotation":[0,-90,25],"translation":[-0.5,5.8,0.2],"scale":[.62,.62,.62]},"firstperson_lefthand":{"rotation":[0,90,-25],"translation":[-0.5,5.8,0.2],"scale":[.62,.62,.62]}}},'models/item/mace')
 # 휩쓸기 자국: 초승달 빛
 ys2,xs2=np.mgrid[0:64,0:64]; X=(xs2-31.5)/32;Y=(ys2-31.5)/32
 for f in range(8):
