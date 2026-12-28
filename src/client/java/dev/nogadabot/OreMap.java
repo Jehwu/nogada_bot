@@ -6,6 +6,7 @@ import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.PriorityQueue;
 import java.util.Set;
 import java.util.function.Predicate;
 
@@ -19,6 +20,8 @@ import net.minecraft.world.level.chunk.status.ChunkStatus;
 final class OreMap {
 	private static final int RADIUS = 10;
 	private static final int CHUNKS_PER_TICK = 6;
+	/** 한 바퀴 다 훑은 뒤, 움직이면서 새로 보이는 청크를 훑는 속도 */
+	private static final int CHUNKS_LATER = 2;
 
 	private final Bot bot;
 	private final Ore ore;
@@ -26,6 +29,7 @@ final class OreMap {
 	private final List<int[]> queue = new ArrayList<>();
 	private int timer;
 	private boolean ready;
+	private int total;
 
 	OreMap(Bot bot, Ore ore) {
 		this.bot = bot;
@@ -46,7 +50,7 @@ final class OreMap {
 			timer = 20;
 			enqueue();
 		}
-		for (int i = 0; i < CHUNKS_PER_TICK && !queue.isEmpty(); i++) {
+		for (int i = 0; i < (ready ? CHUNKS_LATER : CHUNKS_PER_TICK) && !queue.isEmpty(); i++) {
 			int[] c = queue.remove(queue.size() - 1);
 			scan(c[0], c[1]);
 		}
@@ -66,6 +70,8 @@ final class OreMap {
 			}
 		}
 		byChunk.keySet().removeIf(k -> !near.contains(k));
+		total = 0;
+		for (List<P> l : byChunk.values()) total += l.size();
 		// 뒤에서부터 꺼내므로 가까운 청크를 뒤로
 		queue.sort(Comparator.comparingInt((int[] c) -> (c[0] - cx) * (c[0] - cx) + (c[1] - cz) * (c[1] - cz)).reversed());
 	}
@@ -92,18 +98,42 @@ final class OreMap {
 			}
 		}
 		byChunk.put(key(cx, cz), found);
+		total += found.size();
 	}
 
-	/** 가장 빨리 갈 수 있을 것 같은 광물. 없으면 null */
+	private record Near(P at, double cost) {}
+
+	private record Box(long key, double cost) {}
+
+	/** 가장 빨리 갈 수 있을 것 같은 광물. 없으면 null. 가까운 청크부터 필요한 만큼만 봄 */
 	P nearest(P from, Predicate<P> usable) {
-		List<P> all = new ArrayList<>();
-		for (List<P> l : byChunk.values()) {
-			l.removeIf(p -> !ore.is(bot.grid.state(p)));
-			all.addAll(l);
+		List<Box> boxes = new ArrayList<>();
+		for (Map.Entry<Long, List<P>> e : byChunk.entrySet()) {
+			if (e.getValue().isEmpty()) continue;
+			int x = (int) (e.getKey() >> 32) << 4;
+			int z = (int) (long) e.getKey() << 4;
+			int dx = Math.max(0, Math.max(x - from.x(), from.x() - x - 15));
+			int dz = Math.max(0, Math.max(z - from.z(), from.z() - z - 15));
+			boxes.add(new Box(e.getKey(), Math.hypot(dx, dz)));
 		}
-		all.sort(Comparator.comparingDouble(p -> cost(from, p)));
-		for (P p : all) if (usable.test(p) && !deepDark(p)) return p;
-		return null;
+		boxes.sort(Comparator.comparingDouble(Box::cost));
+		PriorityQueue<Near> open = new PriorityQueue<>(Comparator.comparingDouble(Near::cost));
+		int i = 0;
+		while (true) {
+			// 다음 청크에 더 가까운 게 있을 수 있으면 그 청크도 넣음
+			while (i < boxes.size() && (open.isEmpty() || boxes.get(i).cost() <= open.peek().cost())) {
+				for (P p : byChunk.get(boxes.get(i++).key())) open.add(new Near(p, cost(from, p)));
+			}
+			Near n = open.poll();
+			if (n == null) return null;
+			P p = n.at();
+			if (!ore.is(bot.grid.state(p))) {
+				// 이미 캔 것
+				if (byChunk.get(key(p.x() >> 4, p.z() >> 4)).remove(p)) total--;
+				continue;
+			}
+			if (usable.test(p) && !deepDark(p)) return p;
+		}
 	}
 
 	/** 워든이 나오는 곳은 광물이 있어도 안 감 */
@@ -118,8 +148,6 @@ final class OreMap {
 	}
 
 	int count() {
-		int n = 0;
-		for (List<P> l : byChunk.values()) n += l.size();
-		return n;
+		return total;
 	}
 }

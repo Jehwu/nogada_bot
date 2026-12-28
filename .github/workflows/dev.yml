@@ -41,11 +41,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: gallop, test: gallop, seed: 777 }
-          - { name: gallop2, test: gallop, seed: nogada }
-          - { name: gallop3, test: gallop, seed: wild, lag: 100 }
-          - { name: gallop4, test: gallop, seed: 777, lag: 100 }
-          - { name: screen, test: "ride,screen" }
+          - { name: perfold, test: perf, seed: 777, base: 93dca1f }
+          - { name: perf, test: perf, seed: 777 }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }

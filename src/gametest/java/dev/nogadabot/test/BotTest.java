@@ -49,6 +49,7 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("travel")) travel();
 		if (only.contains("woods")) woods();
 		if (only.contains("modmenu")) modMenu();
+		if (only.contains("perf")) perf();
 		if (only.contains("iron")) iron();
 		if (only.contains("nether")) nether();
 		if (only.contains("deep")) deep();
@@ -1671,6 +1672,71 @@ public class BotTest implements FabricClientGameTest {
 	}
 
 	/** 철 캐면서 다른 광물도 캐고 돌은 버리기 */
+	/** 봇이 틱마다 얼마나 오래 걸리는지, 어디서 걸리는지 */
+	private void perf() {
+		var event = net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.START_CLIENT_TICK;
+		var before = net.minecraft.resources.Identifier.fromNamespaceAndPath("bottest", "before");
+		var after = net.minecraft.resources.Identifier.fromNamespaceAndPath("bottest", "after");
+		event.addPhaseOrdering(before, net.fabricmc.fabric.api.event.Event.DEFAULT_PHASE);
+		event.addPhaseOrdering(net.fabricmc.fabric.api.event.Event.DEFAULT_PHASE, after);
+		long[] start = {0};
+		List<Double> times = java.util.Collections.synchronizedList(new ArrayList<>());
+		java.util.Map<String, Integer> hot = new java.util.concurrent.ConcurrentHashMap<>();
+		event.register(before, mc -> start[0] = System.nanoTime());
+		event.register(after, mc -> times.add((System.nanoTime() - start[0]) / 1e6));
+		Thread render = context.computeOnClient(mc -> Thread.currentThread());
+		Thread sampler = new Thread(() -> {
+			while (true) {
+				try {
+					Thread.sleep(2);
+				} catch (InterruptedException e) {
+					return;
+				}
+				String deep = null;
+				String top = null;
+				for (StackTraceElement e : render.getStackTrace()) {
+					if (!e.getClassName().startsWith("dev.nogadabot.") || e.getClassName().contains(".test.")) continue;
+					String n = e.getClassName().substring(14) + "." + e.getMethodName() + ":" + e.getLineNumber();
+					if (deep == null) deep = n;
+					if (!n.startsWith("Bot.") && !n.startsWith("NogadaBot.")) top = n;
+				}
+				if (deep != null) hot.merge(top + " > " + deep, 1, Integer::sum);
+			}
+		});
+		sampler.setDaemon(true);
+		context.runOnClient(mc -> mc.options.renderDistance().set(12));
+		wild();
+		sampler.start();
+		try {
+			server("effect give @a resistance infinite 4");
+			server("effect give @a saturation infinite 1");
+			context.waitTicks(400);
+			context.getInput().resizeWindow(160, 120);
+			for (String ore : new String[] {"석탄", "구리", "철", "다이아"}) {
+				kit();
+				say("bot mine " + ore + " 200");
+				times.clear();
+				hot.clear();
+				context.waitTicks(2400);
+				List<Double> t = new ArrayList<>(times);
+				t.sort(null);
+				double sum = 0;
+				for (double d : t) sum += d;
+				int n = t.size();
+				log("성능 %s: 평균 %.2fms, 95%% %.1f, 99%% %.1f, 최대 %.1f, 10ms 넘음 %d, 25ms 넘음 %d / %d틱 | %s".formatted(ore, sum / n, t.get(n * 95 / 100), t.get(n * 99 / 100), t.get(n - 1),
+						t.stream().filter(d -> d > 10).count(), t.stream().filter(d -> d > 25).count(), n, state()));
+				hot.entrySet().stream().sorted((a, b) -> b.getValue() - a.getValue()).limit(14).forEach(e -> log("  " + e.getValue() + " " + e.getKey()));
+				context.runOnClient(mc -> Bot.INSTANCE.stop("다음"));
+				context.waitTicks(5);
+				server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
+				context.waitTicks(40);
+			}
+		} finally {
+			sampler.interrupt();
+			close();
+		}
+	}
+
 	private void iron() {
 		wild();
 		try {
