@@ -285,7 +285,7 @@ final class Walker {
 		double d = Math.sqrt(dx * dx + dz * dz);
 		boolean levelOk = Math.abs(p.getY() - to.y()) < 0.65 || p.isInWater() && Math.abs(p.getY() - to.y()) < 1.2;
 		boolean last = index == path.size() - 1;
-		if (levelOk && (d < 0.3 || !last && d < 0.45) && (p.onGround() || p.isInWater())) {
+		if (levelOk && (d < 0.3 || !last && d < 0.45) && (p.onGround() || p.isInWater()) && (!building || grid.stand(to.x(), to.y(), to.z()))) {
 			index++;
 			if (index >= path.size()) finish();
 			else walking();
@@ -327,7 +327,6 @@ final class Walker {
 		// 가려는 칸 바닥이 없으면 놓고, 놓을 데가 아니면 다시
 		if (!grid.stand(to.x(), to.y(), to.z())) {
 			if (building && (grid.at(to.x(), to.y() - 1, to.z()) & Grid.REPLACE) != 0) {
-				if (laid.contains(to.add(0, -1, 0))) System.out.println("[BOTTEST] DBG 사라짐 " + to);
 				place(from, to);
 				return;
 			}
@@ -376,14 +375,12 @@ final class Walker {
 			return;
 		}
 		boolean ready = bot.inv.hold(slot);
-		if (placeTicks % 5 == 1) System.out.println("[BOTTEST] DBG " + placeTicks + " " + from + "→" + to + " 나 " + p.position() + " 시선 " + p.getYRot() + " " + p.getXRot() + " 들었나 " + ready + " 웅크림 " + p.isShiftKeyDown());
 		P under = to.add(0, -1, 0);
 		if (to.x() == from.x() && to.z() == from.z()) pillar(from, under, ready);
 		else if (to.y() == from.y()) bridge(from, to, under, ready);
 		else step(from, under, ready);
 		if (!bot.grid.state(under).canBeReplaced()) {
 			// 방금 놓음
-			System.out.println("[BOTTEST] DBG 놓음 " + under + " " + p.position());
 			laid.add(under);
 			bot.grid.placed(under);
 			bot.countPlaced();
