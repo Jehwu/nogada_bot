@@ -94,7 +94,7 @@ final class McGrid implements Grid {
 			f = compute(s);
 			CACHE.put(s, f);
 		}
-		if ((f & BUILT) != 0 && !PLACED.isEmpty() && PLACED.contains(new P(x, y, z))) return DIG | FLOOR;
+		if ((f & BUILT) != 0 && !PLACED.isEmpty() && PLACED.contains(new P(x, y, z))) return DIG | FLOOR | FULL;
 		if ((f & FARM) != 0) return walkOnFarm ? f | FLOOR : f;
 		return (f & LOG) != 0 && !logsAreFloor ? f & ~FLOOR : f;
 	}
@@ -104,10 +104,11 @@ final class McGrid implements Grid {
 	}
 
 	private int compute(BlockState s) {
-		if (s.isAir()) return OPEN;
+		if (s.isAir()) return OPEN | REPLACE;
 		String n = name(s);
-		if (s.getFluidState().is(FluidTags.LAVA)) return OPEN | LAVA;
+		if (s.getFluidState().is(FluidTags.LAVA)) return OPEN | LAVA | (s.canBeReplaced() ? REPLACE : 0);
 		int f = s.getFluidState().is(FluidTags.WATER) ? WATER : 0;
+		if (s.canBeReplaced()) f |= REPLACE;
 		if (HURTS.contains(n)) return f | HURT | (s.getCollisionShape(level, pos).isEmpty() ? OPEN : 0);
 		for (String w : BUILT_WORDS) {
 			if (n.contains(w)) {
@@ -118,6 +119,7 @@ final class McGrid implements Grid {
 		if (s.is(BlockTags.WOODEN_DOORS) || s.is(BlockTags.FENCE_GATES)) return f | OPEN | DOOR;
 		VoxelShape shape = s.getCollisionShape(level, pos);
 		if (shape.isEmpty()) return f | OPEN;
+		if (s.isCollisionShapeFullBlock(level, pos)) f |= FULL;
 		double top = shape.max(Direction.Axis.Y);
 		if (top <= 0.2) return f | OPEN;
 		boolean wide = shape.min(Direction.Axis.X) <= 0.2 && shape.max(Direction.Axis.X) >= 0.8

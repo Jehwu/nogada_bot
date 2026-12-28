@@ -14,12 +14,16 @@ public final class PathSearch {
 		double at(int x, int y, int z);
 	}
 
+	/** 블록 하나 놓는 비용. 이만큼은 돌아가더라도 걸어가는 쪽을 고름 */
+	private static final double PLACE = 9;
 	private static final int[][] SIDES = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}};
 	private static final int[][] DIAGONALS = {{1, 1}, {1, -1}, {-1, 1}, {-1, -1}};
 
 	private static final class Node implements Comparable<Node> {
 		final int x, y, z;
 		Node from;
+		/** 여기까지 오면서 놓은 블록 수 */
+		int used;
 		double cost = Double.MAX_VALUE;
 		double total;
 		boolean closed;
@@ -49,6 +53,8 @@ public final class PathSearch {
 	private final int maxDrop;
 	private final int maxNodes;
 	private final Cost extra;
+	/** 놓을 수 있는 블록 수. 0이면 걷기만 함 */
+	private final int blocks;
 	private final Map<Long, Node> nodes = new HashMap<>();
 	private final PriorityQueue<Entry> open = new PriorityQueue<>();
 	private int expanded;
@@ -60,12 +66,17 @@ public final class PathSearch {
 	private boolean touchedUnloaded;
 
 	public PathSearch(Grid g, P start, Goal goal, boolean dig, int maxDrop, int maxNodes, Cost extra) {
+		this(g, start, goal, dig, maxDrop, maxNodes, extra, 0);
+	}
+
+	public PathSearch(Grid g, P start, Goal goal, boolean dig, int maxDrop, int maxNodes, Cost extra, int blocks) {
 		this.g = g;
 		this.goal = goal;
 		this.dig = dig;
 		this.maxDrop = maxDrop;
 		this.maxNodes = maxNodes;
 		this.extra = extra;
+		this.blocks = blocks;
 		Node s = node(start.x(), start.y(), start.z());
 		s.cost = 0;
 		s.total = goal.left(s.x, s.y, s.z);
@@ -160,6 +171,11 @@ public final class PathSearch {
 	}
 
 	private void link(Node from, int x, int y, int z, double cost) {
+		link(from, x, y, z, cost, 0);
+	}
+
+	private void link(Node from, int x, int y, int z, double cost, int place) {
+		if (from.used + place > blocks) return;
 		if (dig && undermines(from, x, y, z)) return;
 		if (from.y != y && (g.at(x, y - 1, z) & Grid.FARM) != 0) return;
 		int feet = g.at(x, y, z);
@@ -171,6 +187,7 @@ public final class PathSearch {
 		to.cost = from.cost + cost;
 		to.total = to.cost + goal.left(x, y, z);
 		to.from = from;
+		to.used = from.used + place;
 		open.add(new Entry(to, to.total));
 	}
 
@@ -235,6 +252,46 @@ public final class PathSearch {
 		if (inWater && g.open(x, y + 1, z) && g.open(x, y + 2, z) && (g.at(x, y + 1, z) & Grid.WATER) != 0) {
 			link(n, x, y + 1, z, 1);
 		}
+		if (blocks > n.used) build(n, inWater);
+	}
+
+	/** 블록을 놓아서 가는 길: 다리, 쌓고 올라가기, 물가에 발판 */
+	private void build(Node n, boolean inWater) {
+		int x = n.x;
+		int y = n.y;
+		int z = n.z;
+		if (inWater) {
+			if ((g.at(x, y + 1, z) & Grid.WATER) != 0 || !g.open(x, y + 2, z)) return;
+			for (int[] d : SIDES) {
+				int nx = x + d[0];
+				int nz = z + d[1];
+				if ((g.at(nx, y, nz) & Grid.REPLACE) == 0 || (g.at(nx, y, nz) & Grid.LAVA) != 0) continue;
+				if (g.open(nx, y + 1, nz) && g.open(nx, y + 2, nz) && attachable(g, nx, y, nz)) link(n, nx, y + 1, nz, 2 + PLACE, 1);
+			}
+			return;
+		}
+		for (int[] d : SIDES) {
+			int nx = x + d[0];
+			int nz = z + d[1];
+			int under = g.at(nx, y - 1, nz);
+			if (!g.open(nx, y, nz) || !g.open(nx, y + 1, nz) || support(nx, y, nz) || (under & Grid.REPLACE) == 0) continue;
+			link(n, nx, y, nz, 1 + PLACE + ((under & Grid.LAVA) != 0 ? 10 : 0), 1);
+		}
+		// 발밑이 꽉 찬 블록이거나 방금 놓은 블록일 때만 쌓을 수 있음
+		int floor = g.at(x, y - 1, z);
+		if ((g.at(x, y, z) & Grid.REPLACE) != 0 && ((floor & Grid.FULL) != 0 || (floor & Grid.REPLACE) != 0) && g.open(x, y + 1, z) && g.open(x, y + 2, z)) {
+			link(n, x, y + 1, z, 1 + PLACE, 1);
+		}
+	}
+
+	/** 그 칸에 블록을 붙일 만한 자연 블록이 옆이나 아래에 있는지 */
+	public static boolean attachable(Grid g, int x, int y, int z) {
+		return holds(g.at(x, y - 1, z)) || holds(g.at(x + 1, y, z)) || holds(g.at(x - 1, y, z)) || holds(g.at(x, y, z + 1)) || holds(g.at(x, y, z - 1));
+	}
+
+	/** 우클릭해도 아무 일 없는 꽉 찬 블록 */
+	public static boolean holds(int flags) {
+		return (flags & Grid.FULL) != 0 && (flags & (Grid.OPEN | Grid.BUILT)) == 0;
 	}
 
 	/** from에서 to로 갈 때 비어 있어야 하는 칸들 (캐는 순서대로) */

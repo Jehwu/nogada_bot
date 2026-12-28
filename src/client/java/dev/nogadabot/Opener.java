@@ -42,6 +42,7 @@ final class Opener {
 		if (!there) {
 			if (!started) {
 				started = true;
+				walker.canBuild = true;
 				// 못 열었으면 더 바짝 붙어서 다시
 				walker.go(Goal.reach(bot.grid, chest, closer ? 2.2 : 3.6), bot.grid, false, 3, 60000, null);
 			}
@@ -51,7 +52,7 @@ final class Opener {
 					wait = 0;
 				}
 				case FAIL -> {
-					problem = "상자까지 길을 못 찾았어요 (" + chest + ")";
+					problem = "상자까지 길을 못 찾았어요 (" + chest + ")" + walker.hint();
 					return Result.FAIL;
 				}
 				default -> { }

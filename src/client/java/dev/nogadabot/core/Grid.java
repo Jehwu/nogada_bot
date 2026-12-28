@@ -22,6 +22,10 @@ public interface Grid {
 	int BUILT = 512;
 	/** 경작지. 뛰거나 떨어지면 망가지므로 평지로만 걸음 */
 	int FARM = 1024;
+	/** 꽉 찬 한 칸짜리 블록. 그 위에서 뛰면서 블록을 쌓을 수 있음 */
+	int FULL = 2048;
+	/** 비었거나 풀, 물처럼 그 자리에 바로 블록을 놓을 수 있음 */
+	int REPLACE = 4096;
 
 	int at(int x, int y, int z);
 

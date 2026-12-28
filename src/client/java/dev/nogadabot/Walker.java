@@ -2,8 +2,10 @@ package dev.nogadabot;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 import dev.nogadabot.core.Goal;
 import dev.nogadabot.core.Grid;
@@ -11,8 +13,10 @@ import dev.nogadabot.core.P;
 import dev.nogadabot.core.PathSearch;
 
 import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.core.Direction;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.phys.Vec3;
 
 /** 길을 찾고 그 길을 따라 걸음. 막히면 다시 찾고, 계속 안 되면 포기 */
 final class Walker {
@@ -41,6 +45,14 @@ final class Walker {
 	private int doorDelay;
 	private int budget = 1500;
 	boolean noTool;
+	/** 걸어갈 길이 없으면 블록을 놓으면서 가도 되는지 */
+	boolean canBuild;
+	/** 지금 블록을 놓으면서 가는 중인지 */
+	private boolean building;
+	/** 이번에 놓은 블록들. 그 위에선 안 떨어지게 웅크리고 걸음 */
+	private final Set<P> laid = new HashSet<>();
+	private int placeWait;
+	private int placeTicks;
 
 	Walker(Bot bot) {
 		this.bot = bot;
@@ -70,6 +82,9 @@ final class Walker {
 		this.maxNodes = maxNodes;
 		this.cost = cost;
 		this.route = null;
+		building = false;
+		laid.clear();
+		placeWait = 0;
 		retries = 0;
 		partials = 0;
 		lastLeft = Double.MAX_VALUE;
@@ -86,6 +101,9 @@ final class Walker {
 		this.maxNodes = 6000;
 		this.cost = null;
 		this.route = new ArrayList<>(route);
+		building = false;
+		laid.clear();
+		placeWait = 0;
 		retries = 0;
 		noTool = false;
 		P here = bot.here();
@@ -103,11 +121,12 @@ final class Walker {
 		bestIndex = from;
 		still = 0;
 		centering = 0;
+		placeTicks = 0;
 		state = index >= path.size() ? State.DONE : State.WALK;
 	}
 
 	private void startSearch() {
-		search = new PathSearch(grid, bot.here(), goal, dig, maxDrop, maxNodes, cost);
+		search = new PathSearch(grid, bot.here(), goal, dig, maxDrop, maxNodes, cost, building ? blocks() : 0);
 		searchReached = false;
 		state = State.SEARCH;
 	}
@@ -185,7 +204,32 @@ final class Walker {
 				return;
 			}
 		}
+		if (startBuilding()) return;
 		state = State.FAIL;
+	}
+
+	private int blocks() {
+		return bot.inv.count(Inv::isBridge);
+	}
+
+	/** 걸어서는 길이 없을 때: 블록이 있으면 놓으면서 가는 길을 찾음 */
+	private boolean startBuilding() {
+		if (!canBuild || !Config.build || building || route != null || blocks() == 0) return false;
+		building = true;
+		retries = 0;
+		partials = 0;
+		lastLeft = Double.MAX_VALUE;
+		startSearch();
+		return true;
+	}
+
+	boolean building() {
+		return building;
+	}
+
+	/** 길을 못 찾았을 때 덧붙일 말 */
+	String hint() {
+		return canBuild && Config.build && blocks() == 0 ? ". 흙이나 조약돌을 들고 있으면 놓으면서 갈 수 있어요" : "";
 	}
 
 	/** 길이 틀어졌을 때 다시 */
@@ -193,6 +237,7 @@ final class Walker {
 		retries++;
 		Bot.LOG.debug("길 다시 찾기 {}: {} (위치 {}, 다음 {})", retries, why, bot.here(), index < path.size() ? path.get(index) : null);
 		if (retries > 5) {
+			if (startBuilding()) return;
 			state = State.FAIL;
 			return;
 		}
@@ -211,6 +256,13 @@ final class Walker {
 		}
 		P to = path.get(index);
 		P from = path.get(index - 1);
+		if (building && to.y() == from.y() && (laid.contains(from.add(0, -1, 0)) || laid.contains(to.add(0, -1, 0)))) bot.input.sneak = true;
+		// 놓은 블록을 서버가 받아 줄 때까지 잠깐 기다림
+		if (placeWait > 0) {
+			placeWait--;
+			bot.input.sneak = to.y() == from.y();
+			return;
+		}
 		if (index > bestIndex) {
 			bestIndex = index;
 			still = 0;
@@ -270,8 +322,12 @@ final class Walker {
 		}
 		centering = 0;
 
-		// 가려는 칸 바닥이 사라졌으면 다시
+		// 가려는 칸 바닥이 없으면 놓고, 놓을 데가 아니면 다시
 		if (!grid.stand(to.x(), to.y(), to.z())) {
+			if (building && (grid.at(to.x(), to.y() - 1, to.z()) & Grid.REPLACE) != 0) {
+				place(from, to);
+				return;
+			}
 			retry("바닥 없음");
 			return;
 		}
@@ -286,6 +342,9 @@ final class Walker {
 			return;
 		}
 
+		// 쌓은 블록 위에 내려앉는 중
+		if (building && to.x() == from.x() && to.z() == from.z() && d < 0.3) return;
+
 		float off = bot.look.walkTo(cx, cz);
 		if (off < 50) bot.input.forward = true;
 		if (p.isInWater()) {
@@ -294,6 +353,85 @@ final class Walker {
 			bot.input.jump = true;
 		}
 		bot.input.sprint = straightAhead() && p.getFoodData().getFoodLevel() > 6;
+	}
+
+	/** to에 설 수 있게 발밑 블록을 놓음 */
+	private void place(P from, P to) {
+		LocalPlayer p = bot.player();
+		if (++placeTicks > 240) {
+			placeTicks = 0;
+			retry("블록 못 놓음");
+			return;
+		}
+		int slot = bot.inv.find(Inv::isBridge);
+		if (slot < 0) {
+			retry("놓을 블록 없음");
+			return;
+		}
+		boolean ready = bot.inv.hold(slot);
+		P under = to.add(0, -1, 0);
+		if (to.x() == from.x() && to.z() == from.z()) pillar(from, under, ready);
+		else if (to.y() == from.y()) bridge(from, to, under, ready);
+		else step(from, under, ready);
+		if (!bot.grid.state(under).canBeReplaced()) {
+			// 방금 놓음
+			laid.add(under);
+			bot.grid.placed(under);
+			bot.countPlaced();
+			placeTicks = 0;
+			still = 0;
+			if (to.y() == from.y() || p.isInWater()) placeWait = 2 + bot.delay();
+		}
+	}
+
+	/** 제자리에서 뛰면서 발밑에 놓기 */
+	private void pillar(P from, P under, boolean ready) {
+		LocalPlayer p = bot.player();
+		double ox = from.x() + 0.5;
+		double oz = from.z() + 0.5;
+		if (p.onGround() && Math.hypot(ox - p.getX(), oz - p.getZ()) > 0.2) {
+			bot.input.sneak = true;
+			if (bot.look.walkTo(ox, oz) < 40) bot.input.forward = true;
+			return;
+		}
+		if (!bot.look.down() || !ready) return;
+		if (p.onGround()) bot.input.jump = true;
+		else if (p.getY() > from.y() + 1.01) bot.hands.press(under.add(0, -1, 0), new Vec3(ox, under.y(), oz), Direction.UP);
+	}
+
+	/** 끝에 웅크리고 몸을 내민 다음, 딛고 있는 블록 옆면에 붙여 놓기 */
+	private void bridge(P from, P to, P under, boolean ready) {
+		LocalPlayer p = bot.player();
+		int dx = to.x() - from.x();
+		int dz = to.z() - from.z();
+		bot.input.sneak = true;
+		double out = (p.getX() - from.x() - 0.5) * dx + (p.getZ() - from.z() - 0.5) * dz;
+		if (out < 0.58) {
+			if (bot.look.walkTo(to.x() + 0.5, to.z() + 0.5) < 40) bot.input.forward = true;
+			return;
+		}
+		Vec3 face = new Vec3(from.x() + 0.5 + dx * 0.5, from.y() - 0.5, from.z() + 0.5 + dz * 0.5);
+		if (!bot.look.at(face) || !ready || !p.isShiftKeyDown()) return;
+		bot.hands.press(from.add(0, -1, 0), face, dx > 0 ? Direction.EAST : dx < 0 ? Direction.WEST : dz > 0 ? Direction.SOUTH : Direction.NORTH);
+	}
+
+	/** 물에 떠서 옆에 발판 놓기 */
+	private void step(P from, P under, boolean ready) {
+		LocalPlayer p = bot.player();
+		bot.input.jump = true;
+		if (p.getBoundingBox().intersects(under.x(), under.y(), under.z(), under.x() + 1, under.y() + 1, under.z() + 1)) {
+			if (bot.look.walkTo(2 * from.x() - under.x() + 0.5, 2 * from.z() - under.z() + 0.5) < 40) bot.input.forward = true;
+			return;
+		}
+		for (Direction d : Direction.values()) {
+			P n = under.add(d.getStepX(), d.getStepY(), d.getStepZ());
+			if (d == Direction.UP || !PathSearch.holds(grid.at(n))) continue;
+			Vec3 face = new Vec3(under.x() + 0.5 + d.getStepX() * 0.499, under.y() + 0.5 + d.getStepY() * 0.499, under.z() + 0.5 + d.getStepZ() * 0.499);
+			if (face.distanceTo(p.getEyePosition()) > bot.hands.reach() || !bot.hands.clear(face)) continue;
+			if (ready) bot.hands.click(n, face, d.getOpposite());
+			else bot.look.at(face);
+			return;
+		}
 	}
 
 	private void finish() {
@@ -319,6 +457,7 @@ final class Walker {
 		for (int i = index; i < index + 4; i++) {
 			P c = path.get(i);
 			P n = path.get(i + 1);
+			if (building && !grid.stand(n.x(), n.y(), n.z())) return false;
 			if (n.x() - c.x() != dx || n.z() - c.z() != dz || n.y() != c.y()) return false;
 			for (int[] s : new int[][] {{1, 0}, {-1, 0}, {0, 1}, {0, -1}}) {
 				int x = c.x() + s[0];

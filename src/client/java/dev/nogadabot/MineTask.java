@@ -312,11 +312,16 @@ final class MineTask implements Task {
 			case TO_ENTRANCE -> {
 				if (!going) {
 					going = true;
+					walker.canBuild = true;
 					walker.go(Goal.near(trail.entrance(), 1), soft, false, 3, 60000, bot.avoid());
 				}
 				switch (walker.tick()) {
-					case DONE -> to(Step.IN);
+					case DONE -> {
+						walker.canBuild = false;
+						to(Step.IN);
+					}
 					case FAIL -> {
+						walker.canBuild = false;
 						if (reusing) newMine();
 						else bot.stop("굴 입구로 돌아가는 길을 못 찾았어요");
 					}

@@ -39,11 +39,12 @@ final class GoTask implements Task {
 	public void tick() {
 		if (!started) {
 			started = true;
+			walker.canBuild = true;
 			walker.go(anyHeight ? Goal.column(to, 2) : Goal.near(to, 1.5), bot.grid, false, 3, 60000, bot.avoid());
 		}
 		switch (walker.tick()) {
-			case DONE -> bot.finish(place ? "도착했어요 (" + bot.here() + ")" : reason == null ? "집에 도착했어요" : reason + ". 집에 와서 멈췄어요");
-			case FAIL -> bot.stop(place ? "거기까지 가는 길을 못 찾았어요. " + (int) bot.here().flatDist(to) + "칸 남았어요" : (reason == null ? "" : reason + ". ") + "집까지 길을 못 찾았어요");
+			case DONE -> bot.finish(place ? "도착했어요 (" + bot.here() + (bot.placed() > 0 ? ", 블록 " + bot.placed() + "개 놓음" : "") + ")" : reason == null ? "집에 도착했어요" : reason + ". 집에 와서 멈췄어요");
+			case FAIL -> bot.stop(place ? "거기까지 가는 길을 못 찾았어요. " + (int) bot.here().flatDist(to) + "칸 남았어요" + walker.hint() : (reason == null ? "" : reason + ". ") + "집까지 길을 못 찾았어요" + walker.hint());
 			default -> { }
 		}
 	}
@@ -56,7 +57,7 @@ final class GoTask implements Task {
 	@Override
 	public String status() {
 		int d = (int) Math.round(bot.here().flatDist(to));
-		return walker.state() == Walker.State.SEARCH ? "길 찾는 중" : "이동 중 (" + d + "칸 남음)";
+		return walker.state() == Walker.State.SEARCH ? "길 찾는 중" : (walker.building() ? "블록 놓으면서 " : "") + "이동 중 (" + d + "칸 남음)";
 	}
 
 	@Override

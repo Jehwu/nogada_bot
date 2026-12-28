@@ -211,12 +211,17 @@ final class Hands {
 
 	/** 블록 면을 우클릭 (상자, 문, 블록 놓기). 눌렀으면 true */
 	boolean click(P b, Vec3 point, Direction face) {
-		LocalPlayer p = bot.player();
 		if (!bot.look.at(point)) return false;
+		press(b, point, face);
+		return true;
+	}
+
+	/** 조준을 이미 맞춘 면을 우클릭 */
+	void press(P b, Vec3 point, Direction face) {
+		LocalPlayer p = bot.player();
 		BlockHitResult hit = new BlockHitResult(point, face, new BlockPos(b.x(), b.y(), b.z()), false);
 		var result = bot.mc.gameMode.useItemOn(p, InteractionHand.MAIN_HAND, hit);
 		if (result.consumesAction()) p.swing(InteractionHand.MAIN_HAND, p.getMainHandItem().getInteractAnimation(), false);
-		return true;
 	}
 
 	/** 보이는 면을 찾아서 우클릭 */

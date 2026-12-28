@@ -43,6 +43,15 @@ final class Look {
 		return Math.abs(Mth.wrapDegrees(yaw - p.getYRot())) < 4 && Math.abs(pitch - p.getXRot()) < 4;
 	}
 
+	/** 몸은 그대로 두고 발밑을 봄. 다 숙였으면 true */
+	boolean down() {
+		LocalPlayer p = bot.player();
+		wanted = true;
+		yaw = p.getYRot();
+		pitch = 90;
+		return p.getXRot() > 86;
+	}
+
 	/** 걸을 때: 방향만 맞추고 고개는 살짝 아래 */
 	float walkTo(double x, double z) {
 		LocalPlayer p = bot.player();

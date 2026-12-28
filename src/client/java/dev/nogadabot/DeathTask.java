@@ -25,6 +25,7 @@ final class DeathTask implements Task {
 		this.bot = bot;
 		this.spot = spot;
 		this.walker = new Walker(bot);
+		walker.canBuild = true;
 		this.pickup = new Pickup(bot, s -> true, false);
 		this.pickup.radius = 14;
 		Mines.Mine mine = Mines.through(bot.dimension(), spot, 10);
@@ -75,7 +76,7 @@ final class DeathTask implements Task {
 					dig = true;
 					going = false;
 				} else {
-					bot.stop("죽은 곳까지 길을 못 찾았어요 (" + spot + ")");
+					bot.stop("죽은 곳까지 길을 못 찾았어요 (" + spot + ")" + walker.hint());
 				}
 			}
 			default -> { }
