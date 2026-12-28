@@ -72,7 +72,7 @@ final class WoodTask implements Task {
 		this.total = total;
 		this.startCount = bot.inv.count(WoodTask::isLog);
 		this.walker = new Walker(bot);
-		this.chest = new ChestRun(bot, WoodTask::isLog, WoodTask::isAxe);
+		this.chest = new ChestRun(bot, WoodTask::isAxe, true);
 		this.pickup = new Pickup(bot, WoodTask::isLog, true);
 		pickup.grid = leafy;
 		pickup.drop = 3;

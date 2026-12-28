@@ -93,7 +93,7 @@ final class Commands {
 		b.say("/bot smelt : 갖고 있는 원석과 날고기 굽기");
 		b.say("/bot trade : 주민작 · /bot trade pick : 뽑을 인챈트 고르기");
 		b.say("/bot home : 여기를 집으로 · /bot home go : 집으로 가기 · /bot goto <x> <z> : 좌표로 가기");
-		b.say("/bot chest : 상자 지정하기 · /bot store : 캔 것들 상자에 넣기 · /bot sort : 상자 정리");
+		b.say("/bot chest : 상자 지정하기 · /bot store : 핫바 빼고 인벤 전부 상자에 넣기 · /bot sort : 상자 정리");
 		b.say("/bot resume : 이어서 하기 · /bot death : 죽은 곳으로 · /bot stop : 정지 · /bot config : 설정");
 		return 1;
 	}
@@ -118,7 +118,7 @@ final class Commands {
 			b.say("다른 차원에 있어요 (" + at.pos() + ")");
 			return 0;
 		}
-		if (!Jobs.onGround()) return 0;
+		if (!(place.equals("home") ? Jobs.canTravel() : Jobs.onGround())) return 0;
 		b.prepare();
 		b.start(task.apply(at.pos()), null);
 		b.say(say);
@@ -138,7 +138,7 @@ final class Commands {
 	/** x, z만 정해서 걸어가기 */
 	static int go(int x, int z) {
 		Bot b = Bot.INSTANCE;
-		if (!Jobs.onGround()) return 0;
+		if (!Jobs.canTravel()) return 0;
 		b.prepare();
 		b.start(new GoTask(b, new P(x, b.here().y(), z), true), null);
 		b.say(x + ", " + z + " 로 갈게요");

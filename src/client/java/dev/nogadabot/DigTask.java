@@ -38,7 +38,7 @@ final class DigTask implements Task {
 		this.min = min;
 		this.max = max;
 		this.walker = new Walker(bot);
-		this.chest = new ChestRun(bot, Inv::isJunk, s -> Inv.id(s).endsWith("_pickaxe") || Inv.id(s).endsWith("_shovel"));
+		this.chest = new ChestRun(bot, s -> Inv.id(s).endsWith("_pickaxe") || Inv.id(s).endsWith("_shovel"), true);
 		keepStairs();
 		this.grid = new Guard(bot.grid, p -> !inside(p) || stairs.contains(p));
 		this.layer = max.y();

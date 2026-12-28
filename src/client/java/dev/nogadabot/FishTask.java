@@ -31,10 +31,7 @@ final class FishTask implements Task {
 		this.spot = bot.here();
 		this.water = water;
 		this.walker = new Walker(bot);
-		this.chest = new ChestRun(bot, s -> switch (Inv.id(s)) {
-			case "cod", "salmon", "pufferfish", "tropical_fish" -> true;
-			default -> false;
-		}, FishTask::isRod);
+		this.chest = new ChestRun(bot, FishTask::isRod, true);
 	}
 
 	static boolean isRod(ItemStack s) {

@@ -66,13 +66,18 @@ public final class Bot {
 		return survival.avoid();
 	}
 
+	boolean threatened() {
+		return survival.threatened();
+	}
+
 	public boolean inDanger() {
 		return surviving && survival.danger();
 	}
 
 	/** 지금 발을 두고 있는 칸. 반블록이나 흙길 위면 그 윗칸 */
 	P here() {
-		LocalPlayer p = player();
+		// 말을 타고 있으면 말이 서 있는 칸
+		net.minecraft.world.entity.Entity p = player().getVehicle() != null ? player().getVehicle() : player();
 		int x = (int) Math.floor(p.getX());
 		int y = (int) Math.floor(p.getY() + 0.01);
 		int z = (int) Math.floor(p.getZ());
@@ -319,7 +324,7 @@ public final class Bot {
 		input.clear();
 
 		boolean was = surviving;
-		surviving = survival.tick();
+		surviving = player().isPassenger() ? survival.riding() : survival.tick();
 		if (active() && !surviving) {
 			if (was) task.resume();
 			if (landing != null) {

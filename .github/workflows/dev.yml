@@ -41,11 +41,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: gather, test: gather }
-          - { name: gather2, test: gather, lag: 100 }
-          - { name: build, test: build }
-          - { name: flat, test: "flat,keys" }
-          - { name: natural, test: natural, seed: 777 }
+          - { name: store, test: store }
+          - { name: ride, test: ride }
+          - { name: gallop, test: gallop, seed: 777 }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }
@@ -60,7 +58,7 @@ jobs:
           ./gradlew build --console=plain > out/build.txt 2>&1 && echo ok > out/built || true
           cp build/libs/*.jar out/ || true
       - if: hashFiles('out/built') != ''
-        env: { BOT_CAVE: "6", BOT_TEST: "${{ matrix.test }}", BOT_SEED: "${{ matrix.seed || 'nogada' }}", BOT_LAG: "${{ matrix.lag || '0' }}" }
+        env: { BOT_TEST: "${{ matrix.test }}", BOT_SEED: "${{ matrix.seed || 'nogada' }}", BOT_LAG: "${{ matrix.lag || '0' }}" }
         run: |
           sudo apt-get update -q; sudo apt-get install -yq xvfb mesa-vulkan-drivers > /dev/null
           [ -z "$BOT_TEST" ] || timeout ${LIMIT:-1500} xvfb-run -a ./gradlew runClientGameTest --console=plain > out/test-full.txt 2>&1 || true

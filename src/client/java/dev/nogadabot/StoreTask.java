@@ -2,7 +2,7 @@ package dev.nogadabot;
 
 import net.minecraft.world.item.ItemStack;
 
-/** 캔 것들을 보관 상자에 정리. 도구, 갑옷, 음식, 횃불과 따로 챙긴 물건은 그대로 둠 */
+/** 핫바를 뺀 인벤을 전부 보관 상자에 넣음 */
 final class StoreTask implements Task {
 	private final Bot bot;
 	private final ChestRun chest;
@@ -12,34 +12,26 @@ final class StoreTask implements Task {
 	StoreTask(Bot bot, boolean after) {
 		this.bot = bot;
 		this.after = after;
-		this.chest = new ChestRun(bot, s -> loot(bot, s), null);
+		this.chest = new ChestRun(bot, null, false);
 		chest.begin();
 	}
 
-	/** 넣을 만한 물건인지. 막을 때 쓸 돌 한 묶음은 남김 */
-	static boolean loot(Bot bot, ItemStack s) {
-		if (Inv.isFiller(s)) return bot.inv.count(Inv::isFiller) - s.getCount() >= 32;
-		if (Inv.isJunk(s) || WoodTask.isLog(s)) return true;
-		for (Ore o : Ore.values()) if (o.is(s)) return true;
-		String id = Inv.id(s);
-		return id.startsWith("raw_") && !s.has(net.minecraft.core.component.DataComponents.FOOD) || id.endsWith("_seeds") || switch (id) {
-			case "wheat", "beetroot", "sugar_cane", "pumpkin", "melon_slice", "nether_wart", "sand", "red_sand", "gravel", "flint", "clay_ball",
-					"bone", "string", "rotten_flesh", "gunpowder", "spider_eye", "slime_ball", "gold_nugget", "iron_nugget",
-					"iron_ingot", "gold_ingot", "copper_ingot", "obsidian", "amethyst_shard", "leather", "feather" -> true;
-			default -> false;
-		};
-	}
-
 	static boolean anything(Bot bot) {
-		return bot.inv.count(s -> loot(bot, s)) > 0;
+		return ChestRun.left(bot) > 0;
 	}
 
 	@Override
 	public void tick() {
 		switch (chest.tick()) {
 			case DONE -> {
-				if (after) bot.afterStore();
-				else bot.finish("상자에 넣었어요");
+				int left = ChestRun.left(bot);
+				String text = left == 0 ? "인벤을 상자에 다 넣었어요" : "상자에 자리가 모자라서 " + left + "칸은 못 넣었어요";
+				if (after) {
+					if (left > 0) bot.say(text);
+					bot.afterStore();
+				} else {
+					bot.finish(text);
+				}
 			}
 			case FAIL -> {
 				if (after) {

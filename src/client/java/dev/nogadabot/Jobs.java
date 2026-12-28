@@ -111,7 +111,17 @@ public final class Jobs {
 		LocalPlayer p = Bot.INSTANCE.player();
 		if (p == null) return false;
 		if (!p.isSpectator() && !p.getAbilities().flying && !p.isPassenger()) return true;
-		Bot.INSTANCE.say("땅에 서 있을 때만 시작할 수 있어요");
+		Bot.INSTANCE.say(p.isPassenger() ? "뭘 타고 있을 때는 집이나 좌표로 가는 것만 돼요. 내려서 다시 눌러 주세요" : "땅에 서 있을 때만 시작할 수 있어요");
+		return false;
+	}
+
+	/** 이동은 말을 타고도 됨 */
+	static boolean canTravel() {
+		LocalPlayer p = Bot.INSTANCE.player();
+		if (p == null) return false;
+		if (!p.isPassenger()) return onGround();
+		if (Rider.mounted(Bot.INSTANCE)) return true;
+		Bot.INSTANCE.say(Rider.horse(p.getVehicle()) ? "길들이고 안장을 얹은 말만 몰 수 있어요" : "말, 당나귀, 노새, 낙타를 탔을 때만 이동할 수 있어요");
 		return false;
 	}
 
