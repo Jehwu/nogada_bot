@@ -1,0 +1,72 @@
+[07:50:24] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[07:50:24] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[07:50:25] [Render thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 지연 100ms [splitter, FlowControlHandler#0, decoder, fabric:merger, bundler, prepender, encoder, fabric:splitter, hackfix, nogadabot_lag, packet_handler, DefaultChannelPipeline$TailContext#0]
+[07:50:25] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[07:50:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 협곡 건너기
+[07:50:27] [Render thread/INFO] (노가다 봇) 0, 13 로 갈게요
+[07:50:27] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 13 로 갈게요
+[07:50:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.5 -50.0 1.4) 피 20 배고픔 20 좌표로 가기 0/0 | 블록 놓으면서 이동 중 (12칸 남음)
+[07:50:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (0.5 -50.0 6.2) 피 20 배고픔 20 좌표로 가기 0/0 | 블록 놓으면서 이동 중 (7칸 남음)
+[07:50:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (0.5 -50.0 9.3) 피 20 배고픔 20 좌표로 가기 0/0 | 블록 놓으면서 이동 중 (4칸 남음)
+[07:50:38] [Render thread/INFO] (노가다 봇) 도착했어요 (0, -50, 11, 블록 6개 놓음)
+[07:50:38] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (0, -50, 11, 블록 6개 놓음)
+[07:50:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 225 (0.5 -50.0 11.6) 피 20 배고픔 20 정지 | 
+[07:50:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 협곡 건너기 : 남은 거리 1, 놓은 조약돌 6, 225틱, (0.5 -50.0 11.6) 피 20 배고픔 20 정지 | 
+[07:50:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 용암 건너기
+[07:50:40] [Render thread/INFO] (노가다 봇) 0, 0 로 갈게요
+[07:50:40] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 0 로 갈게요
+[07:50:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.5 -50.0 11.3) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (11칸 남음)
+[07:50:42] [Render thread/INFO] (노가다 봇) 도착했어요 (0, -50, 2)
+[07:50:42] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (0, -50, 2)
+[07:50:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (0.5 -50.0 2.5) 피 20 배고픔 20 정지 | 
+[07:50:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 용암 건너기 : 남은 거리 2, 놓은 조약돌 0, 45틱, (0.5 -50.0 2.5) 피 20 배고픔 20 정지 | 
+[07:50:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 구덩이에서 나오기
+[07:50:44] [Render thread/INFO] (노가다 봇) 35, 50 로 갈게요
+[07:50:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 35, 50 로 갈게요
+[07:50:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (35.5 -60.0 35.5) 피 20 배고픔 20 좌표로 가기 0/0 | 블록 놓으면서 이동 중 (15칸 남음)
+[07:50:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (35.5 -52.0 41.2) 피 20 배고픔 20 좌표로 가기 0/0 | 블록 놓으면서 이동 중 (10칸 남음)
+[07:50:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (38.8 -56.0 41.5) 피 20 배고픔 20 좌표로 가기 0/0 | 길 찾는 중
+[07:50:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 205 (38.7 -56.0 41.5) 피 20 배고픔 20 좌표로 가기 0/0 | 블록 놓으면서 이동 중 (9칸 남음)
+[07:50:58] [Render thread/INFO] (노가다 봇) 도착했어요 (35, -60, 48, 블록 12개 놓음)
+[07:50:58] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (35, -60, 48, 블록 12개 놓음)
+[07:50:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 290 (35.4 -60.0 48.6) 피 20 배고픔 20 정지 | 
+[07:50:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구덩이에서 나오기 : 남은 거리 1, 놓은 조약돌 12, 290틱, (35.4 -60.0 48.6) 피 20 배고픔 20 정지 | 
+[07:50:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 높은 둑
+[07:51:00] [Render thread/INFO] (노가다 봇) 56, 70 로 갈게요
+[07:51:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 56, 70 로 갈게요
+[07:51:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (56.5 -57.3 56.6) 피 20 배고픔 20 좌표로 가기 0/0 | 블록 놓으면서 이동 중 (14칸 남음)
+[07:51:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (56.5 -53.0 63.2) 피 20 배고픔 20 좌표로 가기 0/0 | 블록 놓으면서 이동 중 (8칸 남음)
+[07:51:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (59.8 -57.0 63.5) 피 20 배고픔 20 좌표로 가기 0/0 | 블록 놓으면서 이동 중 (8칸 남음)
+[07:51:12] [Render thread/INFO] (노가다 봇) 도착했어요 (56, -60, 68, 블록 7개 놓음)
+[07:51:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (56, -60, 68, 블록 7개 놓음)
+[07:51:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 245 (56.5 -60.0 68.5) 피 20 배고픔 20 정지 | 
+[07:51:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 높은 둑 : 남은 거리 2, 놓은 조약돌 7, 245틱, (56.5 -60.0 68.5) 피 20 배고픔 20 정지 | 
+[07:51:13] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (75, -60, 66)
+[07:51:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (75, -60, 66)
+[07:51:14] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[07:51:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[07:51:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (75.5 -47.0 75.5) 피 20 배고픔 20 집으로 가기 0/0 | 블록 놓으면서 이동 중 (9칸 남음)
+[07:51:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (76.2 -49.0 69.5) 피 20 배고픔 20 집으로 가기 0/0 | 블록 놓으면서 이동 중 (3칸 남음)
+[07:51:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 115 (77.0 -50.0 69.4) 피 20 배고픔 20 집으로 가기 0/0 | 길 찾는 중
+[07:51:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (77.1 -50.0 69.4) 피 20 배고픔 20 집으로 가기 0/0 | 블록 놓으면서 이동 중 (3칸 남음)
+[07:51:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (81.0 -54.0 69.3) 피 20 배고픔 20 집으로 가기 0/0 | 블록 놓으면서 이동 중 (6칸 남음)
+[07:51:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (81.5 -56.0 72.3) 피 20 배고픔 20 집으로 가기 0/0 | 블록 놓으면서 이동 중 (8칸 남음)
+[07:51:33] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[07:51:33] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[07:51:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 375 (76.4 -60.0 67.4) 피 20 배고픔 20 정지 | 
+[07:51:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 절벽 내려오기 : 375틱, 놓은 조약돌 11, (76.4 -60.0 67.4) 피 20 배고픔 20 정지 | 
+[07:51:35] [Render thread/INFO] (노가다 봇) 35, 50 로 갈게요
+[07:51:35] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 35, 50 로 갈게요
+[07:51:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (35.5 -60.0 35.5) 피 19 배고픔 20 좌표로 가기 0/0 | 길 파면서 이동 중 (15칸 남음)
+[07:51:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (35.5 -60.0 35.5) 피 20 배고픔 20 좌표로 가기 0/0 | 길 찾는 중
+[07:51:36] [Render thread/INFO] (노가다 봇) 좌표로 가기 정지: 거기까지 가는 길을 못 찾았어요. 15칸 남았어요. 흙이나 조약돌을 들고 있으면 길을 만들면서 갈 수 있어요
+[07:51:36] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 좌표로 가기 정지: 거기까지 가는 길을 못 찾았어요. 15칸 남았어요. 흙이나 조약돌을 들고 있으면 길을 만들면서 갈 수 있어요
+[07:51:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10 (35.5 -60.0 35.5) 피 19 배고픔 20 정지 | 
+[07:51:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 블록이 없으면 멈춤 : 10틱
+[07:51:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[07:51:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 협곡 건너기 : 남은 거리 1, 놓은 조약돌 6, 225틱, (0.5 -50.0 11.6) 피 20 배고픔 20 정지 | 
+[07:51:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 용암 건너기 : 남은 거리 2, 놓은 조약돌 0, 45틱, (0.5 -50.0 2.5) 피 20 배고픔 20 정지 | 
+[07:51:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 구덩이에서 나오기 : 남은 거리 1, 놓은 조약돌 12, 290틱, (35.4 -60.0 48.6) 피 20 배고픔 20 정지 | 
+[07:51:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 높은 둑 : 남은 거리 2, 놓은 조약돌 7, 245틱, (56.5 -60.0 68.5) 피 20 배고픔 20 정지 | 
+[07:51:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 절벽 내려오기 : 375틱, 놓은 조약돌 11, (76.4 -60.0 67.4) 피 20 배고픔 20 정지 | 
+[07:51:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 블록이 없으면 멈춤 : 10틱
