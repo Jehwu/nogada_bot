@@ -13,7 +13,7 @@ import java.util.PriorityQueue;
  */
 public final class RideSearch {
 	/** 이만큼까지만 내려감. 말은 6칸까지 안 다침 */
-	private static final int DROP = 5;
+	private static final int DROP = 4;
 	private static final int[][] SIDES = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}, {1, 1}, {1, -1}, {-1, 1}, {-1, -1}};
 
 	private static final class Node {
