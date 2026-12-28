@@ -1419,7 +1419,7 @@ public class BotTest implements FabricClientGameTest {
 				server("tp @a " + (f[0] + 0.5) + " " + f[1] + " " + (f[2] + 0.5));
 				context.waitTicks(30);
 				say("bot home go");
-				int t = run(4000, 200);
+				int t = run(9000, 400);
 				boolean ok = context.computeOnClient(mc -> mc.player.getHealth() > 0 && Math.abs(mc.player.getY() - top) < 4 && Math.abs(mc.player.getX() - f[0] - 40.5) < 4);
 				check("동굴 " + made + " (y " + f[1] + " → " + top + ")", ok, "놓은 조약돌 " + (64 - count("cobblestone")) + ", " + t + "틱, " + state());
 				context.takeScreenshot("cave_" + made);

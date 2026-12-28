@@ -43,6 +43,8 @@ jobs:
         include:
           - { name: build, test: build }
           - { name: travel, test: travel, seed: 777 }
+          - { name: gather, test: gather }
+          - { name: woods, test: woods, lag: 100 }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }
