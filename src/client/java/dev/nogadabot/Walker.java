@@ -325,6 +325,7 @@ final class Walker {
 		// 가려는 칸 바닥이 없으면 놓고, 놓을 데가 아니면 다시
 		if (!grid.stand(to.x(), to.y(), to.z())) {
 			if (building && (grid.at(to.x(), to.y() - 1, to.z()) & Grid.REPLACE) != 0) {
+				if (laid.contains(to.add(0, -1, 0))) Bot.LOG.info("DBG 사라짐 {} {}", to.add(0, -1, 0), bot.grid.state(to.add(0, -1, 0)));
 				place(from, to);
 				return;
 			}
@@ -375,6 +376,7 @@ final class Walker {
 		else step(from, under, ready);
 		if (!bot.grid.state(under).canBeReplaced()) {
 			// 방금 놓음
+			Bot.LOG.info("DBG 놓음 {} 나 {} {} {} 시선 {} {}", under, p.getX(), p.getY(), p.getZ(), p.getYRot(), p.getXRot());
 			laid.add(under);
 			bot.grid.placed(under);
 			bot.countPlaced();

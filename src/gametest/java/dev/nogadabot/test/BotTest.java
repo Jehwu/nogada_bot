@@ -1327,6 +1327,13 @@ public class BotTest implements FabricClientGameTest {
 		context.waitTicks(20);
 		say("bot goto " + x + " " + z);
 		int t = run(limit, 100);
+		world.getServer().runOnServer(s -> {
+			var me = s.getPlayerList().getPlayers().get(0).blockPosition();
+			var b = new StringBuilder();
+			for (var q : net.minecraft.core.BlockPos.betweenClosed(me.offset(-20, -12, -20), me.offset(20, 15, 20)))
+				if (s.overworld().getBlockState(q).is(net.minecraft.world.level.block.Blocks.COBBLESTONE)) b.append(q.toShortString()).append(" / ");
+			log("DBG 서버 조약돌 " + b);
+		});
 		double d = context.computeOnClient(mc -> Math.hypot(mc.player.getX() - x - .5, mc.player.getZ() - z - .5));
 		check(name, d < 4 && health() > 0, "남은 거리 " + (int) d + ", 놓은 조약돌 " + (64 - count("cobblestone")) + ", " + t + "틱, " + state());
 		context.takeScreenshot("build_" + name.replace(' ', '_'));
