@@ -40,6 +40,7 @@ final class GoTask implements Task {
 		if (!started) {
 			started = true;
 			walker.canBuild = true;
+			walker.surfaceFirst = anyHeight;
 			walker.go(anyHeight ? Goal.column(to, 2) : Goal.near(to, 1.5), bot.grid, false, 3, 60000, bot.avoid());
 		}
 		switch (walker.tick()) {
@@ -57,7 +58,7 @@ final class GoTask implements Task {
 	@Override
 	public String status() {
 		int d = (int) Math.round(bot.here().flatDist(to));
-		return walker.state() == Walker.State.SEARCH ? "길 찾는 중" : (walker.building() ? "블록 놓으면서 " : "") + "이동 중 (" + d + "칸 남음)";
+		return walker.state() == Walker.State.SEARCH ? "길 찾는 중" : walker.how() + "이동 중 (" + d + "칸 남음)";
 	}
 
 	@Override

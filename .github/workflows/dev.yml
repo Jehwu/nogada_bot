@@ -44,7 +44,8 @@ jobs:
           - { name: build, test: build }
           - { name: buildlag, test: build, lag: 100 }
           - { name: travel, test: travel, seed: 777 }
-          - { name: travelold, test: travel, seed: 777, base: 3a21767 }
+          - { name: natural, test: natural, seed: 777 }
+          - { name: flat, test: "flat,keys" }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }

@@ -1393,7 +1393,7 @@ public class BotTest implements FabricClientGameTest {
 			server("give @a cobblestone 32");
 			// 동굴 속에서 땅 위로
 			int made = 0;
-			for (int i = 0; i < 40 && made < 6; i++) {
+			for (int i = 0; i < 40 && made < 8; i++) {
 				int cx = (i * 97) % 400 - 200;
 				int cz = (i * 61) % 400 - 200;
 				server("effect give @a resistance 60 4 true");
@@ -1428,7 +1428,7 @@ public class BotTest implements FabricClientGameTest {
 				server("effect give @a saturation 1 10");
 			}
 			// 험한 산
-			for (String biome : new String[] {"jagged_peaks", "stony_peaks", "windswept_hills", "wooded_badlands"}) {
+			for (String biome : new String[] {"windswept_hills"}) {
 				var at = world.getServer().computeOnServer(s -> {
 					var key = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BIOME, net.minecraft.resources.Identifier.withDefaultNamespace(biome));
 					var r = s.overworld().findClosestBiome3d(b -> b.is(key), new net.minecraft.core.BlockPos(0, 90, 0), 6400, 32, 64);

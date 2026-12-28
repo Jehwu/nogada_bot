@@ -16,6 +16,7 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.phys.Vec3;
 
 /** 길을 찾고 그 길을 따라 걸음. 막히면 다시 찾고, 계속 안 되면 포기 */
@@ -49,6 +50,14 @@ final class Walker {
 	boolean canBuild;
 	/** 지금 블록을 놓으면서 가는 중인지 */
 	private boolean building;
+	/** 캐면서 가는 중인지. 다른 방법이 다 안 될 때만 */
+	private boolean digging;
+	/** 목표로 곧장이 아니라 먼저 땅 위로 나가는 중인지 */
+	private boolean toSurface;
+	/** 높이를 모르는 목표라 지하에서 캐면서 가면 안 됨 */
+	boolean surfaceFirst;
+	private int digs;
+	private Goal aim;
 	/** 이번에 놓은 블록들. 그 위에선 안 떨어지게 웅크리고 걸음 */
 	private final Set<P> laid = new HashSet<>();
 	private int placeWait;
@@ -83,6 +92,8 @@ final class Walker {
 		this.cost = cost;
 		this.route = null;
 		building = false;
+		digging = false;
+		digs = 0;
 		laid.clear();
 		placeWait = 0;
 		retries = 0;
@@ -102,6 +113,7 @@ final class Walker {
 		this.cost = null;
 		this.route = new ArrayList<>(route);
 		building = false;
+		digging = false;
 		laid.clear();
 		placeWait = 0;
 		retries = 0;
@@ -126,7 +138,8 @@ final class Walker {
 	}
 
 	private void startSearch() {
-		search = new PathSearch(grid, bot.here(), goal, dig, maxDrop, maxNodes, cost, building ? blocks() : 0);
+		aim = aim();
+		search = new PathSearch(grid, bot.here(), aim, canDig(), digging ? 1 : maxDrop, digging ? Math.min(maxNodes, 30000) : maxNodes, cost, building ? blocks() : 0);
 		searchReached = false;
 		state = State.SEARCH;
 	}
@@ -198,7 +211,7 @@ final class Walker {
 		// 목표가 멀거나 아직 안 불러온 곳: 갈 수 있는 데까지 가서 다시 찾음
 		if ((search.touchedUnloaded() || search.ranOut()) && found.size() > 6 && partials < 40) {
 			P end = found.get(found.size() - 1);
-			double left = goal.left(end.x(), end.y(), end.z());
+			double left = aim.left(end.x(), end.y(), end.z());
 			if (left < lastLeft - 3) {
 				lastLeft = left;
 				partials++;
@@ -214,24 +227,95 @@ final class Walker {
 		return bot.inv.count(Inv::isBridge);
 	}
 
-	/** 걸어서는 길이 없을 때: 블록이 있으면 놓으면서 가는 길을 찾음 */
+	/** 걸어서는 길이 없을 때: 블록을 놓으면서 가 보고, 그래도 없으면 캐면서 감 */
 	private boolean startBuilding() {
-		if (!canBuild || !Config.build || building || route != null || blocks() == 0) return false;
-		building = true;
+		if (!canBuild || !Config.build || route != null) return false;
+		if (!building && !digging && blocks() > 0) {
+			building = true;
+		} else if (!digging && digs < 4 && hasPickaxe()) {
+			digs++;
+			digging = true;
+			building = blocks() > 0;
+			toSurface = !bot.level().dimensionType().hasCeiling() && !atSurface(bot.here()) && (surfaceFirst || goal.left(bot.here().x(), bot.here().y(), bot.here().z()) > 40);
+		} else {
+			return false;
+		}
+		again();
+		return true;
+	}
+
+	private void again() {
 		retries = 0;
 		partials = 0;
 		lastLeft = Double.MAX_VALUE;
 		startSearch();
-		return true;
 	}
 
-	boolean building() {
-		return building;
+	/** 땅 위로 나왔으면 다시 평범하게 걸음 */
+	private void stopDigging() {
+		digging = false;
+		building = false;
+		again();
+	}
+
+	private boolean hasPickaxe() {
+		return bot.inv.find(s -> Inv.usable(s) && Inv.id(s).endsWith("_pickaxe")) >= 0;
+	}
+
+	private boolean canDig() {
+		return dig || digging;
+	}
+
+	private int top(int x, int z) {
+		return bot.level().getHeight(Heightmap.Types.MOTION_BLOCKING, x, z);
+	}
+
+	private boolean atSurface(P p) {
+		return p.y() >= top(p.x(), p.z());
+	}
+
+	/** 지금 찾는 목표. 캐는 중엔 비용에 맞춰 어림값을 키워서 곧장 감 */
+	private Goal aim() {
+		if (!digging) return goal;
+		Goal real = goal;
+		if (!toSurface) return new Goal() {
+			@Override
+			public boolean done(int x, int y, int z) {
+				return real.done(x, y, z);
+			}
+
+			@Override
+			public double left(int x, int y, int z) {
+				return real.left(x, y, z) * 4;
+			}
+		};
+		return new Goal() {
+			@Override
+			public boolean done(int x, int y, int z) {
+				return (grid.at(x, y, z) & (Grid.UNLOADED | Grid.WATER)) == 0 && y >= top(x, z);
+			}
+
+			@Override
+			public double left(int x, int y, int z) {
+				if ((grid.at(x, y, z) & Grid.UNLOADED) != 0) return 1000;
+				int top = top(x, z);
+				// 바다 밑에서는 위로 못 나가니 땅 쪽으로
+				return Math.max(0, top - y) * 6 + ((grid.at(x, top - 1, z) & Grid.WATER) != 0 ? 40 : 0);
+			}
+		};
+	}
+
+	/** 상태 글자 앞에 붙일 말 */
+	String how() {
+		return digging ? "길 파면서 " : building ? "블록 놓으면서 " : "";
 	}
 
 	/** 길을 못 찾았을 때 덧붙일 말 */
 	String hint() {
-		return canBuild && Config.build && blocks() == 0 ? ". 흙이나 조약돌을 들고 있으면 놓으면서 갈 수 있어요" : "";
+		if (!canBuild || !Config.build) return "";
+		boolean pick = hasPickaxe();
+		if (blocks() > 0 && pick) return "";
+		return ". " + (blocks() > 0 ? "곡괭이를" : pick ? "흙이나 조약돌을" : "흙이나 조약돌이랑 곡괭이를") + " 들고 있으면 길을 만들면서 갈 수 있어요";
 	}
 
 	/** 길이 틀어졌을 때 다시 */
@@ -300,7 +384,7 @@ final class Walker {
 				continue;
 			}
 			if ((f & Grid.OPEN) != 0) continue;
-			if (!dig || !diggable(c)) {
+			if (!canDig() || !diggable(c)) {
 				retry("막힌 칸");
 				return;
 			}
@@ -456,6 +540,10 @@ final class Walker {
 	}
 
 	private void finish() {
+		if (route == null && digging && (searchReached ? toSurface : !toSurface && atSurface(bot.here()))) {
+			stopDigging();
+			return;
+		}
 		if (route == null && !searchReached) {
 			startSearch();
 			return;
