@@ -166,6 +166,8 @@ final class Walker {
 
 	State tick() {
 		if (doorDelay > 0) doorDelay--;
+		// 놓은 블록 끝에 서서 다시 찾는 동안 안 떨어지게
+		if (state == State.SEARCH && building) bot.input.sneak = true;
 		if (state == State.SEARCH) searching();
 		if (state == State.WALK) walking();
 		return state;
@@ -325,7 +327,7 @@ final class Walker {
 		// 가려는 칸 바닥이 없으면 놓고, 놓을 데가 아니면 다시
 		if (!grid.stand(to.x(), to.y(), to.z())) {
 			if (building && (grid.at(to.x(), to.y() - 1, to.z()) & Grid.REPLACE) != 0) {
-				if (laid.contains(to.add(0, -1, 0))) Bot.LOG.info("DBG 사라짐 {} {}", to.add(0, -1, 0), bot.grid.state(to.add(0, -1, 0)));
+				if (laid.contains(to.add(0, -1, 0))) System.out.println("[BOTTEST] DBG 사라짐 " + to);
 				place(from, to);
 				return;
 			}
@@ -369,14 +371,19 @@ final class Walker {
 			retry("놓을 블록 없음");
 			return;
 		}
+		if (p.onGround() && (Math.abs(p.getY() - from.y()) > 0.6 || Math.hypot(p.getX() - from.x() - 0.5, p.getZ() - from.z() - 0.5) > 1.3)) {
+			retry("경로 이탈");
+			return;
+		}
 		boolean ready = bot.inv.hold(slot);
+		if (placeTicks % 5 == 1) System.out.println("[BOTTEST] DBG " + placeTicks + " " + from + "→" + to + " 나 " + p.position() + " 시선 " + p.getYRot() + " " + p.getXRot() + " 들었나 " + ready + " 웅크림 " + p.isShiftKeyDown());
 		P under = to.add(0, -1, 0);
 		if (to.x() == from.x() && to.z() == from.z()) pillar(from, under, ready);
 		else if (to.y() == from.y()) bridge(from, to, under, ready);
 		else step(from, under, ready);
 		if (!bot.grid.state(under).canBeReplaced()) {
 			// 방금 놓음
-			Bot.LOG.info("DBG 놓음 {} 나 {} {} {} 시선 {} {}", under, p.getX(), p.getY(), p.getZ(), p.getYRot(), p.getXRot());
+			System.out.println("[BOTTEST] DBG 놓음 " + under + " " + p.position());
 			laid.add(under);
 			bot.grid.placed(under);
 			bot.countPlaced();
