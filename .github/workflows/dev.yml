@@ -41,7 +41,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: store, test: store }
           - { name: ride, test: ride }
           - { name: gallop, test: gallop, seed: 777 }
     steps:

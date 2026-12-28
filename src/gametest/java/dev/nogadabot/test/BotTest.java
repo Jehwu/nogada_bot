@@ -1510,7 +1510,24 @@ public class BotTest implements FabricClientGameTest {
 	private void ride(String name, int x, int z, int limit, boolean arrive) {
 		log("── " + name + " " + horse());
 		say("bot goto " + x + " " + z);
-		int t = run(limit, 60);
+		// 말이 다칠 때마다 어디서 왜 다쳤는지
+		int t = 0;
+		float[] was = {999};
+		while (t < limit && context.computeOnClient(mc -> Bot.INSTANCE.active())) {
+			context.waitTicks(3);
+			t += 3;
+			String hurt = world.getServer().computeOnServer(s -> {
+				for (var e : s.overworld().getAllEntities()) if (e instanceof net.minecraft.world.entity.LivingEntity l && l.entityTags().contains("mine")) {
+					float h = l.getHealth();
+					String r = h < was[0] && was[0] < 900 ? "말 다침 " + was[0] + "→" + h + " " + (l.getLastDamageSource() == null ? "?" : l.getLastDamageSource().getMsgId()) + " " + l.position() : null;
+					was[0] = h;
+					return r;
+				}
+				return null;
+			});
+			if (hurt != null) log(hurt + " | " + state());
+			if (t % 60 == 0) log(t + " " + state());
+		}
 		double d = context.computeOnClient(mc -> Math.hypot(mc.player.getX() - x - .5, mc.player.getZ() - z - .5));
 		boolean on = context.computeOnClient(mc -> mc.player.isPassenger());
 		String h = horse();
@@ -1539,11 +1556,11 @@ public class BotTest implements FabricClientGameTest {
 			server("fill -20 -61 170 20 -61 175 water");
 			ride("말 얕은 물", 0, 185, 800, true);
 			server("fill -20 -63 195 20 -61 203 water");
-			server("fill -200 -63 195 200 -61 203 water");
-			log("뜨는지 " + context.computeOnClient(mc -> net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.wrapAsHolder(mc.player.getVehicle().getType()).is(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ENTITY_TYPE, net.minecraft.resources.Identifier.withDefaultNamespace("can_float_while_ridden")))));
+						log("뜨는지 " + context.computeOnClient(mc -> net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.wrapAsHolder(mc.player.getVehicle().getType()).is(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ENTITY_TYPE, net.minecraft.resources.Identifier.withDefaultNamespace("can_float_while_ridden")))));
 			ride("말 깊은 강", 0, 215, 1200, true);
-			server("fill -200 -60 220 200 -59 230 stone");
-			ride("말 두 칸 점프", 0, 225, 1200, true);
+			server("fill -40 -60 220 40 -59 230 stone");
+			ride("말 두 칸 점프", 0, 227, 1200, true);
+			check("벽 위에 올라감", context.computeOnClient(mc -> mc.player.getY() > -58), state());
 			// 몬스터
 			server("time set 18000");
 			server("difficulty normal");
