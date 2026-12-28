@@ -1,0 +1,86 @@
+[12:27:40] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[12:27:40] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[12:27:43] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[12:27:44] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (5, 71, -1)
+[12:27:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (5, 71, -1)
+[12:28:34] [Render thread/INFO] (노가다 봇) 석탄 200개 시작할게요
+[12:28:34] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 석탄 200개 시작할게요
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 성능 석탄: 평균 0.28ms, 95% 0.7, 99% 1.4, 최대 20.9, 10ms 넘음 2, 25ms 넘음 0 / 2400틱 | (-3.7 52.0 -14.5) 피 20 배고픔 20 석탄 채굴 53/200 | 광맥 캐는 중
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   38 MineTask.tick:224 > OreMap.scan:95
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   36 MineTask.tick:273 > Hands.dig:192
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   28 Survival.tick:119 > Survival.scan:182
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   21 MineTask.tick:273 > Hands.clip:69
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   13 Look.apply:74 > Look.staresAtEnderman:93
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   10 MineTask.tick:224 > OreMap.enqueue:68
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   9 Hud.render:36 > Hud.render:36
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   8 Hud.render:44 > Hud.render:44
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   8 Hud.render:51 > Hud.render:51
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 MineTask.tick:241 > ChestRun.ready:52
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 Hud.render:57 > Hud.render:57
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 MineTask.tick:230 > Ore.is:60
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 null > Bot.userMoved:347
+[12:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 MineTask.tick:221 > core.P.equals:4
+[12:30:58] [Render thread/INFO] (노가다 봇) 석탄 채굴 정지: 다음 (53/200)
+[12:30:58] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 석탄 채굴 정지: 다음 (53/200)
+[12:31:00] [Render thread/INFO] (노가다 봇) 전에 판 굴로 내려갈게요 (5, 71, -1)
+[12:31:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 전에 판 굴로 내려갈게요 (5, 71, -1)
+[12:31:00] [Render thread/INFO] (노가다 봇) 구리 200개 시작할게요
+[12:31:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구리 200개 시작할게요
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 성능 구리: 평균 0.21ms, 95% 0.4, 99% 1.6, 최대 16.1, 10ms 넘음 2, 25ms 넘음 0 / 2400틱 | (-8.5 35.0 -13.5) 피 20 배고픔 20 구리 채굴 118/200 | 광맥 캐는 중
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   40 MineTask.tick:224 > OreMap.scan:95
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   28 Survival.tick:119 > Survival.scan:182
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   18 MineTask.tick:273 > Hands.dig:192
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   11 MineTask.tick:273 > Hands.clip:69
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   8 Hud.render:36 > Hud.render:36
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   7 MineTask.tick:332 > McGrid.at:91
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   7 MineTask.tick:224 > OreMap.enqueue:69
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   7 MineTask.tick:241 > Config.chests:189
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   7 MineTask.tick:273 > Hands.swing:209
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 Look.apply:74 > Look.staresAtEnderman:93
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 Hud.render:52 > Hud.render:52
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 Look.apply:74 > Look.staresAtEnderman:92
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 Hud.render:27 > Ore.icon:69
+[12:33:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 Hud.render:57 > Hud.render:57
+[12:33:12] [Render thread/INFO] (노가다 봇) 구리 채굴 정지: 다음 (118/200)
+[12:33:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 구리 채굴 정지: 다음 (118/200)
+[12:33:15] [Render thread/INFO] (노가다 봇) 전에 판 굴로 내려갈게요 (5, 71, -1)
+[12:33:15] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 전에 판 굴로 내려갈게요 (5, 71, -1)
+[12:33:15] [Render thread/INFO] (노가다 봇) 철 200개 시작할게요
+[12:33:15] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 철 200개 시작할게요
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 성능 철: 평균 0.22ms, 95% 0.7, 99% 2.1, 최대 14.0, 10ms 넘음 2, 25ms 넘음 0 / 2400틱 | (-10.5 52.0 -11.4) 피 20 배고픔 20 철 채굴 15/200 | 광맥 캐는 중
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   80 MineTask.tick:224 > OreMap.scan:95
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   25 Survival.tick:119 > Survival.scan:182
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   14 MineTask.tick:273 > Hands.dig:192
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   10 Hud.render:44 > Hud.render:44
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   10 Hud.render:36 > Hud.render:36
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   8 MineTask.tick:224 > OreMap.enqueue:69
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   7 MineTask.tick:273 > Hands.swing:209
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 Look.apply:74 > Look.staresAtEnderman:92
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 McGrid.at:89 > McGrid.chunk:80
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 Hud.render:43 > Hud.render:43
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   4 Look.apply:74 > Look.staresAtEnderman:93
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   4 MineTask.tick:241 > Config.chests:189
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   4 MineTask.tick:273 > core.P.equals:4
+[12:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   4 MineTask.tick:273 > Hands.clip:69
+[12:35:25] [Render thread/INFO] (노가다 봇) 철 채굴 정지: 다음 (15/200)
+[12:35:25] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 철 채굴 정지: 다음 (15/200)
+[12:35:28] [Render thread/INFO] (노가다 봇) 다이아 200개 시작할게요
+[12:35:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 다이아 200개 시작할게요
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 성능 다이아: 평균 0.17ms, 95% 0.3, 99% 1.0, 최대 8.0, 10ms 넘음 0, 25ms 넘음 0 / 2400틱 | (28.4 27.0 -4.3) 피 20 배고픔 20 다이아 채굴 0/200 | 다이아 쪽으로 파는 중 (18칸, 근처에 10265개)
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   36 Survival.tick:119 > Survival.scan:182
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   27 MineTask.tick:224 > OreMap.scan:95
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   12 Hud.render:44 > Hud.render:44
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   12 Hud.render:36 > Hud.render:36
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   11 Hud.render:29 > MineTask.status:164
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   9 MineTask.tick:273 > Hands.dig:192
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   7 MineTask.tick:221 > core.P.equals:4
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 Look.apply:74 > Look.staresAtEnderman:93
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 Hud.render:27 > Ore.icon:69
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 MineTask.tick:230 > Ore.is:60
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 Hud.render:43 > Hud.render:43
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 Hud.render:57 > Hud.render:57
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   6 MineTask.tick:273 > Hands.swing:209
+[12:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST]   5 MineTask.tick:273 > Inv.usable:48
+[12:38:00] [Render thread/INFO] (노가다 봇) 다이아 채굴 정지: 다음 (0/200)
+[12:38:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 다이아 채굴 정지: 다음 (0/200)
+[12:38:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
