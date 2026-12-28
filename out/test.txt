@@ -1,0 +1,107 @@
+[11:09:52] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[11:09:52] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[11:09:53] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[11:09:54] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (12, -60, 7)
+[11:09:54] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (12, -60, 7)
+[11:09:55] [Render thread/INFO] (노가다 봇) 흙 12개 시작할게요
+[11:09:55] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 흙 12개 시작할게요
+[11:09:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (12.5 -60.0 7.5) 피 20 배고픔 20 흙 0/12 | 캐는 중
+[11:10:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (12.5 -60.0 7.5) 피 20 배고픔 20 흙 0/12 | 캐는 중
+[11:10:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 290 (12.5 -60.0 7.5) 피 20 배고픔 20 흙 0/12 | 줍는 중
+[11:10:13] [Render thread/INFO] (노가다 봇) 흙 끝! 12개 (18초 걸림, 블록 12개 캠)
+[11:10:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 흙 끝! 12개 (18초 걸림, 블록 12개 캠)
+[11:10:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (10.5 -61.0 6.0) 피 20 배고픔 20 상자에 넣기 0/0 | 상자로 가는 중
+[11:10:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 375 (11.5 -60.0 6.6) 피 20 배고픔 20 상자에 넣기 0/0 | 상자에 넣는 중
+[11:10:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 390 (11.5 -60.0 6.6) 피 20 배고픔 20 정지 | 
+[11:10:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 채팅창 켠 채로 : 상자에 흙 12, 390틱, (11.5 -60.0 6.6) 피 20 배고픔 20 정지 | 
+[11:10:16] [Render thread/INFO] (노가다 봇) 흙 12개 시작할게요
+[11:10:16] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 흙 12개 시작할게요
+[11:10:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (11.5 -60.0 6.6) 피 20 배고픔 20 흙 0/12 | 캐는 중
+[11:10:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (11.5 -60.0 6.6) 피 20 배고픔 20 흙 0/12 | 캐는 중
+[11:10:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 280 (11.5 -60.0 6.6) 피 20 배고픔 20 흙 0/12 | 줍는 중
+[11:10:34] [Render thread/INFO] (노가다 봇) 흙 끝! 12개 (18초 걸림, 블록 12개 캠)
+[11:10:34] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 흙 끝! 12개 (18초 걸림, 블록 12개 캠)
+[11:10:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 365 (12.1 -61.0 3.4) 피 20 배고픔 20 상자에 넣기 0/0 | 상자로 가는 중
+[11:10:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 385 (12.4 -60.0 4.5) 피 20 배고픔 20 상자에 넣기 0/0 | 상자에 넣는 중
+[11:10:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (12.5 -60.0 4.6) 피 20 배고픔 20 상자에 넣기 0/0 | 상자에 넣는 중
+[11:10:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 405 (12.5 -60.0 4.6) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (3칸 남음)
+[11:10:37] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[11:10:37] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[11:10:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 415 (12.5 -60.0 6.4) 피 20 배고픔 20 정지 | 
+[11:10:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 인벤 켠 채로 : 상자에 흙 24, 415틱, (12.5 -60.0 6.4) 피 20 배고픔 20 정지 | 
+[11:10:45] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[11:10:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 평지 말 피 53.0/53.0
+[11:10:48] [Render thread/INFO] (노가다 봇) 0, 70 로 갈게요
+[11:10:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 70 로 갈게요
+[11:10:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (0.0 -59.2 36.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (34칸 남음)
+[11:10:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (0.0 -59.2 66.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (4칸 남음)
+[11:10:54] [Render thread/INFO] (노가다 봇) 도착했어요 (0, -60, 66)
+[11:10:54] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (0, -60, 66)
+[11:10:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 평지 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 123틱, (0.0 -59.2 66.8) 피 20 배고픔 20 정지 | 
+[11:10:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 언덕 용암 절벽 말 피 53.0/53.0
+[11:10:54] [Render thread/INFO] (노가다 봇) 0, 124 로 갈게요
+[11:10:54] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 124 로 갈게요
+[11:10:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-0.8 -52.2 92.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (32칸 남음)
+[11:11:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (-0.2 -51.2 107.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (17칸 남음)
+[11:11:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (9.0 -51.2 118.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (11칸 남음)
+[11:11:05] [Render thread/INFO] (노가다 봇) 도착했어요 (3, -52, 124)
+[11:11:05] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (3, -52, 124)
+[11:11:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 언덕 용암 절벽 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 216틱, (3.2 -51.2 124.1) 피 20 배고픔 20 정지 | 
+[11:11:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 낮은 문은 피하기 말 피 53.0/53.0
+[11:11:07] [Render thread/INFO] (노가다 봇) 0, 160 로 갈게요
+[11:11:07] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 160 로 갈게요
+[11:11:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (15.1 -59.2 139.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (26칸 남음)
+[11:11:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (2.3 -59.2 155.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (5칸 남음)
+[11:11:14] [Render thread/INFO] (노가다 봇) 도착했어요 (1, -60, 157)
+[11:11:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (1, -60, 157)
+[11:11:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 낮은 문은 피하기 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 129틱, (2.0 -59.2 158.0) 피 20 배고픔 20 정지 | 
+[11:11:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 얕은 물 말 피 53.0/53.0
+[11:11:14] [Render thread/INFO] (노가다 봇) 0, 185 로 갈게요
+[11:11:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 185 로 갈게요
+[11:11:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (0.0 -59.7 174.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (11칸 남음)
+[11:11:19] [Render thread/INFO] (노가다 봇) 도착했어요 (0, -60, 181)
+[11:11:19] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (0, -60, 181)
+[11:11:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 얕은 물 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 99틱, (0.0 -59.2 181.8) 피 20 배고픔 20 정지 | 
+[11:11:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 뜨는지 true
+[11:11:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 깊은 강 말 피 53.0/53.0
+[11:11:19] [Render thread/INFO] (노가다 봇) 0, 215 로 갈게요
+[11:11:19] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 215 로 갈게요
+[11:11:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (0.0 -59.8 199.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (16칸 남음)
+[11:11:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (0.0 -59.2 209.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (6칸 남음)
+[11:11:26] [Render thread/INFO] (노가다 봇) 도착했어요 (0, -60, 211)
+[11:11:26] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (0, -60, 211)
+[11:11:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 깊은 강 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 132틱, (0.0 -59.2 211.9) 피 20 배고픔 20 정지 | 
+[11:11:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 두 칸 점프 말 피 53.0/53.0
+[11:11:26] [Render thread/INFO] (노가다 봇) 0, 227 로 갈게요
+[11:11:26] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 227 로 갈게요
+[11:11:28] [Render thread/INFO] (노가다 봇) 도착했어요 (0, -58, 223)
+[11:11:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (0, -58, 223)
+[11:11:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 두 칸 점프 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 51틱, (0.0 -57.2 223.7) 피 20 배고픔 20 정지 | 
+[11:11:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 벽 위에 올라감 : (0.0 -57.2 223.7) 피 20 배고픔 20 정지 | 
+[11:11:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 몬스터 사이로 말 피 53.0/53.0
+[11:11:29] [Render thread/INFO] (노가다 봇) 0, 290 로 갈게요
+[11:11:29] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 290 로 갈게요
+[11:11:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-2.1 -57.8 232.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (59칸 남음)
+[11:11:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (-11.6 -57.2 222.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (69칸 남음)
+[11:11:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (-22.8 -57.2 223.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (71칸 남음)
+[11:11:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (-31.0 -59.2 236.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (64칸 남음)
+[11:11:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (-15.7 -59.2 257.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (37칸 남음)
+[11:11:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (0.0 -59.2 276.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (14칸 남음)
+[11:11:48] [Render thread/INFO] (노가다 봇) 도착했어요 (-1, -60, 286)
+[11:11:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (-1, -60, 286)
+[11:11:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 몬스터 사이로 : 남은 거리 4, 타고 있음=true, 말 피 53.0/53.0, 387틱, (-0.0 -59.2 286.5) 피 20 배고픔 20 정지 | 
+[11:11:48] [Render thread/INFO] (노가다 봇) 뭘 타고 있을 때는 집이나 좌표로 가는 것만 돼요. 내려서 다시 눌러 주세요
+[11:11:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 뭘 타고 있을 때는 집이나 좌표로 가는 것만 돼요. 내려서 다시 눌러 주세요
+[11:11:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 타고 벌목은 안 됨 : (-0.0 -59.2 286.6) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 채팅창 켠 채로 : 상자에 흙 12, 390틱, (11.5 -60.0 6.6) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 인벤 켠 채로 : 상자에 흙 24, 415틱, (12.5 -60.0 6.4) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 평지 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 123틱, (0.0 -59.2 66.8) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 언덕 용암 절벽 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 216틱, (3.2 -51.2 124.1) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 낮은 문은 피하기 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 129틱, (2.0 -59.2 158.0) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 얕은 물 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 99틱, (0.0 -59.2 181.8) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 깊은 강 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 132틱, (0.0 -59.2 211.9) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 두 칸 점프 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 51틱, (0.0 -57.2 223.7) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 벽 위에 올라감 : (0.0 -57.2 223.7) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 몬스터 사이로 : 남은 거리 4, 타고 있음=true, 말 피 53.0/53.0, 387틱, (-0.0 -59.2 286.5) 피 20 배고픔 20 정지 | 
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 타고 벌목은 안 됨 : (-0.0 -59.2 286.6) 피 20 배고픔 20 정지 | 
