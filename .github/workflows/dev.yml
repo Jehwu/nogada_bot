@@ -42,7 +42,7 @@ jobs:
       matrix:
         include:
           - { name: natural, test: natural, seed: 777 }
-          - { name: iron, test: iron }
+          - { name: natural2, test: natural, seed: nogada }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }
