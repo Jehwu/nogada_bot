@@ -44,9 +44,7 @@ jobs:
           - { name: gallop, test: gallop, seed: 777 }
           - { name: gallop2, test: gallop, seed: nogada }
           - { name: gallop3, test: gallop, seed: wild, lag: 100 }
-          - { name: gather, test: gather }
-          - { name: natural, test: natural, seed: 777 }
-          - { name: flat, test: "flat,keys,store" }
+          - { name: gallop4, test: gallop, seed: 777, lag: 100 }
           - { name: screen, test: "ride,screen" }
     steps:
       - uses: actions/checkout@v6

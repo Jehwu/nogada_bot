@@ -848,6 +848,9 @@ public class BotTest implements FabricClientGameTest {
 			for (int i = 0; i < 2; i++) {
 				boolean chat = i == 0;
 				kit();
+				// 핫바가 차 있어야 캔 흙이 인벤으로 감
+				for (int k = 0; k < 3; k++) server("give @a stone_hoe");
+				context.waitTicks(5);
 				say("bot dirt 12");
 				context.setScreen(() -> chat ? new net.minecraft.client.gui.screens.ChatScreen("", false)
 						: new net.minecraft.client.gui.screens.inventory.InventoryScreen(net.minecraft.client.Minecraft.getInstance().player));
@@ -1584,6 +1587,8 @@ public class BotTest implements FabricClientGameTest {
 		try {
 			lag();
 			int[] at = context.computeOnClient(mc -> new int[] {mc.player.blockPosition().getX(), mc.player.blockPosition().getY(), mc.player.blockPosition().getZ()});
+			// 말이 벽에 끼어서 태어나지 않게
+			at("fill ~-1 ~ ~-1 ~1 ~3 ~1 air");
 			mount(at[0] + .5, at[1], at[2] + .5);
 			for (int[] a : new int[][] {{160, 40}, {60, 220}, {-140, 160}, {-200, -80}, {20, -220}, {0, 0}}) {
 				if (!context.computeOnClient(mc -> mc.player.isPassenger())) {

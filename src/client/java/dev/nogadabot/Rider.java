@@ -37,6 +37,8 @@ final class Rider {
 	private RideSearch detour;
 	private int clock;
 	private int still;
+	/** 같은 점을 향해 간 틱. 벽 모서리에서 왔다 갔다만 하는 걸 알아챔 */
+	private int same;
 	/** 뛰려고 힘을 모은 틱. 0이면 안 뛰는 중 */
 	private int charge;
 	private int air;
@@ -165,6 +167,7 @@ final class Rider {
 		index = Math.min(1, path.size() - 1);
 		progress = 0;
 		still = 0;
+		same = 0;
 		state = Walker.State.WALK;
 	}
 
@@ -193,6 +196,7 @@ final class Rider {
 		int last = path.size() - 1;
 		while (index < last && passed(index)) {
 			index++;
+			same = 0;
 			air = 0;
 			charge = 0;
 		}
@@ -222,7 +226,8 @@ final class Rider {
 		if (jumping(to)) return;
 		dodge();
 
-		int aim = index < last && d < 1.2 ? index + 1 : index;
+		// 곧은 길에서만 다음 점을 미리 봄. 꺾이는 데서 미리 돌면 벽 모서리에 걸림
+		int aim = index < last && d < 1.2 && straight(index) ? index + 1 : index;
 		P at = path.get(aim);
 		float off = bot.look.walkTo(at.x(), at.z());
 		double speed = Math.hypot(mount.getX() - lastX, mount.getZ() - lastZ);
@@ -230,11 +235,20 @@ final class Rider {
 			bot.input.forward = true;
 			still = speed < 0.03 ? still + 1 : 0;
 		}
-		if (still > 25) {
+		if (still > 25 || ++same > 100) {
 			still = 0;
+			same = 0;
 			bad.add(to);
 			retry();
 		}
+	}
+
+	private boolean straight(int i) {
+		if (i == 0) return true;
+		P a = path.get(i - 1);
+		P b = path.get(i);
+		P c = path.get(i + 1);
+		return c.x() - b.x() == b.x() - a.x() && c.z() - b.z() == b.z() - a.z();
 	}
 
 	/** 두 칸 넘게 높은 곳: 벽 앞에서 힘을 끝까지 모았다가 뛰어오름. 하는 중이면 true */
