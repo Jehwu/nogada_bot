@@ -1484,7 +1484,7 @@ public class BotTest implements FabricClientGameTest {
 				for (int i = 0; i < 9; i++) if (!mc.player.getInventory().getItem(i).isEmpty()) b.append(mc.player.getInventory().getItem(i)).append(' ');
 				return b.toString();
 			});
-			check("인벤 전부 넣기", left.isEmpty() && kept.split(" minecraft:").length == bar.length, "인벤 남은 것 [" + left + "], 핫바 [" + kept + "], " + t + "틱, " + state());
+			check("인벤 전부 넣기", left.isEmpty() && kept.split("minecraft:").length == bar.length + 1, "인벤 남은 것 [" + left + "], 핫바 [" + kept + "], " + t + "틱, " + state());
 		} finally {
 			world.close();
 		}
@@ -1501,7 +1501,7 @@ public class BotTest implements FabricClientGameTest {
 		server("kill @e[tag=mine]");
 		server("tp @a " + x + " " + y + " " + z + " 0 0");
 		context.waitTicks(10);
-		server("summon horse " + x + " " + y + " " + z + " {Tags:[\"mine\"],Tame:1b,equipment:{saddle:{id:\"minecraft:saddle\",count:1}},attributes:[{id:\"minecraft:movement_speed\",base:0.28}]}");
+		server("summon horse " + x + " " + y + " " + z + " {Tags:[\"mine\"],Tame:1b,equipment:{saddle:{id:\"minecraft:saddle\",count:1}},attributes:[{id:\"minecraft:movement_speed\",base:0.28},{id:\"minecraft:jump_strength\",base:0.7}]}");
 		context.waitTicks(5);
 		server("execute as @a run ride @s mount @e[tag=mine,limit=1]");
 		context.waitTicks(20);
@@ -1539,7 +1539,11 @@ public class BotTest implements FabricClientGameTest {
 			server("fill -20 -61 170 20 -61 175 water");
 			ride("말 얕은 물", 0, 185, 800, true);
 			server("fill -20 -63 195 20 -61 203 water");
-			ride("말 깊은 강 (돌아가기)", 0, 215, 1200, true);
+			server("fill -200 -63 195 200 -61 203 water");
+			log("뜨는지 " + context.computeOnClient(mc -> net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.wrapAsHolder(mc.player.getVehicle().getType()).is(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ENTITY_TYPE, net.minecraft.resources.Identifier.withDefaultNamespace("can_float_while_ridden")))));
+			ride("말 깊은 강", 0, 215, 1200, true);
+			server("fill -200 -60 220 200 -59 230 stone");
+			ride("말 두 칸 점프", 0, 225, 1200, true);
 			// 몬스터
 			server("time set 18000");
 			server("difficulty normal");
@@ -1569,7 +1573,7 @@ public class BotTest implements FabricClientGameTest {
 					int[] n = context.computeOnClient(mc -> new int[] {mc.player.blockPosition().getX(), mc.player.blockPosition().getY(), mc.player.blockPosition().getZ()});
 					mount(n[0] + .5, n[1], n[2] + .5);
 				}
-				ride("말 좌표 " + a[0] + " " + a[1], a[0], a[1], 4000, false);
+				ride("말 좌표 " + a[0] + " " + a[1], a[0], a[1], 4000, true);
 			}
 		} finally {
 			close();

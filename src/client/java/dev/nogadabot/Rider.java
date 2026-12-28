@@ -10,14 +10,20 @@ import dev.nogadabot.core.PathSearch;
 import dev.nogadabot.core.RideSearch;
 
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 
 /** 말을 몰아서 이동. 굽은 곳과 낭떠러지 옆에서는 천천히, 말이 다치면 멈춤 */
 final class Rider {
 	private static final Set<String> HORSES = Set.of("horse", "donkey", "mule", "skeleton_horse", "zombie_horse", "camel", "camel_husk");
-	private static final int MAX_NODES = 40000;
-	private static final int BUDGET = 600;
+	private static final TagKey<EntityType<?>> FLOATS = TagKey.create(Registries.ENTITY_TYPE, Identifier.withDefaultNamespace("can_float_while_ridden"));
+	private static final int MAX_NODES = 60000;
+	private static final int BUDGET = 1000;
 
 	private final Bot bot;
 	private final LivingEntity mount;
@@ -31,6 +37,10 @@ final class Rider {
 	private RideSearch detour;
 	private int clock;
 	private int still;
+	/** 뛰려고 힘을 모은 틱. 0이면 안 뛰는 중 */
+	private int charge;
+	private int air;
+	private RideSearch.Mount able;
 	private int retries;
 	private int progress;
 	private int partials;
@@ -69,12 +79,19 @@ final class Rider {
 
 	void go(Goal goal) {
 		this.goal = goal;
+		able = able();
 		startSearch();
 	}
 
-	/** 말 발밑에서 탄 사람 머리까지 */
-	private int height() {
-		return Math.max(3, (int) Math.ceil(bot.player().getEyeY() - mount.getY() + 0.2));
+	private RideSearch.Mount able() {
+		// 말 발밑에서 탄 사람 머리까지
+		int height = Math.max(3, (int) Math.ceil(bot.player().getEyeY() - mount.getY() + 0.2));
+		boolean camel = BuiltInRegistries.ENTITY_TYPE.getKey(mount.getType()).getPath().startsWith("camel");
+		// 끝까지 힘을 모아 뛰었을 때 높이. 낙타는 위로 안 뜀
+		double high = 0;
+		for (double v = mount.getAttributeValue(Attributes.JUMP_STRENGTH); v > 0; v = (v - 0.08) * 0.98) high += v;
+		boolean swims = BuiltInRegistries.ENTITY_TYPE.wrapAsHolder(mount.getType()).is(FLOATS);
+		return new RideSearch.Mount(height, camel ? 1 : Math.clamp((int) (high - 0.2), 1, 3), swims);
 	}
 
 	private PathSearch.Cost cost() {
@@ -84,7 +101,7 @@ final class Rider {
 	}
 
 	private RideSearch searchFrom(P start) {
-		return new RideSearch(bot.grid, start, goal, height(), MAX_NODES, cost());
+		return new RideSearch(bot.grid, start, goal, able, MAX_NODES, cost());
 	}
 
 	private void startSearch() {
@@ -103,7 +120,7 @@ final class Rider {
 		for (int dx = -1; dx <= 1; dx++) {
 			for (int dz = -1; dz <= 1; dz++) {
 				for (int dy = 1; dy >= -2; dy--) {
-					if (RideSearch.spot(bot.grid, x + dx, y + dy, z + dz, height()) < 0) continue;
+					if (RideSearch.spot(bot.grid, x + dx, y + dy, z + dz, able) < 0) continue;
 					double d = Math.hypot(x + dx - mount.getX(), z + dz - mount.getZ()) + Math.abs(y + dy - mount.getY());
 					if (d < bestD) {
 						bestD = d;
@@ -174,7 +191,11 @@ final class Rider {
 
 	private void riding() {
 		int last = path.size() - 1;
-		while (index < last && passed(index)) index++;
+		while (index < last && passed(index)) {
+			index++;
+			air = 0;
+			charge = 0;
+		}
 		if (index > progress + 8) {
 			progress = index;
 			retries = 0;
@@ -193,11 +214,12 @@ final class Rider {
 		// 바로 앞이 바뀌었으면 (누가 막았거나 용암이 흘러옴) 다시
 		for (int i = index; i <= Math.min(last, index + 3); i++) {
 			P c = path.get(i);
-			if (RideSearch.spot(bot.grid, c.x(), c.y(), c.z(), height()) < 0) {
+			if (RideSearch.spot(bot.grid, c.x(), c.y(), c.z(), able) < 0) {
 				if (i > 0) retry();
 				return;
 			}
 		}
+		if (jumping(to)) return;
 		dodge();
 
 		int aim = index < last && d < 1.2 ? index + 1 : index;
@@ -215,6 +237,47 @@ final class Rider {
 		}
 	}
 
+	/** 두 칸 넘게 높은 곳: 벽 앞에서 힘을 끝까지 모았다가 뛰어오름. 하는 중이면 true */
+	private boolean jumping(P to) {
+		P from = path.get(Math.max(0, index - 1));
+		if (to.y() - from.y() < 2) {
+			charge = 0;
+			return false;
+		}
+		float off = bot.look.walkTo(to.x() + (to.x() - from.x()), to.z() + (to.z() - from.z()));
+		if (air > 0) {
+			// 뛰어오르는 동안 앞으로
+			air--;
+			bot.input.forward = true;
+			if (air == 0) {
+				bad.add(to);
+				retry();
+			}
+			return true;
+		}
+		double d = Math.hypot(from.x() - mount.getX(), from.z() - mount.getZ());
+		if (charge == 0 && d > 0.5) {
+			// 벽 앞 가운데로
+			if (bot.look.walkTo(from.x(), from.z()) < 50 && Math.hypot(mount.getX() - lastX, mount.getZ() - lastZ) < 0.12) bot.input.forward = true;
+			if (++still > 60) {
+				still = 0;
+				bad.add(to);
+				retry();
+			}
+			return true;
+		}
+		still = 0;
+		if (off > 8) return true;
+		if (++charge <= 11) {
+			bot.input.jump = true;
+		} else {
+			charge = 0;
+			air = 40;
+			bot.input.forward = true;
+		}
+		return true;
+	}
+
 	/** 앞이 곧고 안전한 만큼만 빠르게 */
 	private double limit(int aim) {
 		int last = path.size() - 1;
@@ -229,7 +292,7 @@ final class Rider {
 		double v = 0.16 + 0.07 * run;
 		for (int i = Math.max(0, aim - 1); i <= Math.min(last, aim + 4); i++) {
 			P c = path.get(i);
-			if (RideSearch.spot(bot.grid, c.x(), c.y(), c.z(), height()) >= 1.5) v = Math.min(v, 0.2);
+			if (RideSearch.spot(bot.grid, c.x(), c.y(), c.z(), able) >= 1.5) v = Math.min(v, 0.2);
 		}
 		return v;
 	}
