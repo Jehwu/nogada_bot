@@ -36,6 +36,9 @@ public final class Bot {
 	private int ticks;
 	private int broken;
 	private int placed;
+	/** 다 했는데 아직 공중이라 땅에 닿기를 기다리는 중이면 끝낼 때 할 말 */
+	private String landing;
+	private int landingTicks;
 
 	private Bot() {}
 
@@ -194,6 +197,11 @@ public final class Bot {
 
 	/** 목표를 채움: 다음 예약을 하거나 집으로 */
 	void complete(String message) {
+		// 떨어지는 중에 끝내면 상자와 집으로 갈 길을 못 찾음
+		if (!player().onGround() && !player().isInWater() && landingTicks < 40) {
+			landing = message;
+			return;
+		}
 		say(message + " (" + summary() + ")");
 		ding(true);
 		Jobs.forget();
@@ -248,6 +256,8 @@ public final class Bot {
 	private void halt() {
 		if (task != null) task.closed();
 		task = null;
+		landing = null;
+		landingTicks = 0;
 		job = null;
 		surviving = false;
 		input.clear();
@@ -312,7 +322,12 @@ public final class Bot {
 		surviving = survival.tick();
 		if (active() && !surviving) {
 			if (was) task.resume();
-			task.tick();
+			if (landing != null) {
+				landingTicks++;
+				complete(landing);
+			} else {
+				task.tick();
+			}
 		}
 		if (!active()) return;
 

@@ -6,7 +6,7 @@
 ## 설치
 
 1. Fabric Loader (26.4.1용)
-2. `mods` 폴더에 Fabric API (26.4.1용)와 `nogada-bot-1.5.2.jar`
+2. `mods` 폴더에 Fabric API (26.4.1용)와 `nogada-bot-1.5.3.jar`
 3. 설정 버튼을 쓰려면 Mod Menu도 (없으면 메뉴의 `설정`이나 `/bot config`)
 
 ## 쓰는 법
