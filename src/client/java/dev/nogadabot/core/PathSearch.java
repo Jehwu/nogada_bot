@@ -276,6 +276,11 @@ public final class PathSearch {
 			int under = g.at(nx, y - 1, nz);
 			if (!g.open(nx, y, nz) || !g.open(nx, y + 1, nz) || support(nx, y, nz) || (under & Grid.REPLACE) == 0) continue;
 			link(n, nx, y, nz, 1 + PLACE + ((under & Grid.LAVA) != 0 ? 10 : 0), 1);
+			// 절벽 벽에 발판을 붙이고 한 칸 내려가기
+			int step = g.at(nx, y - 2, nz);
+			if (g.open(nx, y - 1, nz) && !support(nx, y - 1, nz) && (step & Grid.REPLACE) != 0 && (step & (Grid.LAVA | Grid.WATER)) == 0 && attachable(g, nx, y - 2, nz)) {
+				link(n, nx, y - 1, nz, 1.4 + PLACE, 1);
+			}
 		}
 		// 발밑이 꽉 찬 블록이거나 방금 놓은 블록일 때만 쌓을 수 있음
 		int floor = g.at(x, y - 1, z);

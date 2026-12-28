@@ -1362,6 +1362,17 @@ public class BotTest implements FabricClientGameTest {
 			server("fill 52 -56 52 60 -54 60 air");
 			server("tp @a 56.5 -57 56.5 0 0");
 			go("높은 둑", 56, 70, 2000);
+			// 절벽 내려오기: 집이 바로 아래
+			server("fill 70 -60 70 80 -48 80 stone");
+			server("tp @a 75.5 -60 66.5 0 0");
+			context.waitTicks(20);
+			say("bot home");
+			server("tp @a 75.5 -47 75.5 0 0");
+			context.waitTicks(20);
+			say("bot home go");
+			int down = run(2000, 100);
+			check("절벽 내려오기", context.computeOnClient(mc -> mc.player.getY() < -59 && mc.player.getHealth() > 14), down + "틱, 놓은 조약돌 " + (64 - count("cobblestone")) + ", " + state());
+			context.takeScreenshot("build_down");
 			// 블록이 없으면 이유를 말함
 			server("clear @a cobblestone");
 			server("tp @a 35.5 -60 35.5 0 0");
@@ -1380,7 +1391,57 @@ public class BotTest implements FabricClientGameTest {
 		try {
 			server("gamerule spawn_mobs false");
 			server("give @a cobblestone 32");
-			for (int[] a : new int[][] {{160, 40}, {60, 220}, {-140, 160}, {-200, -80}, {20, -220}, {220, -200}, {0, 0}}) go("좌표 " + a[0] + " " + a[1], a[0], a[1], 4000);
+			// 동굴 속에서 땅 위로
+			int made = 0;
+			for (int i = 0; i < 40 && made < 6; i++) {
+				int cx = (i * 97) % 400 - 200;
+				int cz = (i * 61) % 400 - 200;
+				server("effect give @a resistance 60 4 true");
+				server("tp @a " + cx + " 200 " + cz);
+				context.waitTicks(60);
+				int[] f = world.getServer().computeOnServer(s -> {
+					var l = s.overworld();
+					for (int y = -20 + (cx & 31); y < 45; y++) {
+						for (int dx = 0; dx < 12; dx++) for (int dz = 0; dz < 12; dz++) {
+							var b = new net.minecraft.core.BlockPos(cx + dx, y, cz + dz);
+							if (l.getBlockState(b).isAir() && l.getBlockState(b.above()).isAir() && l.getBlockState(b.below()).isCollisionShapeFullBlock(l, b.below()) && !l.canSeeSky(b)) return new int[] {b.getX(), b.getY(), b.getZ()};
+						}
+					}
+					return null;
+				});
+				if (f == null) continue;
+				made++;
+				int top = world.getServer().computeOnServer(s -> s.overworld().getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, f[0] + 40, f[2]));
+				server("tp @a " + (f[0] + 40.5) + " " + top + " " + (f[2] + 0.5));
+				context.waitTicks(20);
+				say("bot home");
+				server("tp @a " + (f[0] + 0.5) + " " + f[1] + " " + (f[2] + 0.5));
+				context.waitTicks(30);
+				say("bot home go");
+				int t = run(4000, 200);
+				boolean ok = context.computeOnClient(mc -> mc.player.getHealth() > 0 && Math.abs(mc.player.getY() - top) < 4 && Math.abs(mc.player.getX() - f[0] - 40.5) < 4);
+				check("동굴 " + made + " (y " + f[1] + " → " + top + ")", ok, "놓은 조약돌 " + (64 - count("cobblestone")) + ", " + t + "틱, " + state());
+				context.takeScreenshot("cave_" + made);
+				server("clear @a cobblestone");
+				server("give @a cobblestone 64");
+				server("effect give @a instant_health 1 5");
+				server("effect give @a saturation 1 10");
+			}
+			// 험한 산
+			for (String biome : new String[] {"jagged_peaks", "stony_peaks", "windswept_hills", "wooded_badlands"}) {
+				var at = world.getServer().computeOnServer(s -> {
+					var key = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BIOME, net.minecraft.resources.Identifier.withDefaultNamespace(biome));
+					var r = s.overworld().findClosestBiome3d(b -> b.is(key), new net.minecraft.core.BlockPos(0, 90, 0), 6400, 32, 64);
+					return r == null ? null : r.getFirst();
+				});
+				if (at == null) continue;
+				server("effect give @a resistance 60 4 true");
+				server("tp @a " + at.getX() + " 250 " + at.getZ());
+				context.waitTicks(200);
+				server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
+				context.waitTicks(30);
+				go("산 " + biome, at.getX() + 90, at.getZ() + 60, 4000);
+			}
 		} finally {
 			close();
 		}

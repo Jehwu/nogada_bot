@@ -262,7 +262,7 @@ final class Walker {
 		// 놓은 블록을 서버가 받아 줄 때까지 잠깐 기다림
 		if (placeWait > 0) {
 			placeWait--;
-			bot.input.sneak = to.y() == from.y();
+			bot.input.sneak = to.y() <= from.y();
 			return;
 		}
 		if (index > bestIndex) {
@@ -377,7 +377,8 @@ final class Walker {
 		boolean ready = bot.inv.hold(slot);
 		P under = to.add(0, -1, 0);
 		if (to.x() == from.x() && to.z() == from.z()) pillar(from, under, ready);
-		else if (to.y() == from.y()) bridge(from, to, under, ready);
+		else if (to.y() == from.y()) bridge(from, to, ready);
+		else if (to.y() < from.y()) down(from, to, under, ready);
 		else step(from, under, ready);
 		if (!bot.grid.state(under).canBeReplaced()) {
 			// 방금 놓음
@@ -386,7 +387,7 @@ final class Walker {
 			bot.countPlaced();
 			placeTicks = 0;
 			still = 0;
-			if (to.y() == from.y() || p.isInWater()) placeWait = 2 + bot.delay();
+			if (to.y() <= from.y() || p.isInWater()) placeWait = 2 + bot.delay();
 		}
 	}
 
@@ -405,20 +406,29 @@ final class Walker {
 		else if (p.getY() > from.y() + 1.01) bot.hands.press(under.add(0, -1, 0), new Vec3(ox, under.y(), oz), Direction.UP);
 	}
 
-	/** 끝에 웅크리고 몸을 내민 다음, 딛고 있는 블록 옆면에 붙여 놓기 */
-	private void bridge(P from, P to, P under, boolean ready) {
+	/** 끝에 웅크리고 몸을 내밀기. 다 내밀었으면 true */
+	private boolean lean(P from, P to) {
 		LocalPlayer p = bot.player();
+		bot.input.sneak = true;
+		double out = (p.getX() - from.x() - 0.5) * (to.x() - from.x()) + (p.getZ() - from.z() - 0.5) * (to.z() - from.z());
+		if (out >= 0.58) return true;
+		if (bot.look.walkTo(to.x() + 0.5, to.z() + 0.5) < 40) bot.input.forward = true;
+		return false;
+	}
+
+	/** 딛고 있는 블록 옆면에 붙여 놓기 */
+	private void bridge(P from, P to, boolean ready) {
+		if (!lean(from, to)) return;
 		int dx = to.x() - from.x();
 		int dz = to.z() - from.z();
-		bot.input.sneak = true;
-		double out = (p.getX() - from.x() - 0.5) * dx + (p.getZ() - from.z() - 0.5) * dz;
-		if (out < 0.58) {
-			if (bot.look.walkTo(to.x() + 0.5, to.z() + 0.5) < 40) bot.input.forward = true;
-			return;
-		}
 		Vec3 face = new Vec3(from.x() + 0.5 + dx * 0.5, from.y() - 0.5, from.z() + 0.5 + dz * 0.5);
-		if (!bot.look.at(face) || !ready || !p.isShiftKeyDown()) return;
+		if (!bot.look.at(face) || !ready || !bot.player().isShiftKeyDown()) return;
 		bot.hands.press(from.add(0, -1, 0), face, dx > 0 ? Direction.EAST : dx < 0 ? Direction.WEST : dz > 0 ? Direction.SOUTH : Direction.NORTH);
+	}
+
+	/** 한 칸 아래에 발판을 붙여 놓기 */
+	private void down(P from, P to, P under, boolean ready) {
+		if (lean(from, to)) attach(under, ready);
 	}
 
 	/** 물에 떠서 옆에 발판 놓기 */
@@ -429,11 +439,16 @@ final class Walker {
 			if (bot.look.walkTo(2 * from.x() - under.x() + 0.5, 2 * from.z() - under.z() + 0.5) < 40) bot.input.forward = true;
 			return;
 		}
+		attach(under, ready);
+	}
+
+	/** 그 칸 옆이나 아래에 있는 블록에 붙여 놓기 */
+	private void attach(P at, boolean ready) {
 		for (Direction d : Direction.values()) {
-			P n = under.add(d.getStepX(), d.getStepY(), d.getStepZ());
+			P n = at.add(d.getStepX(), d.getStepY(), d.getStepZ());
 			if (d == Direction.UP || !PathSearch.holds(grid.at(n))) continue;
-			Vec3 face = new Vec3(under.x() + 0.5 + d.getStepX() * 0.499, under.y() + 0.5 + d.getStepY() * 0.499, under.z() + 0.5 + d.getStepZ() * 0.499);
-			if (face.distanceTo(p.getEyePosition()) > bot.hands.reach() || !bot.hands.clear(face)) continue;
+			Vec3 face = new Vec3(at.x() + 0.5 + d.getStepX() * 0.499, at.y() + 0.5 + d.getStepY() * 0.499, at.z() + 0.5 + d.getStepZ() * 0.499);
+			if (face.distanceTo(bot.player().getEyePosition()) > bot.hands.reach() || !bot.hands.clear(face)) continue;
 			if (ready) bot.hands.click(n, face, d.getOpposite());
 			else bot.look.at(face);
 			return;
