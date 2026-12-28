@@ -16,7 +16,9 @@ import net.minecraft.world.level.block.state.BlockState;
 final class Inv {
 	/** 이만큼 남으면 부서지기 전에 안 씀 */
 	static final int TOOL_MARGIN = 10;
-	private static final int SLOTS = 36;
+	static final int SLOTS = 36;
+	/** 0부터 이 앞까지가 핫바 */
+	static final int HOTBAR = 9;
 
 	private final Bot bot;
 	private int clickDelay;

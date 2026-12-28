@@ -11,20 +11,18 @@ import java.util.function.Predicate;
 import dev.nogadabot.core.P;
 
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 
-/** 보관 상자까지 가서 캔 것들을 넣음. 원래 갖고 있던 물건과 도구, 음식은 그대로 둠. 상자가 여러 개면 종류에 맞는 상자부터 */
+/** 보관 상자까지 가서 핫바를 뺀 인벤을 전부 넣음. 상자가 여러 개면 종류에 맞는 상자부터 */
 final class ChestRun {
 	enum Result { WORKING, DONE, FAIL }
 
 	private enum Step { OPEN, MOVE, TAKE, CLOSE }
 
 	private final Bot bot;
-	private final Predicate<ItemStack> target;
 	/** 이 작업에 필요한 도구 (상자에서 챙길 것) */
 	private final Predicate<ItemStack> tool;
 	private final List<P> chests = new ArrayList<>();
@@ -33,23 +31,21 @@ final class ChestRun {
 	/** 다녀온 상자와 그때까지 꽉 찬 상자 수. 그 뒤로 꽉 찬 상자가 늘었을 때만 다시 감 */
 	private final Map<P, Integer> visited = new HashMap<>();
 	private final Set<P> full = new HashSet<>();
-	private final Map<String, Integer> keep = new HashMap<>();
+	/** 상자에서 챙긴 물건. 다음 상자에 도로 넣지 않게 */
+	private final Set<String> taken = new HashSet<>();
+	/** 계속 일하는 데 필요한 도구, 음식, 횃불을 상자에서 챙길지 */
+	private final boolean restock;
 	private final Opener opener;
 	private Step step = Step.OPEN;
 	private int wait;
 	private int slot;
 	String problem = "";
 
-	ChestRun(Bot bot, Predicate<ItemStack> target, Predicate<ItemStack> tool) {
+	ChestRun(Bot bot, Predicate<ItemStack> tool, boolean restock) {
 		this.bot = bot;
-		this.target = target;
 		this.tool = tool;
+		this.restock = restock;
 		this.opener = new Opener(bot);
-		var inv = bot.player().getInventory();
-		for (int i = 0; i < 36; i++) {
-			ItemStack s = inv.getItem(i);
-			if (!s.isEmpty()) keep.merge(Inv.id(s), s.getCount(), Integer::sum);
-		}
 	}
 
 	static boolean ready(Bot bot) {
@@ -64,6 +60,7 @@ final class ChestRun {
 	void begin() {
 		step = Step.OPEN;
 		visited.clear();
+		taken.clear();
 		full.clear();
 		chests.clear();
 		chests.addAll(Shelves.chests(bot.dimension()));
@@ -96,14 +93,14 @@ final class ChestRun {
 		for (int pass = 0; pass < 2; pass++) {
 			for (P c : chests) {
 				if (full.contains(c) || visited.getOrDefault(c, -1) == full.size()) continue;
-				for (int i = 0; i < 36; i++) {
+				for (int i = Inv.HOTBAR; i < Inv.SLOTS; i++) {
 					ItemStack s = inv.getItem(i);
-					if (!stores(s)) continue;
+					if (!stores(i)) continue;
 					if (pass == 0 ? homes.getOrDefault(Shelf.of(s), List.of()).contains(c) : belongs(s, c)) return c;
 				}
 			}
 		}
-		if (!Config.restock) return null;
+		if (!Config.restock || !restock) return null;
 		// 도구나 음식이 없으면 그게 있을 만한 상자부터 하나씩 열어 봄
 		boolean noTool = tool != null && bot.inv.count(i -> tool.test(i) && Inv.usable(i)) == 0;
 		boolean noFood = bot.inv.count(Inv::goodFood) == 0;
@@ -113,15 +110,18 @@ final class ChestRun {
 		return null;
 	}
 
-	private boolean stores(ItemStack s) {
-		if (s.isEmpty() || s.isDamageableItem() || Inv.isTotem(s)) return false;
-		if (target.test(s)) return true;
-		if (s.has(DataComponents.FOOD)) return false;
-		int total = bot.inv.count(o -> o.getItem() == s.getItem());
-		int stay = keep.getOrDefault(Inv.id(s), 0);
-		if (Inv.isFiller(s)) stay = Math.max(stay, 32);
-		if (Inv.isTorch(s)) stay = Math.max(stay, 64);
-		return total - s.getCount() >= stay;
+	/** 핫바(0~8)는 그대로 두고 인벤에 있는 건 전부 넣음. 방금 상자에서 챙긴 것만 빼고 */
+	private boolean stores(int slot) {
+		if (slot < Inv.HOTBAR || slot >= Inv.SLOTS) return false;
+		ItemStack s = bot.player().getInventory().getItem(slot);
+		return !s.isEmpty() && !taken.contains(Inv.id(s));
+	}
+
+	/** 핫바 말고 인벤에 남은 칸 수 */
+	static int left(Bot bot) {
+		int n = 0;
+		for (int i = Inv.HOTBAR; i < Inv.SLOTS; i++) if (!bot.player().getInventory().getItem(i).isEmpty()) n++;
+		return n;
 	}
 
 	Result tick() {
@@ -164,12 +164,12 @@ final class ChestRun {
 				if (wait > 0) return Result.WORKING;
 				while (slot < menu.slots.size()) {
 					Slot s = menu.slots.get(slot);
-					if (s.container == p.getInventory() && s.hasItem() && stores(s.getItem()) && belongs(s.getItem(), chest)) {
-						int before = s.getItem().getCount();
+					if (s.container == p.getInventory() && s.hasItem() && stores(s.getContainerSlot()) && belongs(s.getItem(), chest)) {
 						bot.mc.gameMode.handleContainerInput(menu.containerId, slot, 0, ContainerInput.QUICK_MOVE, p);
 						slot++;
 						wait = 3;
-						if (s.hasItem() && s.getItem().getCount() == before) full.add(chest);
+						// 일부만 들어갔어도 자리가 없는 것이니 남은 건 다른 상자로
+						if (s.hasItem()) full.add(chest);
 						return Result.WORKING;
 					}
 					slot++;
@@ -180,7 +180,7 @@ final class ChestRun {
 			}
 			case TAKE -> {
 				AbstractContainerMenu menu = p.containerMenu;
-				if (menu == p.inventoryMenu || !Config.restock) {
+				if (menu == p.inventoryMenu || !Config.restock || !restock) {
 					step = Step.CLOSE;
 					wait = 5;
 					return Result.WORKING;
@@ -189,6 +189,7 @@ final class ChestRun {
 				for (; slot < menu.slots.size(); slot++) {
 					Slot s = menu.slots.get(slot);
 					if (s.container == p.getInventory() || !s.hasItem() || !needs(s.getItem()) || bot.inv.freeSlots() <= 1) continue;
+					taken.add(Inv.id(s.getItem()));
 					bot.mc.gameMode.handleContainerInput(menu.containerId, slot, 0, ContainerInput.QUICK_MOVE, p);
 					slot++;
 					wait = 3;

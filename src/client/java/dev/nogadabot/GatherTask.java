@@ -42,7 +42,7 @@ final class GatherTask implements Task {
 		this.total = total;
 		this.startCount = bot.inv.count(this::wanted);
 		this.walker = new Walker(bot);
-		this.chest = new ChestRun(bot, this::wanted, s -> Inv.id(s).endsWith("_shovel"));
+		this.chest = new ChestRun(bot, s -> Inv.id(s).endsWith("_shovel"), true);
 		this.pickup = new Pickup(bot, this::wanted, false);
 	}
 

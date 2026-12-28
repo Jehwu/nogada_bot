@@ -48,9 +48,7 @@ final class FarmTask implements Task {
 		this.total = total;
 		this.origin = bot.here();
 		this.walker = new Walker(bot);
-		// 다시 심을 몫 64개는 남김
-		this.chest = new ChestRun(bot, s -> CROPS.contains(Inv.id(s)) && (Inv.id(s).equals("wheat") || Inv.id(s).equals("poisonous_potato")
-				|| bot.inv.count(o -> o.getItem() == s.getItem()) - s.getCount() >= 64), null);
+		this.chest = new ChestRun(bot, null, true);
 		this.pickup = new Pickup(bot, s -> CROPS.contains(Inv.id(s)), false);
 		this.pickup.radius = 7;
 		bot.grid.walkOnFarm = true;

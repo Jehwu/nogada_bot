@@ -795,6 +795,32 @@ final class Survival {
 		return true;
 	}
 
+	/** 말을 타고 있을 때. 말이 몬스터보다 빨라서 싸우지 않고 계속 달리고, 먹기와 토템, 최후의 수단만 */
+	boolean riding() {
+		clock++;
+		LocalPlayer p = bot.player();
+		scan();
+		float hp = p.getHealth() + p.getAbsorptionAmount();
+		Threat near = threats.isEmpty() ? null : threats.get(0);
+		calm = near == null ? calm + 1 : 0;
+		danger = near != null && near.dist < 12;
+		if (lastResort(hp, near)) return true;
+		offhand(hp);
+		if (eating && p.isUsingItem()) {
+			bot.hands.use(InteractionHand.MAIN_HAND);
+			return false;
+		}
+		eating = false;
+		int level = p.getFoodData().getFoodLevel();
+		if (level <= 14 || p.getHealth() < p.getMaxHealth() - 3 && level < 20) eat(p.getHealth() <= LOW);
+		return false;
+	}
+
+	/** 근처에 몬스터가 있는지 */
+	boolean threatened() {
+		return !threats.isEmpty();
+	}
+
 	private boolean recover(float hp, Threat near) {
 		LocalPlayer p = bot.player();
 		if (Config.armor && clock % 40 == 1 && calm > 20) bot.inv.wearArmor();

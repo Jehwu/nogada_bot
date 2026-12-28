@@ -42,6 +42,9 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("screen")) screens();
 		if (only.contains("leafy")) leafy();
 		if (only.contains("trade")) trade();
+		if (only.contains("store")) store();
+		if (only.contains("ride")) ride();
+		if (only.contains("gallop")) rideWild();
 		if (only.contains("build")) build();
 		if (only.contains("travel")) travel();
 		if (only.contains("woods")) woods();
@@ -845,6 +848,9 @@ public class BotTest implements FabricClientGameTest {
 			for (int i = 0; i < 2; i++) {
 				boolean chat = i == 0;
 				kit();
+				// 핫바가 차 있어야 캔 흙이 인벤으로 감
+				for (int k = 0; k < 3; k++) server("give @a stone_hoe");
+				context.waitTicks(5);
 				say("bot dirt 12");
 				context.setScreen(() -> chat ? new net.minecraft.client.gui.screens.ChatScreen("", false)
 						: new net.minecraft.client.gui.screens.inventory.InventoryScreen(net.minecraft.client.Minecraft.getInstance().player));
@@ -1442,6 +1448,154 @@ public class BotTest implements FabricClientGameTest {
 				server("execute as @a at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~");
 				context.waitTicks(30);
 				go("산 " + biome, at.getX() + 90, at.getZ() + 60, 4000);
+			}
+		} finally {
+			close();
+		}
+	}
+
+	/** 핫바 빼고 인벤을 전부 상자에 넣는지. 꽉 찬 상자와 반쯤 찬 묶음도 */
+	private void store() {
+		open();
+		try {
+			kit();
+			server("clear @a");
+			String[] bar = {"diamond_pickaxe", "cooked_beef 20", "torch 40", "dirt 30", "diamond 3"};
+			for (int i = 0; i < bar.length; i++) server("item replace entity @a hotbar." + i + " with " + bar[i]);
+			String[] bag = {"diamond 5", "iron_sword", "bread 12", "torch 64", "totem_of_undying", "cobblestone 64", "dirt 64", "iron_helmet", "oak_log 50", "golden_apple 2", "arrow 33", "white_wool 7",
+					"diamond_pickaxe", "cooked_beef 64", "stick 9", "paper 40"};
+			for (int i = 0; i < bag.length; i++) server("item replace entity @a inventory." + i + " with " + bag[i]);
+			server("setblock 40 -60 40 chest");
+			server("setblock 44 -60 40 chest");
+			// 첫 상자는 종이 묶음에 24장 자리만 남음
+			for (int i = 0; i < 27; i++) server("item replace block 40 -60 40 container." + i + " with " + (i == 0 ? "paper 40" : "stone 64"));
+			context.runOnClient(mc -> {
+				dev.nogadabot.Config.addChest("minecraft:overworld", new dev.nogadabot.core.P(40, -60, 40));
+				dev.nogadabot.Config.addChest("minecraft:overworld", new dev.nogadabot.core.P(44, -60, 40));
+			});
+			server("tp @a 42.5 -60 44.5 0 0");
+			context.waitTicks(20);
+			say("bot store");
+			int t = run(2000, 100);
+			String left = context.computeOnClient(mc -> {
+				var b = new StringBuilder();
+				for (int i = 9; i < 36; i++) if (!mc.player.getInventory().getItem(i).isEmpty()) b.append(mc.player.getInventory().getItem(i)).append(' ');
+				return b.toString();
+			});
+			String kept = context.computeOnClient(mc -> {
+				var b = new StringBuilder();
+				for (int i = 0; i < 9; i++) if (!mc.player.getInventory().getItem(i).isEmpty()) b.append(mc.player.getInventory().getItem(i)).append(' ');
+				return b.toString();
+			});
+			check("인벤 전부 넣기", left.isEmpty() && kept.split("minecraft:").length == bar.length + 1, "인벤 남은 것 [" + left + "], 핫바 [" + kept + "], " + t + "틱, " + state());
+		} finally {
+			world.close();
+		}
+	}
+
+	private String horse() {
+		return world.getServer().computeOnServer(s -> {
+			for (var e : s.overworld().getAllEntities()) if (e instanceof net.minecraft.world.entity.LivingEntity l && l.entityTags().contains("mine")) return "말 피 " + l.getHealth() + "/" + l.getMaxHealth();
+			return "말 없음";
+		});
+	}
+
+	private void mount(double x, double y, double z) {
+		server("kill @e[tag=mine]");
+		server("tp @a " + x + " " + y + " " + z + " 0 0");
+		context.waitTicks(10);
+		server("summon horse " + x + " " + y + " " + z + " {Tags:[\"mine\"],Tame:1b,equipment:{saddle:{id:\"minecraft:saddle\",count:1}},attributes:[{id:\"minecraft:movement_speed\",base:0.28},{id:\"minecraft:jump_strength\",base:0.7}]}");
+		context.waitTicks(5);
+		server("execute as @a run ride @s mount @e[tag=mine,limit=1]");
+		context.waitTicks(20);
+	}
+
+	private void ride(String name, int x, int z, int limit, boolean arrive) {
+		log("── " + name + " " + horse());
+		say("bot goto " + x + " " + z);
+		// 말이 다칠 때마다 어디서 왜 다쳤는지
+		int t = 0;
+		float[] was = {999};
+		while (t < limit && context.computeOnClient(mc -> Bot.INSTANCE.active())) {
+			context.waitTicks(3);
+			t += 3;
+			String hurt = world.getServer().computeOnServer(s -> {
+				for (var e : s.overworld().getAllEntities()) if (e instanceof net.minecraft.world.entity.LivingEntity l && l.entityTags().contains("mine")) {
+					float h = l.getHealth();
+					String r = h < was[0] && was[0] < 900 ? "말 다침 " + was[0] + "→" + h + " " + (l.getLastDamageSource() == null ? "?" : l.getLastDamageSource().getMsgId()) + " " + l.position() : null;
+					was[0] = h;
+					return r;
+				}
+				return null;
+			});
+			if (hurt != null) log(hurt + " | " + state());
+			if (t % 60 == 0) log(t + " " + state());
+		}
+		double d = context.computeOnClient(mc -> Math.hypot(mc.player.getX() - x - .5, mc.player.getZ() - z - .5));
+		boolean on = context.computeOnClient(mc -> mc.player.isPassenger());
+		String h = horse();
+		check(name, on && health() >= 18 && (!arrive || d < 6), "남은 거리 " + (int) d + ", 타고 있음=" + on + ", " + h + ", " + t + "틱, " + state());
+		context.takeScreenshot("ride_" + name.replace(' ', '_'));
+	}
+
+	/** 말 타고 이동 */
+	private void ride() {
+		open();
+		try {
+			kit();
+			mount(0.5, -60, 0.5);
+			ride("말 평지", 0, 70, 800, true);
+			// 계단 언덕, 용암, 낭떠러지, 낮은 천장
+			for (int i = 0; i < 8; i++) server("fill -12 -60 " + (80 + i * 2) + " 12 " + (-60 + i) + " " + (96 + 30) + " stone");
+			server("fill -3 -53 98 12 -53 101 lava");
+			server("fill -12 -60 112 6 -53 118 air");
+			ride("말 언덕 용암 절벽", 0, 124, 1500, true);
+			server("fill -20 -60 140 20 -57 141 stone");
+			server("fill -15 -60 140 -14 -59 141 air");
+			server("fill 14 -60 140 15 -58 141 air");
+			mount(0.5, -60, 132.5);
+			ride("말 낮은 문은 피하기", 0, 160, 1200, true);
+			// 얕은 물과 깊은 강
+			server("fill -20 -61 170 20 -61 175 water");
+			ride("말 얕은 물", 0, 185, 800, true);
+			server("fill -20 -63 195 20 -61 203 water");
+						log("뜨는지 " + context.computeOnClient(mc -> net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.wrapAsHolder(mc.player.getVehicle().getType()).is(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ENTITY_TYPE, net.minecraft.resources.Identifier.withDefaultNamespace("can_float_while_ridden")))));
+			ride("말 깊은 강", 0, 215, 1200, true);
+			server("fill -40 -60 220 40 -59 230 stone");
+			ride("말 두 칸 점프", 0, 227, 1200, true);
+			check("벽 위에 올라감", context.computeOnClient(mc -> mc.player.getY() > -58), state());
+			// 몬스터
+			server("time set 18000");
+			server("difficulty normal");
+			for (int i = 0; i < 4; i++) server("summon zombie " + (i * 3 - 4) + " -60 240 {PersistenceRequired:1b}");
+			server("summon skeleton 0 -60 246 {PersistenceRequired:1b}");
+			server("summon creeper 4 -60 250 {PersistenceRequired:1b}");
+			ride("말 몬스터 사이로", 0, 290, 1500, true);
+			server("kill @e[type=!player,tag=!mine]");
+			server("time set day");
+			// 다른 작업은 타고 있으면 안 됨
+			say("bot wood 5");
+			check("말 타고 벌목은 안 됨", !context.computeOnClient(mc -> Bot.INSTANCE.active()), state());
+		} finally {
+			world.close();
+		}
+	}
+
+	/** 자연 지형에서 말 타기 */
+	private void rideWild() {
+		wild();
+		try {
+			lag();
+			int[] at = context.computeOnClient(mc -> new int[] {mc.player.blockPosition().getX(), mc.player.blockPosition().getY(), mc.player.blockPosition().getZ()});
+			// 말이 벽에 끼어서 태어나지 않게
+			at("fill ~-1 ~ ~-1 ~1 ~3 ~1 air");
+			mount(at[0] + .5, at[1], at[2] + .5);
+			for (int[] a : new int[][] {{160, 40}, {60, 220}, {-140, 160}, {-200, -80}, {20, -220}, {0, 0}}) {
+				if (!context.computeOnClient(mc -> mc.player.isPassenger())) {
+					int[] n = context.computeOnClient(mc -> new int[] {mc.player.blockPosition().getX(), mc.player.blockPosition().getY(), mc.player.blockPosition().getZ()});
+					mount(n[0] + .5, n[1], n[2] + .5);
+				}
+				ride("말 좌표 " + a[0] + " " + a[1], a[0], a[1], 4000, true);
 			}
 		} finally {
 			close();

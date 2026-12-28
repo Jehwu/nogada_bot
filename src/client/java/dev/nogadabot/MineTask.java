@@ -76,7 +76,7 @@ final class MineTask implements Task {
 		this.total = total;
 		this.startCount = bot.inv.count(ore::is);
 		this.walker = new Walker(bot);
-		this.chest = new ChestRun(bot, ore::is, i -> Inv.id(i).endsWith("_pickaxe") && i.isCorrectToolForDrops(ore.sample()));
+		this.chest = new ChestRun(bot, i -> Inv.id(i).endsWith("_pickaxe") && i.isCorrectToolForDrops(ore.sample()), true);
 		this.pickup = new Pickup(bot, this::wanted, true);
 		this.pickup.radius = 7;
 		this.soft = new Guard(bot.grid, stairs::contains);

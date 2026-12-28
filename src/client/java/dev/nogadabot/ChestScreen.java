@@ -64,7 +64,7 @@ public class ChestScreen extends Screen {
 			});
 		}
 		boolean any = !Shelves.chests(dimension).isEmpty();
-		button("상자에 넣기", any ? "캔 것들을 지금 종류에 맞는 상자에 넣어요. 도구와 음식은 그대로 둬요." : "먼저 위에서 상자를 지정해 주세요.", left + 11, top + 92, 118, any, () -> {
+		button("상자에 넣기", any ? "핫바만 빼고 인벤에 있는 걸 전부 종류에 맞는 상자에 넣어요." : "먼저 위에서 상자를 지정해 주세요.", left + 11, top + 92, 118, any, () -> {
 			minecraft.gui.setScreen(null);
 			Commands.store();
 		});
