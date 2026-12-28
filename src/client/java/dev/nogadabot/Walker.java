@@ -278,6 +278,26 @@ final class Walker {
 		return !bot.level().dimensionType().hasCeiling() && !atSurface(bot.here());
 	}
 
+	/** 그 자리 땅 위가 물인지 */
+	private boolean wet(int x, int z) {
+		return (grid.at(x, top(x, z) - 1, z) & (Grid.WATER | Grid.LAVA)) != 0;
+	}
+
+	private P nearestLand() {
+		P me = bot.here();
+		P best = null;
+		double bestD = Double.MAX_VALUE;
+		for (int dx = -80; dx <= 80; dx++) {
+			for (int dz = -80; dz <= 80; dz++) {
+				double d = Goal.octile(dx, dz);
+				if (d >= bestD || (grid.at(me.x() + dx, me.y(), me.z() + dz) & Grid.UNLOADED) != 0 || wet(me.x() + dx, me.z() + dz)) continue;
+				bestD = d;
+				best = me.add(dx, 0, dz);
+			}
+		}
+		return best;
+	}
+
 	private boolean atSurface(P p) {
 		return p.y() >= top(p.x(), p.z());
 	}
@@ -297,6 +317,7 @@ final class Walker {
 				return real.left(x, y, z) * 4;
 			}
 		};
+		P land = nearestLand();
 		return new Goal() {
 			@Override
 			public boolean done(int x, int y, int z) {
@@ -306,9 +327,8 @@ final class Walker {
 			@Override
 			public double left(int x, int y, int z) {
 				if ((grid.at(x, y, z) & Grid.UNLOADED) != 0) return 1000;
-				int top = top(x, z);
-				// 바다 밑에서는 위로 못 나가니 땅 쪽으로
-				return Math.max(0, top - y) * 6 + ((grid.at(x, top - 1, z) & Grid.WATER) != 0 ? 40 : 0);
+				// 물 밑에서는 위로 못 나가니 가장 가까운 땅 쪽으로
+				return Math.max(0, top(x, z) - y) * 6 + (!wet(x, z) ? 0 : land == null ? 40 : 10 + 5 * Goal.octile(x - land.x(), z - land.z()));
 			}
 		};
 	}
