@@ -236,7 +236,11 @@ final class Walker {
 			digs++;
 			digging = true;
 			building = blocks() > 0;
-			toSurface = !bot.level().dimensionType().hasCeiling() && !atSurface(bot.here()) && (surfaceFirst || goal.left(bot.here().x(), bot.here().y(), bot.here().z()) > 40);
+			toSurface = underground() && (surfaceFirst || goal.left(bot.here().x(), bot.here().y(), bot.here().z()) > 40);
+		} else if (digging && !toSurface && digs < 4 && underground()) {
+			// 곧장 가는 길이 물이나 용암에 막혔으면 일단 땅 위로
+			digs++;
+			toSurface = true;
 		} else {
 			return false;
 		}
@@ -268,6 +272,10 @@ final class Walker {
 
 	private int top(int x, int z) {
 		return bot.level().getHeight(Heightmap.Types.MOTION_BLOCKING, x, z);
+	}
+
+	private boolean underground() {
+		return !bot.level().dimensionType().hasCeiling() && !atSurface(bot.here());
 	}
 
 	private boolean atSurface(P p) {

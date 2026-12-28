@@ -1411,6 +1411,7 @@ public class BotTest implements FabricClientGameTest {
 				});
 				if (f == null) continue;
 				made++;
+				if (made != Integer.parseInt(System.getenv().getOrDefault("BOT_CAVE", "" + made))) continue;
 				int top = world.getServer().computeOnServer(s -> s.overworld().getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, f[0] + 40, f[2]));
 				server("tp @a " + (f[0] + 40.5) + " " + top + " " + (f[2] + 0.5));
 				context.waitTicks(20);
