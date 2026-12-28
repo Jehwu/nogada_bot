@@ -1,0 +1,384 @@
+014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-content-registries-v0/16.0.3+d014d2f6ed/6d75a5eaadf3800b10446aa2c01b8b9d7ee5e61/fabric-content-registries-v0-16.0.3+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-data-generation-api-v1/28.0.18+a5185b5eed/10b452829c461942f9cba8aa83cd2a4e7cb27a2e/fabric-data-generation-api-v1-28.0.18+a5185b5eed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-convention-tags-v2/4.12.6+a5185b5eed/cc5f4d6594bc7160e0e3416533a9ced7563b794b/fabric-convention-tags-v2-4.12.6+a5185b5eed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-creative-tab-api-v1/5.0.33+d014d2f6ed/ea2b568d69f362492a87c5f635e8ef9c830b7f9/fabric-creative-tab-api-v1-5.0.33+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-data-attachment-api-v1/2.2.56+d014d2f6ed/812d080c7ac1157513b17003d4e8ca6db0db8532/fabric-data-attachment-api-v1-2.2.56+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-debug-api-v1/1.0.13+d014d2f6ed/f440ea52c4d8bc844c4c7c794a384d34ea197924/fabric-debug-api-v1-1.0.13+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-dimensions-v1/5.1.30+d014d2f6ed/a20475e07235ce9534b40f401ed74a4a4233c20b/fabric-dimensions-v1-5.1.30+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-entity-events-v1/6.0.12+d014d2f6ed/62c857066ce6dbfd5c9e2898aaa89729331868a5/fabric-entity-events-v1-6.0.12+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-events-interaction-v0/5.3.24+d014d2f6ed/e7f4a093ae016f4862a1acdd444ad05271598852/fabric-events-interaction-v0-5.3.24+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-game-rule-api-v1/5.0.5+d014d2f6ed/b3d247e618a40df924c823f4428051738f8662d7/fabric-game-rule-api-v1-5.0.5+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-gametest-api-v1/4.0.57+d014d2f6ed/cabaeacb6a2e72c21e9e0d5998a1d85db842c6bf/fabric-gametest-api-v1-4.0.57+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-item-api-v1/15.0.7+d014d2f6ed/76180997ce4da3f9275154bd407f382a12a24f96/fabric-item-api-v1-15.0.7+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-key-mapping-api-v1/2.1.5+d014d2f6ed/8315b399e9fd8afbf4d071edba8c8611dd86fda3/fabric-key-mapping-api-v1-2.1.5+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-recipe-api-v1/10.0.26+d014d2f6ed/abc83c7c8afd766b870a37f1b8acc5409a3178a/fabric-recipe-api-v1-10.0.26+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-model-loading-api-v1/8.1.7+d014d2f6ed/2d6f3cf189fa6b93376379d1b218cc7e4a593ef7/fabric-model-loading-api-v1-8.1.7+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-renderer-indigo/10.0.6+d014d2f6ed/e13e83c427284ba6620cd0ec2c6ca6071502f4cb/fabric-renderer-indigo-10.0.6+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-renderer-api-v1/18.0.6+d014d2f6ed/d9c333fe70ef67b31bd92e66e7a57bfaf9c340f/fabric-renderer-api-v1-18.0.6+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-rendering-v1/30.0.4+d014d2f6ed/4b9416c64d3a6bb57c506ddbc5107c5d6a7e475f/fabric-rendering-v1-30.0.4+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-lifecycle-events-v1/4.1.16+d014d2f6ed/44299d48cc0e13ac951be58599e97b9f1bc335e5/fabric-lifecycle-events-v1-4.1.16+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-loot-api-v3/4.0.20+d014d2f6ed/16acf8165216b40bfca33a673180e02ab1fe5ca0/fabric-loot-api-v3-4.0.20+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-menu-api-v1/2.0.51+d014d2f6ed/70b3733ca21d8c0e33f03d598d6a8f0772c23d4a/fabric-menu-api-v1-2.0.51+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-message-api-v1/7.1.5+d014d2f6ed/a42ac89dd2fa4f10cd31857d63da141a133b243a/fabric-message-api-v1-7.1.5+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-mod-protocol-api-v1/1.0.7+d014d2f6ed/8d1cc0946c9d193aee79c08d3c93f987d5cace69/fabric-mod-protocol-api-v1-1.0.7+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-client-gametest-api-v1/6.1.0+ded5a592ed/cd8dac5d88989cb2cbd4620ca1a78a0d74d76382/fabric-client-gametest-api-v1-6.1.0+ded5a592ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-particles-v1/5.0.43+d014d2f6ed/4e4d7caef72ab800074f906ff033b683e062d900/fabric-particles-v1-5.0.43+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-biome-api-v1/20.2.12+d014d2f6ed/a11c5b77837b0711df69902a4ba6aa18fac27247/fabric-biome-api-v1-20.2.12+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-object-builder-api-v1/25.0.21+d014d2f6ed/c92c311ddbd3b2192756df43e6a57f42eeb62cd9/fabric-object-builder-api-v1-25.0.21+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-registry-sync-v0/8.1.17+67194773ed/15e86a45c0fefd266c62cc7cd6ba93f0d279f9bb/fabric-registry-sync-v0-8.1.17+67194773ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-networking-api-v1/6.4.11+d014d2f6ed/9ca54e850e580fcc576fe2782871a1a18eb580c0/fabric-networking-api-v1-6.4.11+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-permission-api-v1/2.0.7+d014d2f6ed/bddf636f2e867e40e76d6a80d5999881e4e37b57/fabric-permission-api-v1-2.0.7+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-rendering-fluids-v1/7.0.3+d014d2f6ed/bf29a7607df3e83c4612ca4849d5f869119fc8f1/fabric-rendering-fluids-v1-7.0.3+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-tag-api-v1/2.1.21+d014d2f6ed/173bd1ffba596f02ae940c5f953136e86644e687/fabric-tag-api-v1-2.1.21+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-resource-loader-v0/3.3.37+4fc5413fed/5cd5fb3a15323691c724e40e9e8e7f809a00c108/fabric-resource-loader-v0-3.3.37+4fc5413fed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-resource-loader-v1/3.1.9+d014d2f6ed/eda8beb2bf9583487ec918c53450e7638abe83ec/fabric-resource-loader-v1-3.1.9+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-screen-api-v1/6.0.9+d014d2f6ed/101db74084398857a043fe1dd09313adc9344d27/fabric-screen-api-v1-6.0.9+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-api-base/2.2.0+d014d2f6ed/978baf46cf7e6d0a145c96ba518c7be70e586507/fabric-api-base-2.2.0+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-block-getter-api-v2/2.0.16+d014d2f6ed/5a9c6da62b0c88e815ff287bbf2ab8eb898a81e5/fabric-block-getter-api-v2-2.0.16+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-crash-report-info-v1/1.0.12+d014d2f6ed/ce34f51bafc28d896eb47daa533ff1ca5559d01f/fabric-crash-report-info-v1-1.0.12+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-resource-conditions-api-v1/7.0.4+d014d2f6ed/c5cc95bcdd875c700061d7d467a7f417c0fa0988/fabric-resource-conditions-api-v1-7.0.4+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-serialization-api-v1/2.0.14+d014d2f6ed/867f121689d3e54ca2149a2adffc48ceba0357a/fabric-serialization-api-v1-2.0.14+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-sound-api-v1/2.0.12+d014d2f6ed/6e8c3721007c7e1b8cee8f7b66c517321d32ccbb/fabric-sound-api-v1-2.0.12+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-transitive-access-wideners-v1/9.0.9+d014d2f6ed/5994766314115529b3ff73f77b1ea7c4ea3407a3/fabric-transitive-access-wideners-v1-9.0.9+d014d2f6ed.jar:/home/runner/work/nogada_bot/nogada_bot/build/classes/java/main:/home/runner/work/nogada_bot/nogada_bot/build/resources/main:/home/runner/work/nogada_bot/nogada_bot/build/classes/java/client:/home/runner/work/nogada_bot/nogada_bot/build/resources/client)
+		at knot//com.sun.jna.Native.extractFromResourcePath(Native.java:1212)
+		at knot//com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:297)
+		... 12 more
+[11:09:37] [Render thread/INFO] (Minecraft) Reloading ResourceManager: vanilla, vanilla, fabric-advancement-api-v1, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-client-gametest-api-v1, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-gametest-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-mod-protocol-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, nogadabot
+[11:09:38] [Worker-Main-1/INFO] (Minecraft) Found unifont_all_no_pua-17.0.01.hex, loading
+[11:09:38] [Worker-Main-3/INFO] (Minecraft) Found unifont_pua-17.0.01.hex, loading
+[11:09:38] [Worker-Main-1/INFO] (Minecraft) Found unifont_jp_patch-17.0.01.hex, loading
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+[11:09:40] [Render thread/ERROR] (Minecraft) Error starting SoundSystem. Turning off sounds & music
+
+java.lang.IllegalStateException: Failed to open OpenAL device
+	at knot//com.mojang.blaze3d.audio.Library.openDeviceOrFallback(Library.java:274)
+	at knot//com.mojang.blaze3d.audio.Library.init(Library.java:149)
+	at knot//net.minecraft.client.sounds.SoundEngine.loadLibrary(SoundEngine.java:120)
+	at knot//net.minecraft.client.sounds.SoundEngine.reload(SoundEngine.java:109)
+	at knot//net.minecraft.client.sounds.SoundManager.apply(SoundManager.java:113)
+	at knot//net.minecraft.client.sounds.SoundManager.apply(SoundManager.java:40)
+	at knot//net.minecraft.server.packs.resources.SimplePreparableReloadListener.lambda$reload$1(SimplePreparableReloadListener.java:15)
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$3(SimpleReloadInstance.java:59)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:174)
+	at knot//net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:148)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:128)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java:1260)
+	at knot//net.minecraft.client.Minecraft.run$mixinextras$wrapped$275(Minecraft.java:983)
+	at knot//net.minecraft.client.Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276(Minecraft.java)
+	at knot//net.minecraft.client.Minecraft.wrapMethod$bfo000$fabric-client-gametest-api-v1$onRun(Minecraft.java:6769)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java)
+	at knot//net.minecraft.client.main.Main.main(Main.java:290)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86)
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[11:09:40] [Render thread/INFO] (Minecraft) Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[11:09:41] [Download-2/INFO] (Minecraft) Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: FabricMC
+[11:09:43] [Test thread/INFO] (fabric-client-gametest-api-v1) Running client gametest dev.nogadabot.test.BotTest
+[11:09:45] [Worker-Main-3/INFO] (Minecraft) Loaded 1919 advancements
+[11:09:45] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@63c8d6ae
+[11:09:45] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 1.108 ms
+[11:09:45] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[11:09:46] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[11:09:48] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[11:09:48] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[11:09:48] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[11:09:48] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[11:09:48] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[11:09:48] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:48] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:48] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:48] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:48] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:48] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Server thread/INFO] (Minecraft) Loading 47 chunks for player spawn...
+[11:09:49] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[11:09:49] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:49] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[11:09:50] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:50] [Server thread/INFO] (Minecraft) Preparing spawn area: 22%
+[11:09:50] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:50] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:50] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:50] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:50] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:50] [Server thread/INFO] (Minecraft) Preparing spawn area: 29%
+[11:09:50] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:50] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:51] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:51] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:51] [Server thread/INFO] (Minecraft) Preparing spawn area: 50%
+[11:09:51] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:51] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:51] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:51] [Server thread/INFO] (Minecraft) Preparing spawn area: 57%
+[11:09:51] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:51] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:51] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:51] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:52] [Server thread/INFO] (Minecraft) Time elapsed: 5993 ms
+[11:09:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:52] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 2119ms or 42 ticks behind
+[11:09:52] [Server thread/INFO] (Minecraft) Player0[local:E:aacae5af] logged in with entity id 5 at (-0.5, 75.0, 3.5)
+[11:09:52] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[11:09:52] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[11:09:52] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[11:09:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:52] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[11:09:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:52] [Render thread/WARN] (Minecraft) Requested post effect does not exist: minecraft:end_of_frame
+[11:09:52] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[11:09:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:52] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[11:09:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:53] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[11:09:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:53] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 2 reached during a single frame. New capacity will be 16.
+[11:09:53] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 2 reached during a single frame. New capacity will be 16.
+[11:09:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@15b7ea1a
+[11:09:54] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[11:09:54] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[11:09:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[11:09:55] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[11:09:55] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[11:09:57] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[11:09:57] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[11:09:59] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[11:09:59] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[11:10:04] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 256 reached during a single frame. New capacity will be 512.
+[11:10:04] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 256 reached during a single frame. New capacity will be 512.
+[11:10:04] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[11:10:04] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[11:10:05] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 40.0 per second
+[11:10:05] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[11:10:05] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -0.500000, 72.000000, 3.500000
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[11:10:07] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[11:10:07] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[11:10:07] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[11:10:08] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (-1, 72, 3)
+[11:10:08] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (-1, 72, 3)
+[11:10:08] [Server thread/INFO] (Minecraft) System chat: Successfully filled 14 block(s)
+[11:10:08] [Server thread/INFO] (Minecraft) System chat: No entity was found
+[11:10:08] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -0.500000, 72.000000, 3.500000
+[11:10:09] [Server thread/INFO] (Minecraft) System chat: Summoned new Horse
+[11:10:10] [Server thread/INFO] (Minecraft) System chat: Player0 started riding Horse
+[11:10:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 160 40 말 피 53.0/53.0
+[11:10:11] [Render thread/INFO] (노가다 봇) 160, 40 로 갈게요
+[11:10:11] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 160, 40 로 갈게요
+[11:10:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-0.5 72.8 3.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (165칸 남음)
+[11:10:21] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 512 reached during a single frame. New capacity will be 1024.
+[11:10:21] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 512 reached during a single frame. New capacity will be 1024.
+[11:10:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (10.9 72.8 6.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (154칸 남음)
+[11:10:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (24.9 71.8 13.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (139칸 남음)
+[11:10:29] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 24905ms or 996 ticks behind
+[11:10:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (32.0 69.8 23.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (129칸 남음)
+[11:10:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (43.0 71.8 29.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (118칸 남음)
+[11:10:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (60.3 76.8 31.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (100칸 남음)
+[11:10:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (60.0 87.0 37.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (100칸 남음)
+[11:10:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (62.0 95.8 49.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (98칸 남음)
+[11:10:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (69.4 105.8 45.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (91칸 남음)
+[11:10:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (73.7 113.2 42.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (86칸 남음)
+[11:10:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (87.5 119.8 43.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (73칸 남음)
+[11:11:02] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 20316ms or 812 ticks behind
+[11:11:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (102.5 118.8 47.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (58칸 남음)
+[11:11:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (120.8 118.8 43.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (40칸 남음)
+[11:11:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (132.3 112.6 41.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (28칸 남음)
+[11:11:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (146.4 110.6 53.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (18칸 남음)
+[11:11:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (154.1 99.7 61.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (22칸 남음)
+[11:11:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (161.6 92.6 62.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (22칸 남음)
+[11:11:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (164.9 79.8 54.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (15칸 남음)
+[11:11:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (164.9 72.8 41.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (4칸 남음)
+[11:11:33] [Render thread/INFO] (노가다 봇) 도착했어요 (162, 71, 39)
+[11:11:33] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (162, 71, 39)
+[11:11:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 160 40 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1170틱, (163.1 71.8 39.8) 피 20 배고픔 20 정지 | 
+[11:11:33] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[11:11:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 60 220 말 피 53.0/53.0
+[11:11:33] [Render thread/INFO] (노가다 봇) 60, 220 로 갈게요
+[11:11:33] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 60, 220 로 갈게요
+[11:11:35] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 20548ms or 821 ticks behind
+[11:11:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (162.9 71.8 40.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:11:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (166.0 76.8 48.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (202칸 남음)
+[11:11:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (166.0 83.8 59.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (192칸 남음)
+[11:11:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (161.8 95.8 67.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (182칸 남음)
+[11:11:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (155.0 105.8 70.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (176칸 남음)
+[11:11:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (150.9 111.8 85.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (162칸 남음)
+[11:11:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (143.2 112.8 98.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (148칸 남음)
+[11:12:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (127.8 115.8 114.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (126칸 남음)
+[11:12:03] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15508ms or 620 ticks behind
+[11:12:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (113.6 111.8 129.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (105칸 남음)
+[11:12:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (105.6 111.8 144.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (88칸 남음)
+[11:12:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (86.7 109.8 163.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (63칸 남음)
+[11:12:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (80.6 107.8 174.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (50칸 남음)
+[11:12:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (61.9 104.8 193.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (27칸 남음)
+[11:12:20] [Render thread/INFO] (노가다 봇) 도착했어요 (60, 104, 216)
+[11:12:20] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (60, 104, 216)
+[11:12:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (60.0 104.8 217.1) 피 20 배고픔 20 정지 | 
+[11:12:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 60 220 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 840틱, (60.0 104.8 217.1) 피 20 배고픔 20 정지 | 
+[11:12:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 -140 160 말 피 53.0/53.0
+[11:12:20] [Render thread/INFO] (노가다 봇) -140, 160 로 갈게요
+[11:12:20] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] -140, 160 로 갈게요
+[11:12:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (60.0 104.8 217.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:12:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (53.0 103.8 212.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (199칸 남음)
+[11:12:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (38.3 104.8 207.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (184칸 남음)
+[11:12:31] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15059ms or 602 ticks behind
+[11:12:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (22.3 104.8 202.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (167칸 남음)
+[11:12:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (1.2 100.8 198.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (146칸 남음)
+[11:12:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (-12.0 92.8 192.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (132칸 남음)
+[11:12:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-23.2 80.8 189.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (120칸 남음)
+[11:12:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-34.3 71.8 180.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (107칸 남음)
+[11:12:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (-49.2 71.8 178.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (92칸 남음)
+[11:12:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-66.4 70.8 163.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (73칸 남음)
+[11:12:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (-85.7 69.8 160.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (54칸 남음)
+[11:12:56] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 13461ms or 538 ticks behind
+[11:12:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (-120.9 69.8 160.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (19칸 남음)
+[11:13:00] [Render thread/INFO] (노가다 봇) 도착했어요 (-137, 66, 159)
+[11:13:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (-137, 66, 159)
+[11:13:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 -140 160 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 759틱, (-136.5 66.8 160.0) 피 20 배고픔 20 정지 | 
+[11:13:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 -200 -80 말 피 53.0/53.0
+[11:13:00] [Render thread/INFO] (노가다 봇) -200, -80 로 갈게요
+[11:13:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] -200, -80 로 갈게요
+[11:13:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-136.6 66.8 160.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:13:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (-138.0 65.8 147.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (235칸 남음)
+[11:13:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (-139.0 63.8 129.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (218칸 남음)
+[11:13:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (-144.0 63.8 116.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (204칸 남음)
+[11:13:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (-148.0 63.8 99.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (186칸 남음)
+[11:13:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (-157.0 64.8 83.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (167칸 남음)
+[11:13:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-169.0 67.8 66.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (149칸 남음)
+[11:13:22] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 13471ms or 538 ticks behind
+[11:13:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-180.5 71.8 49.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (130칸 남음)
+[11:13:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (-199.8 72.8 30.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (110칸 남음)
+[11:13:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-200.0 74.8 17.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:13:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (-192.9 74.8 1.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (81칸 남음)
+[11:13:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (-187.6 80.8 -12.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (68칸 남음)
+[11:13:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (-177.4 81.8 -24.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (59칸 남음)
+[11:13:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (-166.8 79.8 -38.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (53칸 남음)
+[11:13:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (-155.5 85.8 -54.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (51칸 남음)
+[11:13:53] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 17843ms or 713 ticks behind
+[11:13:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (-147.9 90.8 -64.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (54칸 남음)
+[11:13:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (-145.2 88.8 -73.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (54칸 남음)
+[11:14:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (-145.4 79.4 -88.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (55칸 남음)
+[11:14:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (-141.0 79.8 -100.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (63칸 남음)
+[11:14:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-149.7 72.8 -103.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (55칸 남음)
+[11:14:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (-157.7 64.8 -94.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (45칸 남음)
+[11:14:18] [Render thread/INFO] (Minecraft) Loaded 34 advancements
+[11:14:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1320 (-166.2 63.6 -92.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (35칸 남음)
+[11:14:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1380 (-172.9 63.1 -93.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (30칸 남음)
+[11:14:26] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 20888ms or 835 ticks behind
+[11:14:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1440 (-184.7 63.8 -98.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (24칸 남음)
+[11:14:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1500 (-197.4 63.8 -94.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (16칸 남음)
+[11:14:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1560 (-197.9 63.7 -87.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (8칸 남음)
+[11:14:35] [Render thread/INFO] (노가다 봇) 도착했어요 (-200, 62, -84)
+[11:14:35] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (-200, 62, -84)
+[11:14:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 -200 -80 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 1608틱, (-199.6 63.4 -83.4) 피 20 배고픔 20 정지 | 
+[11:14:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 20 -220 말 피 53.0/53.0
+[11:14:36] [Render thread/INFO] (노가다 봇) 20, -220 로 갈게요
+[11:14:36] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 20, -220 로 갈게요
+[11:14:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-199.9 63.5 -83.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:14:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (-196.7 63.4 -86.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (255칸 남음)
+[11:14:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (-195.0 63.6 -91.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (250칸 남음)
+[11:14:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (-189.6 63.8 -99.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (242칸 남음)
+[11:14:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (-174.4 63.8 -93.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (233칸 남음)
+[11:14:57] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 18891ms or 755 ticks behind
+[11:15:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (-167.5 63.7 -95.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (225칸 남음)
+[11:15:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-160.2 63.8 -95.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (219칸 남음)
+[11:15:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-151.8 69.8 -103.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (207칸 남음)
+[11:15:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (-148.4 73.8 -104.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (204칸 남음)
+[11:15:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-143.0 78.8 -116.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (193칸 남음)
+[11:15:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (-130.7 83.8 -121.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (180칸 남음)
+[11:15:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (-125.8 87.8 -132.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (170칸 남음)
+[11:15:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (-108.8 87.8 -137.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (153칸 남음)
+[11:15:31] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 21076ms or 843 ticks behind
+[11:15:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (-101.0 88.8 -147.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (141칸 남음)
+[11:15:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (-89.9 88.8 -154.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (128칸 남음)
+[11:15:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (-79.1 87.8 -163.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (115칸 남음)
+[11:15:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (-66.9 88.8 -170.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (100칸 남음)
+[11:15:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (-62.9 89.8 -182.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (91칸 남음)
+[11:15:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (-60.5 90.8 -196.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (84칸 남음)
+[11:15:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-53.8 90.8 -208.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (75칸 남음)
+[11:16:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (-47.0 91.8 -224.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (68칸 남음)
+[11:16:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1320 (-39.4 88.8 -234.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (62칸 남음)
+[11:16:05] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 21456ms or 858 ticks behind
+[11:16:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1380 (-27.0 89.8 -241.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (53칸 남음)
+[11:16:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1440 (-13.0 87.8 -245.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (43칸 남음)
+[11:16:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1500 (-2.6 82.8 -239.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (30칸 남음)
+[11:16:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1560 (7.3 71.8 -234.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (20칸 남음)
+[11:16:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1620 (17.1 77.8 -230.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (11칸 남음)
+[11:16:28] [Render thread/INFO] (노가다 봇) 도착했어요 (20, 79, -224)
+[11:16:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (20, 79, -224)
+[11:16:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 20 -220 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 1653틱, (20.1 79.8 -223.1) 피 20 배고픔 20 정지 | 
+[11:16:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 0 0 말 피 53.0/53.0
+[11:16:28] [Render thread/INFO] (노가다 봇) 0, 0 로 갈게요
+[11:16:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 0 로 갈게요
+[11:16:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (20.1 79.8 -222.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:16:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (15.9 77.8 -232.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (233칸 남음)
+[11:16:40] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 22205ms or 888 ticks behind
+[11:16:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (6.0 71.8 -234.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (235칸 남음)
+[11:16:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (-3.2 82.8 -240.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (241칸 남음)
+[11:16:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (-8.5 87.8 -244.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (245칸 남음)
+[11:16:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (-21.7 88.8 -243.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (245칸 남음)
+[11:16:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-33.3 88.8 -236.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (239칸 남음)
+[11:17:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-46.3 88.8 -230.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (236칸 남음)
+[11:17:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (-51.7 91.8 -213.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (220칸 남음)
+[11:17:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-54.0 90.6 -191.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (199칸 남음)
+[11:17:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (-45.9 85.8 -179.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (186칸 남음)
+[11:17:13] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 20569ms or 822 ticks behind
+[11:17:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (-43.3 77.8 -166.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (173칸 남음)
+[11:17:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (-39.4 72.8 -156.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (162칸 남음)
+[11:17:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (-31.0 73.8 -147.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (151칸 남음)
+[11:17:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (-25.9 78.1 -142.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (144칸 남음)
+[11:17:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (-23.3 73.8 -141.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (143칸 남음)
+[11:17:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (-16.8 73.8 -135.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (137칸 남음)
+[11:17:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (-12.9 80.8 -125.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (126칸 남음)
+[11:17:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (-11.0 86.8 -111.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (113칸 남음)
+[11:17:45] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 19838ms or 793 ticks behind
+[11:17:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-7.0 77.8 -98.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (99칸 남음)
+[11:17:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (-7.3 86.8 -88.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (89칸 남음)
+[11:17:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1320 (-6.2 91.8 -76.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (78칸 남음)
+[11:17:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1380 (-6.8 84.8 -65.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (66칸 남음)
+[11:18:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1440 (1.3 74.8 -58.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (59칸 남음)
+[11:18:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1500 (11.2 74.8 -43.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (45칸 남음)
+[11:18:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1560 (21.6 69.6 -37.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (43칸 남음)
+[11:18:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1620 (23.9 71.8 -27.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (36칸 남음)
+[11:18:17] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 19696ms or 787 ticks behind
+[11:18:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1680 (19.0 72.8 -14.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (23칸 남음)
+[11:18:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1740 (13.1 72.8 -2.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (13칸 남음)
+[11:18:24] [Render thread/INFO] (노가다 봇) 도착했어요 (2, 74, -3)
+[11:18:24] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (2, 74, -3)
+[11:18:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 0 0 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1776틱, (1.8 74.8 -2.0) 피 20 배고픔 20 정지 | 
+[11:18:25] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[11:18:25] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[11:18:25] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[11:18:25] [Server thread/INFO] (Minecraft) Stopping server
+[11:18:25] [Server thread/INFO] (Minecraft) Saving players
+[11:18:25] [Server thread/INFO] (Minecraft) Saving worlds
+[11:18:25] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[11:18:26] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[11:18:26] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[11:18:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[11:18:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 160 40 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1170틱, (163.1 71.8 39.8) 피 20 배고픔 20 정지 | 
+[11:18:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 60 220 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 840틱, (60.0 104.8 217.1) 피 20 배고픔 20 정지 | 
+[11:18:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 -140 160 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 759틱, (-136.5 66.8 160.0) 피 20 배고픔 20 정지 | 
+[11:18:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 -200 -80 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 1608틱, (-199.6 63.4 -83.4) 피 20 배고픔 20 정지 | 
+[11:18:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 20 -220 : 남은 거리 3, 타고 있음=true, 말 피 53.0/53.0, 1653틱, (20.1 79.8 -223.1) 피 20 배고픔 20 정지 | 
+[11:18:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 0 0 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1776틱, (1.8 74.8 -2.0) 피 20 배고픔 20 정지 | 
+[11:18:26] [Render thread/INFO] (Minecraft) Stopping!
+
+BUILD SUCCESSFUL in 9m 7s
+10 actionable tasks: 6 executed, 4 up-to-date
+Configuration cache entry stored.
