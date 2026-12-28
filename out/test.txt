@@ -1,0 +1,193 @@
+[11:09:51] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[11:09:51] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[11:09:54] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[11:09:55] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (-3, 71, -7)
+[11:09:55] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (-3, 71, -7)
+[11:09:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 160 40 말 피 53.0/53.0
+[11:09:58] [Render thread/INFO] (노가다 봇) 160, 40 로 갈게요
+[11:09:58] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 160, 40 로 갈게요
+[11:10:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-2.5 71.8 -6.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:10:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (-2.7 72.8 6.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (167칸 남음)
+[11:10:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (10.4 71.8 10.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (153칸 남음)
+[11:10:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (22.0 71.8 15.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (140칸 남음)
+[11:10:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (22.0 73.8 32.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (139칸 남음)
+[11:10:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (22.3 68.8 48.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (139칸 남음)
+[11:10:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (33.0 68.8 54.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (129칸 남음)
+[11:10:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (40.8 67.8 64.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (122칸 남음)
+[11:10:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (65.3 66.8 67.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (98칸 남음)
+[11:10:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (77.4 79.8 68.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (88칸 남음)
+[11:10:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (87.9 89.8 63.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (77칸 남음)
+[11:10:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (98.0 98.8 60.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (65칸 남음)
+[11:10:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (106.9 101.8 49.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (55칸 남음)
+[11:10:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (122.6 107.1 47.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (38칸 남음)
+[11:10:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (127.7 105.8 50.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (34칸 남음)
+[11:11:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (127.3 105.9 49.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (34칸 남음)
+[11:11:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (122.9 105.8 46.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (38칸 남음)
+[11:11:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (107.9 101.8 49.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (53칸 남음)
+[11:11:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (97.9 100.1 59.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (66칸 남음)
+[11:11:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (88.7 89.3 64.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (76칸 남음)
+[11:11:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (78.8 81.4 69.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (87칸 남음)
+[11:11:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1320 (69.7 68.6 63.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (94칸 남음)
+[11:11:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1380 (74.0 63.8 44.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (86칸 남음)
+[11:11:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1440 (81.7 64.8 34.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (78칸 남음)
+[11:11:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1500 (94.1 66.8 30.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (67칸 남음)
+[11:11:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1560 (102.5 63.0 32.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (59칸 남음)
+[11:11:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1620 (107.1 63.6 35.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (53칸 남음)
+[11:11:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1680 (111.8 63.4 30.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (50칸 남음)
+[11:11:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1740 (118.0 64.4 29.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (43칸 남음)
+[11:11:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (121.6 64.5 25.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (42칸 남음)
+[11:11:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1860 (132.6 63.8 29.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (30칸 남음)
+[11:11:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1920 (137.5 63.8 29.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (25칸 남음)
+[11:11:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1980 (146.8 63.8 34.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (15칸 남음)
+[11:12:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2040 (154.8 63.6 39.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (6칸 남음)
+[11:12:00] [Render thread/INFO] (노가다 봇) 도착했어요 (156, 62, 39)
+[11:12:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (156, 62, 39)
+[11:12:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 160 40 : 남은 거리 4, 타고 있음=true, 말 피 53.0/53.0, 2055틱, (156.5 63.7 40.0) 피 20 배고픔 20 정지 | 
+[11:12:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 60 220 말 피 53.0/53.0
+[11:12:01] [Render thread/INFO] (노가다 봇) 60, 220 로 갈게요
+[11:12:01] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 60, 220 로 갈게요
+[11:12:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (157.0 63.3 40.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:12:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (153.2 63.3 41.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (202칸 남음)
+[11:12:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (143.9 63.8 32.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (206칸 남음)
+[11:12:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (135.2 63.2 29.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (205칸 남음)
+[11:12:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (127.1 65.8 24.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (206칸 남음)
+[11:12:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (118.0 63.7 28.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (200칸 남음)
+[11:12:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (112.0 63.3 30.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (197칸 남음)
+[11:12:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (107.1 63.4 34.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (192칸 남음)
+[11:12:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (103.0 63.5 33.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (192칸 남음)
+[11:12:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (98.3 63.4 30.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (195칸 남음)
+[11:12:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (86.2 64.8 30.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (191칸 남음)
+[11:12:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (74.0 64.8 39.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (182칸 남음)
+[11:12:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (73.0 64.8 58.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (162칸 남음)
+[11:12:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (71.2 69.8 73.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (148칸 남음)
+[11:12:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (67.0 68.8 88.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (132칸 남음)
+[11:12:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (65.0 70.8 112.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (108칸 남음)
+[11:12:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (64.9 68.8 130.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (90칸 남음)
+[11:13:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (66.0 68.8 154.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (66칸 남음)
+[11:13:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (66.9 65.8 172.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:13:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (80.2 67.4 175.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (49칸 남음)
+[11:13:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (91.8 71.8 184.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (48칸 남음)
+[11:13:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1320 (100.7 64.8 193.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (49칸 남음)
+[11:13:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1380 (104.2 64.8 199.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (49칸 남음)
+[11:13:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1440 (93.4 65.8 209.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (35칸 남음)
+[11:13:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1500 (84.0 63.8 219.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (23칸 남음)
+[11:13:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1560 (66.9 63.8 222.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (6칸 남음)
+[11:13:33] [Render thread/INFO] (노가다 봇) 도착했어요 (62, 63, 222)
+[11:13:33] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (62, 63, 222)
+[11:13:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 60 220 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1578틱, (62.3 63.8 222.0) 피 20 배고픔 20 정지 | 
+[11:13:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 -140 160 말 피 53.0/53.0
+[11:13:33] [Render thread/INFO] (노가다 봇) -140, 160 로 갈게요
+[11:13:33] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] -140, 160 로 갈게요
+[11:13:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (62.3 63.8 222.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:13:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (59.8 67.8 230.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (211칸 남음)
+[11:13:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (44.8 67.4 237.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (199칸 남음)
+[11:13:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (32.9 65.8 229.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (185칸 남음)
+[11:13:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (14.4 64.8 226.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (168칸 남음)
+[11:13:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (-2.6 64.8 229.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (153칸 남음)
+[11:14:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-22.0 65.8 231.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (138칸 남음)
+[11:14:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-35.3 64.8 227.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (124칸 남음)
+[11:14:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (-51.1 65.8 224.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (109칸 남음)
+[11:14:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-64.0 63.8 222.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (97칸 남음)
+[11:14:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (-69.7 63.8 211.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (87칸 남음)
+[11:14:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (-74.0 63.8 199.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (77칸 남음)
+[11:14:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (-76.0 63.8 190.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (70칸 남음)
+[11:14:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (-78.0 63.8 173.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (62칸 남음)
+[11:14:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (-79.1 63.4 164.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (60칸 남음)
+[11:14:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (-79.3 64.7 160.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (60칸 남음)
+[11:14:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (-90.8 68.8 167.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (49칸 남음)
+[11:14:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (-107.5 68.8 169.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (33칸 남음)
+[11:14:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (-121.6 69.8 165.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (19칸 남음)
+[11:14:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-136.2 71.8 162.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (4칸 남음)
+[11:14:59] [Render thread/INFO] (노가다 봇) 도착했어요 (-138, 72, 162)
+[11:14:59] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (-138, 72, 162)
+[11:14:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 -140 160 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1209틱, (-138.1 72.8 162.1) 피 20 배고픔 20 정지 | 
+[11:15:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 -200 -80 말 피 53.0/53.0
+[11:15:00] [Render thread/INFO] (노가다 봇) -200, -80 로 갈게요
+[11:15:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] -200, -80 로 갈게요
+[11:15:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-138.2 72.8 161.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:15:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (-148.1 80.8 153.2) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (239칸 남음)
+[11:15:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (-157.2 80.8 143.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (226칸 남음)
+[11:15:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (-161.1 79.8 129.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (213칸 남음)
+[11:15:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (-174.8 76.8 116.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (198칸 남음)
+[11:15:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (-186.1 75.8 103.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (183칸 남음)
+[11:15:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-194.0 70.1 92.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (172칸 남음)
+[11:15:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-194.0 64.8 73.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (153칸 남음)
+[11:15:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (-199.5 62.8 59.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (139칸 남음)
+[11:15:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-202.8 61.3 47.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (127칸 남음)
+[11:15:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (-200.1 60.8 36.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (115칸 남음)
+[11:15:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (-206.3 62.8 32.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (111칸 남음)
+[11:16:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (-214.0 63.6 30.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (111칸 남음)
+[11:16:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (-226.3 63.8 29.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (112칸 남음)
+[11:16:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (-240.9 64.8 23.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (111칸 남음)
+[11:16:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (-243.4 63.6 6.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (97칸 남음)
+[11:16:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (-248.3 63.8 2.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (95칸 남음)
+[11:16:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (-253.9 68.8 -6.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (91칸 남음)
+[11:16:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (-241.6 63.8 -10.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (81칸 남음)
+[11:16:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-243.0 66.8 -26.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (68칸 남음)
+[11:16:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (-242.3 63.8 -42.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (57칸 남음)
+[11:16:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1320 (-240.0 63.8 -67.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (43칸 남음)
+[11:16:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1380 (-232.3 63.8 -78.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (33칸 남음)
+[11:16:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1440 (-216.3 63.8 -84.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (18칸 남음)
+[11:16:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1500 (-204.8 63.3 -84.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (7칸 남음)
+[11:16:55] [Render thread/INFO] (노가다 봇) 도착했어요 (-203, 62, -83)
+[11:16:55] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (-203, 62, -83)
+[11:16:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 -200 -80 : 남은 거리 4, 타고 있음=true, 말 피 53.0/53.0, 1530틱, (-202.4 63.0 -82.4) 피 20 배고픔 20 정지 | 
+[11:16:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 20 -220 말 피 53.0/53.0
+[11:16:55] [Render thread/INFO] (노가다 봇) 20, -220 로 갈게요
+[11:16:55] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 20, -220 로 갈게요
+[11:16:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-202.1 63.8 -82.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:17:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (-205.7 63.6 -85.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (263칸 남음)
+[11:17:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (-212.6 63.8 -94.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (264칸 남음)
+[11:17:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (-209.0 63.8 -113.4) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (253칸 남음)
+[11:17:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (-207.1 63.4 -129.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (245칸 남음)
+[11:17:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (-201.9 63.2 -133.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (238칸 남음)
+[11:17:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-184.2 65.8 -135.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (222칸 남음)
+[11:17:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-173.3 65.8 -143.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (208칸 남음)
+[11:17:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (-157.4 64.8 -146.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (192칸 남음)
+[11:17:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-140.7 64.8 -152.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (175칸 남음)
+[11:17:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (-117.2 65.8 -153.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (153칸 남음)
+[11:17:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (-104.9 65.8 -155.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (140칸 남음)
+[11:17:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (-88.1 66.8 -158.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (125칸 남음)
+[11:17:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (-76.5 64.8 -169.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (110칸 남음)
+[11:17:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (-59.4 65.8 -170.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (94칸 남음)
+[11:17:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (-37.3 68.8 -171.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (76칸 남음)
+[11:18:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (-22.1 66.8 -173.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (64칸 남음)
+[11:18:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (-12.8 64.8 -180.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (52칸 남음)
+[11:18:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (-4.4 63.7 -184.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (43칸 남음)
+[11:18:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (4.1 63.8 -193.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (31칸 남음)
+[11:18:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (13.5 64.8 -204.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (17칸 남음)
+[11:18:17] [Render thread/INFO] (노가다 봇) 도착했어요 (20, 67, -217)
+[11:18:17] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (20, 67, -217)
+[11:18:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1320 (20.1 67.8 -217.1) 피 20 배고픔 20 정지 | 
+[11:18:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 20 -220 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1320틱, (20.1 67.8 -217.1) 피 20 배고픔 20 정지 | 
+[11:18:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 말 좌표 0 0 말 피 53.0/53.0
+[11:18:17] [Render thread/INFO] (노가다 봇) 0, 0 로 갈게요
+[11:18:17] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 0, 0 로 갈게요
+[11:18:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (20.1 67.8 -217.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말이 갈 길 찾는 중
+[11:18:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (15.5 64.8 -207.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (209칸 남음)
+[11:18:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 180 (5.6 64.8 -194.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (195칸 남음)
+[11:18:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 240 (-3.7 63.2 -185.3) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (186칸 남음)
+[11:18:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (-9.2 64.8 -179.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (180칸 남음)
+[11:18:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 360 (-15.4 67.8 -167.1) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (169칸 남음)
+[11:18:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-25.2 68.8 -160.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (162칸 남음)
+[11:18:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-20.4 71.8 -147.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (149칸 남음)
+[11:18:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (-10.8 74.8 -138.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (139칸 남음)
+[11:18:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-4.9 77.8 -126.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (127칸 남음)
+[11:18:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (-4.0 81.8 -104.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (105칸 남음)
+[11:18:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 720 (-10.8 78.8 -93.8) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (95칸 남음)
+[11:19:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (-5.7 77.8 -81.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (81칸 남음)
+[11:19:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 840 (-1.3 78.8 -69.5) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (70칸 남음)
+[11:19:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (2.2 78.8 -56.0) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (57칸 남음)
+[11:19:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 960 (0.1 79.8 -40.9) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (41칸 남음)
+[11:19:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (0.1 77.6 -23.7) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (24칸 남음)
+[11:19:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (-0.0 70.8 -6.6) 피 20 배고픔 20 좌표로 가기 0/0 | 말 타고 이동 중 (7칸 남음)
+[11:19:20] [Render thread/INFO] (노가다 봇) 도착했어요 (-1, 71, -4)
+[11:19:20] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (-1, 71, -4)
+[11:19:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 0 0 : 남은 거리 4, 타고 있음=true, 말 피 53.0/53.0, 1092틱, (-0.0 71.8 -3.5) 피 20 배고픔 20 정지 | 
+[11:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[11:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 160 40 : 남은 거리 4, 타고 있음=true, 말 피 53.0/53.0, 2055틱, (156.5 63.7 40.0) 피 20 배고픔 20 정지 | 
+[11:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 60 220 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1578틱, (62.3 63.8 222.0) 피 20 배고픔 20 정지 | 
+[11:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 -140 160 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1209틱, (-138.1 72.8 162.1) 피 20 배고픔 20 정지 | 
+[11:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 -200 -80 : 남은 거리 4, 타고 있음=true, 말 피 53.0/53.0, 1530틱, (-202.4 63.0 -82.4) 피 20 배고픔 20 정지 | 
+[11:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 20 -220 : 남은 거리 2, 타고 있음=true, 말 피 53.0/53.0, 1320틱, (20.1 67.8 -217.1) 피 20 배고픔 20 정지 | 
+[11:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 말 좌표 0 0 : 남은 거리 4, 타고 있음=true, 말 피 53.0/53.0, 1092틱, (-0.0 71.8 -3.5) 피 20 배고픔 20 정지 | 
