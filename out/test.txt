@@ -1,0 +1,136 @@
+[07:40:28] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[07:40:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[07:40:30] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[07:40:31] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (3, 71, 9)
+[07:40:31] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (3, 71, 9)
+[07:40:36] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (-153, 65, -191)
+[07:40:36] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (-153, 65, -191)
+[07:40:37] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[07:40:37] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[07:40:37] [Render thread/INFO] (노가다 봇) 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:40:37] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (-192.5 13.0 -190.5) 피 20 배고픔 20 정지 | 
+[07:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 1 (y 13 → 65) : 놓은 조약돌 0, 0틱, (-192.5 13.0 -190.5) 피 20 배고픔 20 정지 | 
+[07:40:42] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (-59, 68, -129)
+[07:40:42] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (-59, 68, -129)
+[07:40:43] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[07:40:43] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[07:40:43] [Render thread/INFO] (노가다 봇) 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:40:43] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:40:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (-98.5 5.0 -128.5) 피 20 배고픔 20 정지 | 
+[07:40:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 2 (y 5 → 68) : 놓은 조약돌 0, 0틱, (-98.5 5.0 -128.5) 피 20 배고픔 20 정지 | 
+[07:40:51] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (139, 61, -17)
+[07:40:51] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (139, 61, -17)
+[07:40:53] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[07:40:53] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[07:40:53] [Render thread/INFO] (노가다 봇) 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:40:53] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:40:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (99.5 7.0 -16.5) 피 20 배고픔 20 정지 | 
+[07:40:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 3 (y 7 → 63) : 놓은 조약돌 0, 0틱, (99.5 7.0 -16.5) 피 20 배고픔 20 정지 | 
+[07:41:03] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (27, 68, 177)
+[07:41:03] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (27, 68, 177)
+[07:41:05] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[07:41:05] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[07:41:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (-12.5 -4.0 177.5) 피 20 배고픔 20 집으로 가기 0/0 | 길 찾는 중
+[07:41:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (-12.5 -4.0 177.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (40칸 남음)
+[07:41:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (18.4 -8.0 178.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (9칸 남음)
+[07:41:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 245 (27.6 -7.0 177.5) 피 20 배고픔 20 집으로 가기 0/0 | 길 찾는 중
+[07:41:19] [Render thread/INFO] (노가다 봇) 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:41:19] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:41:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 275 (27.6 -7.0 177.5) 피 20 배고픔 20 정지 | 
+[07:41:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 4 (y -4 → 68) : 놓은 조약돌 0, 275틱, (27.6 -7.0 177.5) 피 20 배고픔 20 정지 | 
+[07:41:23] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (123, 61, -172)
+[07:41:23] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (123, 61, -172)
+[07:41:25] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[07:41:25] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[07:41:25] [Render thread/INFO] (노가다 봇) 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:41:25] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:41:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (83.5 -5.0 -171.5) 피 20 배고픔 20 정지 | 
+[07:41:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 5 (y -5 → 63) : 놓은 조약돌 0, 0틱, (83.5 -5.0 -171.5) 피 20 배고픔 20 정지 | 
+[07:41:30] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (225, 61, -101)
+[07:41:30] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (225, 61, -101)
+[07:41:31] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[07:41:31] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[07:41:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (185.5 -4.0 -100.5) 피 20 배고픔 20 집으로 가기 0/0 | 길 찾는 중
+[07:41:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10 (186.3 -4.0 -100.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (39칸 남음)
+[07:41:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 190 (225.5 -4.0 -100.5) 피 20 배고픔 20 집으로 가기 0/0 | 길 찾는 중
+[07:41:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (225.6 -4.0 -100.6) 피 20 배고픔 20 집으로 가기 0/0 | 길 찾는 중
+[07:41:42] [Render thread/INFO] (노가다 봇) 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:41:42] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 가기 정지: 집까지 길을 못 찾았어요
+[07:41:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 205 (225.6 -4.0 -100.6) 피 20 배고픔 20 정지 | 
+[07:41:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 6 (y -4 → 63) : 놓은 조약돌 0, 205틱, (225.6 -4.0 -100.6) 피 20 배고픔 20 정지 | 
+[07:41:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 산 jagged_peaks
+[07:41:56] [Render thread/INFO] (노가다 봇) 442, 1564 로 갈게요
+[07:41:56] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 442, 1564 로 갈게요
+[07:41:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (352.5 119.0 1504.6) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (108칸 남음)
+[07:42:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (365.9 115.0 1515.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (91칸 남음)
+[07:42:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (381.5 112.0 1525.6) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (72칸 남음)
+[07:42:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (389.3 108.0 1535.7) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (60칸 남음)
+[07:42:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (398.9 102.0 1541.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (50칸 남음)
+[07:42:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 500 (405.4 95.0 1547.4) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (41칸 남음)
+[07:42:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (419.7 90.8 1553.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (25칸 남음)
+[07:42:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 700 (431.5 87.0 1558.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (13칸 남음)
+[07:42:36] [Render thread/INFO] (노가다 봇) 도착했어요 (440, 87, 1564)
+[07:42:36] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (440, 87, 1564)
+[07:42:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 755 (440.5 87.0 1564.5) 피 20 배고픔 20 정지 | 
+[07:42:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 산 jagged_peaks : 남은 거리 1, 놓은 조약돌 0, 755틱, (440.5 87.0 1564.5) 피 20 배고픔 20 정지 | 
+[07:42:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 산 stony_peaks
+[07:42:50] [Render thread/INFO] (노가다 봇) 2170, -1892 로 갈게요
+[07:42:50] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 2170, -1892 로 갈게요
+[07:42:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (2081.1 160.0 -1950.9) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (107칸 남음)
+[07:42:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (2087.9 151.9 -1943.6) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (98칸 남음)
+[07:43:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (2095.0 144.0 -1938.7) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (89칸 남음)
+[07:43:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (2102.0 139.0 -1937.4) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (83칸 남음)
+[07:43:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (2109.5 135.0 -1936.3) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (76칸 남음)
+[07:43:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 500 (2121.7 130.9 -1933.4) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (65칸 남음)
+[07:43:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (2133.2 126.0 -1925.8) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (50칸 남음)
+[07:43:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 700 (2151.5 125.0 -1910.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (27칸 남음)
+[07:43:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (2164.5 122.0 -1897.2) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (8칸 남음)
+[07:43:35] [Render thread/INFO] (노가다 봇) 도착했어요 (2169, 120, -1893)
+[07:43:35] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (2169, 120, -1893)
+[07:43:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 855 (2169.6 120.0 -1892.4) 피 20 배고픔 20 정지 | 
+[07:43:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 산 stony_peaks : 남은 거리 1, 놓은 조약돌 0, 855틱, (2169.6 120.0 -1892.4) 피 20 배고픔 20 정지 | 
+[07:43:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 산 windswept_hills
+[07:43:48] [Render thread/INFO] (노가다 봇) 410, 188 로 갈게요
+[07:43:48] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 410, 188 로 갈게요
+[07:43:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (320.6 119.0 128.9) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (108칸 남음)
+[07:43:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (335.6 120.0 129.7) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (95칸 남음)
+[07:43:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (346.0 114.0 130.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (87칸 남음)
+[07:44:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (363.6 115.0 128.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (76칸 남음)
+[07:44:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (371.5 113.0 137.9) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (64칸 남음)
+[07:44:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 500 (375.6 111.0 147.9) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (54칸 남음)
+[07:44:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (376.4 105.4 158.2) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (45칸 남음)
+[07:44:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 700 (379.6 97.0 163.7) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (40칸 남음)
+[07:44:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (381.5 96.0 181.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (30칸 남음)
+[07:44:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (382.5 87.0 186.7) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (28칸 남음)
+[07:44:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (394.6 81.0 186.6) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (16칸 남음)
+[07:44:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1100 (403.7 74.5 187.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (7칸 남음)
+[07:44:46] [Render thread/INFO] (노가다 봇) 도착했어요 (408, 73, 188)
+[07:44:46] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (408, 73, 188)
+[07:44:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1140 (408.7 73.0 188.6) 피 20 배고픔 20 정지 | 
+[07:44:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 산 windswept_hills : 남은 거리 1, 놓은 조약돌 0, 1140틱, (408.7 73.0 188.6) 피 20 배고픔 20 정지 | 
+[07:44:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ── 산 wooded_badlands
+[07:45:00] [Render thread/INFO] (노가다 봇) -1478, -260 로 갈게요
+[07:45:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] -1478, -260 로 갈게요
+[07:45:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (-1567.6 63.0 -319.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (108칸 남음)
+[07:45:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (-1569.8 65.0 -307.8) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (104칸 남음)
+[07:45:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (-1555.6 63.0 -304.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (90칸 남음)
+[07:45:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (-1538.2 64.0 -289.6) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (68칸 남음)
+[07:45:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (-1518.0 66.2 -281.5) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (47칸 남음)
+[07:45:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 500 (-1508.6 72.3 -280.0) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (37칸 남음)
+[07:45:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-1486.7 72.0 -266.7) 피 20 배고픔 20 좌표로 가기 0/0 | 이동 중 (11칸 남음)
+[07:45:35] [Render thread/INFO] (노가다 봇) 도착했어요 (-1480, 73, -260)
+[07:45:35] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 도착했어요 (-1480, 73, -260)
+[07:45:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 660 (-1479.4 73.0 -259.4) 피 20 배고픔 20 정지 | 
+[07:45:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 산 wooded_badlands : 남은 거리 1, 놓은 조약돌 0, 660틱, (-1479.4 73.0 -259.4) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 1 (y 13 → 65) : 놓은 조약돌 0, 0틱, (-192.5 13.0 -190.5) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 2 (y 5 → 68) : 놓은 조약돌 0, 0틱, (-98.5 5.0 -128.5) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 3 (y 7 → 63) : 놓은 조약돌 0, 0틱, (99.5 7.0 -16.5) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 4 (y -4 → 68) : 놓은 조약돌 0, 275틱, (27.6 -7.0 177.5) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 5 (y -5 → 63) : 놓은 조약돌 0, 0틱, (83.5 -5.0 -171.5) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 동굴 6 (y -4 → 63) : 놓은 조약돌 0, 205틱, (225.6 -4.0 -100.6) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 산 jagged_peaks : 남은 거리 1, 놓은 조약돌 0, 755틱, (440.5 87.0 1564.5) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 산 stony_peaks : 남은 거리 1, 놓은 조약돌 0, 855틱, (2169.6 120.0 -1892.4) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 산 windswept_hills : 남은 거리 1, 놓은 조약돌 0, 1140틱, (408.7 73.0 188.6) 피 20 배고픔 20 정지 | 
+[07:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 산 wooded_badlands : 남은 거리 1, 놓은 조약돌 0, 660틱, (-1479.4 73.0 -259.4) 피 20 배고픔 20 정지 | 
