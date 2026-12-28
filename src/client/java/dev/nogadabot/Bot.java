@@ -35,6 +35,7 @@ public final class Bot {
 	/** 이번 작업에 쓴 틱과 캔 블록 수 */
 	private int ticks;
 	private int broken;
+	private int placed;
 
 	private Bot() {}
 
@@ -121,6 +122,7 @@ public final class Bot {
 		this.job = job;
 		ticks = 0;
 		broken = 0;
+		placed = 0;
 		surviving = false;
 		body = player();
 		input.clear();
@@ -131,6 +133,20 @@ public final class Bot {
 	void change(Task t) {
 		task.closed();
 		task = t;
+	}
+
+	void countPlaced() {
+		placed++;
+	}
+
+	int placed() {
+		return placed;
+	}
+
+	/** 서버까지 갔다 오는 데 걸리는 틱 (최대 1초) */
+	int delay() {
+		var info = player().connection.getPlayerInfo(player().getUUID());
+		return info == null ? 2 : Math.clamp(info.getLatency() / 50 + 1, 1, 20);
 	}
 
 	int broken() {

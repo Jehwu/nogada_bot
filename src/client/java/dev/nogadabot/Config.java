@@ -41,6 +41,8 @@ public final class Config {
 	public static boolean homeAfter = true;
 	public static boolean toolSwap = true;
 	public static boolean moveStops = true;
+	/** 걸어갈 길이 없으면 블록을 놓으면서 이동 */
+	public static boolean build = true;
 	// 화면
 	public static boolean hud = true;
 	public static boolean hudRight = false;
@@ -87,6 +89,7 @@ public final class Config {
 		homeAfter = flag(p, "homeAfter", homeAfter);
 		toolSwap = flag(p, "toolSwap", toolSwap);
 		moveStops = flag(p, "moveStops", moveStops);
+		build = flag(p, "build", build);
 		hud = flag(p, "hud", hud);
 		hudRight = flag(p, "hudRight", hudRight);
 		sound = flag(p, "sound", sound);
@@ -124,6 +127,7 @@ public final class Config {
 		p.setProperty("homeAfter", "" + homeAfter);
 		p.setProperty("toolSwap", "" + toolSwap);
 		p.setProperty("moveStops", "" + moveStops);
+		p.setProperty("build", "" + build);
 		p.setProperty("hud", "" + hud);
 		p.setProperty("hudRight", "" + hudRight);
 		p.setProperty("sound", "" + sound);

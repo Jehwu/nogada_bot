@@ -293,6 +293,14 @@ final class Inv {
 		};
 	}
 
+	/** 이동하면서 다리를 놓거나 쌓을 때 쓸 블록 */
+	static boolean isBridge(ItemStack s) {
+		return isFiller(s) || switch (id(s)) {
+			case "blackstone", "basalt", "smooth_basalt", "end_stone", "calcite", "coarse_dirt", "rooted_dirt" -> true;
+			default -> false;
+		};
+	}
+
 	boolean hasShield() {
 		return Config.shield && isShield(bot.player().getOffhandItem());
 	}

@@ -128,7 +128,8 @@ public class SettingsScreen extends OptionsSubScreen {
 				toggle("restock", Config.restock, v -> Config.restock = v),
 				toggle("torch", Config.torch, v -> Config.torch = v),
 				toggle("reuseMine", Config.reuseMine, v -> Config.reuseMine = v),
-				toggle("toolSwap", Config.toolSwap, v -> Config.toolSwap = v));
+				toggle("toolSwap", Config.toolSwap, v -> Config.toolSwap = v),
+				toggle("build", Config.build, v -> Config.build = v));
 		list.addHeader(Component.translatable("nogadabot.config.display"));
 		list.addSmall(
 				toggle("hudRight", Config.hudRight, v -> Config.hudRight = v));
