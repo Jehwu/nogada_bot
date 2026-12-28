@@ -41,8 +41,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: perfold, test: perf, seed: 777, base: 93dca1f }
-          - { name: perf, test: perf, seed: 777 }
+          - { name: natural, test: natural, seed: 777 }
+          - { name: iron, test: iron }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }
