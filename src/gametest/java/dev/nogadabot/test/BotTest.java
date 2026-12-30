@@ -553,6 +553,7 @@ public class BotTest implements FabricClientGameTest {
 
 			kit();
 			server("time set midnight");
+			context.getInput().resizeWindow(160, 120);
 			// 타워처럼: 눈높이에 한 칸 틈이 있는 벽 뒤 1x1 칸에 좀비
 			server("fill 49 -60 28 51 -56 30 stone");
 			server("fill 50 -59 29 50 -57 29 air");
@@ -1760,8 +1761,10 @@ public class BotTest implements FabricClientGameTest {
 			stock(-6, -60, 2, "oak_log 40", "birch_log 30", "iron_ingot 40", "cooked_beef 32");
 			site("TOWER", 0, -60, 6);
 			context.waitTicks(20);
+			context.getInput().resizeWindow(160, 120);
 			say("bot build");
 			int t = run(60000, 400);
+			context.getInput().resizeWindow(854, 480);
 			String detail = "다락문 " + built(-10, -60, 6, 10, -30, 26, "trapdoor") + " (열림 " + built(-10, -60, 6, 10, -30, 26, "open=true") + "), 반블록 " + built(-10, -60, 6, 10, -30, 26, "cobblestone_slab") + ", " + t + "틱, " + state();
 			check("몹타워 짓기", !context.computeOnClient(mc -> Bot.INSTANCE.active()) && built(-10, -60, 6, 10, -30, 26, "open=true") == 64, detail);
 			picture("tower", -22, -38, -4, -40, 10);
@@ -1807,8 +1810,10 @@ public class BotTest implements FabricClientGameTest {
 			int[] at = context.computeOnClient(mc -> new int[] {mc.player.getBlockX(), mc.player.getBlockY(), mc.player.getBlockZ()});
 			site("CANE", at[0], at[1], at[2] + 4);
 			context.runOnClient(mc -> dev.nogadabot.Config.torch = false);
+			context.getInput().resizeWindow(160, 120);
 			say("bot build");
 			int t = run(60000, 400);
+			context.getInput().resizeWindow(854, 480);
 			check("맨손에서 사탕수수 팜", built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston}") == 16, "피스톤 " + built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston}") + ", 사탕수수 "
 					+ built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "sugar_cane") + ", " + t + "틱, " + state());
 			picture("scratch", at[0] - 6, at[1] + 8, at[2], -40, 35);
@@ -1864,9 +1869,15 @@ public class BotTest implements FabricClientGameTest {
 			int n = zombie ? 3 : Integer.parseInt(kind.replaceAll("\\D", ""));
 			if (zombie) {
 				server("fill -1 -61 -1 3 -57 7 cobblestone");
-				server("fill 1 -60 0 1 -59 0 air");
-				server("setblock 1 -59 1 air");
-				server("fill 0 -59 2 2 -59 3 air");
+				if (kind.equals("zombie")) {
+					server("fill 1 -60 0 1 -59 0 air");
+					server("setblock 1 -59 1 air");
+					server("fill 0 -59 2 2 -59 3 air");
+				} else {
+					server("fill 1 -59 0 1 -58 0 air");
+					server("setblock 1 -58 1 air");
+					server("fill 0 -58 2 2 -58 3 air");
+				}
 				server("fill 0 -60 4 2 -58 6 air");
 			} else {
 				server("fill -1 -61 -1 " + n + " -57 5 cobblestone");
@@ -1878,15 +1889,17 @@ public class BotTest implements FabricClientGameTest {
 				server("setblock " + i + " -60 " + (bz + 1) + " red_bed[part=head,facing=south]");
 				server("summon villager " + (i + .5) + " -60 " + (bz - .5));
 			}
-			if (zombie) server("summon zombie 1.5 -60 0.5 {PersistenceRequired:1b}");
-			server("tick rate 60");
+			if (zombie) server("summon zombie 1.5 " + (kind.equals("zombie") ? -60 : -59) + " 0.5 {PersistenceRequired:1b}");
+			context.runOnClient(mc -> mc.options.renderDistance().set(3));
+			context.getInput().resizeWindow(160, 120);
+			server("tick rate 200");
 			long begin = world.getServer().computeOnServer(s -> s.overworld().getGameTime());
 			int[] got = {0};
 			boolean day0 = true;
 			long now = 0;
 			long shown = 0;
 			for (int i = 0; i < 40000 && now < 40000; i++) {
-				context.waitTicks(10);
+				context.waitTicks(20);
 				long[] r = world.getServer().computeOnServer(s -> {
 					var l = s.overworld();
 					List<net.minecraft.world.entity.Entity> old = new ArrayList<>();
@@ -1899,12 +1912,12 @@ public class BotTest implements FabricClientGameTest {
 				now = r[0] - begin;
 				got[0] += (int) r[1];
 				// 게임 시간으로 밤낮을 직접 맞춤
-				long t = (now + 1000) % 24000;
+				long t = (now + 12600) % 24000;
 				server("time set " + t);
 				boolean day = t < 12500 || t > 23500;
-				if (zombie && day != day0) {
+				if (kind.equals("zombieblock") && day != day0) {
 					day0 = day;
-					server("setblock 1 -59 1 " + (day ? "air" : "cobblestone"));
+					server("setblock 1 -58 1 " + (day ? "air" : "cobblestone"));
 				}
 				if (now - shown >= 6000) {
 					shown = now;

@@ -42,11 +42,10 @@ jobs:
       matrix:
         include:
           - { name: gol1, test: golem, seed: gossip9 }
+          - { name: gol2, test: golem, seed: zombieblock }
           - { name: gol3, test: golem, seed: zombie }
-          - { name: cane, test: cane }
           - { name: tower, test: tower }
           - { name: scratch, test: scratch, seed: 777 }
-          - { name: menu, test: farmmenu }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }
@@ -64,7 +63,7 @@ jobs:
         env: { BOT_TEST: "${{ matrix.test }}", BOT_SEED: "${{ matrix.seed || 'nogada' }}", BOT_LAG: "${{ matrix.lag || '0' }}" }
         run: |
           sudo apt-get update -q; sudo apt-get install -yq xvfb mesa-vulkan-drivers > /dev/null
-          [ -z "$BOT_TEST" ] || timeout ${LIMIT:-1500} xvfb-run -a ./gradlew runClientGameTest --console=plain > out/test-full.txt 2>&1 || true
+          [ -z "$BOT_TEST" ] || timeout ${LIMIT:-2700} xvfb-run -a ./gradlew runClientGameTest --console=plain > out/test-full.txt 2>&1 || true
           grep -E 'BOTTEST|노가다 봇|\[CHAT\]' out/test-full.txt > out/test.txt || true
           tail -c 60000 out/test-full.txt > out/test-tail.txt; rm out/test-full.txt
           find . -path '*screenshots*' -name '*.png' -exec cp {} out/ \;

@@ -54,6 +54,9 @@ final class Crafter {
 	private Result fail(String why) {
 		problem = why;
 		LocalPlayer p = bot.player();
+		StringBuilder b = new StringBuilder();
+		for (int i = 0; i < Math.min(10, p.containerMenu.slots.size()); i++) b.append(p.containerMenu.getSlot(i).getItem()).append(' ');
+		Bot.LOG.info("조합 {} 실패 ({}): 칸 {} 손 {} 고른 것 {} 칸마다 {} 남은 {}", recipe.result(), why, b, p.containerMenu.getCarried(), chosen, each, left);
 		if (p.containerMenu != p.inventoryMenu) p.closeContainer();
 		return Result.FAIL;
 	}

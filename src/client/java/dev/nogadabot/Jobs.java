@@ -134,7 +134,7 @@ public final class Jobs {
 					b.say(ore.label + " 캘 수 있는 곡괭이가 없어요");
 					yield null;
 				}
-				yield new MineTask(b, ore, job.count());
+				yield ore == Ore.STONE ? new StoneTask(b, job.count()) : new MineTask(b, ore, job.count());
 			}
 			case WOOD -> new WoodTask(b, job.count());
 			case SAND, GRAVEL, DIRT -> new GatherTask(b, job.kind(), job.count());
