@@ -19,7 +19,8 @@ enum Ore {
 	LAPIS("청금석", "lapis_lazuli", "lapis_ore", 0),
 	EMERALD("에메랄드", "emerald", "emerald_ore", 100),
 	DEBRIS("고대잔해", "ancient_debris", "ancient_debris", 15),
-	QUARTZ("석영", "quartz", "nether_quartz_ore", 40);
+	QUARTZ("석영", "quartz", "nether_quartz_ore", 40),
+	STONE("조약돌", "cobblestone", "", 30);
 
 	final String label;
 	final String drop;
@@ -30,7 +31,8 @@ enum Ore {
 		this.label = label;
 		this.drop = drop;
 		this.level = level;
-		this.blocks = Set.of(block, "deepslate_" + block);
+		// 조약돌은 따로 찾지 않고 굴을 파면서 나오는 대로 모음
+		this.blocks = block.isEmpty() ? Set.of() : Set.of(block, "deepslate_" + block);
 	}
 
 	private Block normal;
@@ -47,7 +49,7 @@ enum Ore {
 				else normal = block;
 			}
 		}
-		return s.getBlock() == normal || deep != null && s.getBlock() == deep;
+		return normal != null && s.getBlock() == normal || deep != null && s.getBlock() == deep;
 	}
 
 	boolean nether() {
@@ -61,6 +63,7 @@ enum Ore {
 	}
 
 	BlockState sample() {
+		if (this == STONE) return net.minecraft.world.level.block.Blocks.STONE.defaultBlockState();
 		String id = blocks.stream().filter(b -> !b.startsWith("deepslate_")).findFirst().orElseThrow();
 		return BuiltInRegistries.BLOCK.getValue(Identifier.withDefaultNamespace(id)).defaultBlockState();
 	}

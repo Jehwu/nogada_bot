@@ -25,6 +25,10 @@ final class Opener {
 		this.walker = new Walker(bot);
 	}
 
+	void onPlace(java.util.function.Consumer<P> what) {
+		walker.onPlace = what;
+	}
+
 	void go(P chest) {
 		this.chest = chest;
 		walker.stop();

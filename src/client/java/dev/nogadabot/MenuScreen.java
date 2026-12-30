@@ -43,7 +43,7 @@ public class MenuScreen extends Screen {
 	public MenuScreen() {
 		super(Component.literal("노가다 봇"));
 		for (Ore o : Ore.values()) choices.add(new Job(Job.Kind.MINE, o, 0));
-		for (Job.Kind k : Job.Kind.values()) if (k != Job.Kind.MINE) choices.add(new Job(k, null, 0));
+		for (Job.Kind k : Job.Kind.values()) if (k != Job.Kind.MINE && k != Job.Kind.PLANT) choices.add(new Job(k, null, 0));
 		Minecraft mc = Minecraft.getInstance();
 		if (mc.level != null && mc.hitResult instanceof BlockHitResult h && h.getType() == HitResult.Type.BLOCK) {
 			looking = new P(h.getBlockPos().getX(), h.getBlockPos().getY(), h.getBlockPos().getZ());
@@ -84,6 +84,7 @@ public class MenuScreen extends Screen {
 	@Override
 	protected void init() {
 		Picker.stop();
+		Site.stop();
 		left = (width - W) / 2;
 		top = Math.max(0, (height - H) / 2) + NAME;
 		Bot bot = Bot.INSTANCE;
@@ -95,6 +96,10 @@ public class MenuScreen extends Screen {
 			List<String> names = Wishes.names();
 			String text = names.isEmpty() ? "인챈트 고르기" : "인챈트: " + names.get(0) + (names.size() > 1 ? " 외 " + (names.size() - 1) + "개" : "");
 			button(text, names.isEmpty() ? "뽑고 싶은 인챈트를 골라 주세요." : String.join(", ", names), 11, 58, 198, true, () -> minecraft.gui.setScreen(new EnchantScreen(this)));
+		} else if (picked.kind() == Job.Kind.BUILD) {
+			String key = Site.picked();
+			String text = key == null || Site.raw(key) == null ? "팜 고르기" : font.plainSubstrByWidth(Site.label(key), 110) + (Site.where() == null ? " (자리 안 정함)" : "");
+			button(text, "팜을 고르고, 재료를 보고, 지을 자리를 정해요.", 11, 58, 198, true, () -> minecraft.gui.setScreen(new FarmScreen(this)));
 		} else if (picked.counted()) {
 			button("-16", null, 11, 58, 28, true, () -> count(-16));
 			button("-1", null, 40, 58, 22, true, () -> count(-1));
@@ -105,6 +110,7 @@ public class MenuScreen extends Screen {
 		}
 		start = button("시작", bot.active() ? "지금 하는 작업을 멈추고 이걸 시작해요." : null, 11, 82, 98, true, this::begin);
 		if (picked.kind() == Job.Kind.TRADE) start.active = !Wishes.names().isEmpty();
+		if (picked.kind() == Job.Kind.BUILD) start.active = Site.plan() != null;
 		reserve = button("예약에 추가", "지금 작업이 끝나면 차례대로 해요.", 111, 82, 98, Jobs.queue().size() < Jobs.MAX_QUEUE, () -> {
 			Jobs.add(picked);
 			rebuildWidgets();

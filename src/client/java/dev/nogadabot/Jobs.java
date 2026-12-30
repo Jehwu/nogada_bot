@@ -125,6 +125,30 @@ public final class Jobs {
 		return false;
 	}
 
+	/** 작업을 만들기만 함. 못 하면 이유를 말하고 null */
+	static Task make(Bot b, Job job) {
+		Ore ore = job.ore();
+		return switch (job.kind()) {
+			case MINE -> {
+				if (b.inv.toolFor(ore.sample()) < 0) {
+					b.say(ore.label + " 캘 수 있는 곡괭이가 없어요");
+					yield null;
+				}
+				yield ore == Ore.STONE ? new StoneTask(b, job.count()) : new MineTask(b, ore, job.count());
+			}
+			case WOOD -> new WoodTask(b, job.count());
+			case SAND, GRAVEL, DIRT -> new GatherTask(b, job.kind(), job.count());
+			case FARM -> new FarmTask(b, job.count());
+			case FISH -> FishTask.create(b, job.count());
+			case DIG -> DigTask.create(b);
+			case HUNT -> new HuntTask(b, job.count());
+			case SMELT -> SmeltTask.create(b);
+			case TRADE -> TradeTask.create(b);
+			case PLANT -> new PlantTask(b, job.count(), null);
+			case BUILD -> BuildTask.create(b);
+		};
+	}
+
 	public static boolean start(Job job) {
 		Bot b = Bot.INSTANCE;
 		LocalPlayer p = b.player();
@@ -140,23 +164,7 @@ public final class Jobs {
 			b.say("평평한 땅에 내려와서 다시 써 주세요");
 			return false;
 		}
-		Task t = switch (job.kind()) {
-			case MINE -> {
-				if (b.inv.toolFor(ore.sample()) < 0) {
-					b.say(ore.label + " 캘 수 있는 곡괭이가 없어요");
-					yield null;
-				}
-				yield new MineTask(b, ore, job.count());
-			}
-			case WOOD -> new WoodTask(b, job.count());
-			case SAND, GRAVEL, DIRT -> new GatherTask(b, job.kind(), job.count());
-			case FARM -> new FarmTask(b, job.count());
-			case FISH -> FishTask.create(b, job.count());
-			case DIG -> DigTask.create(b);
-			case HUNT -> new HuntTask(b, job.count());
-			case SMELT -> SmeltTask.create(b);
-			case TRADE -> TradeTask.create(b);
-		};
+		Task t = make(b, job);
 		if (t == null) return false;
 		b.start(t, job);
 		b.say(job.text() + " 시작할게요" + (ore == Ore.EMERALD ? ". 에메랄드는 산에서만 나와요" : ""));

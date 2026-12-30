@@ -55,6 +55,8 @@ public final class PathSearch {
 	private final Cost extra;
 	/** 놓을 수 있는 블록 수. 0이면 걷기만 함 */
 	private final int blocks;
+	/** 블록 하나 놓는 비용 */
+	public double place = PLACE;
 	private final Map<Long, Node> nodes = new HashMap<>();
 	private final PriorityQueue<Entry> open = new PriorityQueue<>();
 	private int expanded;
@@ -208,6 +210,7 @@ public final class PathSearch {
 		int y = n.y;
 		int z = n.z;
 		boolean inWater = (g.at(x, y, z) & Grid.WATER) != 0;
+		boolean low = !inWater && (g.at(x, y - 1, z) & Grid.LOW) != 0;
 		for (int[] d : SIDES) {
 			int nx = x + d[0];
 			int nz = z + d[1];
@@ -221,7 +224,7 @@ public final class PathSearch {
 			if (head >= 0) {
 				double top = clearCost(nx, y + 2, nz);
 				double above = clearCost(x, y + 2, z);
-				if (top >= 0 && above >= 0 && g.floor(nx, y, nz)) {
+				if (top >= 0 && above >= 0 && g.floor(nx, y, nz) && !(low && (g.at(nx, y, nz) & Grid.LOW) == 0)) {
 					link(n, nx, y + 1, nz, 1.8 + head + top + above);
 				}
 			}
@@ -266,26 +269,28 @@ public final class PathSearch {
 				int nx = x + d[0];
 				int nz = z + d[1];
 				if ((g.at(nx, y, nz) & Grid.REPLACE) == 0 || (g.at(nx, y, nz) & Grid.LAVA) != 0) continue;
-				if (g.open(nx, y + 1, nz) && g.open(nx, y + 2, nz) && attachable(g, nx, y, nz)) link(n, nx, y + 1, nz, 2 + PLACE, 1);
+				if (g.open(nx, y + 1, nz) && g.open(nx, y + 2, nz) && attachable(g, nx, y, nz)) link(n, nx, y + 1, nz, 2 + place, 1);
 			}
 			return;
 		}
+		// 작업대나 상자 위에서는 놓으려다 열어 버림
+		if ((g.at(x, y - 1, z) & Grid.USE) != 0) return;
 		for (int[] d : SIDES) {
 			int nx = x + d[0];
 			int nz = z + d[1];
 			int under = g.at(nx, y - 1, nz);
 			if (!g.open(nx, y, nz) || !g.open(nx, y + 1, nz) || support(nx, y, nz) || (under & Grid.REPLACE) == 0) continue;
-			link(n, nx, y, nz, 1 + PLACE + ((under & Grid.LAVA) != 0 ? 10 : 0), 1);
+			link(n, nx, y, nz, 1 + place + ((under & Grid.LAVA) != 0 ? 10 : 0), 1);
 			// 절벽 벽에 발판을 붙이고 한 칸 내려가기
 			int step = g.at(nx, y - 2, nz);
 			if (g.open(nx, y - 1, nz) && !support(nx, y - 1, nz) && (step & Grid.REPLACE) != 0 && (step & (Grid.LAVA | Grid.WATER)) == 0 && attachable(g, nx, y - 2, nz)) {
-				link(n, nx, y - 1, nz, 1.4 + PLACE, 1);
+				link(n, nx, y - 1, nz, 1.4 + place, 1);
 			}
 		}
 		// 발밑이 꽉 찬 블록이거나 방금 놓은 블록일 때만 쌓을 수 있음
 		int floor = g.at(x, y - 1, z);
 		if ((g.at(x, y, z) & Grid.REPLACE) != 0 && ((floor & Grid.FULL) != 0 || (floor & Grid.REPLACE) != 0) && g.open(x, y + 1, z) && g.open(x, y + 2, z)) {
-			link(n, x, y + 1, z, 1 + PLACE, 1);
+			link(n, x, y + 1, z, 1 + place, 1);
 		}
 	}
 

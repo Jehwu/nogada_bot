@@ -20,8 +20,9 @@ final class Hud {
 
 	static void render(GuiGraphicsExtractor g) {
 		Picker.render(g);
+		Site.render(g);
 		Bot bot = Bot.INSTANCE;
-		Task task = bot.task();
+		Task task = bot.shown();
 		if (!Config.hud || task == null) return;
 		Font font = Minecraft.getInstance().font;
 		ItemStack icon = task.icon();

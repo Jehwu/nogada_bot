@@ -48,6 +48,12 @@ final class Walker {
 	boolean noTool;
 	/** 걸어갈 길이 없으면 블록을 놓으면서 가도 되는지 */
 	boolean canBuild;
+	/** 블록을 놓아도 길이 없으면 캐면서 가도 되는지 */
+	boolean canTunnel = true;
+	/** 발판을 놓을 때마다 알려 줌 */
+	java.util.function.Consumer<P> onPlace;
+	/** 블록 하나 놓는 걸 몇 칸 걷는 것만큼으로 칠지. 0이면 기본 */
+	double placeCost;
 	/** 지금 블록을 놓으면서 가는 중인지 */
 	private boolean building;
 	/** 캐면서 가는 중인지. 다른 방법이 다 안 될 때만 */
@@ -140,6 +146,7 @@ final class Walker {
 	private void startSearch() {
 		aim = aim();
 		search = new PathSearch(grid, bot.here(), aim, canDig(), digging ? 1 : maxDrop, digging ? Math.min(maxNodes, 30000) : maxNodes, cost, building ? blocks() : 0);
+		if (placeCost > 0) search.place = placeCost;
 		searchReached = false;
 		state = State.SEARCH;
 	}
@@ -232,7 +239,7 @@ final class Walker {
 		if (!canBuild || !Config.build || route != null) return false;
 		if (!building && !digging && blocks() > 0) {
 			building = true;
-		} else if (!digging && digs < 4 && hasPickaxe()) {
+		} else if (canTunnel && !digging && digs < 4 && hasPickaxe()) {
 			digs++;
 			digging = true;
 			building = blocks() > 0;
@@ -496,6 +503,7 @@ final class Walker {
 			// 방금 놓음
 			laid.add(under);
 			bot.grid.placed(under);
+			if (onPlace != null) onPlace.accept(under);
 			bot.countPlaced();
 			placeTicks = 0;
 			still = 0;

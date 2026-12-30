@@ -36,6 +36,7 @@ public final class NogadaBot implements ClientModInitializer {
 		stopKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.nogadabot.halt", InputConstants.KEY_APOSTROPHE, category));
 		Commands.register();
 		UseBlockCallback.EVENT.register(Picker::use);
+		UseBlockCallback.EVENT.register(Site::use);
 		// 봇이 상자를 열어 둔 동안에도 정지 키나 ESC로 멈출 수 있게
 		ScreenEvents.AFTER_INIT.register((mc, screen, w, h) -> {
 			if (!(screen instanceof AbstractContainerScreen<?>)) return;
@@ -81,12 +82,15 @@ public final class NogadaBot implements ClientModInitializer {
 			openNext = null;
 		}
 		// 상자를 지정하던 중이면 상자 화면으로 돌아감
-		while (menuKey.consumeClick()) if (level != null) mc.gui.setScreen(Picker.active() ? new ChestScreen(null) : new MenuScreen());
+		while (menuKey.consumeClick()) if (level != null) mc.gui.setScreen(Picker.active() ? new ChestScreen(null) : Site.active() ? new FarmScreen(null) : new MenuScreen());
 		while (stopKey.consumeClick()) {
 			Picker.stop();
+			Site.stop();
 			Bot.INSTANCE.stop("단축키");
 		}
 		Picker.tick();
+		Site.far();
+		Site.tick();
 		Bot.INSTANCE.tick();
 	}
 }
