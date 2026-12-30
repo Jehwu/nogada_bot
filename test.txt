@@ -1,0 +1,19 @@
+[21:34:16] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:16] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:17] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (12, -60, 7)
+[21:34:17] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (12, -60, 7)
+[21:34:18] [Render thread/INFO] (노가다 봇) 모래 100개 시작할게요
+[21:34:18] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 모래 100개 시작할게요
+[21:34:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (12.5 -60.0 8.6) 피 20 배고픔 20 모래 0/100 | 캐는 중
+[21:34:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (12.5 -60.0 8.6) 피 20 배고픔 20 모래 0/100 | 줍는 중
+[21:34:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 130 (15.0 -61.0 10.7) 피 20 배고픔 20 모래 20/100 | 캐는 중
+[21:34:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 295 (15.0 -61.0 10.7) 피 20 배고픔 20 모래 21/100 | 줍는 중
+[21:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (13.2 -62.0 11.5) 피 20 배고픔 20 모래 40/100 | 줍는 중
+[21:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 405 (12.9 -62.0 11.5) 피 20 배고픔 20 모래 40/100 | 캐는 중
+[21:34:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 570 (12.9 -62.0 11.5) 피 20 배고픔 20 모래 43/100 | 줍는 중
+[21:34:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 655 (11.5 -62.0 13.2) 피 20 배고픔 20 모래 60/100 | 캐는 중
+[21:35:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 785 (11.6 -62.0 13.4) 피 20 배고픔 20 모래 61/100 | 다음 자리로 가는 중
+[21:35:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 795 (11.5 -62.0 14.6) 피 20 배고픔 20 모래 63/100 | 캐는 중
+[21:35:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (11.5 -62.0 14.7) 피 20 배고픔 20 모래 63/100 | 캐는 중
+[21:35:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 825 (11.5 -62.0 14.7) 피 20 배고픔 20 모래 63/100 | 줍는 중
+[21:35:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 930 (12.0 -61.0 16.9) 피 20 배고픔 20 모래 80/100 | 캐는 중
