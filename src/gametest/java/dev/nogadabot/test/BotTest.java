@@ -1758,7 +1758,7 @@ public class BotTest implements FabricClientGameTest {
 			kit();
 			server("tp @a 0.5 -60 2.5 0 0");
 			server("fill -1 -61 -3 0 -61 -2 water");
-			stock(-4, -60, 2, "cobblestone 500", "sand 40", "coal 8", "oak_log 20", "iron_ingot 30", "red_bed 3 1", "lava_bucket 1 1");
+			stock(-4, -60, 2, "cobblestone 500", "glass 31", "coal 8", "oak_log 20", "iron_ingot 30", "red_bed 3 1", "lava_bucket 1 1");
 			site("IRON", 0, -60, 6);
 			context.waitTicks(20);
 			context.getInput().resizeWindow(160, 120);
