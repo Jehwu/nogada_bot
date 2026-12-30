@@ -1686,6 +1686,43 @@ public class BotTest implements FabricClientGameTest {
 		});
 	}
 
+	/** 이 순서 앞까지는 다 지은 상태로 만듦 (뒷부분만 빨리 시험) */
+	private void already(int order) {
+		List<Object[]> put = context.computeOnClient(mc -> {
+			try {
+				var m = dev.nogadabot.Site.class.getDeclaredMethod("plan");
+				m.setAccessible(true);
+				Object plan = m.invoke(null);
+				var f = plan.getClass().getDeclaredField("cells");
+				f.setAccessible(true);
+				List<Object[]> out = new ArrayList<>();
+				for (Object c : ((java.util.Map<?, ?>) f.get(plan)).values()) {
+					Object[] v = new Object[3];
+					String[] names = {"at", "want", "order"};
+					for (int i = 0; i < 3; i++) {
+						var g = c.getClass().getDeclaredMethod(names[i]);
+						g.setAccessible(true);
+						v[i] = g.invoke(c);
+					}
+					if ((int) v[2] < order) out.add(v);
+				}
+				out.sort((a, b) -> (int) a[2] - (int) b[2]);
+				return out;
+			} catch (ReflectiveOperationException e) {
+				throw new RuntimeException(e);
+			}
+		});
+		world.getServer().runOnServer(s -> {
+			for (Object[] v : put) {
+				var p = (dev.nogadabot.core.P) v[0];
+				var st = (net.minecraft.world.level.block.state.BlockState) v[1];
+				for (var pr : st.getProperties()) if (pr.getName().equals("open")) st = st.cycle(pr);
+				s.overworld().setBlock(new net.minecraft.core.BlockPos(p.x(), p.y(), p.z()), st, 3);
+			}
+		});
+		context.waitTicks(20);
+	}
+
 	/** 상자를 놓고 채워서 지정 */
 	private void stock(int x, int y, int z, String... items) {
 		server("setblock " + x + " " + y + " " + z + " chest");
@@ -1761,6 +1798,8 @@ public class BotTest implements FabricClientGameTest {
 			stock(-4, -60, 2, "cobblestone 500", "glass 31", "coal 8", "oak_log 20", "iron_ingot 30", "red_bed 3 1", "lava_bucket 1 1");
 			site("IRON", 0, -60, 6);
 			context.waitTicks(20);
+			String half = System.getenv().getOrDefault("BOT_SEED", "");
+			if (half.startsWith("from")) already(Integer.parseInt(half.substring(4)));
 			context.getInput().resizeWindow(160, 120);
 			say("bot build");
 			int t = run(16000, 400);
@@ -1790,13 +1829,17 @@ public class BotTest implements FabricClientGameTest {
 						int g = 0;
 						int v = 0;
 						int z = 0;
+						StringBuilder where = new StringBuilder();
 						for (var e : s.overworld().getAllEntities()) {
 							String n = e.getType().toString();
-							if (n.contains("iron_golem")) g++;
+							if (n.contains("iron_golem")) {
+								g++;
+								where.append(" (%.1f %.1f %.1f 피 %.0f)".formatted(e.getX(), e.getY(), e.getZ(), ((net.minecraft.world.entity.LivingEntity) e).getHealth()));
+							}
 							else if (e instanceof net.minecraft.world.entity.npc.villager.Villager) v++;
 							else if (n.contains("zombie")) z++;
 						}
-						return "골렘 " + g + ", 주민 " + v + ", 좀비 " + z;
+						return "골렘 " + g + where + ", 주민 " + v + ", 좀비 " + z;
 					}));
 				}
 			}
@@ -1819,6 +1862,13 @@ public class BotTest implements FabricClientGameTest {
 			stock(-6, -60, 2, "oak_log 40", "birch_log 30", "iron_ingot 40", "cooked_beef 32");
 			site("TOWER", 0, -60, 6);
 			context.waitTicks(20);
+			String half = System.getenv().getOrDefault("BOT_SEED", "");
+			if (half.startsWith("from")) {
+				already(Integer.parseInt(half.substring(4)));
+				server("tp @a 3.5 -33 26.5 180 0");
+				server("tp @a 6.5 -34 20.5 180 0");
+				context.waitTicks(40);
+			}
 			context.getInput().resizeWindow(160, 120);
 			say("bot build");
 			int t = run(36000, 400);

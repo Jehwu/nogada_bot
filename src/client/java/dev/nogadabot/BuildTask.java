@@ -929,7 +929,7 @@ final class BuildTask implements Task {
 		List<Todo> group = new ArrayList<>();
 		boolean lacking = false;
 		for (Todo t : open) {
-			if (t.order() > low + 9 || t.kind() == Kind.CLICK != (open.get(0).kind() == Kind.CLICK)) break;
+			if (t.order() > low + 9 || low < plan.roofFrom && t.order() >= plan.roofFrom || t.kind() == Kind.CLICK != (open.get(0).kind() == Kind.CLICK)) break;
 			if (mop == null && plan.mops.floor(t.order()) != null) break;
 			if (t.kind() == Kind.PLACE && has(plan.item(t.want())) == 0) {
 				lacking = true;
@@ -1032,7 +1032,7 @@ final class BuildTask implements Task {
 
 	/** 여기 서서 일해도 되는지 */
 	private boolean allowed(int x, int y, int z, int order, List<Todo> group) {
-		if (plan.noStand.contains(new P(x, y, z))) return false;
+		if (plan.noStand.contains(new P(x, y, z)) || order >= plan.roofFrom && y >= plan.roofY) return false;
 		if (order >= plan.sealFrom && plan.inside.contains(new P(x, y, z))) return false;
 		if (plan.exit != null && order == CLICK_LATE) {
 			if (plan.cells.get(new P(x, y - 1, z)) instanceof Plan.Cell c && McGrid.name(c.want()).endsWith("trapdoor")) return false;

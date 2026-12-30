@@ -212,7 +212,10 @@ enum Plans {
 				p.set(19, y, i, STONE, y * 10);
 			}
 		}
-		p.fill(0, 28, 0, 19, 28, 19, SLAB, 280);
+		p.fill(0, 28, 0, 19, 28, 19, SLAB, 270 + 5);
+		p.fill(1, 28, 1, 18, 28, 18, SLAB, 280);
+		p.roofFrom = 280;
+		p.roofY = 28;
 		// 올라온 구멍은 마지막에 밑에서 막음
 		for (int z = 15; z <= 17; z++) p.set(12, 25, z, STONE, 900);
 		p.sealFrom = 900;

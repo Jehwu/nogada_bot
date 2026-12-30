@@ -46,6 +46,9 @@ final class Plan {
 	/** 짓는 동안 떨어지지 않게 막아 두는 구멍. unplugAt 순서가 되면 뚫음 */
 	final Set<P> plugs = new HashSet<>();
 	int unplugAt = Integer.MAX_VALUE;
+	/** 이 순서부터는 이 높이 위에 서지 않음 (지붕은 안에서 덮어야 안에 남음) */
+	int roofFrom = Integer.MAX_VALUE;
+	int roofY = Integer.MAX_VALUE;
 	/** 물이나 용암이 지나갈 칸. 붓기 전에 여기 있는 발판은 치움 */
 	final Set<P> wet = new HashSet<>();
 	/** 다 지은 뒤에 알려 줄 말 */
@@ -130,6 +133,8 @@ final class Plan {
 		out.mops.addAll(mops);
 		out.optional.addAll(optional);
 		out.note = note;
+		out.roofFrom = roofFrom;
+		if (roofY != Integer.MAX_VALUE) out.roofY = origin.y() + roofY - b[0].y();
 		out.unplugAt = unplugAt;
 		for (P p : plugs) out.plugs.add(turn(p, cx, b[0], origin, turn));
 		if (exit != null) out.exit = turn(exit, cx, b[0], origin, turn);
