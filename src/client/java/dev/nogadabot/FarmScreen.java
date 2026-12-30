@@ -21,7 +21,7 @@ public class FarmScreen extends Screen {
 	private static final int H = 212;
 	private static final int DARK = 0xFF404040;
 	private static final int ROWS = 3;
-	private static final int ICONS = 13;
+	private static final int ICONS = 9;
 
 	private final Screen parent;
 	private final List<String> all = new ArrayList<>();
@@ -150,14 +150,14 @@ public class FarmScreen extends Screen {
 		Component tip = null;
 		for (var e : needs.entrySet()) {
 			if (i >= ICONS * 3) break;
-			int x = left + 11 + i % ICONS * 18;
+			int x = left + 11 + i % ICONS * 27;
 			int y = top + 102 + i / ICONS * 18;
 			i++;
 			List<String> o = Recipes.options(e.getKey());
 			ItemStack icon = o.isEmpty() ? ItemStack.EMPTY : Job.item(o.get(0));
-			g.item(icon, x + 1, y + 1);
-			g.itemDecorations(font, icon, x + 1, y + 1, e.getValue() > 999 ? e.getValue() / 1000 + "k" : "" + e.getValue());
-			if (g.mouseX() >= x && g.mouseX() < x + 18 && g.mouseY() >= y && g.mouseY() < y + 18) {
+			g.item(icon, x + 6, y + 1);
+			g.itemDecorations(font, icon, x + 6, y + 1, "" + e.getValue());
+			if (g.mouseX() >= x && g.mouseX() < x + 27 && g.mouseY() >= y && g.mouseY() < y + 18) {
 				int have = Bot.INSTANCE.inv.count(s -> Recipes.is(s, e.getKey()));
 				tip = Component.literal(Recipes.label(e.getKey()) + " " + e.getValue() + "개 (인벤에 " + have + "개)");
 			}

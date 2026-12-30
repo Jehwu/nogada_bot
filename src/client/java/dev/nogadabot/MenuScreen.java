@@ -43,7 +43,7 @@ public class MenuScreen extends Screen {
 	public MenuScreen() {
 		super(Component.literal("노가다 봇"));
 		for (Ore o : Ore.values()) choices.add(new Job(Job.Kind.MINE, o, 0));
-		for (Job.Kind k : Job.Kind.values()) if (k != Job.Kind.MINE) choices.add(new Job(k, null, 0));
+		for (Job.Kind k : Job.Kind.values()) if (k != Job.Kind.MINE && k != Job.Kind.PLANT) choices.add(new Job(k, null, 0));
 		Minecraft mc = Minecraft.getInstance();
 		if (mc.level != null && mc.hitResult instanceof BlockHitResult h && h.getType() == HitResult.Type.BLOCK) {
 			looking = new P(h.getBlockPos().getX(), h.getBlockPos().getY(), h.getBlockPos().getZ());

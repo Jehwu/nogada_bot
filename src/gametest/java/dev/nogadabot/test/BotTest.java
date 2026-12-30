@@ -1734,8 +1734,8 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(20);
 			say("bot build");
 			int t = run(12000, 200);
-			check("사탕수수 팜 짓기", built(-3, -60, 6, 3, -56, 15, "piston[") == 16 && built(-3, -60, 6, 3, -56, 15, "sugar_cane") == 16, "피스톤 " + built(-3, -60, 6, 3, -56, 15, "piston[") + ", 관측기 " + built(-3, -60, 6, 3, -56, 15, "observer")
-					+ ", 사탕수수 " + built(-3, -60, 6, 3, -56, 15, "sugar_cane") + ", 물 " + built(-3, -60, 6, 3, -56, 15, "water") + ", " + t + "틱, " + state());
+			check("사탕수수 팜 짓기", built(-3, -60, 6, 3, -56, 15, "piston}") == 16 && built(-3, -60, 6, 3, -56, 15, "sugar_cane") == 16, "피스톤 " + built(-3, -60, 6, 3, -56, 15, "piston}") + ", 관측기 " + built(-3, -60, 6, 3, -56, 15, "observer")
+					+ ", 사탕수수 " + built(-3, -60, 6, 3, -56, 15, "sugar_cane") + ", 물 " + built(-3, -60, 6, 3, -56, 15, "minecraft:water") + ", " + t + "틱, " + state());
 			picture("cane", -6, -52, 2, -40, 35);
 			server("gamerule random_tick_speed 300");
 			server("gamerule randomTickSpeed 300");
@@ -1757,7 +1757,7 @@ public class BotTest implements FabricClientGameTest {
 			server("tp @a 0.5 -60 2.5 0 0");
 			server("fill -8 -61 -3 -7 -61 -2 water");
 			stock(-4, -60, 2, "cobblestone 1500");
-			stock(-6, -60, 2, "oak_log 60", "iron_ingot 40", "cooked_beef 32");
+			stock(-6, -60, 2, "oak_log 40", "birch_log 30", "iron_ingot 40", "cooked_beef 32");
 			site("TOWER", 0, -60, 6);
 			context.waitTicks(20);
 			say("bot build");
@@ -1809,7 +1809,7 @@ public class BotTest implements FabricClientGameTest {
 			context.runOnClient(mc -> dev.nogadabot.Config.torch = false);
 			say("bot build");
 			int t = run(60000, 400);
-			check("맨손에서 사탕수수 팜", built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston[") == 16, "피스톤 " + built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston[") + ", 사탕수수 "
+			check("맨손에서 사탕수수 팜", built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston}") == 16, "피스톤 " + built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston}") + ", 사탕수수 "
 					+ built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "sugar_cane") + ", " + t + "틱, " + state());
 			picture("scratch", at[0] - 6, at[1] + 8, at[2], -40, 35);
 		} finally {
@@ -1837,7 +1837,7 @@ public class BotTest implements FabricClientGameTest {
 			});
 			context.waitTicks(20);
 			context.takeScreenshot("farm_site");
-			context.getInput().pressMouse(1);
+			context.getInput().pressMouse(com.mojang.blaze3d.platform.InputConstants.MOUSE_BUTTON_RIGHT);
 			context.waitTicks(10);
 			context.takeScreenshot("farm_picked");
 			check("자리 정하기", context.computeOnClient(mc -> mc.gui.screen() instanceof dev.nogadabot.FarmScreen), state());
@@ -1863,14 +1863,14 @@ public class BotTest implements FabricClientGameTest {
 			boolean zombie = kind.startsWith("zombie");
 			int n = zombie ? 3 : Integer.parseInt(kind.replaceAll("\\D", ""));
 			if (zombie) {
-				server("fill -1 -61 -1 3 -58 7 cobblestone");
+				server("fill -1 -61 -1 3 -57 7 cobblestone");
 				server("fill 1 -60 0 1 -59 0 air");
 				server("setblock 1 -59 1 air");
 				server("fill 0 -59 2 2 -59 3 air");
-				server("fill 0 -60 4 2 -59 6 air");
+				server("fill 0 -60 4 2 -58 6 air");
 			} else {
-				server("fill -1 -61 -1 " + n + " -58 5 cobblestone");
-				server("fill 0 -60 0 " + (n - 1) + " -59 4 air");
+				server("fill -1 -61 -1 " + n + " -57 5 cobblestone");
+				server("fill 0 -60 0 " + (n - 1) + " -58 4 air");
 			}
 			int bz = zombie ? 5 : 3;
 			for (int i = 0; i < n; i++) {

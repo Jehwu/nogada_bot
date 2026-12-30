@@ -62,7 +62,7 @@ final class Recipes {
 				if (!f.toString().endsWith(".json")) continue;
 				try (Reader r = Files.newBufferedReader(f)) {
 					Recipe one = read(JsonParser.parseReader(r).getAsJsonObject());
-					if (one != null) all.computeIfAbsent(one.result(), k -> new ArrayList<>()).add(one);
+					if (one != null && !tools(one)) all.computeIfAbsent(one.result(), k -> new ArrayList<>()).add(one);
 				} catch (RuntimeException e) {
 					Bot.LOG.debug("못 읽은 조합법 {}", f);
 				}
@@ -70,6 +70,14 @@ final class Recipes {
 		} catch (java.io.IOException e) {
 			Bot.LOG.warn("조합법을 못 읽음", e);
 		}
+	}
+
+	/** 도구나 갑옷을 녹이는 조합법인지 */
+	private static boolean tools(Recipe r) {
+		for (String s : r.parts().keySet()) {
+			if (!s.startsWith("#") && new ItemStack(BuiltInRegistries.ITEM.getValue(Identifier.withDefaultNamespace(s.split("\\|")[0]))).isDamageableItem()) return true;
+		}
+		return false;
 	}
 
 	private static Recipe read(JsonObject o) {

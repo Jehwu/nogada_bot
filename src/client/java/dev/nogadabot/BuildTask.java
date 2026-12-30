@@ -85,6 +85,8 @@ final class BuildTask implements Task {
 	private final Set<P> stuckScaffold = new HashSet<>();
 	private P mopping;
 	private int lastProgress;
+	/** 와 봤는데 아무것도 못 한 자리. 하나라도 놓으면 잊음 */
+	private final Set<P> badSpots = new HashSet<>();
 
 	private BuildTask(Bot bot, Plan plan) {
 		this.bot = bot;
@@ -846,6 +848,7 @@ final class BuildTask implements Task {
 	private void progress() {
 		lastProgress = clock;
 		later.clear();
+		badSpots.clear();
 	}
 
 	private void build() {
@@ -925,8 +928,11 @@ final class BuildTask implements Task {
 		if (going) {
 			// 와 봤는데 안 되는 것들
 			going = false;
-			giveUpGroup();
-			return;
+			badSpots.add(me);
+			if (badSpots.size() % 6 == 0) {
+				giveUpGroup();
+				return;
+			}
 		}
 		walkTo(group, low);
 	}
@@ -984,7 +990,7 @@ final class BuildTask implements Task {
 		walker.go(new Goal() {
 			@Override
 			public boolean done(int x, int y, int z) {
-				if ((bot.grid.at(x, y, z) & Grid.WATER) != 0 || !allowed(x, y, z, order, aim)) return false;
+				if ((bot.grid.at(x, y, z) & Grid.WATER) != 0 || !allowed(x, y, z, order, aim) || badSpots.contains(new P(x, y, z))) return false;
 				for (Todo t : aim) {
 					if (t.kind() == Kind.PLACE) {
 						if (Placer.reaches(bot.grid, x, y, z, t.at(), 4.2)) return true;

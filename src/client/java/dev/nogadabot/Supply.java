@@ -99,24 +99,47 @@ final class Supply {
 				if (gather && path.size() == 1) missing.merge(key, n, Integer::sum);
 				return false;
 			}
-			// 가진 재료만으로 되는 게 있으면 그걸로
+			if (options.size() > 1) options = byWood(options);
+			// 가진 재료만으로 되는 게 있으면 그걸로. 아무 나무나 되는 건 종류를 섞어서라도
 			for (String o : options) {
+				if (!o.equals(key) && path.contains(o)) continue;
 				for (Recipes.Recipe r : Recipes.of(o)) {
-					Save s = save();
-					if (cook(r, n, path, false)) return true;
-					back(s);
+					for (int k = n; k > 0; ) {
+						Save s = save();
+						if (cook(r, k, path, false)) {
+							n -= k;
+							if (n <= 0) return true;
+							k = Math.min(k, n);
+						} else {
+							back(s);
+							k = options.size() > 1 && options.size() < 40 ? k / 2 : 0;
+						}
+					}
 				}
 			}
 			if (dig(key, options, n, gather)) return true;
 			if (gather) {
+				// 여러 방법 중에 품이 제일 덜 드는 것
+				Save before = save();
+				Save best = null;
+				double least = Double.MAX_VALUE;
+				int looks = 0;
 				for (String o : options) {
+					if (!o.equals(key) && path.contains(o)) continue;
 					for (Recipes.Recipe r : Recipes.of(o)) {
-						Save s = save();
-						if (cook(r, n, path, true)) return true;
-						back(s);
+						if (cook(r, n, path, true) && work() < least) {
+							least = work();
+							best = save();
+						}
+						back(before);
 					}
-					// 나무 종류가 많아도 첫 번째만 봐도 구할 수 있는지 앎
-					if (options.size() > 3 && o.equals(options.get(2))) break;
+					// 나무 종류가 많아도 앞의 몇 개만 봐도 구할 수 있는지 앎
+					if (++looks >= 2 && best != null) break;
+					if (looks >= 6) break;
+				}
+				if (best != null) {
+					back(best);
+					return true;
 				}
 			}
 			if (gather && path.size() == 1) missing.merge(key, n, Integer::sum);
@@ -124,6 +147,20 @@ final class Supply {
 		} finally {
 			path.remove(key);
 		}
+	}
+
+	/** 가진 나무 종류부터 */
+	private List<String> byWood(List<String> options) {
+		Map<String, Integer> score = new HashMap<>();
+		for (String o : options) {
+			String wood = o.replaceAll("_[a-z]+$", "");
+			int n = 0;
+			for (var e : have.entrySet()) if (e.getKey().startsWith(wood + "_") && (e.getKey().endsWith("_log") || e.getKey().endsWith("_planks"))) n += e.getValue();
+			score.put(o, n);
+		}
+		List<String> out = new ArrayList<>(options);
+		out.sort((a, b) -> score.get(b) - score.get(a));
+		return out;
 	}
 
 	/** 캐서 바로 나오는 것 */
@@ -147,7 +184,23 @@ final class Supply {
 		return false;
 	}
 
+	/** 지금까지 할 일의 양 */
+	private double work() {
+		double w = 0;
+		for (Step s : steps) w += s.kind() == Kind.GET ? 5 + s.job().count() * (s.job().kind() == Job.Kind.MINE && s.job().ore() != Ore.STONE ? 6 : 1) : 1 + s.times() * 0.1;
+		return w;
+	}
+
 	private boolean cook(Recipes.Recipe r, int n, Set<String> path, boolean gather) {
+		boolean mine = path.add(r.result());
+		try {
+			return cookIt(r, n, path, gather);
+		} finally {
+			if (mine) path.remove(r.result());
+		}
+	}
+
+	private boolean cookIt(Recipes.Recipe r, int n, Set<String> path, boolean gather) {
 		int times = (n + r.count() - 1) / r.count();
 		if (r.smelt()) {
 			if (!furnace) {
