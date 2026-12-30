@@ -1,0 +1,389 @@
+5e5/fabric-lifecycle-events-v1-4.1.16+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-loot-api-v3/4.0.20+d014d2f6ed/16acf8165216b40bfca33a673180e02ab1fe5ca0/fabric-loot-api-v3-4.0.20+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-menu-api-v1/2.0.51+d014d2f6ed/70b3733ca21d8c0e33f03d598d6a8f0772c23d4a/fabric-menu-api-v1-2.0.51+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-message-api-v1/7.1.5+d014d2f6ed/a42ac89dd2fa4f10cd31857d63da141a133b243a/fabric-message-api-v1-7.1.5+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-mod-protocol-api-v1/1.0.7+d014d2f6ed/8d1cc0946c9d193aee79c08d3c93f987d5cace69/fabric-mod-protocol-api-v1-1.0.7+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-client-gametest-api-v1/6.1.0+ded5a592ed/cd8dac5d88989cb2cbd4620ca1a78a0d74d76382/fabric-client-gametest-api-v1-6.1.0+ded5a592ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-particles-v1/5.0.43+d014d2f6ed/4e4d7caef72ab800074f906ff033b683e062d900/fabric-particles-v1-5.0.43+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-biome-api-v1/20.2.12+d014d2f6ed/a11c5b77837b0711df69902a4ba6aa18fac27247/fabric-biome-api-v1-20.2.12+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-object-builder-api-v1/25.0.21+d014d2f6ed/c92c311ddbd3b2192756df43e6a57f42eeb62cd9/fabric-object-builder-api-v1-25.0.21+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-registry-sync-v0/8.1.17+67194773ed/15e86a45c0fefd266c62cc7cd6ba93f0d279f9bb/fabric-registry-sync-v0-8.1.17+67194773ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-networking-api-v1/6.4.11+d014d2f6ed/9ca54e850e580fcc576fe2782871a1a18eb580c0/fabric-networking-api-v1-6.4.11+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-permission-api-v1/2.0.7+d014d2f6ed/bddf636f2e867e40e76d6a80d5999881e4e37b57/fabric-permission-api-v1-2.0.7+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-rendering-fluids-v1/7.0.3+d014d2f6ed/bf29a7607df3e83c4612ca4849d5f869119fc8f1/fabric-rendering-fluids-v1-7.0.3+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-tag-api-v1/2.1.21+d014d2f6ed/173bd1ffba596f02ae940c5f953136e86644e687/fabric-tag-api-v1-2.1.21+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-resource-loader-v0/3.3.37+4fc5413fed/5cd5fb3a15323691c724e40e9e8e7f809a00c108/fabric-resource-loader-v0-3.3.37+4fc5413fed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-resource-loader-v1/3.1.9+d014d2f6ed/eda8beb2bf9583487ec918c53450e7638abe83ec/fabric-resource-loader-v1-3.1.9+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-screen-api-v1/6.0.9+d014d2f6ed/101db74084398857a043fe1dd09313adc9344d27/fabric-screen-api-v1-6.0.9+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-api-base/2.2.0+d014d2f6ed/978baf46cf7e6d0a145c96ba518c7be70e586507/fabric-api-base-2.2.0+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-block-getter-api-v2/2.0.16+d014d2f6ed/5a9c6da62b0c88e815ff287bbf2ab8eb898a81e5/fabric-block-getter-api-v2-2.0.16+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-crash-report-info-v1/1.0.12+d014d2f6ed/ce34f51bafc28d896eb47daa533ff1ca5559d01f/fabric-crash-report-info-v1-1.0.12+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-resource-conditions-api-v1/7.0.4+d014d2f6ed/c5cc95bcdd875c700061d7d467a7f417c0fa0988/fabric-resource-conditions-api-v1-7.0.4+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-serialization-api-v1/2.0.14+d014d2f6ed/867f121689d3e54ca2149a2adffc48ceba0357a/fabric-serialization-api-v1-2.0.14+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-sound-api-v1/2.0.12+d014d2f6ed/6e8c3721007c7e1b8cee8f7b66c517321d32ccbb/fabric-sound-api-v1-2.0.12+d014d2f6ed.jar:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-transitive-access-wideners-v1/9.0.9+d014d2f6ed/5994766314115529b3ff73f77b1ea7c4ea3407a3/fabric-transitive-access-wideners-v1-9.0.9+d014d2f6ed.jar:/home/runner/work/nogada_bot/nogada_bot/build/classes/java/main:/home/runner/work/nogada_bot/nogada_bot/build/resources/main:/home/runner/work/nogada_bot/nogada_bot/build/classes/java/client:/home/runner/work/nogada_bot/nogada_bot/build/resources/client)
+		at knot//com.sun.jna.Native.extractFromResourcePath(Native.java:1212)
+		at knot//com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:297)
+		... 12 more
+[21:33:58] [Render thread/INFO] (Minecraft) Reloading ResourceManager: vanilla, vanilla, fabric-advancement-api-v1, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-client-gametest-api-v1, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-gametest-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-mod-protocol-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, nogadabot
+[21:33:58] [Download-1/INFO] (Minecraft) Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: FabricMC
+[21:33:58] [Worker-Main-3/INFO] (Minecraft) Found unifont_all_no_pua-17.0.01.hex, loading
+[21:33:58] [Worker-Main-1/INFO] (Minecraft) Found unifont_pua-17.0.01.hex, loading
+[21:33:59] [Worker-Main-3/INFO] (Minecraft) Found unifont_jp_patch-17.0.01.hex, loading
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+[21:34:00] [Render thread/ERROR] (Minecraft) Error starting SoundSystem. Turning off sounds & music
+
+java.lang.IllegalStateException: Failed to open OpenAL device
+	at knot//com.mojang.blaze3d.audio.Library.openDeviceOrFallback(Library.java:274)
+	at knot//com.mojang.blaze3d.audio.Library.init(Library.java:149)
+	at knot//net.minecraft.client.sounds.SoundEngine.loadLibrary(SoundEngine.java:120)
+	at knot//net.minecraft.client.sounds.SoundEngine.reload(SoundEngine.java:109)
+	at knot//net.minecraft.client.sounds.SoundManager.apply(SoundManager.java:113)
+	at knot//net.minecraft.client.sounds.SoundManager.apply(SoundManager.java:40)
+	at knot//net.minecraft.server.packs.resources.SimplePreparableReloadListener.lambda$reload$1(SimplePreparableReloadListener.java:15)
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$3(SimpleReloadInstance.java:59)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:174)
+	at knot//net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:148)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:128)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java:1260)
+	at knot//net.minecraft.client.Minecraft.run$mixinextras$wrapped$275(Minecraft.java:983)
+	at knot//net.minecraft.client.Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276(Minecraft.java)
+	at knot//net.minecraft.client.Minecraft.wrapMethod$zzl000$fabric-client-gametest-api-v1$onRun(Minecraft.java:3769)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java)
+	at knot//net.minecraft.client.main.Main.main(Main.java:290)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86)
+[21:34:00] [Render thread/INFO] (Minecraft) Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[21:34:00] [Render thread/INFO] (Minecraft) Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[21:34:00] [Render thread/INFO] (Minecraft) Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[21:34:00] [Render thread/INFO] (Minecraft) Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[21:34:00] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[21:34:00] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[21:34:00] [Render thread/INFO] (Minecraft) Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[21:34:01] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[21:34:01] [Render thread/INFO] (Minecraft) Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[21:34:01] [Render thread/INFO] (Minecraft) Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[21:34:01] [Render thread/INFO] (Minecraft) Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[21:34:01] [Render thread/INFO] (Minecraft) Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[21:34:01] [Download-1/INFO] (Minecraft) Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: FabricMC
+[21:34:03] [Test thread/INFO] (fabric-client-gametest-api-v1) Running client gametest dev.nogadabot.test.BotTest
+[21:34:05] [Worker-Main-3/INFO] (Minecraft) Loaded 1919 advancements
+[21:34:05] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.GenericMessageScreen@41faa8e1
+[21:34:05] [Render thread/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 68 new biomes in 890.7 μs
+[21:34:05] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 26.4.1
+[21:34:05] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[21:34:06] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[21:34:06] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[21:34:06] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[21:34:06] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[21:34:06] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[21:34:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:06] [Server thread/INFO] (Minecraft) Loading 48 chunks for player spawn...
+[21:34:06] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[21:34:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:06] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[21:34:06] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Server thread/INFO] (Minecraft) Preparing spawn area: 30%
+[21:34:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Server thread/INFO] (Minecraft) Time elapsed: 1605 ms
+[21:34:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Server thread/INFO] (Minecraft) Player0[local:E:04ccab9c] logged in with entity id 1 at (0.5, -60.0, 0.5)
+[21:34:07] [Server thread/INFO] (Minecraft) System chat: Player0 joined the game
+[21:34:07] [Server thread/INFO] (Minecraft) Changing view distance to 7, from 10
+[21:34:07] [Server thread/INFO] (Minecraft) Changing simulation distance to 12, from 0
+[21:34:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Render thread/INFO] (Minecraft) Loaded 2 advancements
+[21:34:07] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:07] [Render thread/WARN] (Minecraft) Requested post effect does not exist: minecraft:end_of_frame
+[21:34:07] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[21:34:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:08] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[21:34:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:08] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[21:34:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:08] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[21:34:08] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[21:34:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:08] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[21:34:08] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[21:34:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:08] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[21:34:08] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[21:34:08] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:09] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screens.LevelLoadingScreen@492b94f6
+[21:34:09] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[21:34:09] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[21:34:09] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[21:34:10] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[21:34:10] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[21:34:12] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[21:34:12] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[21:34:13] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 60.0 per second
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Set minecraft:overworld to time marker minecraft:day
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Set the target tick rate to 60.0 per second
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: No items were found on player Player0
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Pickaxe] to Player0
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Iron Axe] to Player0
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Gave 1 [Diamond Sword] to Player0
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Steak] to Player0
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Stone Age]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Gave 32 [Cobblestone] to Player0
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) on Player0 with [Shield]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Applied 1 effect(s) to Player0
+[21:34:14] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 1532ms or 91 ticks behind
+[21:34:14] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[21:34:14] [Render thread/INFO] (Minecraft) Loaded 23 advancements
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 0.500000, -60.000000, 2.500000
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Successfully filled 4 block(s)
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Changed the block at -4, -60, 2
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Piston]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Redstone Dust]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Redstone Dust]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Iron Ingot]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Oak Log]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Observer]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Nether Quartz]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Dirt]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Bamboo]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Cobblestone]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Cobblestone]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Cobblestone]
+[21:34:14] [Server thread/INFO] (Minecraft) System chat: Replaced 1 slot(s) at -4, -60, 2 with [Cobblestone]
+[21:34:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 핑 0
+[21:34:15] [Render thread/INFO] (노가다 봇) 팜 짓기 시작할게요
+[21:34:15] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 팜 짓기 시작할게요
+[21:34:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.1 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 상자로 가는 중
+[21:34:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (-0.5 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 상자에서 재료 꺼내는 중
+[21:34:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:34:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 상자에서 재료 꺼내는 중
+[21:34:17] [Render thread/INFO] (Minecraft) Loaded 31 advancements
+[21:34:17] [Server thread/INFO] (Minecraft) System chat: Player0 has made the advancement [Acquire Hardware]
+[21:34:17] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Acquire Hardware]
+[21:34:17] [Render thread/INFO] (Minecraft) Loaded 64 advancements
+[21:34:17] [Render thread/INFO] (Minecraft) Loaded 67 advancements
+[21:34:18] [Render thread/INFO] (Minecraft) Loaded 73 advancements
+[21:34:18] [Render thread/INFO] (Minecraft) Loaded 76 advancements
+[21:34:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:34:19] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x1
+[21:34:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:34:19] [Render thread/INFO] (Minecraft) Loaded 87 advancements
+[21:34:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 80 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:34:20] [Render thread/INFO] (노가다 봇) 재료: CRAFT crafting_table x1
+[21:34:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 85 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Crafting Table 조합하는 중
+[21:34:20] [Render thread/INFO] (Minecraft) Loaded 87 advancements
+[21:34:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:34:21] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:34:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 105 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:34:22] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:34:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 125 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Crafting Table 놓는 중
+[21:34:22] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:34:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 140 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Chest 조합하는 중
+[21:34:25] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:34:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 185 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:34:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:34:26] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:34:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 205 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Chest 조합하는 중
+[21:34:28] [Render thread/INFO] (노가다 봇) 재료: CRAFT hopper x1
+[21:34:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 250 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Hopper 조합하는 중
+[21:34:31] [Render thread/INFO] (노가다 봇) 재료: CRAFT cobblestone_slab x1
+[21:34:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 305 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Cobblestone Slab 조합하는 중
+[21:34:33] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x5
+[21:34:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 355 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:34:35] [Render thread/INFO] (노가다 봇) 재료: CRAFT piston x6
+[21:34:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 390 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:34:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:34:39] [Render thread/INFO] (노가다 봇) 재료: CRAFT observer x1
+[21:34:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 475 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Observer 조합하는 중
+[21:34:43] [Render thread/INFO] (노가다 봇) 재료: CRAFT bucket x1
+[21:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 545 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Bucket 조합하는 중
+[21:34:45] [Render thread/INFO] (노가다 봇) 재료: FILL water_bucket x1
+[21:34:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 595 (-0.6 -60.0 2.1) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 양동이에 물 담는 중
+[21:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-0.5 -60.0 1.1) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 양동이에 물 담는 중
+[21:34:46] [Render thread/INFO] (Minecraft) Loaded 88 advancements
+[21:34:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 620 (-0.5 -60.0 0.4) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 자리 옮기는 중
+[21:34:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 640 (0.5 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 짓는 중
+[21:34:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 650 (0.9 -60.0 3.0) 피 20 배고픔 20 대나무 팜 짓기 1/175 | 자리 옮기는 중
+[21:34:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 655 (1.5 -60.0 3.5) 피 20 배고픔 20 대나무 팜 짓기 1/175 | 짓는 중
+[21:34:49] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 23514ms or 1410 ticks behind
+[21:34:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 675 (1.6 -60.0 3.6) 피 20 배고픔 20 대나무 팜 짓기 4/175 | 자리 옮기는 중
+[21:34:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 685 (0.5 -60.0 4.5) 피 20 배고픔 20 대나무 팜 짓기 4/175 | 짓는 중
+[21:34:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 705 (0.4 -60.0 5.0) 피 20 배고픔 20 대나무 팜 짓기 7/175 | 자리 옮기는 중
+[21:34:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 710 (0.5 -60.0 5.6) 피 20 배고픔 20 대나무 팜 짓기 7/175 | 짓는 중
+[21:34:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 715 (0.5 -59.6 5.7) 피 20 배고픔 20 대나무 팜 짓기 8/175 | 자리 옮기는 중
+[21:34:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 725 (0.5 -59.1 6.4) 피 20 배고픔 20 대나무 팜 짓기 8/175 | 짓는 중
+[21:34:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 775 (0.4 -59.1 6.5) 피 20 배고픔 20 대나무 팜 짓기 15/175 | 자리 옮기는 중
+[21:34:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 785 (-0.5 -59.0 7.5) 피 20 배고픔 20 대나무 팜 짓기 15/175 | 짓는 중
+[21:34:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (-0.5 -59.0 7.5) 피 20 배고픔 20 대나무 팜 짓기 17/175 | 짓는 중
+[21:34:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 845 (-0.5 -59.0 7.5) 피 20 배고픔 20 대나무 팜 짓기 24/175 | 자리 옮기는 중
+[21:34:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 855 (-0.5 -59.0 8.6) 피 20 배고픔 20 대나무 팜 짓기 24/175 | 짓는 중
+[21:35:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 900 (-0.5 -59.0 8.6) 피 20 배고픔 20 대나무 팜 짓기 31/175 | 자리 옮기는 중
+[21:35:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 910 (0.5 -59.0 8.5) 피 20 배고픔 20 대나무 팜 짓기 31/175 | 짓는 중
+[21:35:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 920 (0.6 -59.0 8.5) 피 20 배고픔 20 대나무 팜 짓기 33/175 | 자리 옮기는 중
+[21:35:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 930 (1.6 -59.0 8.5) 피 20 배고픔 20 대나무 팜 짓기 33/175 | 짓는 중
+[21:35:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 950 (1.6 -59.0 8.8) 피 20 배고픔 20 대나무 팜 짓기 36/175 | 자리 옮기는 중
+[21:35:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 955 (1.5 -59.0 9.5) 피 20 배고픔 20 대나무 팜 짓기 36/175 | 짓는 중
+[21:35:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (1.5 -59.0 9.6) 피 20 배고픔 20 대나무 팜 짓기 43/175 | 짓는 중
+[21:35:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1010 (1.5 -59.0 10.2) 피 20 배고픔 20 대나무 팜 짓기 44/175 | 자리 옮기는 중
+[21:35:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1015 (1.5 -59.0 10.4) 피 20 배고픔 20 대나무 팜 짓기 44/175 | 짓는 중
+[21:35:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1045 (1.1 -59.0 10.5) 피 20 배고픔 20 대나무 팜 짓기 49/175 | 자리 옮기는 중
+[21:35:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1050 (0.5 -59.0 10.5) 피 20 배고픔 20 대나무 팜 짓기 49/175 | 짓는 중
+[21:35:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1065 (0.2 -59.0 10.6) 피 20 배고픔 20 대나무 팜 짓기 51/175 | 자리 옮기는 중
+[21:35:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1070 (-0.5 -59.0 10.5) 피 20 배고픔 20 대나무 팜 짓기 51/175 | 짓는 중
+[21:35:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1090 (-0.6 -59.0 10.5) 피 20 배고픔 20 대나무 팜 짓기 54/175 | 자리 옮기는 중
+[21:35:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1100 (-0.5 -59.0 11.6) 피 20 배고픔 20 대나무 팜 짓기 54/175 | 짓는 중
+[21:35:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1145 (-0.5 -59.0 11.6) 피 20 배고픔 20 대나무 팜 짓기 62/175 | 자리 옮기는 중
+[21:35:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1150 (-0.5 -59.0 12.3) 피 20 배고픔 20 대나무 팜 짓기 62/175 | 짓는 중
+[21:35:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1185 (-0.1 -59.0 12.5) 피 20 배고픔 20 대나무 팜 짓기 67/175 | 자리 옮기는 중
+[21:35:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1190 (0.5 -59.0 12.5) 피 20 배고픔 20 대나무 팜 짓기 67/175 | 짓는 중
+[21:35:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (0.5 -59.0 12.5) 피 20 배고픔 20 대나무 팜 짓기 68/175 | 짓는 중
+[21:35:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1205 (0.8 -59.0 12.6) 피 20 배고픔 20 대나무 팜 짓기 69/175 | 자리 옮기는 중
+[21:35:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1210 (1.5 -59.0 12.5) 피 20 배고픔 20 대나무 팜 짓기 69/175 | 짓는 중
+[21:35:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1230 (1.6 -59.0 12.5) 피 20 배고픔 20 대나무 팜 짓기 72/175 | 자리 옮기는 중
+[21:35:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1245 (1.5 -59.0 14.7) 피 20 배고픔 20 대나무 팜 짓기 72/175 | 짓는 중
+[21:35:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1260 (1.5 -59.0 14.7) 피 20 배고픔 20 대나무 팜 짓기 74/175 | 자리 옮기는 중
+[21:35:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1280 (2.5 -60.0 15.4) 피 20 배고픔 20 대나무 팜 짓기 74/175 | 짓는 중
+[21:35:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1290 (2.5 -60.0 15.4) 피 20 배고픔 20 대나무 팜 짓기 75/175 | 자리 옮기는 중
+[21:35:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1315 (4.6 -60.0 11.3) 피 20 배고픔 20 대나무 팜 짓기 75/175 | 짓는 중
+[21:35:22] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=1, -59, 11, want=Block{minecraft:dirt}, order=10, kind=PLACE] (남은 99)
+[21:35:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1325 (4.6 -60.0 11.3) 피 20 배고픔 20 대나무 팜 짓기 76/175 | 자리 옮기는 중
+[21:35:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1350 (4.5 -60.0 15.6) 피 20 배고픔 20 대나무 팜 짓기 76/175 | 짓는 중
+[21:35:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1365 (4.4 -60.0 15.6) 피 20 배고픔 20 대나무 팜 짓기 78/175 | 자리 옮기는 중
+[21:35:24] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 23410ms or 1404 ticks behind
+[21:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1385 (1.3 -59.0 15.5) 피 20 배고픔 20 대나무 팜 짓기 78/175 | 짓는 중
+[21:35:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1400 (1.3 -59.0 15.5) 피 20 배고픔 20 대나무 팜 짓기 79/175 | 짓는 중
+[21:35:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1425 (1.3 -58.0 15.3) 피 20 배고픔 20 대나무 팜 짓기 83/175 | 자리 옮기는 중
+[21:35:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1440 (1.5 -58.0 13.4) 피 20 배고픔 20 대나무 팜 짓기 83/175 | 짓는 중
+[21:35:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1475 (1.5 -58.0 13.4) 피 20 배고픔 20 대나무 팜 짓기 88/175 | 자리 옮기는 중
+[21:35:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1485 (1.5 -58.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 88/175 | 짓는 중
+[21:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1515 (1.5 -58.0 11.4) 피 20 배고픔 20 대나무 팜 짓기 92/175 | 자리 옮기는 중
+[21:35:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1525 (1.5 -58.0 9.6) 피 20 배고픔 20 대나무 팜 짓기 92/175 | 짓는 중
+[21:35:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (1.5 -58.0 9.5) 피 20 배고픔 20 대나무 팜 짓기 102/175 | 짓는 중
+[21:35:38] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -57, 9, want=Block{minecraft:cobblestone}, order=32, kind=PLACE] (남은 68)
+[21:35:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1640 (1.5 -58.0 9.5) 피 20 배고픔 20 대나무 팜 짓기 107/175 | 자리 옮기는 중
+[21:35:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1655 (1.5 -58.0 11.6) 피 20 배고픔 20 대나무 팜 짓기 107/175 | 짓는 중
+[21:35:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1670 (1.5 -58.0 11.7) 피 20 배고픔 20 대나무 팜 짓기 109/175 | 자리 옮기는 중
+[21:35:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1685 (1.5 -58.0 14.6) 피 20 배고픔 20 대나무 팜 짓기 109/175 | 짓는 중
+[21:35:40] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -57, 14, want=Block{minecraft:cobblestone}, order=32, kind=PLACE] (남은 65)
+[21:35:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1695 (1.5 -58.0 14.6) 피 20 배고픔 20 대나무 팜 짓기 110/175 | 자리 옮기는 중
+[21:35:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1735 (3.5 -60.0 15.5) 피 20 배고픔 20 대나무 팜 짓기 110/175 | 짓는 중
+[21:35:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1765 (3.6 -60.0 15.0) 피 20 배고픔 20 대나무 팜 짓기 114/175 | 자리 옮기는 중
+[21:35:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1780 (3.5 -60.0 12.5) 피 20 배고픔 20 대나무 팜 짓기 114/175 | 짓는 중
+[21:35:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1795 (3.5 -60.0 12.5) 피 20 배고픔 20 대나무 팜 짓기 117/175 | 자리 옮기는 중
+[21:35:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (3.5 -60.0 11.6) 피 20 배고픔 20 대나무 팜 짓기 117/175 | 자리 옮기는 중
+[21:35:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1815 (3.5 -60.0 8.5) 피 20 배고픔 20 대나무 팜 짓기 117/175 | 짓는 중
+[21:35:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1825 (3.5 -60.0 8.1) 피 20 배고픔 20 대나무 팜 짓기 118/175 | 자리 옮기는 중
+[21:35:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1865 (-2.6 -60.0 5.5) 피 20 배고픔 20 대나무 팜 짓기 118/175 | 짓는 중
+[21:35:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1885 (-2.6 -60.0 5.6) 피 20 배고픔 20 대나무 팜 짓기 121/175 | 자리 옮기는 중
+[21:35:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1900 (-2.5 -60.0 8.4) 피 20 배고픔 20 대나무 팜 짓기 121/175 | 짓는 중
+[21:35:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1920 (-2.5 -60.0 8.9) 피 20 배고픔 20 대나무 팜 짓기 124/175 | 자리 옮기는 중
+[21:35:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1935 (-2.5 -60.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 124/175 | 짓는 중
+[21:35:53] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-2, -56, 11, want=Block{minecraft:cobblestone}, order=40, kind=PLACE] (남은 49)
+[21:35:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1945 (-2.5 -60.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 126/175 | 자리 옮기는 중
+[21:35:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1975 (-2.5 -60.0 11.9) 피 20 배고픔 20 대나무 팜 짓기 126/175 | 블록 놓으면서 자리 옮기는 중
+[21:35:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (-1.3 -59.2 15.5) 피 20 배고픔 20 대나무 팜 짓기 126/175 | 블록 놓으면서 자리 옮기는 중
+[21:35:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2035 (-0.5 -57.0 14.4) 피 20 배고픔 20 대나무 팜 짓기 126/175 | 짓는 중
+[21:35:59] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 23351ms or 1401 ticks behind
+[21:36:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2100 (-0.5 -57.0 14.4) 피 20 배고픔 20 대나무 팜 짓기 135/175 | 자리 옮기는 중
+[21:36:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2135 (-0.5 -58.0 10.5) 피 20 배고픔 20 대나무 팜 짓기 135/175 | 짓는 중
+[21:36:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2145 (-0.5 -58.0 10.2) 피 20 배고픔 20 대나무 팜 짓기 136/175 | 자리 옮기는 중
+[21:36:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2150 (-0.5 -58.0 9.4) 피 20 배고픔 20 대나무 팜 짓기 136/175 | 짓는 중
+[21:36:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2170 (-0.5 -58.0 9.4) 피 20 배고픔 20 대나무 팜 짓기 138/175 | 자리 옮기는 중
+[21:36:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2180 (-0.4 -58.0 8.5) 피 20 배고픔 20 대나무 팜 짓기 138/175 | 짓는 중
+[21:36:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2200 (-0.4 -58.0 8.5) 피 20 배고픔 20 대나무 팜 짓기 140/175 | 자리 옮기는 중
+[21:36:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2210 (-0.5 -58.0 7.5) 피 20 배고픔 20 대나무 팜 짓기 140/175 | 짓는 중
+[21:36:07] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-3, -56, 7, want=Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none], order=42, kind=PLACE] (남은 33)
+[21:36:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2230 (-0.4 -58.0 7.4) 피 20 배고픔 20 대나무 팜 짓기 142/175 | 자리 옮기는 중
+[21:36:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2260 (-2.4 -60.0 4.6) 피 20 배고픔 20 대나무 팜 짓기 142/175 | 짓는 중
+[21:36:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2275 (-2.4 -60.0 4.5) 피 20 배고픔 20 대나무 팜 짓기 143/175 | 자리 옮기는 중
+[21:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2300 (3.7 -60.0 4.5) 피 20 배고픔 20 대나무 팜 짓기 143/175 | 짓는 중
+[21:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2310 (3.5 -60.0 5.3) 피 20 배고픔 20 대나무 팜 짓기 144/175 | 자리 옮기는 중
+[21:36:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2355 (3.5 -60.0 17.6) 피 20 배고픔 20 대나무 팜 짓기 144/175 | 짓는 중
+[21:36:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2370 (3.0 -60.0 17.5) 피 20 배고픔 20 대나무 팜 짓기 145/175 | 자리 옮기는 중
+[21:36:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2390 (-2.5 -60.0 17.5) 피 20 배고픔 20 대나무 팜 짓기 145/175 | 짓는 중
+[21:36:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (-2.6 -60.0 17.5) 피 20 배고픔 20 대나무 팜 짓기 146/175 | 자리 옮기는 중
+[21:36:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2430 (-2.6 -60.0 17.0) 피 20 배고픔 20 대나무 팜 짓기 146/175 | 블록 놓으면서 자리 옮기는 중
+[21:36:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2540 (-1.6 -55.0 14.5) 피 20 배고픔 20 대나무 팜 짓기 146/175 | 짓는 중
+[21:36:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2560 (-1.6 -55.0 13.8) 피 20 배고픔 20 대나무 팜 짓기 149/175 | 자리 옮기는 중
+[21:36:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2565 (-1.5 -55.0 13.4) 피 20 배고픔 20 대나무 팜 짓기 149/175 | 짓는 중
+[21:36:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2570 (-1.5 -55.0 13.3) 피 20 배고픔 20 대나무 팜 짓기 150/175 | 자리 옮기는 중
+[21:36:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2575 (-1.5 -55.0 12.6) 피 20 배고픔 20 대나무 팜 짓기 150/175 | 짓는 중
+[21:36:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2580 (-1.5 -55.0 12.5) 피 20 배고픔 20 대나무 팜 짓기 151/175 | 자리 옮기는 중
+[21:36:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2590 (-1.5 -55.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 151/175 | 짓는 중
+[21:36:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2595 (-1.5 -55.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 152/175 | 자리 옮기는 중
+[21:36:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2600 (-1.5 -55.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 152/175 | 자리 옮기는 중
+[21:36:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2620 (-1.5 -55.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 152/175 | 블록 놓으면서 자리 옮기는 중
+[21:36:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2720 (2.8 -55.0 14.5) 피 20 배고픔 20 대나무 팜 짓기 152/175 | 짓는 중
+[21:36:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2735 (2.8 -55.0 14.5) 피 20 배고픔 20 대나무 팜 짓기 155/175 | 자리 옮기는 중
+[21:36:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2745 (2.5 -55.0 13.5) 피 20 배고픔 20 대나무 팜 짓기 155/175 | 짓는 중
+[21:36:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2750 (2.5 -55.0 13.3) 피 20 배고픔 20 대나무 팜 짓기 156/175 | 자리 옮기는 중
+[21:36:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2755 (2.5 -55.0 12.5) 피 20 배고픔 20 대나무 팜 짓기 156/175 | 짓는 중
+[21:36:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2765 (2.5 -55.0 11.8) 피 20 배고픔 20 대나무 팜 짓기 157/175 | 자리 옮기는 중
+[21:36:34] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 23387ms or 1403 ticks behind
+[21:36:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2770 (2.5 -55.0 11.4) 피 20 배고픔 20 대나무 팜 짓기 157/175 | 짓는 중
+[21:36:35] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=0, -59, 14, want=Block{minecraft:water}[level=0], order=900, kind=PLACE] (남은 17)
+[21:36:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2790 (2.5 -55.0 11.4) 피 20 배고픔 20 대나무 팜 짓기 158/175 | 자리 옮기는 중
+[21:36:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2800 (1.2 -55.8 11.5) 피 20 배고픔 20 대나무 팜 짓기 158/175 | 자리 옮기는 중
+[21:36:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2810 (1.5 -58.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 158/175 | 짓는 중
+[21:36:37] [Render thread/INFO] (노가다 봇) 치움: 1, -58, 11 에서 Todo[at=-1, -58, 14, want=Block{minecraft:bamboo}[age=0,leaves=none,stage=0], order=935, kind=CLEAR] 지금 Block{minecraft:cobblestone}
+[21:36:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2820 (1.5 -58.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 159/175 | 치우는 중
+[21:36:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2835 (1.5 -58.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 159/175 | 짓는 중
+[21:36:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2995 (1.5 -58.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 175/175 | 발판 치우는 중
+[21:36:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3000 (1.5 -58.0 11.5) 피 20 배고픔 20 대나무 팜 짓기 175/175 | 발판 치우는 중
+[21:36:47] [Render thread/INFO] (노가다 봇) 대나무 팜 다 지었어요! (2분 걸림, 블록 4개 캠)
+[21:36:47] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 대나무 팜 다 지었어요! (2분 걸림, 블록 4개 캠)
+[21:36:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3025 (1.5 -58.0 11.5) 피 20 배고픔 20 정지 | 
+[21:36:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 대나무 팜 짓기 : 피스톤 16, 관측기 2, 사탕수수 16, 물 8, 3025틱, (1.5 -58.0 11.5) 피 20 배고픔 20 정지 | 
+[21:36:47] [Server thread/INFO] (Minecraft) System chat: Set Player0's game mode to Spectator Mode
+[21:36:47] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to -6.000000, -52.000000, 2.000000
+[21:36:47] [Render thread/INFO] (Minecraft) [System] [CHAT] Your game mode has been updated to Spectator Mode
+[21:36:48] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Command Buffer, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[21:36:48] [Render thread/INFO] (Minecraft) Resizing Chunk Sections Instanced, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[21:36:48] [Render thread/INFO] (Minecraft) Resizing Dynamic Transforms UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[21:36:49] [Server thread/INFO] (Minecraft) System chat: Game rule random_tick_speed is now set to 300
+[21:36:49] [Server thread/INFO] (Minecraft) System chat: Incorrect argument for command
+[21:36:49] [Server thread/INFO] (Minecraft) System chat: gamerule randomTickSpeed 300<--[HERE]
+[21:37:09] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 23517ms or 1411 ticks behind
+[21:37:30] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zzm000$fabric-client-gametest-api-v1$postRunTasks:2423 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x0000000086723808.call:-1 < MinecraftServer.wrapMethod$zzm000$fabric-client-gametest-api-v1$onRunServer:2403 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x00000000866bf680.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:37:30] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < LambdaForm$MH/0x00000000864d2000.invoke:-1 < LambdaForm$MH/0x00000000861f6c00.invokeExact_MT:-1 < DowncallStub/0x00000000861f4000.invoke:-1 < LambdaForm$DMH/0x00000000861f4400.invokeStatic:-1 < LambdaForm$MH/0x00000000864d1c00.invoke:-1 < LambdaForm$MH/0x00000000861f6400.invokeExact_MT:-1 < JNIBindingsImpl/0x0000000085308000.callPJPV:-1 < JNI.callPJPV:2541 < VK10.nvkDestroyBufferView:2027 < VK10.vkDestroyBufferView:2032 < VulkanRenderPass.lambda$pushDescriptors$0:292 < VulkanRenderPass$$Lambda/0x00000000869f1348.destroy:-1 < VulkanCommandEncoder$$Lambda/0x000000008620dab8.destroy:-1 < DestructionQueue$$Lambda/0x000000008642f8b8.accept:-1 < ReferenceArrayList.forEach:732 < DestructionQueue.rotate:40 < VulkanCommandEncoder.submit:285 < FrontendCommandEncoder.submit:46
+[21:37:35] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zzm000$fabric-client-gametest-api-v1$postRunTasks:2423 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x0000000086723808.call:-1 < MinecraftServer.wrapMethod$zzm000$fabric-client-gametest-api-v1$onRunServer:2403 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x00000000866bf680.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:37:35] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < FramerateLimiter.limitDisplayFPS:45 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x0000000086413dc8.call:-1 < Minecraft.wrapMethod$zzl000$fabric-client-gametest-api-v1$onRun:3769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000008521c000.invokeStaticInit:-1 < LambdaForm$MH/0x0000000085045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x0000000085044c00.invokeStatic:-1 < LambdaForm$MH/0x0000000085045400.invokeExact_MT:-1 < Main.main:86
+[21:37:40] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < ServerChunkCache.getChunk:132 < Level.getChunk:210 < LevelReader.getChunk:156 < Level.getChunk:205 < Level.getBlockState:356 < SpreadingSnowyBlock.canStayAlive:29 < SpreadingSnowyBlock.canPropagate:46 < SpreadingSnowyBlock.randomTick:68 < BlockBehaviour$BlockStateBase.randomTick:1164 < ServerLevel.tickChunk:541 < ServerChunkCache.lambda$tickChunks$0:391 < ServerChunkCache$$Lambda/0x00000000869779c0.accept:-1 < ChunkMap.lambda$forEachBlockTickingChunk$0:982 < ChunkMap$$Lambda/0x0000000086977c00.accept:-1 < DistanceManager.forEachEntityTickingChunk:196 < ChunkMap.forEachBlockTickingChunk:973 < ServerChunkCache.tickChunks:391 < ServerChunkCache.tickChunks:334
+[21:37:40] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < LambdaForm$MH/0x00000000864d2000.invoke:-1 < LambdaForm$MH/0x00000000861f6c00.invokeExact_MT:-1 < DowncallStub/0x00000000861f4000.invoke:-1 < LambdaForm$DMH/0x00000000861f4400.invokeStatic:-1 < LambdaForm$MH/0x00000000864d1c00.invoke:-1 < LambdaForm$MH/0x00000000861f6400.invokeExact_MT:-1 < JNIBindingsImpl/0x0000000085308000.callPJPV:-1 < JNI.callPJPV:2541 < VK10.nvkDestroyBufferView:2027 < VK10.vkDestroyBufferView:2032 < VulkanRenderPass.lambda$pushDescriptors$0:292 < VulkanRenderPass$$Lambda/0x00000000869f1348.destroy:-1 < VulkanCommandEncoder$$Lambda/0x000000008620dab8.destroy:-1 < DestructionQueue$$Lambda/0x000000008642f8b8.accept:-1 < ReferenceArrayList.forEach:732 < DestructionQueue.rotate:40 < VulkanCommandEncoder.submit:285 < FrontendCommandEncoder.submit:46
+[21:37:44] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 23352ms or 1401 ticks behind
+[21:37:45] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zzm000$fabric-client-gametest-api-v1$postRunTasks:2423 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x0000000086723808.call:-1 < MinecraftServer.wrapMethod$zzm000$fabric-client-gametest-api-v1$onRunServer:2403 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x00000000866bf680.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:37:45] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < LambdaForm$MH/0x00000000864d2000.invoke:-1 < LambdaForm$MH/0x00000000861f6c00.invokeExact_MT:-1 < DowncallStub/0x00000000861f4000.invoke:-1 < LambdaForm$DMH/0x00000000861f4400.invokeStatic:-1 < LambdaForm$MH/0x00000000864d1c00.invoke:-1 < LambdaForm$MH/0x00000000861f6400.invokeExact_MT:-1 < JNIBindingsImpl/0x0000000085308000.callPJPV:-1 < JNI.callPJPV:2541 < VK10.nvkDestroyBufferView:2027 < VK10.vkDestroyBufferView:2032 < VulkanRenderPass.lambda$pushDescriptors$0:292 < VulkanRenderPass$$Lambda/0x00000000869f1348.destroy:-1 < VulkanCommandEncoder$$Lambda/0x000000008620dab8.destroy:-1 < DestructionQueue$$Lambda/0x000000008642f8b8.accept:-1 < ReferenceArrayList.forEach:732 < DestructionQueue.rotate:40 < VulkanCommandEncoder.submit:285 < FrontendCommandEncoder.submit:46
+[21:38:19] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 23389ms or 1403 ticks behind
+[21:38:54] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 23361ms or 1401 ticks behind
+[21:39:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 사탕수수가 상자에 모임 : 상자에 274개
+[21:39:19] [Server thread/INFO] (Minecraft) System chat: Teleported Player0 to 6.000000, -54.000000, 2.000000
+[21:39:21] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[21:39:21] [Server thread/INFO] (Minecraft) System chat: Player0 left the game
+[21:39:21] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[21:39:21] [Server thread/INFO] (Minecraft) Stopping server
+[21:39:21] [Server thread/INFO] (Minecraft) Saving players
+[21:39:21] [Server thread/INFO] (Minecraft) Saving worlds
+[21:39:21] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[21:39:21] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[21:39:21] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[21:39:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[21:39:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 대나무 팜 짓기 : 피스톤 16, 관측기 2, 사탕수수 16, 물 8, 3025틱, (1.5 -58.0 11.5) 피 20 배고픔 20 정지 | 
+[21:39:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 사탕수수가 상자에 모임 : 상자에 274개
+[21:39:22] [Render thread/INFO] (Minecraft) Stopping!
+
+BUILD SUCCESSFUL in 5m 39s
+10 actionable tasks: 6 executed, 4 up-to-date
+Configuration cache entry stored.
