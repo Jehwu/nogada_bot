@@ -1,0 +1,1115 @@
+[21:34:16] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:16] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:18] [Render thread/INFO] (노가다 봇) 팜 짓기 시작할게요
+[21:34:18] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 팜 짓기 시작할게요
+[21:34:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.1 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 상자로 가는 중
+[21:34:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (-0.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 상자에서 재료 꺼내는 중
+[21:34:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (-0.6 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 재료 세는 중
+[21:34:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20 (-1.2 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 상자로 가는 중
+[21:34:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 상자에서 재료 꺼내는 중
+[21:34:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 35 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 재료 세는 중
+[21:34:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 40 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 상자에서 재료 꺼내는 중
+[21:34:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 95 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 재료 세는 중
+[21:34:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 상자에서 재료 꺼내는 중
+[21:34:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 115 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 재료 세는 중
+[21:34:24] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x1
+[21:34:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Oak Planks 조합하는 중
+[21:34:25] [Render thread/INFO] (노가다 봇) 재료: CRAFT crafting_table x1
+[21:34:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 140 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Crafting Table 조합하는 중
+[21:34:26] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x4
+[21:34:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 160 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Oak Planks 조합하는 중
+[21:34:28] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x2
+[21:34:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 190 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Crafting Table 놓는 중
+[21:34:28] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x2
+[21:34:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 205 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Chest 조합하는 중
+[21:34:31] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x8
+[21:34:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 250 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Oak Planks 조합하는 중
+[21:34:33] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x4
+[21:34:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 290 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Chest 조합하는 중
+[21:34:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 340 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 재료 세는 중
+[21:34:35] [Render thread/INFO] (노가다 봇) 재료: CRAFT hopper x4
+[21:34:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 345 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Hopper 조합하는 중
+[21:34:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Hopper 조합하는 중
+[21:34:39] [Render thread/INFO] (노가다 봇) 재료: CRAFT cobblestone_slab x11
+[21:34:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 410 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Cobblestone Slab 조합하는 중
+[21:34:43] [Render thread/INFO] (노가다 봇) 재료: CRAFT bucket x4
+[21:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 495 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Bucket 조합하는 중
+[21:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 550 (-2.5 -60.0 2.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 재료 세는 중
+[21:34:46] [Render thread/INFO] (노가다 봇) 재료: FILL water_bucket x4
+[21:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 555 (-2.6 -60.0 1.9) 피 20 배고픔 20 몹타워 짓기 0/1367 | 양동이에 물 담는 중
+[21:34:49] [Render thread/INFO] (노가다 봇) 재료: CRAFT birch_planks x24
+[21:34:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 615 (-4.6 -60.0 0.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Birch Planks 조합하는 중
+[21:34:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 705 (-4.6 -60.0 0.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 재료 세는 중
+[21:34:53] [Render thread/INFO] (노가다 봇) 재료: CRAFT birch_trapdoor x16
+[21:34:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 710 (-4.6 -60.0 0.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Birch Trapdoor 조합하는 중
+[21:34:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (-4.6 -60.0 0.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Birch Trapdoor 조합하는 중
+[21:34:59] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x24
+[21:34:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 820 (-4.6 -60.0 0.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Oak Planks 조합하는 중
+[21:35:04] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_trapdoor x16
+[21:35:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 910 (-4.6 -60.0 0.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | Oak Trapdoor 조합하는 중
+[21:35:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1015 (-4.6 -60.0 0.5) 피 20 배고픔 20 몹타워 짓기 0/1367 | 지을 자리로 가는 중
+[21:35:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1020 (-4.5 -60.0 0.9) 피 20 배고픔 20 몹타워 짓기 0/1367 | 자리 옮기는 중
+[21:35:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1060 (-0.4 -60.0 7.6) 피 20 배고픔 20 몹타워 짓기 0/1367 | 짓는 중
+[21:35:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1080 (-0.2 -60.0 7.8) 피 20 배고픔 20 몹타워 짓기 3/1367 | 자리 옮기는 중
+[21:35:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1085 (0.4 -60.0 8.4) 피 20 배고픔 20 몹타워 짓기 3/1367 | 짓는 중
+[21:35:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1095 (0.6 -60.0 9.1) 피 20 배고픔 20 몹타워 짓기 4/1367 | 자리 옮기는 중
+[21:35:13] [Render thread/INFO] (노가다 봇) 여기선 안 됨: 0, -60, 10 에서 Todo[at=0, -60, 12, want=Block{minecraft:cobblestone}, order=0, kind=PLACE]
+[21:35:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1110 (1.5 -60.0 10.5) 피 20 배고픔 20 몹타워 짓기 4/1367 | 짓는 중
+[21:35:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1130 (1.7 -60.0 10.6) 피 20 배고픔 20 몹타워 짓기 7/1367 | 자리 옮기는 중
+[21:35:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1135 (2.5 -60.0 10.5) 피 20 배고픔 20 몹타워 짓기 7/1367 | 짓는 중
+[21:35:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1160 (2.6 -59.2 10.7) 피 20 배고픔 20 몹타워 짓기 10/1367 | 자리 옮기는 중
+[21:35:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1170 (2.5 -59.0 11.5) 피 20 배고픔 20 몹타워 짓기 10/1367 | 짓는 중
+[21:35:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1190 (2.2 -59.0 11.6) 피 20 배고픔 20 몹타워 짓기 13/1367 | 자리 옮기는 중
+[21:35:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1195 (1.5 -59.0 11.5) 피 20 배고픔 20 몹타워 짓기 13/1367 | 짓는 중
+[21:35:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (1.4 -59.0 11.5) 피 20 배고픔 20 몹타워 짓기 13/1367 | 짓는 중
+[21:35:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1210 (1.2 -59.0 11.6) 피 20 배고픔 20 몹타워 짓기 15/1367 | 자리 옮기는 중
+[21:35:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1215 (0.6 -59.0 11.6) 피 20 배고픔 20 몹타워 짓기 15/1367 | 짓는 중
+[21:35:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1225 (0.6 -59.0 11.6) 피 20 배고픔 20 몹타워 짓기 17/1367 | 자리 옮기는 중
+[21:35:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1235 (0.5 -59.0 13.3) 피 20 배고픔 20 몹타워 짓기 17/1367 | 짓는 중
+[21:35:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1270 (0.6 -59.0 13.5) 피 20 배고픔 20 몹타워 짓기 23/1367 | 자리 옮기는 중
+[21:35:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1275 (1.4 -59.0 13.5) 피 20 배고픔 20 몹타워 짓기 23/1367 | 짓는 중
+[21:35:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1290 (1.6 -59.0 13.8) 피 20 배고픔 20 몹타워 짓기 25/1367 | 자리 옮기는 중
+[21:35:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1305 (2.4 -59.0 16.5) 피 20 배고픔 20 몹타워 짓기 25/1367 | 짓는 중
+[21:35:28] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -59, 16, want=Block{minecraft:cobblestone}, order=10, kind=PLACE] (남은 1335)
+[21:35:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1400 (2.5 -59.0 16.6) 피 20 배고픔 20 몹타워 짓기 36/1367 | 자리 옮기는 중
+[21:35:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1420 (3.5 -60.0 16.5) 피 20 배고픔 20 몹타워 짓기 36/1367 | 짓는 중
+[21:35:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1435 (3.6 -60.0 16.5) 피 20 배고픔 20 몹타워 짓기 38/1367 | 자리 옮기는 중
+[21:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1450 (4.5 -60.0 14.4) 피 20 배고픔 20 몹타워 짓기 38/1367 | 짓는 중
+[21:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1460 (4.3 -59.0 14.3) 피 20 배고픔 20 몹타워 짓기 39/1367 | 자리 옮기는 중
+[21:35:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1480 (2.4 -58.0 14.5) 피 20 배고픔 20 몹타워 짓기 39/1367 | 짓는 중
+[21:35:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1510 (2.4 -58.0 14.6) 피 20 배고픔 20 몹타워 짓기 43/1367 | 자리 옮기는 중
+[21:35:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1515 (2.5 -58.0 15.5) 피 20 배고픔 20 몹타워 짓기 43/1367 | 짓는 중
+[21:35:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1530 (2.5 -58.0 15.6) 피 20 배고픔 20 몹타워 짓기 44/1367 | 자리 옮기는 중
+[21:35:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1535 (2.5 -58.0 16.3) 피 20 배고픔 20 몹타워 짓기 44/1367 | 짓는 중
+[21:35:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1545 (2.5 -58.0 16.5) 피 20 배고픔 20 몹타워 짓기 45/1367 | 자리 옮기는 중
+[21:35:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1555 (1.5 -58.0 17.5) 피 20 배고픔 20 몹타워 짓기 45/1367 | 짓는 중
+[21:35:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (1.4 -58.0 17.6) 피 20 배고픔 20 몹타워 짓기 50/1367 | 짓는 중
+[21:35:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (1.4 -58.0 17.6) 피 20 배고픔 20 몹타워 짓기 54/1367 | 짓는 중
+[21:36:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (1.4 -58.0 17.6) 피 20 배고픔 20 몹타워 짓기 55/1367 | 짓는 중
+[21:36:30] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=1, -58, 17, want=Block{minecraft:cobblestone}, order=20, kind=PLACE] (남은 1313)
+[21:36:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2630 (1.4 -58.0 17.6) 피 20 배고픔 20 몹타워 짓기 58/1367 | 자리 옮기는 중
+[21:36:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2650 (1.6 -60.0 18.6) 피 20 배고픔 20 몹타워 짓기 58/1367 | 짓는 중
+[21:36:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2660 (1.5 -60.0 18.5) 피 20 배고픔 20 몹타워 짓기 59/1367 | 자리 옮기는 중
+[21:36:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2675 (3.5 -60.0 18.5) 피 20 배고픔 20 몹타워 짓기 59/1367 | 짓는 중
+[21:36:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2680 (3.5 -60.0 18.5) 피 20 배고픔 20 몹타워 짓기 60/1367 | 자리 옮기는 중
+[21:36:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2705 (4.5 -60.0 14.4) 피 20 배고픔 20 몹타워 짓기 60/1367 | 짓는 중
+[21:36:34] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=1, -58, 15, want=Block{minecraft:cobblestone_slab}[type=bottom,waterlogged=false], order=21, kind=PLACE] (남은 1310)
+[21:36:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2715 (4.1 -58.8 14.4) 피 20 배고픔 20 몹타워 짓기 61/1367 | 자리 옮기는 중
+[21:36:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2735 (3.5 -58.0 15.5) 피 20 배고픔 20 몹타워 짓기 61/1367 | 짓는 중
+[21:36:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2780 (3.5 -57.0 15.7) 피 20 배고픔 20 몹타워 짓기 66/1367 | 자리 옮기는 중
+[21:36:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2790 (3.5 -57.0 16.5) 피 20 배고픔 20 몹타워 짓기 66/1367 | 짓는 중
+[21:36:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2800 (3.5 -57.0 16.6) 피 20 배고픔 20 몹타워 짓기 67/1367 | 짓는 중
+[21:36:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2820 (3.5 -57.0 16.6) 피 20 배고픔 20 몹타워 짓기 71/1367 | 자리 옮기는 중
+[21:36:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2830 (2.4 -56.0 16.5) 피 20 배고픔 20 몹타워 짓기 71/1367 | 짓는 중
+[21:36:41] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -57, 17, want=Block{minecraft:cobblestone}, order=32, kind=PLACE] (남은 1297)
+[21:36:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2855 (2.2 -56.0 16.5) 피 20 배고픔 20 몹타워 짓기 74/1367 | 자리 옮기는 중
+[21:36:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2875 (3.5 -57.0 16.5) 피 20 배고픔 20 몹타워 짓기 74/1367 | 짓는 중
+[21:36:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2885 (3.4 -57.0 16.5) 피 20 배고픔 20 몹타워 짓기 75/1367 | 자리 옮기는 중
+[21:36:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2915 (4.5 -60.0 18.5) 피 20 배고픔 20 몹타워 짓기 75/1367 | 짓는 중
+[21:36:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2925 (4.5 -60.0 18.6) 피 20 배고픔 20 몹타워 짓기 76/1367 | 자리 옮기는 중
+[21:36:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2970 (0.5 -59.0 12.5) 피 20 배고픔 20 몹타워 짓기 76/1367 | 짓는 중
+[21:36:47] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=0, -56, 14, want=Block{minecraft:cobblestone}, order=40, kind=PLACE] (남은 1294)
+[21:36:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2980 (0.4 -59.0 12.4) 피 20 배고픔 20 몹타워 짓기 77/1367 | 자리 옮기는 중
+[21:36:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3040 (3.5 -57.0 16.5) 피 20 배고픔 20 몹타워 짓기 77/1367 | 짓는 중
+[21:36:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3075 (3.5 -57.0 16.6) 피 20 배고픔 20 몹타워 짓기 81/1367 | 자리 옮기는 중
+[21:36:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3090 (3.5 -56.0 17.5) 피 20 배고픔 20 몹타워 짓기 81/1367 | 짓는 중
+[21:36:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3110 (3.5 -56.0 17.8) 피 20 배고픔 20 몹타워 짓기 84/1367 | 자리 옮기는 중
+[21:36:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3115 (3.5 -56.0 18.6) 피 20 배고픔 20 몹타워 짓기 84/1367 | 짓는 중
+[21:36:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3125 (3.5 -56.0 18.6) 피 20 배고픔 20 몹타워 짓기 85/1367 | 자리 옮기는 중
+[21:36:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3145 (2.5 -55.0 17.4) 피 20 배고픔 20 몹타워 짓기 85/1367 | 짓는 중
+[21:36:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3175 (2.3 -55.0 17.4) 피 20 배고픔 20 몹타워 짓기 89/1367 | 자리 옮기는 중
+[21:36:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3195 (-0.6 -55.0 16.5) 피 20 배고픔 20 몹타워 짓기 89/1367 | 짓는 중
+[21:36:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3200 (-0.6 -55.0 16.5) 피 20 배고픔 20 몹타워 짓기 90/1367 | 짓는 중
+[21:37:01] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-1, -55, 16, want=Block{minecraft:cobblestone}, order=50, kind=PLACE] (남은 1272)
+[21:37:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3265 (-0.5 -55.0 16.4) 피 20 배고픔 20 몹타워 짓기 99/1367 | 자리 옮기는 중
+[21:37:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3280 (-0.5 -54.0 15.4) 피 20 배고픔 20 몹타워 짓기 99/1367 | 짓는 중
+[21:37:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3290 (-0.5 -54.0 15.4) 피 20 배고픔 20 몹타워 짓기 100/1367 | 자리 옮기는 중
+[21:37:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3300 (0.4 -54.0 14.6) 피 20 배고픔 20 몹타워 짓기 100/1367 | 짓는 중
+[21:37:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3310 (0.9 -54.0 14.5) 피 20 배고픔 20 몹타워 짓기 101/1367 | 자리 옮기는 중
+[21:37:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3320 (2.5 -54.0 15.4) 피 20 배고픔 20 몹타워 짓기 101/1367 | 짓는 중
+[21:37:08] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=1, -55, 18, want=Block{minecraft:cobblestone}, order=52, kind=PLACE] (남은 1260)
+[21:37:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3405 (2.4 -53.2 15.7) 피 20 배고픔 20 몹타워 짓기 111/1367 | 자리 옮기는 중
+[21:37:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3415 (2.5 -53.0 16.5) 피 20 배고픔 20 몹타워 짓기 111/1367 | 짓는 중
+[21:37:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3430 (2.5 -53.0 16.6) 피 20 배고픔 20 몹타워 짓기 112/1367 | 자리 옮기는 중
+[21:37:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3440 (1.4 -53.0 17.6) 피 20 배고픔 20 몹타워 짓기 112/1367 | 짓는 중
+[21:37:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3450 (0.8 -53.0 17.5) 피 20 배고픔 20 몹타워 짓기 113/1367 | 자리 옮기는 중
+[21:37:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3460 (-0.5 -53.0 16.5) 피 20 배고픔 20 몹타워 짓기 113/1367 | 짓는 중
+[21:37:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3470 (-0.5 -53.0 16.5) 피 20 배고픔 20 몹타워 짓기 114/1367 | 자리 옮기는 중
+[21:37:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3505 (2.5 -55.0 18.5) 피 20 배고픔 20 몹타워 짓기 114/1367 | 짓는 중
+[21:37:14] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -53, 17, want=Block{minecraft:cobblestone}, order=70, kind=PLACE] (남은 1255)
+[21:37:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3520 (2.3 -54.2 18.5) 피 20 배고픔 20 몹타워 짓기 116/1367 | 자리 옮기는 중
+[21:37:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3530 (1.3 -54.0 18.5) 피 20 배고픔 20 몹타워 짓기 116/1367 | 짓는 중
+[21:37:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3570 (1.3 -54.0 18.5) 피 20 배고픔 20 몹타워 짓기 121/1367 | 자리 옮기는 중
+[21:37:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3585 (0.4 -53.0 18.5) 피 20 배고픔 20 몹타워 짓기 121/1367 | 짓는 중
+[21:37:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3600 (0.4 -53.0 18.5) 피 20 배고픔 20 몹타워 짓기 123/1367 | 짓는 중
+[21:37:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3615 (0.4 -52.2 18.3) 피 20 배고픔 20 몹타워 짓기 126/1367 | 자리 옮기는 중
+[21:37:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3625 (0.5 -52.0 17.3) 피 20 배고픔 20 몹타워 짓기 126/1367 | 짓는 중
+[21:37:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3640 (0.6 -52.0 17.2) 피 20 배고픔 20 몹타워 짓기 128/1367 | 자리 옮기는 중
+[21:37:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3655 (2.7 -52.0 16.4) 피 20 배고픔 20 몹타워 짓기 128/1367 | 짓는 중
+[21:37:24] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -52, 16, want=Block{minecraft:cobblestone}, order=80, kind=PLACE] (남은 1233)
+[21:37:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3725 (2.7 -52.0 16.4) 피 20 배고픔 20 몹타워 짓기 138/1367 | 자리 옮기는 중
+[21:37:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3740 (2.4 -51.0 17.6) 피 20 배고픔 20 몹타워 짓기 138/1367 | 짓는 중
+[21:37:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3760 (2.4 -51.0 17.6) 피 20 배고픔 20 몹타워 짓기 140/1367 | 자리 옮기는 중
+[21:37:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3780 (1.6 -51.0 14.5) 피 20 배고픔 20 몹타워 짓기 140/1367 | 짓는 중
+[21:37:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3785 (1.6 -51.0 14.5) 피 20 배고픔 20 몹타워 짓기 141/1367 | 자리 옮기는 중
+[21:37:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3815 (1.2 -51.0 14.5) 피 20 배고픔 20 몹타워 짓기 141/1367 | 블록 놓으면서 자리 옮기는 중
+[21:37:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3860 (-1.7 -52.0 15.5) 피 20 배고픔 20 몹타워 짓기 141/1367 | 짓는 중
+[21:37:33] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-1, -51, 17, want=Block{minecraft:cobblestone}, order=90, kind=PLACE] (남은 1224)
+[21:37:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3905 (-1.6 -52.0 15.5) 피 20 배고픔 20 몹타워 짓기 147/1367 | 블록 놓으면서 자리 옮기는 중
+[21:37:34] [Render thread/INFO] (노가다 봇) 여기선 안 됨: -2, -51, 15 에서 Todo[at=-1, -51, 17, want=Block{minecraft:cobblestone}, order=90, kind=PLACE]
+[21:37:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3920 (-1.6 -51.0 15.5) 피 20 배고픔 20 몹타워 짓기 147/1367 | 자리 옮기는 중
+[21:37:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3935 (-0.4 -50.0 15.5) 피 20 배고픔 20 몹타워 짓기 147/1367 | 짓는 중
+[21:37:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3985 (-0.1 -50.0 15.2) 피 20 배고픔 20 몹타워 짓기 154/1367 | 자리 옮기는 중
+[21:37:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3990 (0.5 -50.0 14.5) 피 20 배고픔 20 몹타워 짓기 154/1367 | 짓는 중
+[21:37:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4000 (0.7 -50.0 14.4) 피 20 배고픔 20 몹타워 짓기 155/1367 | 자리 옮기는 중
+[21:37:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4015 (2.5 -50.0 15.5) 피 20 배고픔 20 몹타워 짓기 155/1367 | 짓는 중
+[21:37:42] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -50, 15, want=Block{minecraft:cobblestone}, order=100, kind=PLACE] (남은 1206)
+[21:37:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4085 (2.6 -50.0 15.5) 피 20 배고픔 20 몹타워 짓기 165/1367 | 자리 옮기는 중
+[21:37:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4100 (2.5 -49.0 16.6) 피 20 배고픔 20 몹타워 짓기 165/1367 | 짓는 중
+[21:37:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4110 (2.5 -49.0 16.6) 피 20 배고픔 20 몹타워 짓기 166/1367 | 자리 옮기는 중
+[21:37:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4125 (1.4 -49.0 17.6) 피 20 배고픔 20 몹타워 짓기 166/1367 | 짓는 중
+[21:37:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4130 (1.4 -49.0 17.6) 피 20 배고픔 20 몹타워 짓기 167/1367 | 자리 옮기는 중
+[21:37:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4145 (-0.6 -49.0 16.5) 피 20 배고픔 20 몹타워 짓기 167/1367 | 짓는 중
+[21:37:49] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-2, -50, 15, want=Block{minecraft:cobblestone}, order=102, kind=PLACE] (남은 1194)
+[21:37:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4215 (-0.6 -49.0 16.5) 피 20 배고픔 20 몹타워 짓기 177/1367 | 자리 옮기는 중
+[21:37:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4235 (-1.6 -50.0 16.6) 피 20 배고픔 20 몹타워 짓기 177/1367 | 짓는 중
+[21:37:51] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-2, -49, 13, want=Block{minecraft:cobblestone}, order=112, kind=PLACE] (남은 1191)
+[21:37:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4260 (-1.5 -49.6 16.5) 피 20 배고픔 20 몹타워 짓기 180/1367 | 자리 옮기는 중
+[21:37:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4290 (0.5 -48.0 14.6) 피 20 배고픔 20 몹타워 짓기 180/1367 | 짓는 중
+[21:37:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4300 (1.1 -48.0 14.5) 피 20 배고픔 20 몹타워 짓기 181/1367 | 자리 옮기는 중
+[21:37:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4310 (2.5 -48.0 15.4) 피 20 배고픔 20 몹타워 짓기 181/1367 | 짓는 중
+[21:37:58] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -48, 15, want=Block{minecraft:cobblestone}, order=120, kind=PLACE] (남은 1180)
+[21:37:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4390 (2.5 -48.0 15.5) 피 20 배고픔 20 몹타워 짓기 191/1367 | 자리 옮기는 중
+[21:37:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4400 (2.4 -47.0 16.2) 피 20 배고픔 20 몹타워 짓기 191/1367 | 자리 옮기는 중
+[21:37:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4405 (2.5 -47.0 16.6) 피 20 배고픔 20 몹타워 짓기 191/1367 | 짓는 중
+[21:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4415 (2.5 -47.0 16.6) 피 20 배고픔 20 몹타워 짓기 192/1367 | 자리 옮기는 중
+[21:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4430 (1.4 -47.0 17.6) 피 20 배고픔 20 몹타워 짓기 192/1367 | 짓는 중
+[21:38:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4435 (1.4 -47.0 17.6) 피 20 배고픔 20 몹타워 짓기 193/1367 | 자리 옮기는 중
+[21:38:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4450 (-0.5 -47.0 16.5) 피 20 배고픔 20 몹타워 짓기 193/1367 | 짓는 중
+[21:38:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4455 (-0.6 -47.0 16.5) 피 20 배고픔 20 몹타워 짓기 194/1367 | 자리 옮기는 중
+[21:38:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4485 (-0.5 -47.0 16.2) 피 20 배고픔 20 몹타워 짓기 194/1367 | 블록 놓으면서 자리 옮기는 중
+[21:38:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4525 (-0.5 -47.0 13.7) 피 20 배고픔 20 몹타워 짓기 195/1367 | 짓는 중
+[21:38:07] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-1, -47, 14, want=Block{minecraft:cobblestone}, order=130, kind=PLACE] (남은 1168)
+[21:38:07] [Render thread/INFO] (노가다 봇) 여기선 안 됨: -1, -47, 13 에서 Todo[at=-1, -47, 14, want=Block{minecraft:cobblestone}, order=130, kind=PLACE]
+[21:38:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4585 (-0.5 -47.0 14.1) 피 20 배고픔 20 몹타워 짓기 203/1367 | 자리 옮기는 중
+[21:38:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4590 (-0.5 -47.0 14.6) 피 20 배고픔 20 몹타워 짓기 203/1367 | 짓는 중
+[21:38:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4615 (-0.5 -47.0 14.6) 피 20 배고픔 20 몹타워 짓기 207/1367 | 자리 옮기는 중
+[21:38:09] [Render thread/INFO] (노가다 봇) 여기선 안 됨: -1, -47, 13 에서 Todo[at=-1, -47, 14, want=Block{minecraft:cobblestone}, order=130, kind=PLACE]
+[21:38:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4640 (-1.5 -48.0 13.5) 피 20 배고픔 20 몹타워 짓기 207/1367 | 짓는 중
+[21:38:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4650 (-1.3 -47.0 13.6) 피 20 배고픔 20 몹타워 짓기 208/1367 | 자리 옮기는 중
+[21:38:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4680 (2.4 -46.0 15.4) 피 20 배고픔 20 몹타워 짓기 208/1367 | 짓는 중
+[21:38:16] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -46, 15, want=Block{minecraft:cobblestone}, order=140, kind=PLACE] (남은 1153)
+[21:38:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4765 (2.4 -45.6 15.7) 피 20 배고픔 20 몹타워 짓기 218/1367 | 자리 옮기는 중
+[21:38:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4775 (2.5 -45.0 16.5) 피 20 배고픔 20 몹타워 짓기 218/1367 | 짓는 중
+[21:38:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4790 (2.5 -45.0 16.6) 피 20 배고픔 20 몹타워 짓기 219/1367 | 자리 옮기는 중
+[21:38:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4800 (1.4 -45.0 17.6) 피 20 배고픔 20 몹타워 짓기 219/1367 | 짓는 중
+[21:38:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4810 (1.0 -45.0 17.5) 피 20 배고픔 20 몹타워 짓기 220/1367 | 자리 옮기는 중
+[21:38:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4820 (-0.5 -45.0 16.5) 피 20 배고픔 20 몹타워 짓기 220/1367 | 짓는 중
+[21:38:23] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-1, -45, 16, want=Block{minecraft:cobblestone}, order=150, kind=PLACE] (남은 1141)
+[21:38:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4895 (-0.5 -45.0 16.6) 피 20 배고픔 20 몹타워 짓기 230/1367 | 자리 옮기는 중
+[21:38:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4910 (-0.5 -44.0 17.6) 피 20 배고픔 20 몹타워 짓기 230/1367 | 짓는 중
+[21:38:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4930 (-0.4 -44.0 17.3) 피 20 배고픔 20 몹타워 짓기 232/1367 | 자리 옮기는 중
+[21:38:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4945 (0.4 -44.0 14.6) 피 20 배고픔 20 몹타워 짓기 232/1367 | 짓는 중
+[21:38:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4955 (0.5 -44.0 14.5) 피 20 배고픔 20 몹타워 짓기 233/1367 | 자리 옮기는 중
+[21:38:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4975 (0.5 -46.0 13.5) 피 20 배고픔 20 몹타워 짓기 233/1367 | 짓는 중
+[21:38:27] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -45, 13, want=Block{minecraft:cobblestone}, order=152, kind=PLACE] (남은 1136)
+[21:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4990 (0.8 -44.8 13.5) 피 20 배고픔 20 몹타워 짓기 235/1367 | 자리 옮기는 중
+[21:38:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5000 (1.7 -45.0 13.5) 피 20 배고픔 20 몹타워 짓기 235/1367 | 짓는 중
+[21:38:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5030 (1.7 -45.0 13.5) 피 20 배고픔 20 몹타워 짓기 239/1367 | 자리 옮기는 중
+[21:38:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5045 (2.5 -44.0 13.5) 피 20 배고픔 20 몹타워 짓기 239/1367 | 짓는 중
+[21:38:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5065 (2.6 -43.0 13.8) 피 20 배고픔 20 몹타워 짓기 242/1367 | 자리 옮기는 중
+[21:38:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5075 (2.5 -43.0 14.7) 피 20 배고픔 20 몹타워 짓기 242/1367 | 짓는 중
+[21:38:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5100 (2.5 -43.0 14.8) 피 20 배고픔 20 몹타워 짓기 246/1367 | 자리 옮기는 중
+[21:38:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5120 (1.5 -43.0 17.6) 피 20 배고픔 20 몹타워 짓기 246/1367 | 짓는 중
+[21:38:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5125 (1.5 -43.0 17.6) 피 20 배고픔 20 몹타워 짓기 247/1367 | 자리 옮기는 중
+[21:38:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5155 (1.5 -43.0 17.5) 피 20 배고픔 20 몹타워 짓기 247/1367 | 블록 놓으면서 자리 옮기는 중
+[21:38:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5200 (3.6 -44.0 16.5) 피 20 배고픔 20 몹타워 짓기 247/1367 | 짓는 중
+[21:38:41] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -43, 14, want=Block{minecraft:cobblestone}, order=170, kind=PLACE] (남은 1118)
+[21:38:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5250 (3.4 -44.0 16.5) 피 20 배고픔 20 몹타워 짓기 253/1367 | 자리 옮기는 중
+[21:38:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5255 (3.4 -44.0 16.5) 피 20 배고픔 20 몹타워 짓기 253/1367 | 블록 놓으면서 자리 옮기는 중
+[21:38:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5265 (3.4 -43.0 16.5) 피 20 배고픔 20 몹타워 짓기 253/1367 | 짓는 중
+[21:38:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5300 (3.2 -41.8 16.5) 피 20 배고픔 20 몹타워 짓기 258/1367 | 자리 옮기는 중
+[21:38:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5310 (2.4 -42.0 16.5) 피 20 배고픔 20 몹타워 짓기 258/1367 | 짓는 중
+[21:38:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5330 (2.4 -42.0 16.3) 피 20 배고픔 20 몹타워 짓기 261/1367 | 자리 옮기는 중
+[21:38:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5340 (1.6 -42.0 14.6) 피 20 배고픔 20 몹타워 짓기 261/1367 | 짓는 중
+[21:38:49] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=1, -42, 14, want=Block{minecraft:cobblestone}, order=180, kind=PLACE] (남은 1100)
+[21:38:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5425 (1.5 -42.0 14.5) 피 20 배고픔 20 몹타워 짓기 271/1367 | 자리 옮기는 중
+[21:38:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5435 (2.6 -41.0 14.5) 피 20 배고픔 20 몹타워 짓기 271/1367 | 짓는 중
+[21:38:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5455 (2.8 -41.0 14.5) 피 20 배고픔 20 몹타워 짓기 273/1367 | 자리 옮기는 중
+[21:38:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5475 (3.6 -43.0 14.5) 피 20 배고픔 20 몹타워 짓기 273/1367 | 짓는 중
+[21:38:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5485 (3.5 -41.8 14.8) 피 20 배고픔 20 몹타워 짓기 274/1367 | 자리 옮기는 중
+[21:38:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5520 (1.5 -41.0 17.5) 피 20 배고픔 20 몹타워 짓기 274/1367 | 짓는 중
+[21:38:58] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=1, -41, 17, want=Block{minecraft:cobblestone}, order=190, kind=PLACE] (남은 1087)
+[21:38:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5600 (1.5 -41.0 17.5) 피 20 배고픔 20 몹타워 짓기 284/1367 | 자리 옮기는 중
+[21:38:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5610 (2.6 -40.0 17.5) 피 20 배고픔 20 몹타워 짓기 284/1367 | 짓는 중
+[21:39:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5630 (2.8 -40.0 17.5) 피 20 배고픔 20 몹타워 짓기 286/1367 | 자리 옮기는 중
+[21:39:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5655 (3.5 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 286/1367 | 짓는 중
+[21:39:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5660 (3.5 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 287/1367 | 자리 옮기는 중
+[21:39:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5685 (1.6 -40.0 14.5) 피 20 배고픔 20 몹타워 짓기 287/1367 | 짓는 중
+[21:39:06] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=1, -40, 14, want=Block{minecraft:cobblestone}, order=200, kind=PLACE] (남은 1074)
+[21:39:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5765 (1.5 -40.0 14.5) 피 20 배고픔 20 몹타워 짓기 297/1367 | 자리 옮기는 중
+[21:39:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5780 (2.5 -39.0 14.5) 피 20 배고픔 20 몹타워 짓기 297/1367 | 짓는 중
+[21:39:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5800 (2.6 -39.0 14.5) 피 20 배고픔 20 몹타워 짓기 299/1367 | 자리 옮기는 중
+[21:39:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5820 (1.5 -39.0 17.5) 피 20 배고픔 20 몹타워 짓기 299/1367 | 짓는 중
+[21:39:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5825 (1.5 -39.0 17.6) 피 20 배고픔 20 몹타워 짓기 300/1367 | 자리 옮기는 중
+[21:39:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5855 (1.5 -39.0 17.6) 피 20 배고픔 20 몹타워 짓기 300/1367 | 블록 놓으면서 자리 옮기는 중
+[21:39:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5885 (1.5 -39.0 18.3) 피 20 배고픔 20 몹타워 짓기 300/1367 | 짓는 중
+[21:39:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5895 (1.5 -39.0 18.3) 피 20 배고픔 20 몹타워 짓기 301/1367 | 자리 옮기는 중
+[21:39:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5920 (1.5 -39.0 18.3) 피 20 배고픔 20 몹타워 짓기 301/1367 | 블록 놓으면서 자리 옮기는 중
+[21:39:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5960 (1.5 -39.0 19.3) 피 20 배고픔 20 몹타워 짓기 301/1367 | 짓는 중
+[21:39:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6000 (1.5 -39.0 19.3) 피 20 배고픔 20 몹타워 짓기 306/1367 | 짓는 중
+[21:39:18] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -40, 20, want=Block{minecraft:cobblestone}, order=201, kind=PLACE] (남은 1064)
+[21:39:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6005 (1.5 -39.0 19.3) 피 20 배고픔 20 몹타워 짓기 307/1367 | 자리 옮기는 중
+[21:39:19] [Render thread/INFO] (노가다 봇) 여기선 안 됨: 1, -39, 18 에서 Todo[at=3, -40, 20, want=Block{minecraft:cobblestone}, order=201, kind=PLACE]
+[21:39:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6025 (1.5 -38.0 17.4) 피 20 배고픔 20 몹타워 짓기 307/1367 | 짓는 중
+[21:39:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6065 (1.5 -38.0 17.4) 피 20 배고픔 20 몹타워 짓기 313/1367 | 자리 옮기는 중
+[21:39:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6075 (2.6 -38.0 16.4) 피 20 배고픔 20 몹타워 짓기 313/1367 | 짓는 중
+[21:39:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6085 (2.6 -38.0 16.2) 피 20 배고픔 20 몹타워 짓기 314/1367 | 자리 옮기는 중
+[21:39:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6095 (1.6 -38.0 14.5) 피 20 배고픔 20 몹타워 짓기 314/1367 | 짓는 중
+[21:39:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6105 (1.5 -38.0 14.4) 피 20 배고픔 20 몹타워 짓기 315/1367 | 자리 옮기는 중
+[21:39:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6130 (1.5 -38.0 14.4) 피 20 배고픔 20 몹타워 짓기 315/1367 | 블록 놓으면서 자리 옮기는 중
+[21:39:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6205 (1.5 -39.0 20.2) 피 20 배고픔 20 몹타워 짓기 315/1367 | 짓는 중
+[21:39:31] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -39, 21, want=Block{minecraft:cobblestone}, order=211, kind=PLACE] (남은 1050)
+[21:39:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6250 (1.5 -39.0 20.2) 피 20 배고픔 20 몹타워 짓기 321/1367 | 블록 놓으면서 자리 옮기는 중
+[21:39:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6280 (1.5 -39.0 21.2) 피 20 배고픔 20 몹타워 짓기 321/1367 | 짓는 중
+[21:39:33] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -38, 22, want=Block{minecraft:cobblestone}, order=221, kind=PLACE] (남은 1048)
+[21:39:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6295 (1.5 -39.0 21.2) 피 20 배고픔 20 몹타워 짓기 323/1367 | 자리 옮기는 중
+[21:39:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6300 (1.5 -39.0 21.2) 피 20 배고픔 20 몹타워 짓기 323/1367 | 블록 놓으면서 자리 옮기는 중
+[21:39:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6335 (1.5 -39.0 22.3) 피 20 배고픔 20 몹타워 짓기 323/1367 | 짓는 중
+[21:39:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6345 (1.5 -39.0 22.3) 피 20 배고픔 20 몹타워 짓기 324/1367 | 블록 놓으면서 자리 옮기는 중
+[21:39:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6380 (1.5 -38.0 18.4) 피 20 배고픔 20 몹타워 짓기 324/1367 | 짓는 중
+[21:39:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6400 (1.5 -38.0 18.4) 피 20 배고픔 20 몹타워 짓기 327/1367 | 짓는 중
+[21:39:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6410 (1.5 -37.2 18.3) 피 20 배고픔 20 몹타워 짓기 329/1367 | 자리 옮기는 중
+[21:39:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6420 (1.5 -37.0 17.5) 피 20 배고픔 20 몹타워 짓기 329/1367 | 짓는 중
+[21:39:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6435 (1.2 -37.0 17.4) 피 20 배고픔 20 몹타워 짓기 331/1367 | 자리 옮기는 중
+[21:39:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6445 (-0.4 -37.0 16.6) 피 20 배고픔 20 몹타워 짓기 331/1367 | 짓는 중
+[21:39:45] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-1, -37, 16, want=Block{minecraft:cobblestone}, order=230, kind=PLACE] (남은 1029)
+[21:39:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6530 (-0.5 -37.0 16.4) 피 20 배고픔 20 몹타워 짓기 338/1367 | 자리 옮기는 중
+[21:39:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6545 (-0.5 -36.0 15.4) 피 20 배고픔 20 몹타워 짓기 338/1367 | 짓는 중
+[21:39:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6555 (-0.5 -36.0 15.7) 피 20 배고픔 20 몹타워 짓기 339/1367 | 자리 옮기는 중
+[21:39:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6560 (-0.5 -36.0 16.4) 피 20 배고픔 20 몹타워 짓기 339/1367 | 짓는 중
+[21:39:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6580 (-0.1 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 342/1367 | 자리 옮기는 중
+[21:39:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6590 (1.5 -36.0 17.4) 피 20 배고픔 20 몹타워 짓기 342/1367 | 짓는 중
+[21:39:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6605 (1.5 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 344/1367 | 자리 옮기는 중
+[21:39:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6625 (1.5 -38.0 18.7) 피 20 배고픔 20 몹타워 짓기 344/1367 | 짓는 중
+[21:39:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6645 (1.5 -38.0 18.7) 피 20 배고픔 20 몹타워 짓기 346/1367 | 자리 옮기는 중
+[21:39:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6660 (1.4 -39.0 19.6) 피 20 배고픔 20 몹타워 짓기 346/1367 | 짓는 중
+[21:39:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6685 (1.4 -39.0 19.6) 피 20 배고픔 20 몹타워 짓기 349/1367 | 자리 옮기는 중
+[21:39:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6695 (1.5 -39.0 20.4) 피 20 배고픔 20 몹타워 짓기 349/1367 | 짓는 중
+[21:39:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6715 (1.5 -39.0 20.4) 피 20 배고픔 20 몹타워 짓기 351/1367 | 자리 옮기는 중
+[21:39:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6725 (1.5 -39.0 21.5) 피 20 배고픔 20 몹타워 짓기 351/1367 | 짓는 중
+[21:39:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6745 (1.5 -39.0 21.5) 피 20 배고픔 20 몹타워 짓기 353/1367 | 자리 옮기는 중
+[21:39:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6755 (1.5 -39.0 22.6) 피 20 배고픔 20 몹타워 짓기 353/1367 | 짓는 중
+[21:39:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6775 (1.5 -39.0 22.6) 피 20 배고픔 20 몹타워 짓기 355/1367 | 블록 놓으면서 자리 옮기는 중
+[21:39:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6800 (1.5 -39.0 23.2) 피 20 배고픔 20 몹타워 짓기 355/1367 | 짓는 중
+[21:40:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6830 (1.5 -39.0 23.2) 피 20 배고픔 20 몹타워 짓기 358/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6870 (1.5 -39.0 24.2) 피 20 배고픔 20 몹타워 짓기 358/1367 | 짓는 중
+[21:40:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6890 (1.5 -39.0 24.2) 피 20 배고픔 20 몹타워 짓기 360/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6920 (1.5 -39.0 25.2) 피 20 배고픔 20 몹타워 짓기 360/1367 | 짓는 중
+[21:40:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6940 (1.5 -39.0 25.2) 피 20 배고픔 20 몹타워 짓기 362/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7015 (3.3 -39.0 19.5) 피 20 배고픔 20 몹타워 짓기 362/1367 | 짓는 중
+[21:40:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7025 (3.3 -39.0 19.3) 피 20 배고픔 20 몹타워 짓기 363/1367 | 자리 옮기는 중
+[21:40:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7055 (3.4 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 363/1367 | 짓는 중
+[21:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7070 (3.5 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 364/1367 | 자리 옮기는 중
+[21:40:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7095 (3.5 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 364/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7130 (4.3 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 364/1367 | 짓는 중
+[21:40:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7150 (4.3 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 366/1367 | 자리 옮기는 중
+[21:40:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7175 (4.3 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 366/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7200 (5.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 366/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7210 (5.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 366/1367 | 짓는 중
+[21:40:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7230 (5.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 368/1367 | 자리 옮기는 중
+[21:40:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7260 (5.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 368/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7290 (6.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 368/1367 | 짓는 중
+[21:40:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7310 (6.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 370/1367 | 자리 옮기는 중
+[21:40:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7335 (6.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 370/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7375 (7.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 370/1367 | 짓는 중
+[21:40:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7395 (7.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 372/1367 | 자리 옮기는 중
+[21:40:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7420 (7.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 372/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7460 (8.3 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 372/1367 | 짓는 중
+[21:40:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7480 (8.3 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 374/1367 | 자리 옮기는 중
+[21:40:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7505 (8.3 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 374/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7545 (9.3 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 374/1367 | 짓는 중
+[21:40:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7565 (9.3 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 376/1367 | 자리 옮기는 중
+[21:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7590 (9.3 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 376/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7600 (9.8 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 376/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7625 (10.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 376/1367 | 짓는 중
+[21:40:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7645 (10.2 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 378/1367 | 자리 옮기는 중
+[21:40:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7785 (1.6 -44.6 13.5) 피 20 배고픔 20 몹타워 짓기 378/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7830 (2.7 -42.0 13.5) 피 20 배고픔 20 몹타워 짓기 378/1367 | 짓는 중
+[21:40:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7845 (2.7 -42.0 13.5) 피 20 배고픔 20 몹타워 짓기 380/1367 | 자리 옮기는 중
+[21:40:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7870 (2.7 -42.0 13.5) 피 20 배고픔 20 몹타워 짓기 380/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7900 (2.5 -42.0 12.8) 피 20 배고픔 20 몹타워 짓기 380/1367 | 짓는 중
+[21:40:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7915 (2.5 -42.0 12.7) 피 20 배고픔 20 몹타워 짓기 382/1367 | 자리 옮기는 중
+[21:40:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7945 (2.5 -42.0 12.7) 피 20 배고픔 20 몹타워 짓기 382/1367 | 블록 놓으면서 자리 옮기는 중
+[21:40:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7975 (2.5 -42.0 11.8) 피 20 배고픔 20 몹타워 짓기 382/1367 | 짓는 중
+[21:40:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7990 (2.5 -42.0 11.8) 피 20 배고픔 20 몹타워 짓기 384/1367 | 자리 옮기는 중
+[21:40:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8000 (2.5 -42.0 11.8) 피 20 배고픔 20 몹타워 짓기 384/1367 | 자리 옮기는 중
+[21:40:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8020 (2.5 -42.0 11.8) 피 20 배고픔 20 몹타워 짓기 384/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8055 (2.5 -42.0 10.8) 피 20 배고픔 20 몹타워 짓기 384/1367 | 짓는 중
+[21:41:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8070 (2.5 -42.0 10.8) 피 20 배고픔 20 몹타워 짓기 386/1367 | 자리 옮기는 중
+[21:41:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8100 (2.5 -42.0 10.8) 피 20 배고픔 20 몹타워 짓기 386/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8130 (2.5 -42.0 9.8) 피 20 배고픔 20 몹타워 짓기 386/1367 | 짓는 중
+[21:41:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8145 (2.5 -42.0 9.8) 피 20 배고픔 20 몹타워 짓기 388/1367 | 자리 옮기는 중
+[21:41:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8175 (2.5 -42.0 9.8) 피 20 배고픔 20 몹타워 짓기 388/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8210 (2.5 -42.0 8.8) 피 20 배고픔 20 몹타워 짓기 388/1367 | 짓는 중
+[21:41:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8225 (2.5 -42.0 8.8) 피 20 배고픔 20 몹타워 짓기 390/1367 | 자리 옮기는 중
+[21:41:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8255 (2.5 -42.0 8.7) 피 20 배고픔 20 몹타워 짓기 390/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8290 (2.5 -42.0 7.7) 피 20 배고픔 20 몹타워 짓기 390/1367 | 짓는 중
+[21:41:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8305 (2.5 -42.0 7.7) 피 20 배고픔 20 몹타워 짓기 392/1367 | 자리 옮기는 중
+[21:41:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8335 (2.5 -42.0 7.7) 피 20 배고픔 20 몹타워 짓기 392/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8370 (2.5 -42.0 6.7) 피 20 배고픔 20 몹타워 짓기 392/1367 | 짓는 중
+[21:41:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8385 (2.5 -42.0 6.7) 피 20 배고픔 20 몹타워 짓기 394/1367 | 자리 옮기는 중
+[21:41:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8400 (2.5 -42.0 6.7) 피 20 배고픔 20 몹타워 짓기 394/1367 | 자리 옮기는 중
+[21:41:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8525 (1.4 -39.0 19.5) 피 20 배고픔 20 몹타워 짓기 394/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8645 (-1.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 394/1367 | 짓는 중
+[21:41:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8660 (-1.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 396/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8695 (-2.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 396/1367 | 짓는 중
+[21:41:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8710 (-2.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 398/1367 | 자리 옮기는 중
+[21:41:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8715 (-2.3 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 398/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8745 (-3.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 398/1367 | 짓는 중
+[21:41:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8760 (-3.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 400/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8795 (-4.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 400/1367 | 짓는 중
+[21:41:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8800 (-4.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 400/1367 | 짓는 중
+[21:41:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8810 (-4.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 402/1367 | 자리 옮기는 중
+[21:41:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8815 (-4.3 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 402/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8845 (-5.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 402/1367 | 짓는 중
+[21:41:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8860 (-5.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 404/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8895 (-6.3 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 404/1367 | 짓는 중
+[21:41:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8910 (-6.3 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 406/1367 | 자리 옮기는 중
+[21:41:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8915 (-6.3 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 406/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8950 (-7.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 406/1367 | 짓는 중
+[21:41:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8965 (-7.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 408/1367 | 블록 놓으면서 자리 옮기는 중
+[21:41:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8995 (-8.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 408/1367 | 짓는 중
+[21:41:50] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-8, -36, 17, want=Block{minecraft:cobblestone}, order=240, kind=PLACE] (남은 954)
+[21:41:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9030 (-8.2 -36.0 17.5) 피 20 배고픔 20 몹타워 짓기 413/1367 | 자리 옮기는 중
+[21:41:50] [Render thread/INFO] (노가다 봇) 여기선 안 됨: -9, -36, 17 에서 Todo[at=-8, -36, 17, want=Block{minecraft:cobblestone}, order=240, kind=PLACE]
+[21:41:50] [Render thread/INFO] (노가다 봇) 여기선 안 됨: -8, -36, 17 에서 Todo[at=-8, -36, 17, want=Block{minecraft:cobblestone}, order=240, kind=PLACE]
+[21:41:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9045 (-7.4 -36.0 16.4) 피 20 배고픔 20 몹타워 짓기 413/1367 | 짓는 중
+[21:41:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9090 (-7.3 -36.0 16.4) 피 20 배고픔 20 몹타워 짓기 418/1367 | 자리 옮기는 중
+[21:41:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9100 (-5.6 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 418/1367 | 짓는 중
+[21:41:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9120 (-4.9 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 421/1367 | 자리 옮기는 중
+[21:41:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9130 (-3.4 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 421/1367 | 짓는 중
+[21:41:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9155 (-3.4 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 425/1367 | 자리 옮기는 중
+[21:41:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9165 (-4.6 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 425/1367 | 짓는 중
+[21:41:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9175 (-4.7 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 426/1367 | 자리 옮기는 중
+[21:41:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9180 (-5.4 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 426/1367 | 짓는 중
+[21:41:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9190 (-5.5 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 427/1367 | 자리 옮기는 중
+[21:41:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9200 (-6.5 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 427/1367 | 짓는 중
+[21:41:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9210 (-6.5 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 428/1367 | 자리 옮기는 중
+[21:41:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9220 (-7.6 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 428/1367 | 짓는 중
+[21:42:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9230 (-7.2 -36.0 16.4) 피 20 배고픔 20 몹타워 짓기 429/1367 | 자리 옮기는 중
+[21:42:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9255 (-2.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 429/1367 | 짓는 중
+[21:42:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9265 (-2.3 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 430/1367 | 자리 옮기는 중
+[21:42:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9275 (-0.6 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 430/1367 | 짓는 중
+[21:42:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9290 (-0.1 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 432/1367 | 자리 옮기는 중
+[21:42:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9305 (0.5 -36.0 13.4) 피 20 배고픔 20 몹타워 짓기 432/1367 | 짓는 중
+[21:42:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9325 (0.5 -36.0 13.3) 피 20 배고픔 20 몹타워 짓기 434/1367 | 자리 옮기는 중
+[21:42:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9330 (0.5 -36.0 12.6) 피 20 배고픔 20 몹타워 짓기 434/1367 | 짓는 중
+[21:42:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9350 (0.5 -36.0 12.5) 피 20 배고픔 20 몹타워 짓기 436/1367 | 자리 옮기는 중
+[21:42:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9360 (0.5 -36.0 11.5) 피 20 배고픔 20 몹타워 짓기 436/1367 | 짓는 중
+[21:42:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9380 (0.5 -36.0 11.5) 피 20 배고픔 20 몹타워 짓기 438/1367 | 자리 옮기는 중
+[21:42:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9390 (0.5 -36.0 10.4) 피 20 배고픔 20 몹타워 짓기 438/1367 | 짓는 중
+[21:42:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9435 (0.5 -36.0 10.4) 피 20 배고픔 20 몹타워 짓기 444/1367 | 자리 옮기는 중
+[21:42:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9440 (0.5 -36.0 9.7) 피 20 배고픔 20 몹타워 짓기 444/1367 | 짓는 중
+[21:42:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9465 (0.6 -36.0 9.3) 피 20 배고픔 20 몹타워 짓기 446/1367 | 자리 옮기는 중
+[21:42:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9470 (0.5 -36.0 8.5) 피 20 배고픔 20 몹타워 짓기 446/1367 | 짓는 중
+[21:42:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9490 (0.5 -36.0 8.5) 피 20 배고픔 20 몹타워 짓기 448/1367 | 자리 옮기는 중
+[21:42:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9500 (0.5 -36.0 7.5) 피 20 배고픔 20 몹타워 짓기 448/1367 | 짓는 중
+[21:42:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9520 (0.5 -36.0 7.4) 피 20 배고픔 20 몹타워 짓기 450/1367 | 자리 옮기는 중
+[21:42:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9560 (3.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 450/1367 | 짓는 중
+[21:42:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9580 (3.6 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 452/1367 | 자리 옮기는 중
+[21:42:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9590 (4.6 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 452/1367 | 짓는 중
+[21:42:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9600 (4.6 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 453/1367 | 짓는 중
+[21:42:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9610 (4.6 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 454/1367 | 자리 옮기는 중
+[21:42:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9620 (5.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 454/1367 | 짓는 중
+[21:42:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9640 (5.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 456/1367 | 자리 옮기는 중
+[21:42:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9650 (6.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 456/1367 | 짓는 중
+[21:42:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9695 (6.6 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 462/1367 | 자리 옮기는 중
+[21:42:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9700 (7.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 462/1367 | 짓는 중
+[21:42:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9720 (7.6 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 464/1367 | 자리 옮기는 중
+[21:42:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9730 (8.4 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 464/1367 | 짓는 중
+[21:42:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9750 (8.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 466/1367 | 자리 옮기는 중
+[21:42:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9760 (9.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 466/1367 | 짓는 중
+[21:42:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9780 (9.4 -36.0 15.6) 피 20 배고픔 20 몹타워 짓기 468/1367 | 자리 옮기는 중
+[21:42:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9820 (1.5 -36.0 18.5) 피 20 배고픔 20 몹타워 짓기 468/1367 | 짓는 중
+[21:42:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9840 (1.5 -36.0 18.6) 피 20 배고픔 20 몹타워 짓기 470/1367 | 자리 옮기는 중
+[21:42:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9850 (1.5 -36.0 19.4) 피 20 배고픔 20 몹타워 짓기 470/1367 | 짓는 중
+[21:42:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9870 (1.4 -36.0 19.5) 피 20 배고픔 20 몹타워 짓기 472/1367 | 자리 옮기는 중
+[21:42:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9875 (1.4 -36.0 20.4) 피 20 배고픔 20 몹타워 짓기 472/1367 | 짓는 중
+[21:42:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9925 (1.5 -36.0 20.7) 피 20 배고픔 20 몹타워 짓기 478/1367 | 자리 옮기는 중
+[21:42:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9930 (1.5 -36.0 21.5) 피 20 배고픔 20 몹타워 짓기 478/1367 | 짓는 중
+[21:42:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9970 (1.5 -36.0 22.2) 피 20 배고픔 20 몹타워 짓기 483/1367 | 자리 옮기는 중
+[21:42:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9975 (1.5 -36.0 22.6) 피 20 배고픔 20 몹타워 짓기 483/1367 | 짓는 중
+[21:42:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9985 (1.5 -36.0 22.6) 피 20 배고픔 20 몹타워 짓기 484/1367 | 자리 옮기는 중
+[21:42:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9990 (1.5 -36.0 23.4) 피 20 배고픔 20 몹타워 짓기 484/1367 | 짓는 중
+[21:42:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10000 (1.5 -36.0 23.5) 피 20 배고픔 20 몹타워 짓기 485/1367 | 자리 옮기는 중
+[21:42:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10010 (1.5 -36.0 24.5) 피 20 배고픔 20 몹타워 짓기 485/1367 | 짓는 중
+[21:42:43] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -35, 24, want=Block{minecraft:cobblestone}, order=250, kind=PLACE] (남은 871)
+[21:42:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10100 (1.5 -36.0 24.3) 피 20 배고픔 20 몹타워 짓기 496/1367 | 자리 옮기는 중
+[21:42:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10115 (1.5 -36.0 21.6) 피 20 배고픔 20 몹타워 짓기 496/1367 | 짓는 중
+[21:42:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10155 (1.5 -36.0 21.5) 피 20 배고픔 20 몹타워 짓기 502/1367 | 자리 옮기는 중
+[21:42:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10190 (3.6 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 502/1367 | 짓는 중
+[21:42:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10300 (3.5 -36.0 16.5) 피 20 배고픔 20 몹타워 짓기 515/1367 | 자리 옮기는 중
+[21:42:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10320 (1.4 -36.0 14.4) 피 20 배고픔 20 몹타워 짓기 515/1367 | 짓는 중
+[21:42:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10390 (1.5 -36.0 13.8) 피 20 배고픔 20 몹타워 짓기 523/1367 | 자리 옮기는 중
+[21:42:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10400 (0.5 -36.0 12.5) 피 20 배고픔 20 몹타워 짓기 523/1367 | 짓는 중
+[21:43:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10435 (0.5 -36.0 12.4) 피 20 배고픔 20 몹타워 짓기 528/1367 | 자리 옮기는 중
+[21:43:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10460 (-0.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 528/1367 | 짓는 중
+[21:43:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10505 (-0.8 -36.0 15.6) 피 20 배고픔 20 몹타워 짓기 534/1367 | 자리 옮기는 중
+[21:43:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10515 (-2.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 534/1367 | 짓는 중
+[21:43:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10545 (-2.5 -36.0 15.5) 피 20 배고픔 20 몹타워 짓기 539/1367 | 자리 옮기는 중
+[21:43:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10600 (-4.5 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 539/1367 | 짓는 중
+[21:43:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10650 (-4.5 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 547/1367 | 자리 옮기는 중
+[21:43:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10660 (-5.5 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 547/1367 | 짓는 중
+[21:43:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10685 (-5.6 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 550/1367 | 자리 옮기는 중
+[21:43:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10690 (-6.5 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 550/1367 | 짓는 중
+[21:43:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10720 (-6.6 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 553/1367 | 자리 옮기는 중
+[21:43:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10730 (-7.4 -34.0 14.4) 피 20 배고픔 20 몹타워 짓기 553/1367 | 짓는 중
+[21:43:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10745 (-7.4 -34.0 14.4) 피 20 배고픔 20 몹타워 짓기 555/1367 | 자리 옮기는 중
+[21:43:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10785 (-0.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 555/1367 | 짓는 중
+[21:43:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10800 (-0.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 557/1367 | 짓는 중
+[21:43:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10810 (-1.1 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 558/1367 | 자리 옮기는 중
+[21:43:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10815 (-1.6 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 558/1367 | 짓는 중
+[21:43:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10860 (-2.0 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 563/1367 | 자리 옮기는 중
+[21:43:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10865 (-2.4 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 563/1367 | 짓는 중
+[21:43:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10885 (-2.4 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 566/1367 | 자리 옮기는 중
+[21:43:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10895 (-3.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 566/1367 | 짓는 중
+[21:43:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10925 (-3.6 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 570/1367 | 자리 옮기는 중
+[21:43:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10930 (-4.4 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 570/1367 | 짓는 중
+[21:43:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10970 (-4.8 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 574/1367 | 자리 옮기는 중
+[21:43:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10975 (-5.6 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 574/1367 | 짓는 중
+[21:43:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11000 (-5.9 -34.0 11.4) 피 20 배고픔 20 몹타워 짓기 577/1367 | 자리 옮기는 중
+[21:43:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11005 (-6.4 -34.0 11.4) 피 20 배고픔 20 몹타워 짓기 577/1367 | 짓는 중
+[21:43:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11025 (-6.5 -34.0 11.4) 피 20 배고픔 20 몹타워 짓기 580/1367 | 자리 옮기는 중
+[21:43:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11035 (-7.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 580/1367 | 짓는 중
+[21:43:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11055 (-7.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 583/1367 | 자리 옮기는 중
+[21:43:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11080 (-3.6 -34.0 8.6) 피 20 배고픔 20 몹타워 짓기 583/1367 | 짓는 중
+[21:43:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11105 (-3.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 587/1367 | 자리 옮기는 중
+[21:43:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11115 (-4.6 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 587/1367 | 짓는 중
+[21:43:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11125 (-4.6 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 588/1367 | 자리 옮기는 중
+[21:43:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11135 (-5.4 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 588/1367 | 짓는 중
+[21:43:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11145 (-5.5 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 589/1367 | 자리 옮기는 중
+[21:43:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11150 (-6.4 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 589/1367 | 짓는 중
+[21:43:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11160 (-6.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 590/1367 | 자리 옮기는 중
+[21:43:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11170 (-7.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 590/1367 | 짓는 중
+[21:43:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11180 (-7.6 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 591/1367 | 자리 옮기는 중
+[21:43:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11200 (-2.3 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 591/1367 | 자리 옮기는 중
+[21:43:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11210 (-0.3 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 591/1367 | 짓는 중
+[21:43:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11215 (-0.3 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 592/1367 | 자리 옮기는 중
+[21:43:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11255 (2.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 592/1367 | 짓는 중
+[21:43:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11305 (2.9 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 600/1367 | 자리 옮기는 중
+[21:43:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11310 (3.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 600/1367 | 짓는 중
+[21:43:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11360 (3.7 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 607/1367 | 자리 옮기는 중
+[21:43:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11365 (4.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 607/1367 | 짓는 중
+[21:43:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11420 (5.1 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 614/1367 | 자리 옮기는 중
+[21:43:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11425 (5.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 614/1367 | 짓는 중
+[21:43:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11475 (5.7 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 621/1367 | 자리 옮기는 중
+[21:43:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11480 (6.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 621/1367 | 짓는 중
+[21:43:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11505 (6.8 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 624/1367 | 자리 옮기는 중
+[21:43:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11510 (7.6 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 624/1367 | 짓는 중
+[21:43:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11535 (7.6 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 627/1367 | 자리 옮기는 중
+[21:43:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11545 (7.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 627/1367 | 짓는 중
+[21:43:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11570 (7.9 -34.0 11.6) 피 20 배고픔 20 몹타워 짓기 631/1367 | 자리 옮기는 중
+[21:43:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11575 (8.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 631/1367 | 짓는 중
+[21:44:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11600 (8.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 634/1367 | 짓는 중
+[21:44:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11625 (8.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 638/1367 | 자리 옮기는 중
+[21:44:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11635 (9.6 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 638/1367 | 짓는 중
+[21:44:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11655 (9.6 -34.0 11.3) 피 20 배고픔 20 몹타워 짓기 641/1367 | 자리 옮기는 중
+[21:44:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11665 (9.5 -34.0 9.4) 피 20 배고픔 20 몹타워 짓기 641/1367 | 짓는 중
+[21:44:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11680 (9.5 -34.0 9.4) 피 20 배고픔 20 몹타워 짓기 643/1367 | 자리 옮기는 중
+[21:44:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11710 (9.5 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 643/1367 | 짓는 중
+[21:44:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11720 (9.5 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 645/1367 | 자리 옮기는 중
+[21:44:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11755 (6.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 645/1367 | 짓는 중
+[21:44:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11805 (6.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 653/1367 | 자리 옮기는 중
+[21:44:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11815 (7.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 653/1367 | 짓는 중
+[21:44:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11830 (7.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 655/1367 | 자리 옮기는 중
+[21:44:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11840 (8.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 655/1367 | 짓는 중
+[21:44:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11855 (8.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 657/1367 | 자리 옮기는 중
+[21:44:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11860 (9.4 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 657/1367 | 짓는 중
+[21:44:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11880 (9.1 -34.0 17.6) 피 20 배고픔 20 몹타워 짓기 659/1367 | 자리 옮기는 중
+[21:44:30] [Render thread/INFO] (노가다 봇) 여기선 안 됨: 6, -34, 18 에서 Todo[at=6, -35, 20, want=Block{minecraft:cobblestone}, order=250, kind=PLACE]
+[21:44:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11900 (5.5 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 659/1367 | 짓는 중
+[21:44:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11920 (5.4 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 662/1367 | 자리 옮기는 중
+[21:44:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11930 (6.4 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 662/1367 | 짓는 중
+[21:44:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11940 (6.5 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 663/1367 | 자리 옮기는 중
+[21:44:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11950 (7.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 663/1367 | 짓는 중
+[21:44:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11960 (7.6 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 664/1367 | 자리 옮기는 중
+[21:44:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11965 (8.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 664/1367 | 짓는 중
+[21:44:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11975 (8.6 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 665/1367 | 자리 옮기는 중
+[21:44:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11985 (9.4 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 665/1367 | 짓는 중
+[21:44:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11995 (9.4 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 666/1367 | 자리 옮기는 중
+[21:44:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12000 (8.6 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 666/1367 | 자리 옮기는 중
+[21:44:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12035 (2.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 666/1367 | 짓는 중
+[21:44:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12055 (2.5 -34.0 21.8) 피 20 배고픔 20 몹타워 짓기 668/1367 | 자리 옮기는 중
+[21:44:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12060 (2.5 -34.0 22.5) 피 20 배고픔 20 몹타워 짓기 668/1367 | 짓는 중
+[21:44:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12075 (2.5 -34.0 22.6) 피 20 배고픔 20 몹타워 짓기 670/1367 | 자리 옮기는 중
+[21:44:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12085 (2.5 -34.0 23.6) 피 20 배고픔 20 몹타워 짓기 670/1367 | 짓는 중
+[21:44:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12100 (2.5 -34.0 23.6) 피 20 배고픔 20 몹타워 짓기 672/1367 | 자리 옮기는 중
+[21:44:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12110 (2.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 672/1367 | 짓는 중
+[21:44:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12130 (2.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 675/1367 | 자리 옮기는 중
+[21:44:55] [Render thread/INFO] (노가다 봇) 여기선 안 됨: 4, -34, 24 에서 Todo[at=6, -35, 24, want=Block{minecraft:cobblestone}, order=250, kind=PLACE]
+[21:44:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12150 (5.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 675/1367 | 짓는 중
+[21:45:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12200 (5.8 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 683/1367 | 자리 옮기는 중
+[21:45:01] [Render thread/INFO] (노가다 봇) 여기선 안 됨: 6, -34, 24 에서 Todo[at=8, -35, 24, want=Block{minecraft:cobblestone}, order=250, kind=PLACE]
+[21:45:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12210 (7.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 683/1367 | 짓는 중
+[21:45:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12260 (7.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 691/1367 | 자리 옮기는 중
+[21:45:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12325 (-0.5 -34.0 21.4) 피 20 배고픔 20 몹타워 짓기 691/1367 | 짓는 중
+[21:45:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12375 (-0.9 -34.0 21.4) 피 20 배고픔 20 몹타워 짓기 699/1367 | 자리 옮기는 중
+[21:45:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12380 (-1.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 699/1367 | 짓는 중
+[21:45:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12400 (-1.6 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 702/1367 | 짓는 중
+[21:45:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12430 (-1.7 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 706/1367 | 자리 옮기는 중
+[21:45:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12435 (-2.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 706/1367 | 짓는 중
+[21:45:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12490 (-3.3 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 713/1367 | 자리 옮기는 중
+[21:45:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12495 (-3.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 713/1367 | 짓는 중
+[21:45:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12545 (-3.9 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 720/1367 | 자리 옮기는 중
+[21:45:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12550 (-4.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 720/1367 | 짓는 중
+[21:45:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12600 (-4.7 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 727/1367 | 자리 옮기는 중
+[21:45:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12605 (-5.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 727/1367 | 짓는 중
+[21:45:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12660 (-6.3 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 734/1367 | 자리 옮기는 중
+[21:45:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12665 (-6.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 734/1367 | 짓는 중
+[21:45:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12685 (-6.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 737/1367 | 자리 옮기는 중
+[21:45:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12695 (-7.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 737/1367 | 짓는 중
+[21:45:52] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-8, -36, 16, want=Block{minecraft:water}[level=0], order=252, kind=PLACE] (남은 627)
+[21:45:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12715 (-7.6 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 740/1367 | 자리 옮기는 중
+[21:45:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12740 (-7.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 740/1367 | 짓는 중
+[21:45:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12765 (-7.5 -34.0 17.4) 피 20 배고픔 20 몹타워 짓기 742/1367 | 자리 옮기는 중
+[21:46:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12800 (-0.5 -34.0 22.6) 피 20 배고픔 20 몹타워 짓기 742/1367 | 짓는 중
+[21:46:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12830 (-0.4 -34.0 22.7) 피 20 배고픔 20 몹타워 짓기 744/1367 | 상자로 가는 중
+[21:46:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13200 (2.9 -55.0 18.5) 피 20 배고픔 20 몹타워 짓기 744/1367 | 상자로 가는 중
+[21:46:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13320 (-1.5 -60.0 5.5) 피 20 배고픔 20 몹타워 짓기 744/1367 | 상자에서 재료 꺼내는 중
+[21:46:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13340 (-1.6 -60.0 5.4) 피 20 배고픔 20 몹타워 짓기 744/1367 | 재료 세는 중
+[21:46:55] [Render thread/INFO] (노가다 봇) 재료: FILL water_bucket x4
+[21:46:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13345 (-1.6 -60.0 5.4) 피 20 배고픔 20 몹타워 짓기 744/1367 | 양동이에 물 담는 중
+[21:47:03] [Render thread/INFO] (노가다 봇) 재료: CRAFT cobblestone_slab x57
+[21:47:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13420 (-4.5 -60.0 0.4) 피 20 배고픔 20 몹타워 짓기 744/1367 | Cobblestone Slab 조합하는 중
+[21:47:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13600 (-4.5 -60.0 0.4) 피 20 배고픔 20 몹타워 짓기 744/1367 | Cobblestone Slab 조합하는 중
+[21:47:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13680 (-4.5 -60.0 0.4) 피 20 배고픔 20 몹타워 짓기 744/1367 | 재료 세는 중
+[21:47:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13685 (-4.5 -60.0 0.4) 피 20 배고픔 20 몹타워 짓기 744/1367 | 자리 옮기는 중
+[21:47:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13960 (1.6 -45.0 13.5) 피 20 배고픔 20 몹타워 짓기 744/1367 | 블록 놓으면서 자리 옮기는 중
+[21:48:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14000 (4.0 -43.0 13.5) 피 20 배고픔 20 몹타워 짓기 744/1367 | 블록 놓으면서 자리 옮기는 중
+[21:48:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14140 (7.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 744/1367 | 짓는 중
+[21:48:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14160 (7.6 -34.0 17.4) 피 20 배고픔 20 몹타워 짓기 746/1367 | 자리 옮기는 중
+[21:48:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14280 (1.5 -36.0 11.2) 피 20 배고픔 20 몹타워 짓기 746/1367 | 짓는 중
+[21:48:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14400 (1.3 -36.0 14.1) 피 20 배고픔 20 몹타워 짓기 748/1367 | 짓는 중
+[21:48:47] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -35, 15, want=Block{minecraft:oak_trapdoor}[facing=south,half=top,open=true,powered=false,waterlogged=false], order=254, kind=PLACE] (남은 619)
+[21:48:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14465 (1.3 -36.0 14.7) 피 20 배고픔 20 몹타워 짓기 748/1367 | 블록 놓으면서 자리 옮기는 중
+[21:48:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14515 (2.6 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 짓는 중
+[21:49:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14590 (2.6 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 자리 옮기는 중
+[21:49:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14605 (1.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 짓는 중
+[21:49:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14645 (1.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 자리 옮기는 중
+[21:49:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14660 (-0.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 짓는 중
+[21:49:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14675 (-1.1 -34.0 17.0) 피 20 배고픔 20 몹타워 짓기 748/1367 | 자리 옮기는 중
+[21:49:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14680 (-1.5 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 짓는 중
+[21:49:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14700 (-1.5 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 자리 옮기는 중
+[21:49:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14715 (-3.6 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 짓는 중
+[21:49:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14750 (-4.3 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 자리 옮기는 중
+[21:49:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14755 (-4.5 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 748/1367 | 짓는 중
+[21:49:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14775 (-4.5 -34.0 16.7) 피 20 배고픔 20 몹타워 짓기 750/1367 | 자리 옮기는 중
+[21:49:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14780 (-4.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 750/1367 | 짓는 중
+[21:49:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14790 (-4.5 -34.0 17.6) 피 20 배고픔 20 몹타워 짓기 751/1367 | 자리 옮기는 중
+[21:49:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14800 (-4.5 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 751/1367 | 짓는 중
+[21:49:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14810 (-4.6 -34.0 18.9) 피 20 배고픔 20 몹타워 짓기 752/1367 | 자리 옮기는 중
+[21:49:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14815 (-4.6 -34.0 19.4) 피 20 배고픔 20 몹타워 짓기 752/1367 | 짓는 중
+[21:49:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14825 (-4.6 -34.0 19.5) 피 20 배고픔 20 몹타워 짓기 753/1367 | 자리 옮기는 중
+[21:49:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14835 (-4.5 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 753/1367 | 짓는 중
+[21:49:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14840 (-4.5 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 754/1367 | 자리 옮기는 중
+[21:49:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14850 (-4.5 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 754/1367 | 짓는 중
+[21:49:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14860 (-4.5 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 755/1367 | 자리 옮기는 중
+[21:49:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14865 (-4.6 -34.0 22.3) 피 20 배고픔 20 몹타워 짓기 755/1367 | 짓는 중
+[21:49:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14875 (-4.6 -34.0 22.5) 피 20 배고픔 20 몹타워 짓기 756/1367 | 자리 옮기는 중
+[21:49:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14885 (-4.5 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 756/1367 | 짓는 중
+[21:49:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14895 (-4.6 -34.0 23.6) 피 20 배고픔 20 몹타워 짓기 757/1367 | 자리 옮기는 중
+[21:49:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14900 (-4.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 757/1367 | 짓는 중
+[21:49:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14910 (-4.5 -34.0 24.6) 피 20 배고픔 20 몹타워 짓기 758/1367 | 자리 옮기는 중
+[21:49:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14925 (-2.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 758/1367 | 짓는 중
+[21:49:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14950 (-2.4 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 762/1367 | 자리 옮기는 중
+[21:49:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14955 (-1.7 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 762/1367 | 짓는 중
+[21:49:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14975 (-1.2 -34.0 24.3) 피 20 배고픔 20 몹타워 짓기 762/1367 | 자리 옮기는 중
+[21:49:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14980 (-0.6 -34.0 23.6) 피 20 배고픔 20 몹타워 짓기 762/1367 | 짓는 중
+[21:49:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14990 (-0.5 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 763/1367 | 자리 옮기는 중
+[21:49:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15010 (-3.4 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 763/1367 | 짓는 중
+[21:49:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15020 (-3.6 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 764/1367 | 자리 옮기는 중
+[21:49:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15025 (-4.4 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 764/1367 | 짓는 중
+[21:49:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15035 (-4.5 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 765/1367 | 자리 옮기는 중
+[21:49:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15045 (-5.5 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 765/1367 | 짓는 중
+[21:49:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15055 (-5.6 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 766/1367 | 자리 옮기는 중
+[21:49:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15065 (-6.4 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 766/1367 | 짓는 중
+[21:49:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15075 (-6.5 -34.0 23.6) 피 20 배고픔 20 몹타워 짓기 767/1367 | 자리 옮기는 중
+[21:49:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15080 (-7.4 -34.0 23.6) 피 20 배고픔 20 몹타워 짓기 767/1367 | 짓는 중
+[21:49:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15090 (-7.5 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 768/1367 | 자리 옮기는 중
+[21:49:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15105 (-8.7 -33.0 23.5) 피 20 배고픔 20 몹타워 짓기 768/1367 | 짓는 중
+[21:49:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15115 (-8.8 -33.0 23.5) 피 20 배고픔 20 몹타워 짓기 769/1367 | 자리 옮기는 중
+[21:49:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15180 (-7.6 -34.0 14.4) 피 20 배고픔 20 몹타워 짓기 769/1367 | 짓는 중
+[21:49:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15185 (-7.6 -34.0 14.4) 피 20 배고픔 20 몹타워 짓기 770/1367 | 자리 옮기는 중
+[21:50:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15195 (-7.6 -34.0 13.6) 피 20 배고픔 20 몹타워 짓기 770/1367 | 짓는 중
+[21:50:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15200 (-7.6 -34.0 13.5) 피 20 배고픔 20 몹타워 짓기 770/1367 | 짓는 중
+[21:50:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15205 (-7.6 -34.0 13.5) 피 20 배고픔 20 몹타워 짓기 771/1367 | 자리 옮기는 중
+[21:50:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15215 (-7.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 771/1367 | 짓는 중
+[21:50:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15225 (-7.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 772/1367 | 자리 옮기는 중
+[21:50:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15235 (-7.5 -34.0 11.4) 피 20 배고픔 20 몹타워 짓기 772/1367 | 짓는 중
+[21:50:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15245 (-7.5 -34.0 11.3) 피 20 배고픔 20 몹타워 짓기 773/1367 | 자리 옮기는 중
+[21:50:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15250 (-7.5 -34.0 10.6) 피 20 배고픔 20 몹타워 짓기 773/1367 | 짓는 중
+[21:50:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15260 (-7.5 -34.0 10.6) 피 20 배고픔 20 몹타워 짓기 774/1367 | 자리 옮기는 중
+[21:50:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15270 (-7.5 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 774/1367 | 짓는 중
+[21:50:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15280 (-7.5 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 775/1367 | 자리 옮기는 중
+[21:50:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15290 (-7.5 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 775/1367 | 짓는 중
+[21:50:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15300 (-7.5 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 776/1367 | 자리 옮기는 중
+[21:50:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15310 (-7.5 -34.0 7.4) 피 20 배고픔 20 몹타워 짓기 776/1367 | 짓는 중
+[21:50:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15320 (-7.5 -34.0 7.4) 피 20 배고픔 20 몹타워 짓기 777/1367 | 자리 옮기는 중
+[21:50:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15345 (-2.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 777/1367 | 짓는 중
+[21:50:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15370 (-2.4 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 781/1367 | 자리 옮기는 중
+[21:50:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15375 (-1.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 781/1367 | 짓는 중
+[21:50:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15395 (-1.2 -34.0 7.7) 피 20 배고픔 20 몹타워 짓기 781/1367 | 자리 옮기는 중
+[21:50:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15400 (-0.6 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 781/1367 | 짓는 중
+[21:50:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15410 (-0.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 782/1367 | 자리 옮기는 중
+[21:50:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15430 (-3.4 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 782/1367 | 짓는 중
+[21:50:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15440 (-3.6 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 783/1367 | 자리 옮기는 중
+[21:50:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15445 (-4.4 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 783/1367 | 짓는 중
+[21:50:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15455 (-4.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 784/1367 | 자리 옮기는 중
+[21:50:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15465 (-5.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 784/1367 | 짓는 중
+[21:50:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15475 (-5.6 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 785/1367 | 자리 옮기는 중
+[21:50:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15485 (-6.4 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 785/1367 | 짓는 중
+[21:50:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15495 (-6.5 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 786/1367 | 자리 옮기는 중
+[21:50:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15500 (-7.4 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 786/1367 | 짓는 중
+[21:50:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15510 (-7.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 787/1367 | 자리 옮기는 중
+[21:50:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15525 (-8.7 -33.0 8.5) 피 20 배고픔 20 몹타워 짓기 787/1367 | 짓는 중
+[21:50:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15535 (-8.7 -33.0 8.2) 피 20 배고픔 20 몹타워 짓기 788/1367 | 자리 옮기는 중
+[21:50:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15585 (0.6 -33.0 6.5) 피 20 배고픔 20 몹타워 짓기 788/1367 | 짓는 중
+[21:50:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15600 (0.6 -33.0 6.5) 피 20 배고픔 20 몹타워 짓기 788/1367 | 짓는 중
+[21:50:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15605 (0.6 -33.0 6.5) 피 20 배고픔 20 몹타워 짓기 788/1367 | 자리 옮기는 중
+[21:50:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15620 (0.5 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 788/1367 | 짓는 중
+[21:50:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15630 (0.6 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 788/1367 | 자리 옮기는 중
+[21:50:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15640 (2.4 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 788/1367 | 짓는 중
+[21:50:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15650 (2.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 789/1367 | 자리 옮기는 중
+[21:50:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15660 (3.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 789/1367 | 짓는 중
+[21:50:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15670 (3.6 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 790/1367 | 자리 옮기는 중
+[21:50:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15675 (4.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 790/1367 | 짓는 중
+[21:50:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15685 (4.6 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 791/1367 | 자리 옮기는 중
+[21:50:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15695 (5.4 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 791/1367 | 짓는 중
+[21:50:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15705 (5.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 792/1367 | 자리 옮기는 중
+[21:50:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15715 (6.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 792/1367 | 짓는 중
+[21:50:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15725 (6.6 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 793/1367 | 자리 옮기는 중
+[21:50:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15730 (7.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 793/1367 | 짓는 중
+[21:50:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15740 (7.6 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 794/1367 | 자리 옮기는 중
+[21:50:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15750 (8.4 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 794/1367 | 짓는 중
+[21:50:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15760 (8.4 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 795/1367 | 자리 옮기는 중
+[21:50:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15770 (9.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 795/1367 | 짓는 중
+[21:50:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15780 (9.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 796/1367 | 자리 옮기는 중
+[21:51:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15805 (9.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 796/1367 | 짓는 중
+[21:51:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15825 (9.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 800/1367 | 자리 옮기는 중
+[21:51:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15835 (9.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 800/1367 | 짓는 중
+[21:51:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15845 (9.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 801/1367 | 자리 옮기는 중
+[21:51:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15855 (9.5 -34.0 10.4) 피 20 배고픔 20 몹타워 짓기 801/1367 | 짓는 중
+[21:51:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15865 (9.5 -34.0 10.4) 피 20 배고픔 20 몹타워 짓기 802/1367 | 자리 옮기는 중
+[21:51:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15875 (9.5 -34.0 9.6) 피 20 배고픔 20 몹타워 짓기 802/1367 | 짓는 중
+[21:51:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15885 (9.6 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 803/1367 | 자리 옮기는 중
+[21:51:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15890 (9.5 -34.0 8.6) 피 20 배고픔 20 몹타워 짓기 803/1367 | 짓는 중
+[21:51:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15900 (9.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 804/1367 | 자리 옮기는 중
+[21:51:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15910 (9.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 804/1367 | 짓는 중
+[21:51:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15920 (9.5 -34.0 7.4) 피 20 배고픔 20 몹타워 짓기 805/1367 | 자리 옮기는 중
+[21:51:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15935 (9.5 -33.0 6.5) 피 20 배고픔 20 몹타워 짓기 805/1367 | 짓는 중
+[21:51:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15945 (9.5 -33.0 6.4) 피 20 배고픔 20 몹타워 짓기 806/1367 | 자리 옮기는 중
+[21:51:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15990 (9.5 -34.0 13.7) 피 20 배고픔 20 몹타워 짓기 806/1367 | 짓는 중
+[21:51:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16000 (9.5 -34.0 13.7) 피 20 배고픔 20 몹타워 짓기 806/1367 | 짓는 중
+[21:51:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16015 (9.5 -34.0 14.3) 피 20 배고픔 20 몹타워 짓기 807/1367 | 자리 옮기는 중
+[21:51:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16035 (10.6 -33.0 15.5) 피 20 배고픔 20 몹타워 짓기 807/1367 | 짓는 중
+[21:51:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16055 (10.6 -33.0 15.5) 피 20 배고픔 20 몹타워 짓기 807/1367 | 자리 옮기는 중
+[21:51:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16080 (8.7 -34.0 15.5) 피 20 배고픔 20 몹타워 짓기 807/1367 | 짓는 중
+[21:51:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16090 (8.5 -34.0 15.7) 피 20 배고픔 20 몹타워 짓기 807/1367 | 자리 옮기는 중
+[21:51:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16100 (8.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 807/1367 | 짓는 중
+[21:51:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16110 (8.5 -34.0 17.6) 피 20 배고픔 20 몹타워 짓기 808/1367 | 자리 옮기는 중
+[21:51:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16115 (8.6 -34.0 18.3) 피 20 배고픔 20 몹타워 짓기 808/1367 | 짓는 중
+[21:51:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16125 (8.6 -34.0 18.4) 피 20 배고픔 20 몹타워 짓기 809/1367 | 자리 옮기는 중
+[21:51:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16135 (8.5 -34.0 19.4) 피 20 배고픔 20 몹타워 짓기 809/1367 | 짓는 중
+[21:51:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16145 (8.5 -34.0 19.5) 피 20 배고픔 20 몹타워 짓기 810/1367 | 자리 옮기는 중
+[21:51:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16155 (8.5 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 810/1367 | 짓는 중
+[21:51:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16165 (8.5 -34.0 20.6) 피 20 배고픔 20 몹타워 짓기 811/1367 | 자리 옮기는 중
+[21:51:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16175 (8.5 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 811/1367 | 짓는 중
+[21:51:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16185 (8.5 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 812/1367 | 자리 옮기는 중
+[21:51:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16190 (8.5 -34.0 22.4) 피 20 배고픔 20 몹타워 짓기 812/1367 | 짓는 중
+[21:51:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16200 (8.5 -34.0 22.5) 피 20 배고픔 20 몹타워 짓기 813/1367 | 자리 옮기는 중
+[21:51:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16210 (8.5 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 813/1367 | 짓는 중
+[21:51:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16220 (8.5 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 814/1367 | 자리 옮기는 중
+[21:51:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16230 (8.5 -34.0 24.6) 피 20 배고픔 20 몹타워 짓기 814/1367 | 짓는 중
+[21:51:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16240 (8.5 -34.0 24.6) 피 20 배고픔 20 몹타워 짓기 815/1367 | 자리 옮기는 중
+[21:51:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16260 (5.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 815/1367 | 짓는 중
+[21:51:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16280 (5.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 819/1367 | 자리 옮기는 중
+[21:51:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16290 (6.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 819/1367 | 짓는 중
+[21:51:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16300 (6.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 820/1367 | 자리 옮기는 중
+[21:51:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16310 (7.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 820/1367 | 짓는 중
+[21:51:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16320 (7.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 821/1367 | 자리 옮기는 중
+[21:51:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16330 (8.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 821/1367 | 짓는 중
+[21:51:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16340 (8.6 -34.0 24.6) 피 20 배고픔 20 몹타워 짓기 822/1367 | 자리 옮기는 중
+[21:51:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16345 (9.4 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 822/1367 | 짓는 중
+[21:51:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16355 (9.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 823/1367 | 자리 옮기는 중
+[21:51:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16370 (10.5 -33.0 24.5) 피 20 배고픔 20 몹타워 짓기 823/1367 | 짓는 중
+[21:51:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16380 (10.6 -33.0 24.5) 피 20 배고픔 20 몹타워 짓기 824/1367 | 자리 옮기는 중
+[21:52:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16400 (9.4 -34.0 24.4) 피 20 배고픔 20 몹타워 짓기 824/1367 | 자리 옮기는 중
+[21:52:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16425 (3.3 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 824/1367 | 짓는 중
+[21:52:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16440 (3.3 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 824/1367 | 자리 옮기는 중
+[21:52:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16450 (2.5 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 824/1367 | 짓는 중
+[21:52:13] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -32, 25, want=Block{minecraft:cobblestone_slab}[type=bottom,waterlogged=false], order=275, kind=PLACE] (남은 535)
+[21:52:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16530 (2.5 -34.0 23.6) 피 20 배고픔 20 몹타워 짓기 832/1367 | 자리 옮기는 중
+[21:52:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16545 (4.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 832/1367 | 짓는 중
+[21:52:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16560 (4.7 -34.0 24.6) 피 20 배고픔 20 몹타워 짓기 835/1367 | 자리 옮기는 중
+[21:52:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16570 (6.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 835/1367 | 짓는 중
+[21:52:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16600 (6.8 -34.0 24.3) 피 20 배고픔 20 몹타워 짓기 840/1367 | 자리 옮기는 중
+[21:52:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16610 (7.6 -34.0 23.4) 피 20 배고픔 20 몹타워 짓기 840/1367 | 짓는 중
+[21:52:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16620 (7.6 -34.0 23.3) 피 20 배고픔 20 몹타워 짓기 842/1367 | 자리 옮기는 중
+[21:52:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16630 (7.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 842/1367 | 짓는 중
+[21:52:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16645 (7.5 -34.0 21.2) 피 20 배고픔 20 몹타워 짓기 844/1367 | 자리 옮기는 중
+[21:52:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16655 (7.5 -34.0 19.6) 피 20 배고픔 20 몹타워 짓기 844/1367 | 짓는 중
+[21:52:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16670 (7.6 -34.0 19.1) 피 20 배고픔 20 몹타워 짓기 846/1367 | 자리 옮기는 중
+[21:52:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16680 (7.5 -34.0 17.4) 피 20 배고픔 20 몹타워 짓기 846/1367 | 짓는 중
+[21:52:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16695 (7.6 -34.0 17.0) 피 20 배고픔 20 몹타워 짓기 848/1367 | 자리 옮기는 중
+[21:52:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16705 (7.5 -34.0 15.5) 피 20 배고픔 20 몹타워 짓기 848/1367 | 짓는 중
+[21:52:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16720 (7.6 -34.0 14.8) 피 20 배고픔 20 몹타워 짓기 850/1367 | 자리 옮기는 중
+[21:52:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16730 (7.5 -34.0 13.5) 피 20 배고픔 20 몹타워 짓기 850/1367 | 짓는 중
+[21:52:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16740 (7.5 -34.0 13.5) 피 20 배고픔 20 몹타워 짓기 852/1367 | 자리 옮기는 중
+[21:52:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16755 (7.5 -34.0 11.4) 피 20 배고픔 20 몹타워 짓기 852/1367 | 짓는 중
+[21:52:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16765 (7.5 -34.0 11.4) 피 20 배고픔 20 몹타워 짓기 854/1367 | 자리 옮기는 중
+[21:52:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16770 (7.6 -34.0 10.7) 피 20 배고픔 20 몹타워 짓기 854/1367 | 짓는 중
+[21:52:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16800 (7.6 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 858/1367 | 짓는 중
+[21:52:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16810 (7.6 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 860/1367 | 자리 옮기는 중
+[21:52:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16820 (6.5 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 860/1367 | 짓는 중
+[21:52:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16830 (6.5 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 862/1367 | 자리 옮기는 중
+[21:52:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16845 (4.4 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 862/1367 | 짓는 중
+[21:52:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16855 (4.3 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 864/1367 | 자리 옮기는 중
+[21:52:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16865 (2.6 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 864/1367 | 짓는 중
+[21:52:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16880 (2.3 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 866/1367 | 자리 옮기는 중
+[21:52:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16890 (0.6 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 866/1367 | 짓는 중
+[21:52:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16905 (0.3 -34.0 9.4) 피 20 배고픔 20 몹타워 짓기 868/1367 | 자리 옮기는 중
+[21:52:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16915 (-1.6 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 868/1367 | 짓는 중
+[21:52:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16930 (-1.9 -34.0 9.4) 피 20 배고픔 20 몹타워 짓기 870/1367 | 자리 옮기는 중
+[21:52:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16940 (-3.5 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 870/1367 | 짓는 중
+[21:52:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16955 (-4.0 -34.0 9.4) 피 20 배고픔 20 몹타워 짓기 872/1367 | 자리 옮기는 중
+[21:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16960 (-4.6 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 872/1367 | 짓는 중
+[21:53:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17000 (-4.7 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 878/1367 | 자리 옮기는 중
+[21:53:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17010 (-5.6 -34.0 10.6) 피 20 배고픔 20 몹타워 짓기 878/1367 | 짓는 중
+[21:53:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17020 (-5.6 -34.0 10.6) 피 20 배고픔 20 몹타워 짓기 880/1367 | 자리 옮기는 중
+[21:53:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17030 (-5.5 -34.0 12.4) 피 20 배고픔 20 몹타워 짓기 880/1367 | 짓는 중
+[21:53:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17045 (-5.5 -34.0 12.6) 피 20 배고픔 20 몹타워 짓기 882/1367 | 자리 옮기는 중
+[21:53:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17055 (-5.5 -34.0 14.4) 피 20 배고픔 20 몹타워 짓기 882/1367 | 짓는 중
+[21:53:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17070 (-5.5 -34.0 14.7) 피 20 배고픔 20 몹타워 짓기 884/1367 | 자리 옮기는 중
+[21:53:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17080 (-5.5 -34.0 16.6) 피 20 배고픔 20 몹타워 짓기 884/1367 | 짓는 중
+[21:53:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17095 (-5.6 -34.0 16.9) 피 20 배고픔 20 몹타워 짓기 886/1367 | 자리 옮기는 중
+[21:53:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17105 (-5.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 886/1367 | 짓는 중
+[21:53:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17120 (-5.6 -34.0 19.0) 피 20 배고픔 20 몹타워 짓기 888/1367 | 자리 옮기는 중
+[21:53:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17130 (-5.5 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 888/1367 | 짓는 중
+[21:53:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17145 (-5.6 -34.0 20.9) 피 20 배고픔 20 몹타워 짓기 890/1367 | 자리 옮기는 중
+[21:53:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17150 (-5.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 890/1367 | 짓는 중
+[21:53:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17190 (-5.4 -34.0 21.7) 피 20 배고픔 20 몹타워 짓기 896/1367 | 자리 옮기는 중
+[21:53:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17200 (-4.4 -34.0 22.6) 피 20 배고픔 20 몹타워 짓기 896/1367 | 짓는 중
+[21:53:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17205 (-4.4 -34.0 22.6) 피 20 배고픔 20 몹타워 짓기 897/1367 | 자리 옮기는 중
+[21:53:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17230 (-4.4 -34.0 22.6) 피 20 배고픔 20 몹타워 짓기 897/1367 | 블록 놓으면서 자리 옮기는 중
+[21:53:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17245 (-4.4 -33.0 22.6) 피 20 배고픔 20 몹타워 짓기 897/1367 | 짓는 중
+[21:53:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17340 (-4.5 -33.0 22.5) 피 20 배고픔 20 몹타워 짓기 909/1367 | 자리 옮기는 중
+[21:53:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17370 (-5.6 -34.0 19.5) 피 20 배고픔 20 몹타워 짓기 909/1367 | 짓는 중
+[21:53:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17380 (-5.6 -34.0 19.4) 피 20 배고픔 20 몹타워 짓기 910/1367 | 자리 옮기는 중
+[21:53:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17390 (-5.5 -34.0 18.4) 피 20 배고픔 20 몹타워 짓기 910/1367 | 짓는 중
+[21:53:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17400 (-5.5 -34.0 18.1) 피 20 배고픔 20 몹타워 짓기 911/1367 | 자리 옮기는 중
+[21:53:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17405 (-5.6 -34.0 17.6) 피 20 배고픔 20 몹타워 짓기 911/1367 | 짓는 중
+[21:53:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17415 (-5.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 912/1367 | 자리 옮기는 중
+[21:53:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17425 (-5.5 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 912/1367 | 짓는 중
+[21:53:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17435 (-5.6 -34.0 16.2) 피 20 배고픔 20 몹타워 짓기 913/1367 | 자리 옮기는 중
+[21:53:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17440 (-5.5 -34.0 15.5) 피 20 배고픔 20 몹타워 짓기 913/1367 | 짓는 중
+[21:53:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17450 (-5.5 -34.0 15.4) 피 20 배고픔 20 몹타워 짓기 914/1367 | 자리 옮기는 중
+[21:53:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17460 (-5.5 -34.0 14.4) 피 20 배고픔 20 몹타워 짓기 914/1367 | 짓는 중
+[21:53:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17470 (-5.6 -34.0 14.3) 피 20 배고픔 20 몹타워 짓기 915/1367 | 자리 옮기는 중
+[21:53:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17475 (-5.6 -34.0 13.6) 피 20 배고픔 20 몹타워 짓기 915/1367 | 짓는 중
+[21:53:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17485 (-5.6 -34.0 13.5) 피 20 배고픔 20 몹타워 짓기 916/1367 | 자리 옮기는 중
+[21:53:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17495 (-5.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 916/1367 | 짓는 중
+[21:53:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17505 (-5.6 -34.0 12.4) 피 20 배고픔 20 몹타워 짓기 917/1367 | 자리 옮기는 중
+[21:53:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17510 (-5.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 917/1367 | 짓는 중
+[21:53:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17520 (-5.5 -34.0 11.4) 피 20 배고픔 20 몹타워 짓기 918/1367 | 자리 옮기는 중
+[21:53:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17530 (-5.6 -34.0 10.6) 피 20 배고픔 20 몹타워 짓기 918/1367 | 짓는 중
+[21:53:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17540 (-5.6 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 919/1367 | 자리 옮기는 중
+[21:53:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17545 (-5.6 -34.0 9.6) 피 20 배고픔 20 몹타워 짓기 919/1367 | 짓는 중
+[21:53:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17555 (-5.5 -34.0 9.5) 피 20 배고픔 20 몹타워 짓기 920/1367 | 자리 옮기는 중
+[21:53:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17565 (-5.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 920/1367 | 짓는 중
+[21:53:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17575 (-5.5 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 921/1367 | 자리 옮기는 중
+[21:53:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17585 (-5.5 -34.0 7.4) 피 20 배고픔 20 몹타워 짓기 921/1367 | 짓는 중
+[21:54:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17595 (-5.5 -34.0 7.4) 피 20 배고픔 20 몹타워 짓기 922/1367 | 자리 옮기는 중
+[21:54:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17600 (-5.5 -34.0 7.4) 피 20 배고픔 20 몹타워 짓기 922/1367 | 자리 옮기는 중
+[21:54:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17620 (-5.5 -34.0 7.4) 피 20 배고픔 20 몹타워 짓기 922/1367 | 블록 놓으면서 자리 옮기는 중
+[21:54:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17635 (-5.5 -33.0 7.4) 피 20 배고픔 20 몹타워 짓기 922/1367 | 짓는 중
+[21:54:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17695 (-5.3 -33.0 7.4) 피 20 배고픔 20 몹타워 짓기 929/1367 | 자리 옮기는 중
+[21:54:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17725 (-0.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 929/1367 | 짓는 중
+[21:54:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17735 (-0.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 930/1367 | 자리 옮기는 중
+[21:54:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17745 (0.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 930/1367 | 짓는 중
+[21:54:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17755 (0.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 931/1367 | 자리 옮기는 중
+[21:54:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17765 (1.4 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 931/1367 | 짓는 중
+[21:54:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17775 (1.5 -34.0 7.4) 피 20 배고픔 20 몹타워 짓기 932/1367 | 자리 옮기는 중
+[21:54:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17780 (2.4 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 932/1367 | 짓는 중
+[21:54:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17790 (2.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 933/1367 | 자리 옮기는 중
+[21:54:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17800 (3.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 933/1367 | 짓는 중
+[21:54:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17810 (3.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 934/1367 | 자리 옮기는 중
+[21:54:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17820 (4.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 934/1367 | 짓는 중
+[21:54:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17830 (4.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 935/1367 | 자리 옮기는 중
+[21:54:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17840 (5.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 935/1367 | 짓는 중
+[21:54:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17850 (5.6 -34.0 7.4) 피 20 배고픔 20 몹타워 짓기 936/1367 | 자리 옮기는 중
+[21:54:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17855 (6.4 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 936/1367 | 짓는 중
+[21:54:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17865 (6.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 937/1367 | 자리 옮기는 중
+[21:54:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17875 (7.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 937/1367 | 짓는 중
+[21:54:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17885 (7.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 938/1367 | 자리 옮기는 중
+[21:54:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17895 (8.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 938/1367 | 짓는 중
+[21:54:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17905 (8.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 939/1367 | 자리 옮기는 중
+[21:54:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17915 (9.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 939/1367 | 짓는 중
+[21:54:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17925 (9.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 940/1367 | 자리 옮기는 중
+[21:54:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17950 (9.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 940/1367 | 블록 놓으면서 자리 옮기는 중
+[21:54:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17965 (9.5 -33.0 7.5) 피 20 배고픔 20 몹타워 짓기 940/1367 | 짓는 중
+[21:54:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18000 (9.5 -33.0 7.5) 피 20 배고픔 20 몹타워 짓기 945/1367 | 짓는 중
+[21:54:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18005 (9.5 -33.0 7.7) 피 20 배고픔 20 몹타워 짓기 946/1367 | 자리 옮기는 중
+[21:54:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18035 (9.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 946/1367 | 짓는 중
+[21:54:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18045 (9.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 947/1367 | 자리 옮기는 중
+[21:54:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18055 (9.5 -34.0 13.6) 피 20 배고픔 20 몹타워 짓기 947/1367 | 짓는 중
+[21:54:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18065 (9.5 -34.0 13.6) 피 20 배고픔 20 몹타워 짓기 948/1367 | 자리 옮기는 중
+[21:54:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18070 (9.5 -34.0 14.3) 피 20 배고픔 20 몹타워 짓기 948/1367 | 짓는 중
+[21:54:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18080 (9.5 -34.0 14.4) 피 20 배고픔 20 몹타워 짓기 949/1367 | 자리 옮기는 중
+[21:54:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18090 (9.5 -34.0 15.4) 피 20 배고픔 20 몹타워 짓기 949/1367 | 짓는 중
+[21:54:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18100 (9.5 -34.0 15.5) 피 20 배고픔 20 몹타워 짓기 950/1367 | 자리 옮기는 중
+[21:54:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18110 (9.5 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 950/1367 | 짓는 중
+[21:54:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18120 (9.5 -34.0 16.6) 피 20 배고픔 20 몹타워 짓기 951/1367 | 자리 옮기는 중
+[21:54:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18130 (9.5 -34.0 17.6) 피 20 배고픔 20 몹타워 짓기 951/1367 | 짓는 중
+[21:54:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18140 (9.5 -34.0 17.6) 피 20 배고픔 20 몹타워 짓기 952/1367 | 자리 옮기는 중
+[21:54:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18150 (9.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 952/1367 | 짓는 중
+[21:54:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18160 (9.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 953/1367 | 자리 옮기는 중
+[21:54:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18170 (9.5 -34.0 19.5) 피 20 배고픔 20 몹타워 짓기 953/1367 | 짓는 중
+[21:54:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18180 (9.6 -34.0 19.6) 피 20 배고픔 20 몹타워 짓기 954/1367 | 자리 옮기는 중
+[21:54:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18185 (9.5 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 954/1367 | 짓는 중
+[21:55:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18195 (9.5 -34.0 20.6) 피 20 배고픔 20 몹타워 짓기 955/1367 | 자리 옮기는 중
+[21:55:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18205 (9.5 -34.0 21.4) 피 20 배고픔 20 몹타워 짓기 955/1367 | 짓는 중
+[21:55:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18215 (9.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 956/1367 | 자리 옮기는 중
+[21:55:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18225 (9.5 -34.0 22.5) 피 20 배고픔 20 몹타워 짓기 956/1367 | 짓는 중
+[21:55:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18235 (9.5 -34.0 22.5) 피 20 배고픔 20 몹타워 짓기 957/1367 | 자리 옮기는 중
+[21:55:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18245 (9.5 -34.0 23.6) 피 20 배고픔 20 몹타워 짓기 957/1367 | 짓는 중
+[21:55:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18255 (9.5 -34.0 23.7) 피 20 배고픔 20 몹타워 짓기 958/1367 | 자리 옮기는 중
+[21:55:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18260 (9.5 -34.0 24.4) 피 20 배고픔 20 몹타워 짓기 958/1367 | 짓는 중
+[21:55:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18270 (9.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 959/1367 | 자리 옮기는 중
+[21:55:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18300 (2.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 959/1367 | 짓는 중
+[21:55:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18325 (2.3 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 963/1367 | 자리 옮기는 중
+[21:55:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18335 (3.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 963/1367 | 짓는 중
+[21:55:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18345 (3.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 964/1367 | 자리 옮기는 중
+[21:55:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18355 (4.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 964/1367 | 짓는 중
+[21:55:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18365 (4.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 965/1367 | 자리 옮기는 중
+[21:55:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18375 (5.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 965/1367 | 짓는 중
+[21:55:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18385 (5.6 -34.0 24.6) 피 20 배고픔 20 몹타워 짓기 966/1367 | 자리 옮기는 중
+[21:55:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18390 (6.4 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 966/1367 | 짓는 중
+[21:55:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18400 (6.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 967/1367 | 자리 옮기는 중
+[21:55:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18410 (7.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 967/1367 | 짓는 중
+[21:55:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18420 (7.6 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 968/1367 | 자리 옮기는 중
+[21:55:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18430 (8.4 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 968/1367 | 짓는 중
+[21:55:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18440 (8.4 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 969/1367 | 자리 옮기는 중
+[21:55:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18450 (9.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 969/1367 | 짓는 중
+[21:55:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18460 (9.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 970/1367 | 자리 옮기는 중
+[21:55:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18485 (9.5 -34.0 24.5) 피 20 배고픔 20 몹타워 짓기 970/1367 | 블록 놓으면서 자리 옮기는 중
+[21:55:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18515 (9.5 -31.5 25.5) 피 20 배고픔 20 몹타워 짓기 970/1367 | 짓는 중
+[21:55:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18525 (9.5 -31.5 25.5) 피 20 배고픔 20 몹타워 짓기 971/1367 | 자리 옮기는 중
+[21:55:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18605 (-6.5 -31.5 25.5) 피 20 배고픔 20 몹타워 짓기 971/1367 | 짓는 중
+[21:55:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18615 (-6.5 -31.5 25.5) 피 20 배고픔 20 몹타워 짓기 973/1367 | 자리 옮기는 중
+[21:55:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18705 (-8.5 -31.5 8.4) 피 20 배고픔 20 몹타워 짓기 973/1367 | 짓는 중
+[21:55:52] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=10, -32, 6, want=Block{minecraft:cobblestone_slab}[type=bottom,waterlogged=false], order=275, kind=PLACE] (남은 392)
+[21:55:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18715 (-8.5 -31.5 8.4) 피 20 배고픔 20 몹타워 짓기 975/1367 | 자리 옮기는 중
+[21:56:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18800 (8.3 -31.5 6.5) 피 20 배고픔 20 몹타워 짓기 975/1367 | 자리 옮기는 중
+[21:56:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18805 (8.5 -31.5 6.5) 피 20 배고픔 20 몹타워 짓기 975/1367 | 짓는 중
+[21:56:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18810 (8.9 -31.5 6.5) 피 20 배고픔 20 몹타워 짓기 976/1367 | 자리 옮기는 중
+[21:56:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18885 (10.5 -31.5 21.4) 피 20 배고픔 20 몹타워 짓기 976/1367 | 짓는 중
+[21:56:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 18920 (10.5 -31.5 21.4) 피 20 배고픔 20 몹타워 짓기 976/1367 | 자리 옮기는 중
+[21:56:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19000 (9.4 -33.0 7.5) 피 20 배고픔 20 몹타워 짓기 976/1367 | 짓는 중
+[21:56:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19015 (9.4 -33.8 7.5) 피 20 배고픔 20 몹타워 짓기 976/1367 | 자리 옮기는 중
+[21:56:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19080 (-5.6 -33.0 7.5) 피 20 배고픔 20 몹타워 짓기 976/1367 | 짓는 중
+[21:56:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19095 (-5.6 -34.0 7.6) 피 20 배고픔 20 몹타워 짓기 976/1367 | 자리 옮기는 중
+[21:56:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19160 (-4.4 -33.0 22.6) 피 20 배고픔 20 몹타워 짓기 976/1367 | 짓는 중
+[21:56:38] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-5, -32, 22, want=Block{minecraft:cobblestone_slab}[type=bottom,waterlogged=false], order=280, kind=PLACE] (남은 391)
+[21:56:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19175 (-4.5 -33.2 22.6) 피 20 배고픔 20 몹타워 짓기 976/1367 | 자리 옮기는 중
+[21:56:38] [Render thread/INFO] (노가다 봇) 여기선 안 됨: -5, -34, 22 에서 Todo[at=-5, -32, 22, want=Block{minecraft:cobblestone_slab}[type=bottom,waterlogged=false], order=280, kind=PLACE]
+[21:56:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19185 (-3.5 -34.0 22.5) 피 20 배고픔 20 몹타워 짓기 976/1367 | 짓는 중
+[21:56:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19200 (-3.4 -34.0 22.5) 피 20 배고픔 20 몹타워 짓기 978/1367 | 짓는 중
+[21:56:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19295 (-3.5 -34.0 22.2) 피 20 배고픔 20 몹타워 짓기 991/1367 | 자리 옮기는 중
+[21:56:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19300 (-3.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 991/1367 | 짓는 중
+[21:56:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19355 (-3.5 -34.0 21.2) 피 20 배고픔 20 몹타워 짓기 996/1367 | 자리 옮기는 중
+[21:56:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19360 (-3.5 -34.0 20.4) 피 20 배고픔 20 몹타워 짓기 996/1367 | 짓는 중
+[21:57:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19410 (-3.5 -34.0 20.4) 피 20 배고픔 20 몹타워 짓기 1001/1367 | 자리 옮기는 중
+[21:57:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19420 (-3.6 -34.0 19.5) 피 20 배고픔 20 몹타워 짓기 1001/1367 | 짓는 중
+[21:57:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19470 (-3.6 -34.0 19.5) 피 20 배고픔 20 몹타워 짓기 1006/1367 | 자리 옮기는 중
+[21:57:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19480 (-3.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1006/1367 | 짓는 중
+[21:57:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19530 (-3.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1011/1367 | 자리 옮기는 중
+[21:57:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19540 (-3.5 -34.0 17.4) 피 20 배고픔 20 몹타워 짓기 1011/1367 | 짓는 중
+[21:57:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19590 (-3.5 -34.0 17.4) 피 20 배고픔 20 몹타워 짓기 1016/1367 | 자리 옮기는 중
+[21:57:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19600 (-3.5 -34.0 16.4) 피 20 배고픔 20 몹타워 짓기 1016/1367 | 짓는 중
+[21:57:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19650 (-3.5 -34.0 16.3) 피 20 배고픔 20 몹타워 짓기 1021/1367 | 자리 옮기는 중
+[21:57:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19655 (-3.6 -34.0 15.6) 피 20 배고픔 20 몹타워 짓기 1021/1367 | 짓는 중
+[21:57:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19710 (-3.5 -34.0 15.3) 피 20 배고픔 20 몹타워 짓기 1026/1367 | 자리 옮기는 중
+[21:57:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19715 (-3.5 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 1026/1367 | 짓는 중
+[21:57:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19770 (-3.5 -34.0 14.4) 피 20 배고픔 20 몹타워 짓기 1031/1367 | 자리 옮기는 중
+[21:57:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19775 (-3.5 -34.0 13.5) 피 20 배고픔 20 몹타워 짓기 1031/1367 | 짓는 중
+[21:57:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19830 (-3.5 -34.0 13.2) 피 20 배고픔 20 몹타워 짓기 1036/1367 | 자리 옮기는 중
+[21:57:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19835 (-3.4 -34.0 12.6) 피 20 배고픔 20 몹타워 짓기 1036/1367 | 짓는 중
+[21:57:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19885 (-3.4 -34.0 12.6) 피 20 배고픔 20 몹타워 짓기 1041/1367 | 자리 옮기는 중
+[21:57:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19895 (-3.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 1041/1367 | 짓는 중
+[21:57:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19945 (-3.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 1046/1367 | 자리 옮기는 중
+[21:57:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 19955 (-3.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1046/1367 | 짓는 중
+[21:58:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20000 (-3.5 -34.0 10.4) 피 20 배고픔 20 몹타워 짓기 1050/1367 | 짓는 중
+[21:58:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20105 (-4.1 -34.0 10.4) 피 20 배고픔 20 몹타워 짓기 1066/1367 | 자리 옮기는 중
+[21:58:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20110 (-4.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1066/1367 | 짓는 중
+[21:58:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20170 (-4.6 -34.0 10.9) 피 20 배고픔 20 몹타워 짓기 1076/1367 | 자리 옮기는 중
+[21:58:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20180 (-4.5 -34.0 12.6) 피 20 배고픔 20 몹타워 짓기 1076/1367 | 짓는 중
+[21:58:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20205 (-4.6 -34.0 13.0) 피 20 배고픔 20 몹타워 짓기 1080/1367 | 자리 옮기는 중
+[21:58:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20215 (-4.5 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 1080/1367 | 짓는 중
+[21:58:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20240 (-4.6 -34.0 15.1) 피 20 배고픔 20 몹타워 짓기 1084/1367 | 자리 옮기는 중
+[21:58:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20250 (-4.5 -34.0 16.4) 피 20 배고픔 20 몹타워 짓기 1084/1367 | 짓는 중
+[21:58:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20270 (-4.5 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 1088/1367 | 자리 옮기는 중
+[21:58:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20285 (-4.5 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 1088/1367 | 짓는 중
+[21:58:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20305 (-4.5 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 1092/1367 | 자리 옮기는 중
+[21:58:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20315 (-4.5 -34.0 20.4) 피 20 배고픔 20 몹타워 짓기 1092/1367 | 짓는 중
+[21:58:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20340 (-4.5 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 1096/1367 | 자리 옮기는 중
+[21:58:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20350 (-5.5 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 1096/1367 | 짓는 중
+[21:58:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20360 (-5.6 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 1098/1367 | 자리 옮기는 중
+[21:58:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20370 (-5.5 -34.0 23.4) 피 20 배고픔 20 몹타워 짓기 1098/1367 | 짓는 중
+[21:58:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20385 (-5.5 -34.0 23.5) 피 20 배고픔 20 몹타워 짓기 1100/1367 | 자리 옮기는 중
+[21:58:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20400 (-3.2 -34.0 23.7) 피 20 배고픔 20 몹타워 짓기 1100/1367 | 자리 옮기는 중
+[21:58:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20405 (-2.5 -34.0 24.4) 피 20 배고픔 20 몹타워 짓기 1100/1367 | 짓는 중
+[21:58:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20420 (-2.4 -34.0 24.4) 피 20 배고픔 20 몹타워 짓기 1102/1367 | 자리 옮기는 중
+[21:58:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20425 (-2.5 -34.0 23.6) 피 20 배고픔 20 몹타워 짓기 1102/1367 | 짓는 중
+[21:58:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20440 (-2.5 -34.0 23.4) 피 20 배고픔 20 몹타워 짓기 1104/1367 | 자리 옮기는 중
+[21:58:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20450 (-2.5 -34.0 22.4) 피 20 배고픔 20 몹타워 짓기 1104/1367 | 짓는 중
+[21:58:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20465 (-2.5 -34.0 22.4) 피 20 배고픔 20 몹타워 짓기 1106/1367 | 자리 옮기는 중
+[21:58:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20470 (-2.4 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 1106/1367 | 짓는 중
+[21:58:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20485 (-2.4 -34.0 21.5) 피 20 배고픔 20 몹타워 짓기 1108/1367 | 자리 옮기는 중
+[21:58:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20495 (-2.5 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 1108/1367 | 짓는 중
+[21:58:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20510 (-2.5 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 1110/1367 | 자리 옮기는 중
+[21:58:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20520 (-2.5 -34.0 19.4) 피 20 배고픔 20 몹타워 짓기 1110/1367 | 짓는 중
+[21:58:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20535 (-2.4 -34.0 19.2) 피 20 배고픔 20 몹타워 짓기 1112/1367 | 자리 옮기는 중
+[21:58:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20540 (-2.4 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 1112/1367 | 짓는 중
+[21:58:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20555 (-2.4 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 1114/1367 | 자리 옮기는 중
+[21:58:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20565 (-2.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1114/1367 | 짓는 중
+[21:58:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20580 (-2.4 -34.0 17.2) 피 20 배고픔 20 몹타워 짓기 1116/1367 | 자리 옮기는 중
+[21:58:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20585 (-2.5 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 1116/1367 | 짓는 중
+[21:59:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20600 (-2.5 -34.0 16.4) 피 20 배고픔 20 몹타워 짓기 1118/1367 | 자리 옮기는 중
+[21:59:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20610 (-2.5 -34.0 15.4) 피 20 배고픔 20 몹타워 짓기 1118/1367 | 짓는 중
+[21:59:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20625 (-2.5 -34.0 15.3) 피 20 배고픔 20 몹타워 짓기 1120/1367 | 자리 옮기는 중
+[21:59:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20630 (-2.4 -34.0 14.6) 피 20 배고픔 20 몹타워 짓기 1120/1367 | 짓는 중
+[21:59:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20645 (-2.4 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 1122/1367 | 자리 옮기는 중
+[21:59:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20655 (-2.5 -34.0 13.5) 피 20 배고픔 20 몹타워 짓기 1122/1367 | 짓는 중
+[21:59:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20670 (-2.4 -34.0 13.4) 피 20 배고픔 20 몹타워 짓기 1124/1367 | 자리 옮기는 중
+[21:59:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20675 (-2.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 1124/1367 | 짓는 중
+[21:59:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20690 (-2.5 -34.0 12.4) 피 20 배고픔 20 몹타워 짓기 1126/1367 | 자리 옮기는 중
+[21:59:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20700 (-2.4 -34.0 11.6) 피 20 배고픔 20 몹타워 짓기 1126/1367 | 짓는 중
+[21:59:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20715 (-2.4 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 1128/1367 | 자리 옮기는 중
+[21:59:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20720 (-2.5 -34.0 10.6) 피 20 배고픔 20 몹타워 짓기 1128/1367 | 짓는 중
+[21:59:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20760 (-2.0 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1133/1367 | 자리 옮기는 중
+[21:59:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20770 (-0.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1133/1367 | 짓는 중
+[21:59:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20800 (-0.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1137/1367 | 짓는 중
+[21:59:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20835 (-0.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1143/1367 | 자리 옮기는 중
+[21:59:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20850 (1.6 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1143/1367 | 짓는 중
+[21:59:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20900 (1.9 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1151/1367 | 자리 옮기는 중
+[21:59:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20905 (2.4 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1151/1367 | 짓는 중
+[21:59:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20960 (2.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1158/1367 | 자리 옮기는 중
+[21:59:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20970 (3.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1158/1367 | 짓는 중
+[21:59:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21025 (3.8 -34.0 10.6) 피 20 배고픔 20 몹타워 짓기 1165/1367 | 자리 옮기는 중
+[21:59:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21030 (4.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1165/1367 | 짓는 중
+[21:59:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21085 (4.6 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1172/1367 | 자리 옮기는 중
+[21:59:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21090 (5.3 -34.0 10.6) 피 20 배고픔 20 몹타워 짓기 1172/1367 | 짓는 중
+[21:59:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21145 (5.4 -34.0 10.6) 피 20 배고픔 20 몹타워 짓기 1179/1367 | 자리 옮기는 중
+[21:59:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21155 (6.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1179/1367 | 짓는 중
+[22:00:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21200 (6.5 -34.0 10.5) 피 20 배고픔 20 몹타워 짓기 1186/1367 | 짓는 중
+[22:00:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21260 (6.5 -34.0 11.2) 피 20 배고픔 20 몹타워 짓기 1194/1367 | 자리 옮기는 중
+[22:00:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21270 (6.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 1194/1367 | 짓는 중
+[22:00:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21335 (6.5 -34.0 12.5) 피 20 배고픔 20 몹타워 짓기 1204/1367 | 자리 옮기는 중
+[22:00:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21350 (6.5 -34.0 14.6) 피 20 배고픔 20 몹타워 짓기 1204/1367 | 짓는 중
+[22:00:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21400 (6.5 -34.0 14.6) 피 20 배고픔 20 몹타워 짓기 1212/1367 | 자리 옮기는 중
+[22:00:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21410 (5.4 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 1212/1367 | 짓는 중
+[22:00:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21475 (5.4 -34.0 15.1) 피 20 배고픔 20 몹타워 짓기 1221/1367 | 자리 옮기는 중
+[22:00:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21485 (5.5 -34.0 16.6) 피 20 배고픔 20 몹타워 짓기 1221/1367 | 짓는 중
+[22:00:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21535 (5.5 -34.0 16.7) 피 20 배고픔 20 몹타워 짓기 1229/1367 | 자리 옮기는 중
+[22:00:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21545 (6.5 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 1229/1367 | 짓는 중
+[22:00:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21600 (6.6 -34.0 16.9) 피 20 배고픔 20 몹타워 짓기 1237/1367 | 자리 옮기는 중
+[22:00:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21610 (6.5 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 1237/1367 | 짓는 중
+[22:00:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21660 (6.5 -34.0 18.7) 피 20 배고픔 20 몹타워 짓기 1245/1367 | 자리 옮기는 중
+[22:00:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21670 (5.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1245/1367 | 짓는 중
+[22:00:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21725 (5.4 -34.0 18.8) 피 20 배고픔 20 몹타워 짓기 1253/1367 | 자리 옮기는 중
+[22:00:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21735 (5.5 -34.0 20.6) 피 20 배고픔 20 몹타워 짓기 1253/1367 | 짓는 중
+[22:01:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21795 (5.6 -34.0 20.7) 피 20 배고픔 20 몹타워 짓기 1262/1367 | 자리 옮기는 중
+[22:01:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21800 (6.4 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 1262/1367 | 짓는 중
+[22:01:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21865 (6.5 -34.0 21.1) 피 20 배고픔 20 몹타워 짓기 1271/1367 | 자리 옮기는 중
+[22:01:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21870 (6.5 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 1271/1367 | 짓는 중
+[22:01:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21920 (6.5 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 1279/1367 | 자리 옮기는 중
+[22:01:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21930 (5.4 -34.0 22.6) 피 20 배고픔 20 몹타워 짓기 1279/1367 | 짓는 중
+[22:01:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21945 (4.8 -34.0 22.6) 피 20 배고픔 20 몹타워 짓기 1281/1367 | 자리 옮기는 중
+[22:01:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21960 (3.4 -36.0 22.5) 피 20 배고픔 20 몹타워 짓기 1281/1367 | 짓는 중
+[22:01:18] [Render thread/INFO] (노가다 봇) 여기선 안 됨: 3, -36, 22 에서 Todo[at=0, -32, 22, want=Block{minecraft:cobblestone_slab}[type=bottom,waterlogged=false], order=280, kind=PLACE]
+[22:01:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21980 (3.4 -35.2 22.7) 피 20 배고픔 20 몹타워 짓기 1283/1367 | 자리 옮기는 중
+[22:01:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 21990 (3.5 -35.0 23.7) 피 20 배고픔 20 몹타워 짓기 1283/1367 | 짓는 중
+[22:01:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22000 (3.5 -35.0 23.7) 피 20 배고픔 20 몹타워 짓기 1284/1367 | 짓는 중
+[22:01:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22015 (3.3 -34.2 23.7) 피 20 배고픔 20 몹타워 짓기 1286/1367 | 자리 옮기는 중
+[22:01:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22030 (1.5 -34.0 22.5) 피 20 배고픔 20 몹타워 짓기 1286/1367 | 짓는 중
+[22:01:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22050 (1.4 -34.0 22.1) 피 20 배고픔 20 몹타워 짓기 1289/1367 | 자리 옮기는 중
+[22:01:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22060 (0.6 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 1289/1367 | 짓는 중
+[22:01:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22075 (0.5 -34.0 20.0) 피 20 배고픔 20 몹타워 짓기 1291/1367 | 자리 옮기는 중
+[22:01:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22085 (0.5 -34.0 18.6) 피 20 배고픔 20 몹타워 짓기 1291/1367 | 짓는 중
+[22:01:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22090 (0.5 -34.0 18.4) 피 20 배고픔 20 몹타워 짓기 1292/1367 | 자리 옮기는 중
+[22:01:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22110 (-0.6 -34.0 15.5) 피 20 배고픔 20 몹타워 짓기 1292/1367 | 짓는 중
+[22:01:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22125 (-0.5 -34.0 15.0) 피 20 배고픔 20 몹타워 짓기 1294/1367 | 자리 옮기는 중
+[22:01:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22165 (-5.5 -34.0 8.5) 피 20 배고픔 20 몹타워 짓기 1294/1367 | 짓는 중
+[22:01:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22180 (-5.6 -34.0 8.4) 피 20 배고픔 20 몹타워 짓기 1296/1367 | 자리 옮기는 중
+[22:01:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22230 (6.6 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 1296/1367 | 짓는 중
+[22:01:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22235 (6.8 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 1297/1367 | 자리 옮기는 중
+[22:01:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22245 (8.5 -34.0 7.5) 피 20 배고픔 20 몹타워 짓기 1297/1367 | 짓는 중
+[22:01:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22255 (8.9 -34.0 7.8) 피 20 배고픔 20 몹타워 짓기 1298/1367 | 자리 옮기는 중
+[22:01:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22310 (9.5 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 1298/1367 | 짓는 중
+[22:01:52] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=1, -37, 16, want=null, order=880, kind=CLEAR] (남은 71)
+[22:01:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22320 (9.5 -34.0 21.6) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 자리 옮기는 중
+[22:01:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22365 (2.5 -34.0 16.5) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 치우는 중
+[22:01:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22380 (2.4 -34.0 16.4) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 짓는 중
+[22:01:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22385 (2.4 -34.0 16.4) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 치우는 중
+[22:02:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22400 (2.4 -34.0 16.4) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 치우는 중
+[22:02:04] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=0, -35, 7, want=Block{minecraft:oak_trapdoor}[facing=east,half=top,open=true,powered=false,waterlogged=false], order=890, kind=CLICK] (남은 67)
+[22:02:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22430 (2.4 -34.0 16.4) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 자리 옮기는 중
+[22:02:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22455 (2.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 짓는 중
+[22:02:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22525 (2.5 -34.0 11.4) 피 20 배고픔 20 몹타워 짓기 1308/1367 | 자리 옮기는 중
+[22:02:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22560 (-3.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1308/1367 | 짓는 중
+[22:02:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22625 (-3.6 -34.0 17.6) 피 20 배고픔 20 몹타워 짓기 1315/1367 | 자리 옮기는 중
+[22:02:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22665 (2.6 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 1315/1367 | 짓는 중
+[22:02:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22715 (2.0 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 1320/1367 | 자리 옮기는 중
+[22:02:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22740 (-0.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1320/1367 | 짓는 중
+[22:02:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22800 (-0.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1326/1367 | 짓는 중
+[22:02:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22830 (-0.4 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1329/1367 | 자리 옮기는 중
+[22:02:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22845 (2.4 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1329/1367 | 짓는 중
+[22:02:48] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=9, -35, 15, want=Block{minecraft:oak_trapdoor}[facing=south,half=top,open=true,powered=false,waterlogged=false], order=891, kind=CLICK] (남은 35)
+[22:02:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22875 (2.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1332/1367 | 자리 옮기는 중
+[22:02:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 22890 (4.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1332/1367 | 짓는 중
+[22:03:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23065 (4.0 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1350/1367 | 자리 옮기는 중
+[22:03:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23070 (3.4 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1350/1367 | 짓는 중
+[22:03:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23095 (3.4 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1353/1367 | 자리 옮기는 중
+[22:03:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23105 (2.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1353/1367 | 짓는 중
+[22:03:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23110 (2.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1354/1367 | 자리 옮기는 중
+[22:03:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23125 (2.5 -34.0 20.6) 피 20 배고픔 20 몹타워 짓기 1354/1367 | 짓는 중
+[22:03:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23200 (2.5 -34.0 20.6) 피 20 배고픔 20 몹타워 짓기 1362/1367 | 자리 옮기는 중
+[22:03:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23230 (6.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1362/1367 | 짓는 중
+[22:03:25] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -35, 23, want=Block{minecraft:cobblestone}, order=900, kind=PLACE] (남은 3)
+[22:03:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23245 (6.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1364/1367 | 자리 옮기는 중
+[22:03:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23290 (3.4 -37.0 21.3) 피 20 배고픔 20 몹타워 짓기 1364/1367 | 짓는 중
+[22:03:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23315 (3.4 -37.0 21.3) 피 20 배고픔 20 몹타워 짓기 1367/1367 | 발판 치우는 중
+[22:04:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 23600 (-0.9 -39.0 19.5) 피 20 배고픔 20 몹타워 짓기 1367/1367 | 발판 치우는 중
+[22:04:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 24000 (0.5 -39.0 19.5) 피 20 배고픔 20 몹타워 짓기 1367/1367 | 발판 치우는 중
+[22:05:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 24400 (2.5 -40.0 21.3) 피 20 배고픔 20 몹타워 짓기 1367/1367 | 발판 치우는 중
+[22:06:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 24800 (4.9 -41.0 16.5) 피 20 배고픔 20 몹타워 짓기 1367/1367 | 발판 치우는 중
+[22:06:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25200 (3.5 -43.0 14.5) 피 20 배고픔 20 몹타워 짓기 1367/1367 | 발판 치우는 중
+[22:07:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25600 (-1.5 -48.0 14.5) 피 20 배고픔 20 몹타워 짓기 1367/1367 | 발판 치우는 중
+[22:07:23] [Render thread/INFO] (노가다 봇) 몹타워 다 지었어요! 발판 9개는 못 치웠어요. (21분 걸림, 블록 59개 캠)
+[22:07:23] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 몹타워 다 지었어요! 발판 9개는 못 치웠어요. (21분 걸림, 블록 59개 캠)
+[22:07:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25630 (-1.5 -48.0 14.5) 피 20 배고픔 20 정지 | 
+[22:07:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 몹타워 짓기 : 다락문 64 (열림 64), 반블록 406, 25630틱, (-1.5 -48.0 14.5) 피 20 배고픔 20 정지 | 
+[22:08:08] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zgf000$fabric-client-gametest-api-v1$postRunTasks:2923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x000000006c720b78.call:-1 < MinecraftServer.wrapMethod$zgf000$fabric-client-gametest-api-v1$onRunServer:2903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x000000006c6bd2b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[22:08:08] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x000000006c4561d0.call:-1 < Minecraft.wrapMethod$zge000$fabric-client-gametest-api-v1$onRun:4769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000006b220000.invokeStaticInit:-1 < LambdaForm$MH/0x000000006b045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x000000006b044c00.invokeStatic:-1 < LambdaForm$MH/0x000000006b045400.invokeExact_MT:-1
+[22:08:13] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zgf000$fabric-client-gametest-api-v1$postRunTasks:2923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x000000006c720b78.call:-1 < MinecraftServer.wrapMethod$zgf000$fabric-client-gametest-api-v1$onRunServer:2903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x000000006c6bd2b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[22:08:13] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x000000006c4561d0.call:-1 < Minecraft.wrapMethod$zge000$fabric-client-gametest-api-v1$onRun:4769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000006b220000.invokeStaticInit:-1 < LambdaForm$MH/0x000000006b045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x000000006b044c00.invokeStatic:-1 < LambdaForm$MH/0x000000006b045400.invokeExact_MT:-1
+[22:08:18] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zgf000$fabric-client-gametest-api-v1$postRunTasks:2923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x000000006c720b78.call:-1 < MinecraftServer.wrapMethod$zgf000$fabric-client-gametest-api-v1$onRunServer:2903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x000000006c6bd2b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[22:08:18] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x000000006c4561d0.call:-1 < Minecraft.wrapMethod$zge000$fabric-client-gametest-api-v1$onRun:4769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000006b220000.invokeStaticInit:-1 < LambdaForm$MH/0x000000006b045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x000000006b044c00.invokeStatic:-1 < LambdaForm$MH/0x000000006b045400.invokeExact_MT:-1
+[22:08:23] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zgf000$fabric-client-gametest-api-v1$postRunTasks:2923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x000000006c720b78.call:-1 < MinecraftServer.wrapMethod$zgf000$fabric-client-gametest-api-v1$onRunServer:2903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x000000006c6bd2b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[22:08:23] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x000000006c4561d0.call:-1 < Minecraft.wrapMethod$zge000$fabric-client-gametest-api-v1$onRun:4769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000006b220000.invokeStaticInit:-1 < LambdaForm$MH/0x000000006b045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x000000006b044c00.invokeStatic:-1 < LambdaForm$MH/0x000000006b045400.invokeExact_MT:-1
+[22:09:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 4마리 바닥, 15마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[22:11:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 16마리 바닥, 33마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[22:13:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 30마리 바닥, 23마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[22:15:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 37마리 바닥, 19마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[22:17:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 40마리 바닥, 16마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
