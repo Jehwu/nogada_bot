@@ -91,7 +91,16 @@ public class FarmScreen extends Screen {
 	}
 
 	private static void openFolder() {
-		Bot.INSTANCE.say("도면 폴더: " + Site.folder());
+		String opener = switch (net.minecraft.util.Util.getPlatform()) {
+			case WINDOWS -> "explorer";
+			case OSX -> "open";
+			default -> "xdg-open";
+		};
+		try {
+			new ProcessBuilder(opener, Site.folder().toAbsolutePath().toString()).start();
+		} catch (java.io.IOException e) {
+			Bot.INSTANCE.say("도면 폴더: " + Site.folder().toAbsolutePath());
+		}
 	}
 
 	private void turn(int d) {

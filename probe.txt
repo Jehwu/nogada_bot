@@ -1,5 +1,0 @@
--public net.minecraft.util.Util$OS
--public net.minecraft.util.Util
--public net.minecraft.client.Minecraft
--public net.minecraft.client.gui.screens.packs.PackSelectionScreen
--p -c net.minecraft.client.gui.screens.packs.PackSelectionScreen

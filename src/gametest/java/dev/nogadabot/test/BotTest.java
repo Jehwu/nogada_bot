@@ -1706,7 +1706,7 @@ public class BotTest implements FabricClientGameTest {
 		});
 	}
 
-	private int blocks(int x1, int y1, int z1, int x2, int y2, int z2, String name) {
+	private int built(int x1, int y1, int z1, int x2, int y2, int z2, String name) {
 		return world.getServer().computeOnServer(s -> {
 			int n = 0;
 			for (var p : net.minecraft.core.BlockPos.betweenClosed(x1, y1, z1, x2, y2, z2)) if (s.overworld().getBlockState(p).toString().contains(name)) n++;
@@ -1734,8 +1734,8 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(20);
 			say("bot build");
 			int t = run(12000, 200);
-			check("사탕수수 팜 짓기", blocks(-3, -60, 6, 3, -56, 15, "piston[") == 16 && blocks(-3, -60, 6, 3, -56, 15, "sugar_cane") == 16, "피스톤 " + blocks(-3, -60, 6, 3, -56, 15, "piston[") + ", 관측기 " + blocks(-3, -60, 6, 3, -56, 15, "observer")
-					+ ", 사탕수수 " + blocks(-3, -60, 6, 3, -56, 15, "sugar_cane") + ", 물 " + blocks(-3, -60, 6, 3, -56, 15, "water") + ", " + t + "틱, " + state());
+			check("사탕수수 팜 짓기", built(-3, -60, 6, 3, -56, 15, "piston[") == 16 && built(-3, -60, 6, 3, -56, 15, "sugar_cane") == 16, "피스톤 " + built(-3, -60, 6, 3, -56, 15, "piston[") + ", 관측기 " + built(-3, -60, 6, 3, -56, 15, "observer")
+					+ ", 사탕수수 " + built(-3, -60, 6, 3, -56, 15, "sugar_cane") + ", 물 " + built(-3, -60, 6, 3, -56, 15, "water") + ", " + t + "틱, " + state());
 			picture("cane", -6, -52, 2, -40, 35);
 			server("gamerule random_tick_speed 300");
 			server("gamerule randomTickSpeed 300");
@@ -1762,8 +1762,8 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(20);
 			say("bot build");
 			int t = run(60000, 400);
-			String detail = "다락문 " + blocks(-10, -60, 6, 10, -30, 26, "trapdoor") + " (열림 " + blocks(-10, -60, 6, 10, -30, 26, "open=true") + "), 반블록 " + blocks(-10, -60, 6, 10, -30, 26, "cobblestone_slab") + ", " + t + "틱, " + state();
-			check("몹타워 짓기", !context.computeOnClient(mc -> Bot.INSTANCE.active()) && blocks(-10, -60, 6, 10, -30, 26, "open=true") == 64, detail);
+			String detail = "다락문 " + built(-10, -60, 6, 10, -30, 26, "trapdoor") + " (열림 " + built(-10, -60, 6, 10, -30, 26, "open=true") + "), 반블록 " + built(-10, -60, 6, 10, -30, 26, "cobblestone_slab") + ", " + t + "틱, " + state();
+			check("몹타워 짓기", !context.computeOnClient(mc -> Bot.INSTANCE.active()) && built(-10, -60, 6, 10, -30, 26, "open=true") == 64, detail);
 			picture("tower", -22, -38, -4, -40, 10);
 			picture("tower_front", 0.5, -58, 8, 0, 10);
 			picture("tower_inside", -6, -33, 9, -45, 20);
@@ -1809,8 +1809,8 @@ public class BotTest implements FabricClientGameTest {
 			context.runOnClient(mc -> dev.nogadabot.Config.torch = false);
 			say("bot build");
 			int t = run(60000, 400);
-			check("맨손에서 사탕수수 팜", blocks(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston[") == 16, "피스톤 " + blocks(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston[") + ", 사탕수수 "
-					+ blocks(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "sugar_cane") + ", " + t + "틱, " + state());
+			check("맨손에서 사탕수수 팜", built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston[") == 16, "피스톤 " + built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "piston[") + ", 사탕수수 "
+					+ built(at[0] - 3, at[1], at[2] + 4, at[0] + 3, at[1] + 4, at[2] + 13, "sugar_cane") + ", " + t + "틱, " + state());
 			picture("scratch", at[0] - 6, at[1] + 8, at[2], -40, 35);
 		} finally {
 			context.runOnClient(mc -> dev.nogadabot.Config.torch = true);
