@@ -165,6 +165,8 @@ final class Crafter {
 				if (m.getSlot(s).getItem().getCount() < each) want.add(s);
 			}
 			if (want.isEmpty()) continue;
+			// 적게 든 칸부터 채워야 고르게 들어감
+			want.sort(java.util.Comparator.comparingInt(i -> m.getSlot(i).getItem().getCount()));
 			if (++tries > 900) return fail("조합이 안 돼요");
 			if (held.isEmpty()) {
 				int from = find(m, e.getValue());

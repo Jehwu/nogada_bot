@@ -6,6 +6,7 @@ import java.util.function.Supplier;
 enum Plans {
 	CANE("사탕수수 팜", "sugar_cane", "자라면 피스톤이 알아서 잘라서 상자로 모아요. 16포기.", () -> pistons("sugar_cane", "사탕수수 팜")),
 	BAMBOO("대나무 팜", "bamboo", "자라면 피스톤이 알아서 잘라서 상자로 모아요. 16포기.", () -> pistons("bamboo", "대나무 팜")),
+	IRON("철팜", "iron_ingot", "주민 3명이 좀비를 보고 놀라면 철 골렘이 나와서 용암에 녹아요. 침대 3개와 용암 양동이가 있어야 하고, 주민과 좀비는 직접 넣어야 해요.", Plans::iron),
 	TOWER("몹타워", "bone", "높은 데서 떨어진 몬스터를 틈으로 한 대만 때리면 돼요. 경험치, 화약, 뼈, 실이 나와요.", Plans::tower);
 
 	private static final String STONE = "cobblestone";
@@ -55,6 +56,64 @@ enum Plans {
 		}
 		p.mops.add(900);
 		p.optional.add(crop);
+		return p;
+	}
+
+	/** 주민 방 지붕이 골렘이 나오는 물길. 앞으로 떠밀려 떨어지면 용암에 녹고 철은 아래 상자로 */
+	private static Plan iron() {
+		Plan p = new Plan("철팜");
+		p.anyWood = true;
+		// 녹이는 통
+		p.air(1, 1, 1, 3, 13, 2);
+		p.fill(1, 0, 1, 3, 0, 2, STONE, 0);
+		p.set(1, 0, 1, "hopper[facing=north]", 2);
+		p.set(1, 0, 2, "hopper[facing=north]", 3);
+		for (int y = 0; y <= 10; y++) {
+			for (int x = 0; x <= 4; x++) p.set(x, y, 0, STONE, y * 10);
+			for (int z = 1; z <= 2; z++) {
+				p.set(0, y, z, STONE, y * 10);
+				p.set(4, y, z, STONE, y * 10);
+			}
+			if (y <= 5) for (int x = 0; x <= 4; x++) p.set(x, y, 3, STONE, y * 10);
+		}
+		p.set(1, 0, 0, "chest[facing=north]", 1);
+		p.set(1, 1, 0, "glass", 11);
+		p.set(3, 1, 1, "water[level=0]", 15);
+		p.set(3, 1, 2, "water[level=0]", 15);
+		for (int x = 1; x <= 3; x++) {
+			p.set(x, 2, 1, "ladder[facing=south]", 22);
+			p.set(x, 2, 2, "ladder[facing=north]", 22);
+		}
+		// 주민 방
+		p.fill(0, 6, 3, 4, 6, 10, STONE, 60);
+		for (int y = 7; y <= 9; y++) p.fill(0, y, 3, 4, y, 10, STONE, y * 10);
+		p.air(2, 7, 4, 2, 8, 4);
+		p.air(2, 8, 5, 2, 8, 5);
+		p.air(1, 8, 6, 3, 8, 6);
+		p.air(1, 7, 7, 3, 9, 9);
+		for (int x = 1; x <= 3; x++) {
+			p.set(x, 7, 8, "red_bed[part=foot,facing=south]", 75);
+			p.set(x, 7, 9, "red_bed[part=head,facing=south]", 75);
+		}
+		// 주민과 좀비를 넣을 구멍
+		p.air(4, 7, 7, 4, 8, 7);
+		p.air(3, 7, 4, 4, 8, 4);
+		// 지붕 물길과 유리 턱 (유리 위에는 골렘이 안 나옴)
+		p.fill(0, 10, 3, 4, 10, 11, STONE, 100);
+		p.air(1, 11, 3, 3, 13, 10);
+		for (int z = 0; z <= 11; z++) {
+			p.set(0, 11, z, "glass", 110);
+			p.set(4, 11, z, "glass", 110);
+		}
+		for (int x = 1; x <= 3; x++) {
+			p.set(x, 11, 0, "glass", 110);
+			p.set(x, 11, 11, "glass", 110);
+			p.set(x, 11, 10, "water[level=0]", 880);
+		}
+		p.set(2, 3, 2, "lava[level=0]", 900);
+		p.set(2, 4, 0, STONE, 905);
+		p.mops.add(880);
+		p.note = "옆에 뚫린 구멍 두 개로 뒤쪽엔 주민 3명, 앞쪽엔 좀비 1마리를 넣고 막아 주세요. 좀비는 이름표를 붙여야 안 사라져요.";
 		return p;
 	}
 

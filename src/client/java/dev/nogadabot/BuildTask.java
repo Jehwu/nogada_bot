@@ -307,7 +307,7 @@ final class BuildTask implements Task {
 		for (Todo t : todo) {
 			if (t.want() == null || t.kind() == Kind.CLICK) continue;
 			String i = plan.item(t.want());
-			if (i.endsWith("_bucket")) {
+			if (i.equals("water_bucket")) {
 				// 양동이는 몇 개로 물을 여러 번 떠 옴
 				if (!all && buckets >= 4) continue;
 				buckets++;
@@ -1155,6 +1155,7 @@ final class BuildTask implements Task {
 		if (!skipped.isEmpty()) b.append(" ").append(String.join(", ", skipped.stream().map(Recipes::label).toList())).append("만 심으면 돼요.");
 		if (!hopeless.isEmpty()) b.append(" ").append(hopeless.size()).append("칸은 못 맞췄어요 (").append(hopeless.iterator().next()).append(").");
 		if (!stuckScaffold.isEmpty()) b.append(" 발판 ").append(stuckScaffold.size()).append("개는 못 치웠어요.");
+		if (!plan.note.isEmpty()) b.append(" ").append(plan.note);
 		bot.complete(b.toString());
 	}
 }

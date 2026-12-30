@@ -52,6 +52,7 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("golem")) golems();
 		if (only.contains("cane")) cane();
 		if (only.contains("tower")) tower();
+		if (only.contains("golfarm")) ironFarm();
 		if (only.contains("scratch")) scratch();
 		if (only.contains("farmmenu")) farmMenu();
 		if (only.contains("perf")) perf();
@@ -1744,6 +1745,63 @@ public class BotTest implements FabricClientGameTest {
 			int got = inChest(0, -60, 6, "sugar_cane");
 			check("사탕수수가 상자에 모임", got > 10, "상자에 " + got + "개");
 			picture("cane_after", 6, -54, 2, 40, 30);
+		} finally {
+			close();
+		}
+	}
+
+	/** 철팜을 짓고 주민과 좀비를 넣어서 철이 정말 모이는지 */
+	private void ironFarm() {
+		open();
+		try {
+			server("tick rate 60");
+			kit();
+			server("tp @a 0.5 -60 2.5 0 0");
+			server("fill -1 -61 -3 0 -61 -2 water");
+			stock(-4, -60, 2, "cobblestone 500", "sand 30", "coal 8", "oak_log 20", "iron_ingot 30", "red_bed 3 1", "lava_bucket 1 1");
+			site("IRON", 0, -60, 6);
+			context.waitTicks(20);
+			context.getInput().resizeWindow(160, 120);
+			say("bot build");
+			int t = run(60000, 400);
+			context.getInput().resizeWindow(854, 480);
+			check("철팜 짓기", built(-2, -60, 6, 2, -46, 17, "minecraft:glass") == 30 && built(-2, -60, 6, 2, -46, 17, "minecraft:lava") > 0, "유리 " + built(-2, -60, 6, 2, -46, 17, "minecraft:glass") + ", 침대 " + built(-2, -60, 6, 2, -46, 17, "red_bed") + ", 용암 "
+					+ built(-2, -60, 6, 2, -46, 17, "minecraft:lava") + ", 물 " + built(-2, -60, 6, 2, -46, 17, "minecraft:water") + ", 사다리 " + built(-2, -60, 6, 2, -46, 17, "ladder") + ", " + t + "틱, " + state());
+			picture("iron", -9, -48, -1, -35, 25);
+			picture("iron_back", 10, -47, 18, 130, 25);
+			for (int i = 0; i < 3; i++) server("summon villager " + (-.5 + i) + " -53 13.5");
+			server("summon zombie 0.5 -53 10.5 {PersistenceRequired:1b}");
+			server("fill 2 -53 13 2 -52 13 cobblestone");
+			server("fill 1 -53 10 2 -52 10 cobblestone");
+			server("tp @a 0.5 -60 -14 0 0");
+			context.runOnClient(mc -> mc.options.renderDistance().set(3));
+			context.getInput().resizeWindow(160, 120);
+			server("tick rate 200");
+			long begin = world.getServer().computeOnServer(s -> s.overworld().getGameTime());
+			long now = 0;
+			long shown = 0;
+			while (now < 34000) {
+				context.waitTicks(20);
+				now = world.getServer().computeOnServer(s -> s.overworld().getGameTime()) - begin;
+				server("time set " + (now + 12600) % 24000);
+				if (now - shown >= 4000) {
+					shown = now;
+					log(now + "틱 (시각 " + (now + 12600) % 24000 + "): 철 " + inChest(-1, -60, 6, "iron_ingot") + ", " + world.getServer().computeOnServer(s -> {
+						int g = 0;
+						int v = 0;
+						int z = 0;
+						for (var e : s.overworld().getAllEntities()) {
+							String n = e.getType().toString();
+							if (n.contains("iron_golem")) g++;
+							else if (e instanceof net.minecraft.world.entity.npc.villager.Villager) v++;
+							else if (n.contains("zombie")) z++;
+						}
+						return "골렘 " + g + ", 주민 " + v + ", 좀비 " + z;
+					}));
+				}
+			}
+			int iron = inChest(-1, -60, 6, "iron_ingot");
+			check("철이 모임", iron > 0, iron + "개 / " + now + "틱");
 		} finally {
 			close();
 		}

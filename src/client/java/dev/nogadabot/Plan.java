@@ -41,6 +41,8 @@ final class Plan {
 	final java.util.TreeSet<Integer> mops = new java.util.TreeSet<>();
 	/** 없으면 비워 두고 끝내도 되는 재료 (심을 작물) */
 	final Set<String> optional = new HashSet<>();
+	/** 다 지은 뒤에 알려 줄 말 */
+	String note = "";
 	/** 나가는 구멍. 다락문은 여기서 먼 것부터, 구멍 쪽에 서서 엶 */
 	P exit;
 	/** 나무 종류나 침대 색이 달라도 되는 설계 */
@@ -112,6 +114,7 @@ final class Plan {
 		out.unknown.addAll(unknown);
 		out.mops.addAll(mops);
 		out.optional.addAll(optional);
+		out.note = note;
 		if (exit != null) out.exit = turn(exit, cx, b[0], origin, turn);
 		for (Cell c : cells.values()) {
 			P p = turn(c.at(), cx, b[0], origin, turn);

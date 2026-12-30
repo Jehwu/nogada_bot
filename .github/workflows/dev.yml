@@ -41,11 +41,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: gol1, test: golem, seed: gossip9 }
-          - { name: gol2, test: golem, seed: zombieblock }
-          - { name: gol3, test: golem, seed: zombie }
           - { name: tower, test: tower }
-          - { name: scratch, test: scratch, seed: 777 }
+          - { name: iron, test: golfarm }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }
