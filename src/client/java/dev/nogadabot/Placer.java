@@ -40,6 +40,8 @@ final class Placer {
 	private Aim aim;
 	private Vec3 aimedFrom;
 	private int ticks;
+	/** 마지막으로 누른 면 (기록용) */
+	String last = "";
 
 	Placer(Bot bot) {
 		this.bot = bot;
@@ -103,6 +105,7 @@ final class Placer {
 			return Result.WORKING;
 		}
 		BlockPos at = aim.hit.getBlockPos();
+		last = p.getEyePosition() + " " + at + " " + aim.hit.getDirection() + " " + aim.hit.getLocation() + " " + stack;
 		bot.hands.press(new P(at.getX(), at.getY(), at.getZ()), aim.hit.getLocation(), aim.hit.getDirection());
 		return Result.DONE;
 	}

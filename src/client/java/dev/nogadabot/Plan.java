@@ -198,6 +198,8 @@ final class Plan {
 	private static boolean agrees(BlockState have, BlockState want, Set<String> names) {
 		for (Property<?> p : want.getProperties()) {
 			if (!names.contains(p.getName()) || !have.hasProperty(p)) continue;
+			// 문은 드나들면서 여닫으니 안 따짐
+			if (p.getName().equals("open") && (want.getBlock() instanceof net.minecraft.world.level.block.DoorBlock || want.getBlock() instanceof net.minecraft.world.level.block.FenceGateBlock)) continue;
 			// 상자가 옆 상자랑 붙는 모양은 저절로 정해짐
 			if (p.getName().equals("type") && !BuiltInRegistries.BLOCK.getKey(want.getBlock()).getPath().endsWith("_slab")) continue;
 			if (!have.getValue(p).equals(want.getValue(p))) return false;

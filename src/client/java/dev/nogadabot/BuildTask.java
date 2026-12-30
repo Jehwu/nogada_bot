@@ -1163,6 +1163,7 @@ final class BuildTask implements Task {
 				switch (placer.tick(plan, t.at(), t.want(), bot.player().getMainHandItem())) {
 					case DONE -> {
 						bot.countPlaced();
+						if (jobTicks > 40) Bot.LOG.info("다시 누름: {} {}", t.at(), placer.last);
 						wait = Plan.fluid(t.want()) ? 5 + bot.delay() : 2;
 						placer.reset();
 					}
@@ -1179,6 +1180,7 @@ final class BuildTask implements Task {
 	}
 
 	private void putOff() {
+		Bot.LOG.info("안 놓임: {} 에서 {} 지금 {} ({})", bot.here(), job, bot.grid.state(job.at()), placer.last);
 		int n = fails.merge(job.at(), 1, Integer::sum);
 		if (n > 6) hopeless.add(job.at());
 		later.put(job.at(), clock + 60 * n);
