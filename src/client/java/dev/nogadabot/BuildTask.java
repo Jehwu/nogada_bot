@@ -880,6 +880,12 @@ final class BuildTask implements Task {
 	}
 
 	private void build() {
+		if (bot.player().containerMenu != bot.player().inventoryMenu) {
+			// 작업대나 상자를 잘못 눌러 열렸으면 닫고 계속
+			bot.player().closeContainer();
+			wait = 4;
+			return;
+		}
 		if (breaking != null) {
 			breakOut();
 			return;
