@@ -85,7 +85,7 @@ final class Litematic {
 	/** 한 층에서 단단한 블록, 붙는 것, 물, 작물 순서 */
 	private static int order(int y, BlockState s) {
 		int k = Plan.fluid(s) ? 30 : s.getBlock() instanceof net.minecraft.world.level.block.VegetationBlock || McGrid.name(s).equals("sugar_cane") || McGrid.name(s).startsWith("bamboo") ? 40
-				: s.blocksMotion() ? 0 : 20;
+				: !s.getCollisionShape(net.minecraft.world.level.EmptyBlockGetter.INSTANCE, net.minecraft.core.BlockPos.ZERO).isEmpty() ? 0 : 20;
 		return y * 50 + k;
 	}
 }

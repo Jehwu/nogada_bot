@@ -86,7 +86,7 @@ public class FarmScreen extends Screen {
 			minecraft.gui.setScreen(null);
 			Jobs.start(new Job(Job.Kind.BUILD, null, 0));
 		});
-		button("도면 폴더", "여기에 .litematic 파일을 넣으면 목록에 나와요. 이 화면에 파일을 끌어다 놓아도 돼요.", 11, 184, 118, true, () -> net.minecraft.util.Util.getPlatform().openPath(Site.folder()));
+		button("도면 폴더", "여기에 .litematic 파일을 넣으면 목록에 나와요. 이 화면에 파일을 끌어다 놓아도 돼요.", 11, 184, 118, true, () -> net.minecraft.util.Util.getPlatform().openUri(Site.folder().toUri()));
 		button(parent == null ? "닫기" : "뒤로", null, 131, 184, 118, true, this::onClose);
 	}
 
