@@ -1,0 +1,191 @@
+[21:18:08] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:18:08] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:18:09] [Render thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 지연 60ms [splitter, FlowControlHandler#0, decoder, fabric:merger, bundler, prepender, encoder, fabric:splitter, hackfix, nogadabot_lag, packet_handler, DefaultChannelPipeline$TailContext#0]
+[21:18:09] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[21:18:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 핑 360
+[21:18:10] [Render thread/INFO] (노가다 봇) 팜 짓기 시작할게요
+[21:18:10] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 팜 짓기 시작할게요
+[21:18:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.1 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 상자로 가는 중
+[21:18:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (-0.5 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 상자에서 재료 꺼내는 중
+[21:18:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 재료 세는 중
+[21:18:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 상자에서 재료 꺼내는 중
+[21:18:12] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Acquire Hardware]
+[21:18:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 60 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 재료 세는 중
+[21:18:14] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x1
+[21:18:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:18] [Render thread/INFO] (노가다 봇) 재료: CRAFT crafting_table x1
+[21:18:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 145 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Crafting Table 조합하는 중
+[21:18:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Crafting Table 조합하는 중
+[21:18:22] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:18:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 220 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:26] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:18:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 310 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Crafting Table 놓는 중
+[21:18:27] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:18:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 330 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Chest 조합하는 중
+[21:18:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Chest 조합하는 중
+[21:18:33] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:18:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 445 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:35] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:18:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Chest 조합하는 중
+[21:18:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 520 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 재료 세는 중
+[21:18:37] [Render thread/INFO] (노가다 봇) 재료: CRAFT hopper x1
+[21:18:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 525 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Hopper 조합하는 중
+[21:18:40] [Render thread/INFO] (노가다 봇) 재료: CRAFT cobblestone_slab x1
+[21:18:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 590 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Cobblestone Slab 조합하는 중
+[21:18:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Cobblestone Slab 조합하는 중
+[21:18:43] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x5
+[21:18:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 640 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:45] [Render thread/INFO] (노가다 봇) 재료: CRAFT piston x6
+[21:18:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 680 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Piston 조합하는 중
+[21:18:50] [Render thread/INFO] (노가다 봇) 재료: CRAFT observer x1
+[21:18:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Observer 조합하는 중
+[21:18:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Observer 조합하는 중
+[21:19:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Observer 조합하는 중
+[21:19:06] [Render thread/INFO] (노가다 봇) 재료: CRAFT bucket x1
+[21:19:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1110 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Bucket 조합하는 중
+[21:19:09] [Render thread/INFO] (노가다 봇) 재료: FILL water_bucket x1
+[21:19:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1160 (-0.6 -60.0 2.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 양동이에 물 담는 중
+[21:19:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1185 (-0.5 -60.0 0.4) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 지을 자리로 가는 중
+[21:19:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1190 (-0.5 -60.0 0.4) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 자리 옮기는 중
+[21:19:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-0.3 -60.0 1.8) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 자리 옮기는 중
+[21:19:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1205 (0.4 -60.0 2.4) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 짓는 중
+[21:19:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1215 (0.5 -60.0 2.6) 피 20 배고픔 20 사탕수수 팜 짓기 1/175 | 자리 옮기는 중
+[21:19:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1225 (1.5 -60.0 3.6) 피 20 배고픔 20 사탕수수 팜 짓기 1/175 | 짓는 중
+[21:19:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1245 (1.4 -60.0 3.8) 피 20 배고픔 20 사탕수수 팜 짓기 4/175 | 자리 옮기는 중
+[21:19:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1255 (0.4 -60.0 4.6) 피 20 배고픔 20 사탕수수 팜 짓기 4/175 | 짓는 중
+[21:19:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1270 (0.4 -60.0 4.6) 피 20 배고픔 20 사탕수수 팜 짓기 7/175 | 자리 옮기는 중
+[21:19:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1280 (0.5 -60.0 5.6) 피 20 배고픔 20 사탕수수 팜 짓기 7/175 | 짓는 중
+[21:19:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1285 (0.5 -59.0 5.8) 피 20 배고픔 20 사탕수수 팜 짓기 8/175 | 자리 옮기는 중
+[21:19:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1295 (0.5 -59.1 6.4) 피 20 배고픔 20 사탕수수 팜 짓기 8/175 | 짓는 중
+[21:19:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1345 (0.2 -59.0 6.8) 피 20 배고픔 20 사탕수수 팜 짓기 15/175 | 자리 옮기는 중
+[21:19:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1350 (-0.4 -59.0 7.4) 피 20 배고픔 20 사탕수수 팜 짓기 15/175 | 짓는 중
+[21:19:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1400 (-0.5 -59.0 7.5) 피 20 배고픔 20 사탕수수 팜 짓기 21/175 | 짓는 중
+[21:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1415 (-0.5 -59.0 7.8) 피 20 배고픔 20 사탕수수 팜 짓기 24/175 | 자리 옮기는 중
+[21:19:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1420 (-0.5 -59.0 8.5) 피 20 배고픔 20 사탕수수 팜 짓기 24/175 | 짓는 중
+[21:19:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1470 (-0.4 -59.0 8.6) 피 20 배고픔 20 사탕수수 팜 짓기 31/175 | 자리 옮기는 중
+[21:19:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1475 (0.4 -59.0 8.5) 피 20 배고픔 20 사탕수수 팜 짓기 31/175 | 짓는 중
+[21:19:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1490 (0.7 -59.0 8.5) 피 20 배고픔 20 사탕수수 팜 짓기 33/175 | 자리 옮기는 중
+[21:19:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1495 (1.5 -59.0 8.5) 피 20 배고픔 20 사탕수수 팜 짓기 33/175 | 짓는 중
+[21:19:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1520 (1.6 -59.0 9.1) 피 20 배고픔 20 사탕수수 팜 짓기 36/175 | 자리 옮기는 중
+[21:19:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1525 (1.5 -59.0 9.6) 피 20 배고픔 20 사탕수수 팜 짓기 36/175 | 짓는 중
+[21:19:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1575 (1.5 -59.0 9.7) 피 20 배고픔 20 사탕수수 팜 짓기 44/175 | 자리 옮기는 중
+[21:19:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1580 (1.5 -59.0 10.4) 피 20 배고픔 20 사탕수수 팜 짓기 44/175 | 짓는 중
+[21:19:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (1.5 -59.0 10.4) 피 20 배고픔 20 사탕수수 팜 짓기 47/175 | 짓는 중
+[21:19:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1610 (1.5 -59.0 10.4) 피 20 배고픔 20 사탕수수 팜 짓기 49/175 | 자리 옮기는 중
+[21:19:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1620 (0.5 -59.0 10.5) 피 20 배고픔 20 사탕수수 팜 짓기 49/175 | 짓는 중
+[21:19:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1630 (0.5 -59.0 10.5) 피 20 배고픔 20 사탕수수 팜 짓기 51/175 | 자리 옮기는 중
+[21:19:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1640 (-0.6 -59.0 10.5) 피 20 배고픔 20 사탕수수 팜 짓기 51/175 | 짓는 중
+[21:19:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1660 (-0.6 -59.0 10.8) 피 20 배고픔 20 사탕수수 팜 짓기 54/175 | 자리 옮기는 중
+[21:19:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1665 (-0.5 -59.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 54/175 | 짓는 중
+[21:19:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1715 (-0.5 -59.0 11.8) 피 20 배고픔 20 사탕수수 팜 짓기 62/175 | 자리 옮기는 중
+[21:19:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1720 (-0.5 -59.0 12.4) 피 20 배고픔 20 사탕수수 팜 짓기 62/175 | 짓는 중
+[21:19:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1750 (-0.5 -59.0 12.4) 피 20 배고픔 20 사탕수수 팜 짓기 67/175 | 자리 옮기는 중
+[21:19:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1760 (0.5 -59.0 12.5) 피 20 배고픔 20 사탕수수 팜 짓기 67/175 | 짓는 중
+[21:19:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1770 (0.5 -59.0 12.5) 피 20 배고픔 20 사탕수수 팜 짓기 69/175 | 자리 옮기는 중
+[21:19:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1780 (1.6 -59.0 12.5) 피 20 배고픔 20 사탕수수 팜 짓기 69/175 | 짓는 중
+[21:19:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (1.6 -59.0 12.8) 피 20 배고픔 20 사탕수수 팜 짓기 72/175 | 자리 옮기는 중
+[21:19:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1810 (1.5 -59.0 14.6) 피 20 배고픔 20 사탕수수 팜 짓기 72/175 | 짓는 중
+[21:19:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1830 (1.5 -59.0 14.8) 피 20 배고픔 20 사탕수수 팜 짓기 74/175 | 자리 옮기는 중
+[21:19:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1850 (2.5 -60.0 15.4) 피 20 배고픔 20 사탕수수 팜 짓기 74/175 | 짓는 중
+[21:19:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1860 (2.6 -60.0 15.4) 피 20 배고픔 20 사탕수수 팜 짓기 75/175 | 자리 옮기는 중
+[21:19:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1885 (4.6 -60.0 11.3) 피 20 배고픔 20 사탕수수 팜 짓기 75/175 | 짓는 중
+[21:19:45] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=1, -59, 11, want=Block{minecraft:dirt}, order=10, kind=PLACE] (남은 99)
+[21:19:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1895 (4.6 -60.0 11.3) 피 20 배고픔 20 사탕수수 팜 짓기 76/175 | 자리 옮기는 중
+[21:19:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1920 (4.5 -60.0 15.6) 피 20 배고픔 20 사탕수수 팜 짓기 76/175 | 짓는 중
+[21:19:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1935 (4.1 -60.0 15.5) 피 20 배고픔 20 사탕수수 팜 짓기 78/175 | 자리 옮기는 중
+[21:19:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1955 (1.3 -59.0 15.5) 피 20 배고픔 20 사탕수수 팜 짓기 78/175 | 짓는 중
+[21:19:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1990 (1.3 -59.0 15.4) 피 20 배고픔 20 사탕수수 팜 짓기 83/175 | 자리 옮기는 중
+[21:19:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (1.5 -58.0 14.7) 피 20 배고픔 20 사탕수수 팜 짓기 83/175 | 자리 옮기는 중
+[21:19:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2010 (1.5 -58.0 13.4) 피 20 배고픔 20 사탕수수 팜 짓기 83/175 | 짓는 중
+[21:19:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2045 (1.5 -58.0 13.1) 피 20 배고픔 20 사탕수수 팜 짓기 88/175 | 자리 옮기는 중
+[21:19:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2055 (1.5 -58.0 11.4) 피 20 배고픔 20 사탕수수 팜 짓기 88/175 | 짓는 중
+[21:19:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2085 (1.5 -58.0 11.2) 피 20 배고픔 20 사탕수수 팜 짓기 92/175 | 자리 옮기는 중
+[21:19:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2095 (1.5 -58.0 9.5) 피 20 배고픔 20 사탕수수 팜 짓기 92/175 | 짓는 중
+[21:20:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2200 (1.5 -58.0 9.5) 피 20 배고픔 20 사탕수수 팜 짓기 106/175 | 짓는 중
+[21:20:01] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -57, 9, want=Block{minecraft:cobblestone}, order=32, kind=PLACE] (남은 68)
+[21:20:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2210 (1.5 -58.0 9.6) 피 20 배고픔 20 사탕수수 팜 짓기 107/175 | 자리 옮기는 중
+[21:20:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2220 (1.5 -58.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 107/175 | 짓는 중
+[21:20:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2235 (1.5 -58.0 11.6) 피 20 배고픔 20 사탕수수 팜 짓기 109/175 | 자리 옮기는 중
+[21:20:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2255 (1.5 -58.0 14.6) 피 20 배고픔 20 사탕수수 팜 짓기 109/175 | 짓는 중
+[21:20:04] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -57, 14, want=Block{minecraft:cobblestone}, order=32, kind=PLACE] (남은 65)
+[21:20:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2265 (1.5 -58.0 14.9) 피 20 배고픔 20 사탕수수 팜 짓기 110/175 | 자리 옮기는 중
+[21:20:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2305 (3.6 -60.0 15.5) 피 20 배고픔 20 사탕수수 팜 짓기 110/175 | 짓는 중
+[21:20:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2330 (3.6 -60.0 15.5) 피 20 배고픔 20 사탕수수 팜 짓기 114/175 | 자리 옮기는 중
+[21:20:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2345 (3.5 -60.0 12.6) 피 20 배고픔 20 사탕수수 팜 짓기 114/175 | 짓는 중
+[21:20:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2365 (3.5 -60.0 12.2) 피 20 배고픔 20 사탕수수 팜 짓기 117/175 | 자리 옮기는 중
+[21:20:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2385 (3.5 -60.0 8.4) 피 20 배고픔 20 사탕수수 팜 짓기 117/175 | 짓는 중
+[21:20:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2395 (3.5 -60.0 7.7) 피 20 배고픔 20 사탕수수 팜 짓기 118/175 | 자리 옮기는 중
+[21:20:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (3.5 -60.0 6.8) 피 20 배고픔 20 사탕수수 팜 짓기 118/175 | 자리 옮기는 중
+[21:20:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2435 (-2.6 -60.0 5.5) 피 20 배고픔 20 사탕수수 팜 짓기 118/175 | 짓는 중
+[21:20:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2455 (-2.6 -60.0 5.9) 피 20 배고픔 20 사탕수수 팜 짓기 121/175 | 자리 옮기는 중
+[21:20:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2470 (-2.5 -60.0 8.5) 피 20 배고픔 20 사탕수수 팜 짓기 121/175 | 짓는 중
+[21:20:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2485 (-2.5 -60.0 8.5) 피 20 배고픔 20 사탕수수 팜 짓기 124/175 | 자리 옮기는 중
+[21:20:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2500 (-2.5 -60.0 11.4) 피 20 배고픔 20 사탕수수 팜 짓기 124/175 | 짓는 중
+[21:20:16] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-2, -56, 11, want=Block{minecraft:cobblestone}, order=40, kind=PLACE] (남은 49)
+[21:20:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2515 (-2.5 -60.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 126/175 | 자리 옮기는 중
+[21:20:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2540 (-2.5 -60.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 126/175 | 블록 놓으면서 자리 옮기는 중
+[21:20:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2600 (-0.5 -57.0 14.4) 피 20 배고픔 20 사탕수수 팜 짓기 126/175 | 블록 놓으면서 자리 옮기는 중
+[21:20:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2605 (-0.5 -57.0 14.4) 피 20 배고픔 20 사탕수수 팜 짓기 126/175 | 짓는 중
+[21:20:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2670 (-0.5 -57.0 14.2) 피 20 배고픔 20 사탕수수 팜 짓기 135/175 | 자리 옮기는 중
+[21:20:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2700 (-0.5 -58.0 10.6) 피 20 배고픔 20 사탕수수 팜 짓기 135/175 | 짓는 중
+[21:20:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2710 (-0.5 -58.0 10.4) 피 20 배고픔 20 사탕수수 팜 짓기 136/175 | 자리 옮기는 중
+[21:20:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2720 (-0.5 -58.0 9.4) 피 20 배고픔 20 사탕수수 팜 짓기 136/175 | 짓는 중
+[21:20:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2740 (-0.5 -58.0 9.4) 피 20 배고픔 20 사탕수수 팜 짓기 138/175 | 자리 옮기는 중
+[21:20:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2745 (-0.4 -58.0 8.7) 피 20 배고픔 20 사탕수수 팜 짓기 138/175 | 짓는 중
+[21:20:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2770 (-0.4 -58.0 8.3) 피 20 배고픔 20 사탕수수 팜 짓기 140/175 | 자리 옮기는 중
+[21:20:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2775 (-0.5 -58.0 7.5) 피 20 배고픔 20 사탕수수 팜 짓기 140/175 | 짓는 중
+[21:20:31] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-3, -56, 7, want=Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none], order=42, kind=PLACE] (남은 33)
+[21:20:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2795 (-0.5 -58.0 7.5) 피 20 배고픔 20 사탕수수 팜 짓기 142/175 | 자리 옮기는 중
+[21:20:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2800 (-0.4 -58.0 7.0) 피 20 배고픔 20 사탕수수 팜 짓기 142/175 | 자리 옮기는 중
+[21:20:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2830 (-2.5 -60.0 4.6) 피 20 배고픔 20 사탕수수 팜 짓기 142/175 | 짓는 중
+[21:20:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2840 (-2.5 -60.0 4.5) 피 20 배고픔 20 사탕수수 팜 짓기 143/175 | 자리 옮기는 중
+[21:20:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2865 (3.5 -60.0 4.5) 피 20 배고픔 20 사탕수수 팜 짓기 143/175 | 짓는 중
+[21:20:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2875 (3.7 -60.0 4.6) 피 20 배고픔 20 사탕수수 팜 짓기 144/175 | 자리 옮기는 중
+[21:20:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2925 (3.5 -60.0 17.6) 피 20 배고픔 20 사탕수수 팜 짓기 144/175 | 짓는 중
+[21:20:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2935 (3.5 -60.0 17.7) 피 20 배고픔 20 사탕수수 팜 짓기 145/175 | 자리 옮기는 중
+[21:20:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2960 (-2.6 -60.0 17.5) 피 20 배고픔 20 사탕수수 팜 짓기 145/175 | 짓는 중
+[21:20:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2970 (-2.6 -60.0 17.5) 피 20 배고픔 20 사탕수수 팜 짓기 146/175 | 자리 옮기는 중
+[21:20:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2995 (-2.6 -60.0 17.4) 피 20 배고픔 20 사탕수수 팜 짓기 146/175 | 블록 놓으면서 자리 옮기는 중
+[21:20:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3000 (-2.5 -60.0 16.6) 피 20 배고픔 20 사탕수수 팜 짓기 146/175 | 블록 놓으면서 자리 옮기는 중
+[21:20:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3105 (-1.5 -55.0 14.5) 피 20 배고픔 20 사탕수수 팜 짓기 146/175 | 짓는 중
+[21:20:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3125 (-1.6 -55.0 14.4) 피 20 배고픔 20 사탕수수 팜 짓기 149/175 | 자리 옮기는 중
+[21:20:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3130 (-1.5 -55.0 13.5) 피 20 배고픔 20 사탕수수 팜 짓기 149/175 | 짓는 중
+[21:20:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3140 (-1.5 -55.0 13.0) 피 20 배고픔 20 사탕수수 팜 짓기 150/175 | 자리 옮기는 중
+[21:20:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3145 (-1.5 -55.0 12.5) 피 20 배고픔 20 사탕수수 팜 짓기 150/175 | 짓는 중
+[21:20:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3150 (-1.5 -55.0 12.3) 피 20 배고픔 20 사탕수수 팜 짓기 151/175 | 자리 옮기는 중
+[21:20:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3155 (-1.5 -55.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 151/175 | 짓는 중
+[21:20:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3165 (-1.5 -55.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 152/175 | 자리 옮기는 중
+[21:20:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3190 (-1.5 -55.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 152/175 | 블록 놓으면서 자리 옮기는 중
+[21:20:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3200 (-1.5 -55.0 12.7) 피 20 배고픔 20 사탕수수 팜 짓기 152/175 | 블록 놓으면서 자리 옮기는 중
+[21:20:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3285 (2.7 -55.0 14.5) 피 20 배고픔 20 사탕수수 팜 짓기 152/175 | 짓는 중
+[21:20:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3305 (2.8 -55.0 14.3) 피 20 배고픔 20 사탕수수 팜 짓기 155/175 | 자리 옮기는 중
+[21:20:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3310 (2.5 -55.0 13.6) 피 20 배고픔 20 사탕수수 팜 짓기 155/175 | 짓는 중
+[21:20:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3320 (2.5 -55.0 12.9) 피 20 배고픔 20 사탕수수 팜 짓기 156/175 | 자리 옮기는 중
+[21:20:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3325 (2.5 -55.0 12.4) 피 20 배고픔 20 사탕수수 팜 짓기 156/175 | 짓는 중
+[21:20:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3330 (2.5 -55.0 12.3) 피 20 배고픔 20 사탕수수 팜 짓기 157/175 | 자리 옮기는 중
+[21:20:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3335 (2.5 -55.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 157/175 | 짓는 중
+[21:20:59] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=0, -59, 14, want=Block{minecraft:water}[level=0], order=900, kind=PLACE] (남은 17)
+[21:20:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3360 (2.3 -55.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 158/175 | 자리 옮기는 중
+[21:21:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3375 (1.4 -58.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 158/175 | 짓는 중
+[21:21:00] [Render thread/INFO] (노가다 봇) 치움: 1, -58, 11 에서 Todo[at=-1, -58, 14, want=Block{minecraft:sugar_cane}[age=0], order=935, kind=CLEAR] 지금 Block{minecraft:cobblestone}
+[21:21:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3390 (1.5 -58.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 159/175 | 치우는 중
+[21:21:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3400 (1.5 -58.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 159/175 | 치우는 중
+[21:21:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3405 (1.5 -58.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 159/175 | 짓는 중
+[21:21:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3560 (1.5 -58.0 11.5) 피 20 배고픔 20 사탕수수 팜 짓기 175/175 | 발판 치우는 중
+[21:21:10] [Render thread/INFO] (노가다 봇) 사탕수수 팜 다 지었어요! (2분 걸림, 블록 4개 캠)
+[21:21:10] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 사탕수수 팜 다 지었어요! (2분 걸림, 블록 4개 캠)
+[21:21:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3590 (1.5 -58.0 11.5) 피 20 배고픔 20 정지 | 
+[21:21:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 사탕수수 팜 짓기 : 피스톤 16, 관측기 2, 사탕수수 16, 물 8, 3590틱, (1.5 -58.0 11.5) 피 20 배고픔 20 정지 | 
+[21:21:10] [Render thread/INFO] (Minecraft) [System] [CHAT] Your game mode has been updated to Spectator Mode
+[21:21:50] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$bah000$fabric-client-gametest-api-v1$postRunTasks:4923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x0000000041720920.call:-1 < MinecraftServer.wrapMethod$bah000$fabric-client-gametest-api-v1$onRunServer:4903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x00000000416bd2b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:21:50] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x0000000041450630.call:-1 < Minecraft.wrapMethod$bag000$fabric-client-gametest-api-v1$onRun:4769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000004021c000.invokeStaticInit:-1 < LambdaForm$MH/0x0000000040045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x0000000040044c00.invokeStatic:-1 < LambdaForm$MH/0x0000000040045400.invokeExact_MT:-1
+[21:21:55] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$bah000$fabric-client-gametest-api-v1$postRunTasks:4923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x0000000041720920.call:-1 < MinecraftServer.wrapMethod$bah000$fabric-client-gametest-api-v1$onRunServer:4903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x00000000416bd2b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:21:55] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < LambdaForm$MH/0x00000000414d8c00.invoke:-1 < LambdaForm$MH/0x0000000041219000.invokeExact_MT:-1 < DowncallStub/0x0000000041212400.invoke:-1 < LambdaForm$DMH/0x0000000041212800.invokeStatic:-1 < LambdaForm$MH/0x00000000414d8800.invoke:-1 < LambdaForm$MH/0x0000000041218800.invokeExact_MT:-1 < JNIBindingsImpl/0x0000000040308000.callPJPV:-1 < JNI.callPJPV:2541 < VK10.nvkDestroyBufferView:2027 < VK10.vkDestroyBufferView:2032 < VulkanRenderPass.lambda$pushDescriptors$0:292 < VulkanRenderPass$$Lambda/0x00000000419f3c78.destroy:-1 < VulkanCommandEncoder$$Lambda/0x000000004122b680.destroy:-1 < DestructionQueue$$Lambda/0x00000000414706f8.accept:-1 < ReferenceArrayList.forEach:732 < DestructionQueue.rotate:40 < VulkanCommandEncoder.submit:285 < FrontendCommandEncoder.submit:46
+[21:22:00] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < ServerChunkCache.getChunk:157 < Level.getChunk:210 < LevelReader.getChunk:156 < Level.getChunk:205 < Level.getBlockState:356 < SpreadingSnowyBlock.randomTick:68 < BlockBehaviour$BlockStateBase.randomTick:1164 < ServerLevel.tickChunk:541 < ServerChunkCache.lambda$tickChunks$0:391 < ServerChunkCache$$Lambda/0x0000000041997c08.accept:-1 < ChunkMap.lambda$forEachBlockTickingChunk$0:982 < ChunkMap$$Lambda/0x0000000041995000.accept:-1 < DistanceManager.forEachEntityTickingChunk:196 < ChunkMap.forEachBlockTickingChunk:973 < ServerChunkCache.tickChunks:391 < ServerChunkCache.tickChunks:334 < ServerChunkCache.tick:319 < ServerLevel.tick:399
+[21:22:00] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < LambdaForm$MH/0x00000000414d8c00.invoke:-1 < LambdaForm$MH/0x0000000041219000.invokeExact_MT:-1 < DowncallStub/0x0000000041212400.invoke:-1 < LambdaForm$DMH/0x0000000041212800.invokeStatic:-1 < LambdaForm$MH/0x00000000414d8800.invoke:-1 < LambdaForm$MH/0x0000000041218800.invokeExact_MT:-1 < JNIBindingsImpl/0x0000000040308000.callPJPV:-1 < JNI.callPJPV:2541 < VK10.nvkDestroyBufferView:2027 < VK10.vkDestroyBufferView:2032 < VulkanRenderPass.lambda$pushDescriptors$0:292 < VulkanRenderPass$$Lambda/0x00000000419f3c78.destroy:-1 < VulkanCommandEncoder$$Lambda/0x000000004122b680.destroy:-1 < DestructionQueue$$Lambda/0x00000000414706f8.accept:-1 < ReferenceArrayList.forEach:732 < DestructionQueue.rotate:40 < VulkanCommandEncoder.submit:285 < FrontendCommandEncoder.submit:46
+[21:22:05] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$bah000$fabric-client-gametest-api-v1$postRunTasks:4923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x0000000041720920.call:-1 < MinecraftServer.wrapMethod$bah000$fabric-client-gametest-api-v1$onRunServer:4903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x00000000416bd2b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:22:05] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x0000000041450630.call:-1 < Minecraft.wrapMethod$bag000$fabric-client-gametest-api-v1$onRun:4769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000004021c000.invokeStaticInit:-1 < LambdaForm$MH/0x0000000040045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x0000000040044c00.invokeStatic:-1 < LambdaForm$MH/0x0000000040045400.invokeExact_MT:-1
+[21:23:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 사탕수수가 상자에 모임 : 상자에 74개
+[21:23:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[21:23:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 사탕수수 팜 짓기 : 피스톤 16, 관측기 2, 사탕수수 16, 물 8, 3590틱, (1.5 -58.0 11.5) 피 20 배고픔 20 정지 | 
+[21:23:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 사탕수수가 상자에 모임 : 상자에 74개
