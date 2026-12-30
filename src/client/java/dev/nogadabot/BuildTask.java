@@ -900,7 +900,10 @@ final class BuildTask implements Task {
 		scan();
 		scaffold.removeIf(p -> bot.grid.state(p).canBeReplaced() || plan.cells.containsKey(p) && plan.placed(bot.grid.state(p), plan.cells.get(p).want()));
 		List<Todo> open = new ArrayList<>();
-		for (Todo t : todo) if (later.getOrDefault(t.at(), 0) <= clock) open.add(t);
+		// 물이나 용암을 다 붓기 전에는 그 뒤 순서를 시작하지 않음 (덮어 버리면 못 부음)
+		int pour = Integer.MAX_VALUE;
+		for (Todo t : todo) if (t.kind() == Kind.PLACE && Plan.fluid(t.want())) pour = Math.min(pour, t.order());
+		for (Todo t : todo) if (t.order() <= pour && later.getOrDefault(t.at(), 0) <= clock) open.add(t);
 		if (open.isEmpty()) {
 			if (todo.isEmpty()) {
 				to(Step.MOP);
@@ -1072,7 +1075,7 @@ final class BuildTask implements Task {
 				if ((bot.grid.at(x, y, z) & Grid.WATER) != 0 || !allowed(x, y, z, order, aim) || badSpots.contains(new P(x, y, z))) return false;
 				for (Todo t : aim) {
 					if (t.kind() == Kind.PLACE) {
-						if (Placer.reaches(bot.grid, x, y, z, t.at(), 4.2)) return true;
+						if (Placer.reaches(bot.grid, x, y, z, t.at(), t.want(), 4.2)) return true;
 					} else if (!(t.at().x() == x && t.at().z() == z) && dev.nogadabot.core.Sight.canReach(bot.grid, x + 0.5, y + 1.62, z + 0.5, t.at(), 4.2)
 							&& (plan.exit == null || t.kind() != Kind.CLICK || new P(x, y, z).dist(plan.exit) < t.at().dist(plan.exit))) {
 						return true;
@@ -1121,6 +1124,7 @@ final class BuildTask implements Task {
 			case PLACE -> {
 				if (!s.canBeReplaced()) {
 					// 놓았는데 모양이 다름: 다음에 부수고 다시
+					Bot.LOG.info("모양 다름: {} 원하는 {} 지금 {}", t.at(), t.want(), s);
 					job = null;
 					return;
 				}

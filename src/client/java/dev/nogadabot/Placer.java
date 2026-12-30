@@ -190,8 +190,20 @@ final class Placer {
 
 	// ───────── 어디 서야 하는지 ─────────
 
+	/** 이쪽 옆 블록을 눌러야만 방향이 맞는 블록이면 그쪽. 아무 데나 되면 null */
+	private static Direction support(BlockState want) {
+		String n = McGrid.name(want);
+		boolean behind = n.endsWith("_trapdoor") || n.equals("ladder") || n.endsWith("wall_torch") || n.endsWith("wall_sign");
+		if (!behind && !n.equals("hopper")) return null;
+		for (var p : want.getProperties()) {
+			if (p.getName().equals("facing") && want.getValue(p) instanceof Direction d) return behind ? d.getOpposite() : d;
+		}
+		return null;
+	}
+
 	/** (x, y, z)에 서면 t에 놓을 수 있을 것 같은지. 길찾기에서 많이 불리므로 대충 봄 */
-	static boolean reaches(Grid g, int x, int y, int z, P t, double reach) {
+	static boolean reaches(Grid g, int x, int y, int z, P t, BlockState want, double reach) {
+		Direction only = support(want);
 		if (t.x() == x && t.z() == z && (t.y() == y || t.y() == y + 1)) return false;
 		double ex = x + 0.5;
 		double ey = y + 1.62;
@@ -205,7 +217,7 @@ final class Placer {
 			int dy = d.getStepY();
 			int dz = d.getStepZ();
 			int f = g.at(t.x() + dx, t.y() + dy, t.z() + dz);
-			if ((f & Grid.OPEN) != 0) continue;
+			if ((f & Grid.OPEN) != 0 || only != null && d != only) continue;
 			// 그 면이 눈 쪽을 보고 있어야 함
 			double px = t.x() + 0.5 + dx * 0.49;
 			double py = t.y() + 0.5 + dy * 0.49;
