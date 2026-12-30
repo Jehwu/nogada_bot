@@ -29,7 +29,7 @@ jobs:
               except Exception: continue
               for n in z.namelist():
                   if n in seen or not n.startswith('data/minecraft/'): continue
-                  if 'librarian' in n or n.endswith('tags/enchantment/tradeable.json') or n.endswith('tags/enchantment/non_treasure.json') or n.endswith('point_of_interest_type/acquirable_job_site.json'):
+                  if n.split('/')[-1] in ('piston.json','hopper.json','observer.json','chest.json','oak_planks.json','stick.json','iron_ingot_from_smelting_raw_iron.json','cobblestone_slab.json','oak_trapdoor.json','bucket.json','glass.json','white_bed.json','redstone.json','iron_ingot_from_iron_block.json','iron_ingot_from_nuggets.json','bamboo_planks.json','smooth_stone.json','stone.json') and ('recipe/' in n or 'tags/item' in n) or n.endswith('tags/item/planks.json') or n.endswith('tags/item/oak_logs.json') or n.endswith('tags/item/stone_crafting_materials.json') or n.endswith('tags/item/wooden_slabs.json') or n.endswith('tags/enchantment/tradeable.json') or n.endswith('tags/enchantment/non_treasure.json') or n.endswith('point_of_interest_type/acquirable_job_site.json'):
                       seen.add(n); o.write('## '+n+'\n'+' '.join(z.read(n).decode().split())[:900]+'\n')
           P
           git config user.name ci; git config user.email ci@users.noreply.github.com
