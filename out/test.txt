@@ -1,0 +1,127 @@
+[21:34:08] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:08] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:08] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[21:34:10] [Render thread/INFO] (노가다 봇) 팜 짓기 시작할게요
+[21:34:10] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 팜 짓기 시작할게요
+[21:34:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.1 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 상자로 가는 중
+[21:34:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (-0.5 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 상자에서 재료 꺼내는 중
+[21:34:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 재료 세는 중
+[21:34:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 상자에서 재료 꺼내는 중
+[21:34:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 재료 세는 중
+[21:34:13] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x11
+[21:34:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 50 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Oak Planks 조합하는 중
+[21:34:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 95 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 재료 세는 중
+[21:34:15] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x1
+[21:34:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Oak Planks 조합하는 중
+[21:34:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 115 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 재료 세는 중
+[21:34:16] [Render thread/INFO] (노가다 봇) 재료: CRAFT crafting_table x1
+[21:34:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 120 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Crafting Table 조합하는 중
+[21:34:18] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x1
+[21:34:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 145 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Oak Planks 조합하는 중
+[21:34:18] [Render thread/INFO] (노가다 봇) 재료: CRAFT crafting_table x1
+[21:34:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 165 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Crafting Table 조합하는 중
+[21:34:20] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:34:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 195 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Oak Planks 조합하는 중
+[21:34:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Oak Planks 조합하는 중
+[21:34:21] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_door x1
+[21:34:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 215 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Crafting Table 놓는 중
+[21:34:22] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_door x1
+[21:34:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 230 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Oak Door 조합하는 중
+[21:34:25] [Render thread/INFO] (노가다 봇) 재료: CRAFT white_bed x1
+[21:34:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 290 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | White Bed 조합하는 중
+[21:34:28] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x1
+[21:34:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 350 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Oak Planks 조합하는 중
+[21:34:29] [Render thread/INFO] (노가다 봇) 재료: CRAFT stick x1
+[21:34:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 370 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Stick 조합하는 중
+[21:34:30] [Render thread/INFO] (노가다 봇) 재료: CRAFT torch x1
+[21:34:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 395 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Torch 조합하는 중
+[21:34:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Torch 조합하는 중
+[21:34:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 420 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 재료 세는 중
+[21:34:31] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:34:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 425 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Oak Planks 조합하는 중
+[21:34:32] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_slab x3
+[21:34:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 445 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | Oak Slab 조합하는 중
+[21:34:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 500 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 지을 자리로 가는 중
+[21:34:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 505 (-0.6 -60.0 2.5) 피 20 배고픔 20 작은 집 짓기 2/102 | 짓는 중
+[21:34:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 535 (-0.3 -60.0 2.8) 피 20 배고픔 20 작은 집 짓기 6/102 | 자리 옮기는 중
+[21:34:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (0.4 -60.0 3.5) 피 20 배고픔 20 작은 집 짓기 6/102 | 짓는 중
+[21:34:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 550 (0.6 -60.0 4.2) 피 20 배고픔 20 작은 집 짓기 7/102 | 자리 옮기는 중
+[21:34:38] [Render thread/INFO] (노가다 봇) 여기선 안 됨: 0, -60, 5 에서 Todo[at=0, -60, 7, want=Block{minecraft:cobblestone}, order=0, kind=PLACE]
+[21:34:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 565 (1.5 -60.0 5.5) 피 20 배고픔 20 작은 집 짓기 7/102 | 짓는 중
+[21:34:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 585 (1.7 -60.0 5.6) 피 20 배고픔 20 작은 집 짓기 10/102 | 자리 옮기는 중
+[21:34:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 590 (2.5 -60.0 5.5) 피 20 배고픔 20 작은 집 짓기 10/102 | 짓는 중
+[21:34:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (2.6 -60.0 5.5) 피 20 배고픔 20 작은 집 짓기 11/102 | 짓는 중
+[21:34:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 605 (2.6 -60.0 5.5) 피 20 배고픔 20 작은 집 짓기 12/102 | 자리 옮기는 중
+[21:34:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 615 (2.5 -59.0 6.6) 피 20 배고픔 20 작은 집 짓기 12/102 | 짓는 중
+[21:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 645 (2.4 -59.0 6.8) 피 20 배고픔 20 작은 집 짓기 17/102 | 자리 옮기는 중
+[21:34:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 655 (1.4 -59.0 7.5) 피 20 배고픔 20 작은 집 짓기 17/102 | 짓는 중
+[21:34:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 680 (1.4 -59.0 7.6) 피 20 배고픔 20 작은 집 짓기 21/102 | 자리 옮기는 중
+[21:34:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 690 (0.4 -59.0 7.5) 피 20 배고픔 20 작은 집 짓기 21/102 | 짓는 중
+[21:34:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 700 (0.4 -59.0 7.5) 피 20 배고픔 20 작은 집 짓기 23/102 | 자리 옮기는 중
+[21:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 705 (-0.4 -59.0 7.6) 피 20 배고픔 20 작은 집 짓기 23/102 | 짓는 중
+[21:34:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 725 (-0.5 -59.0 7.6) 피 20 배고픔 20 작은 집 짓기 26/102 | 자리 옮기는 중
+[21:34:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 740 (1.5 -59.0 9.5) 피 20 배고픔 20 작은 집 짓기 26/102 | 짓는 중
+[21:34:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (1.5 -59.0 9.5) 피 20 배고픔 20 작은 집 짓기 32/102 | 짓는 중
+[21:34:53] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -59, 7, want=Block{minecraft:oak_planks}, order=50, kind=PLACE] (남은 64)
+[21:34:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 860 (1.7 -58.6 9.4) 피 20 배고픔 20 작은 집 짓기 38/102 | 자리 옮기는 중
+[21:34:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 870 (2.4 -58.0 9.5) 피 20 배고픔 20 작은 집 짓기 38/102 | 짓는 중
+[21:34:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 895 (2.6 -58.0 9.5) 피 20 배고픔 20 작은 집 짓기 41/102 | 자리 옮기는 중
+[21:34:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 910 (0.4 -58.0 10.6) 피 20 배고픔 20 작은 집 짓기 41/102 | 짓는 중
+[21:34:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 925 (0.1 -58.0 10.5) 피 20 배고픔 20 작은 집 짓기 43/102 | 자리 옮기는 중
+[21:34:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 935 (-1.5 -58.0 9.6) 피 20 배고픔 20 작은 집 짓기 43/102 | 짓는 중
+[21:35:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (-1.6 -58.0 9.5) 피 20 배고픔 20 작은 집 짓기 51/102 | 짓는 중
+[21:35:02] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-2, -58, 9, want=Block{minecraft:oak_planks}, order=100, kind=PLACE] (남은 45)
+[21:35:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1035 (-1.6 -58.0 9.5) 피 20 배고픔 20 작은 집 짓기 57/102 | 자리 옮기는 중
+[21:35:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1055 (-0.4 -59.0 9.6) 피 20 배고픔 20 작은 집 짓기 57/102 | 짓는 중
+[21:35:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1070 (-0.2 -59.0 9.5) 피 20 배고픔 20 작은 집 짓기 59/102 | 자리 옮기는 중
+[21:35:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1105 (2.5 -57.0 7.5) 피 20 배고픔 20 작은 집 짓기 59/102 | 짓는 중
+[21:35:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (2.6 -57.0 7.5) 피 20 배고픔 20 작은 집 짓기 71/102 | 짓는 중
+[21:35:11] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=2, -57, 7, want=Block{minecraft:oak_planks}, order=150, kind=PLACE] (남은 29)
+[21:35:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1215 (2.3 -57.0 7.6) 피 20 배고픔 20 작은 집 짓기 73/102 | 자리 옮기는 중
+[21:35:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1230 (1.4 -58.0 7.4) 피 20 배고픔 20 작은 집 짓기 73/102 | 짓는 중
+[21:35:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1250 (0.8 -58.0 7.5) 피 20 배고픔 20 작은 집 짓기 75/102 | 자리 옮기는 중
+[21:35:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1300 (-1.5 -60.0 4.5) 피 20 배고픔 20 작은 집 짓기 75/102 | 짓는 중
+[21:35:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1315 (-1.9 -60.0 4.8) 피 20 배고픔 20 작은 집 짓기 76/102 | 자리 옮기는 중
+[21:35:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1345 (-3.4 -60.0 10.5) 피 20 배고픔 20 작은 집 짓기 76/102 | 짓는 중
+[21:35:18] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=-2, -56, 10, want=Block{minecraft:cobblestone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false], order=200, kind=PLACE] (남은 25)
+[21:35:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1360 (-3.5 -60.0 10.6) 피 20 배고픔 20 작은 집 짓기 77/102 | 자리 옮기는 중
+[21:35:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1385 (-3.5 -60.0 10.6) 피 20 배고픔 20 작은 집 짓기 77/102 | 블록 놓으면서 자리 옮기는 중
+[21:35:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1400 (-3.5 -58.6 10.6) 피 20 배고픔 20 작은 집 짓기 77/102 | 블록 놓으면서 자리 옮기는 중
+[21:35:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1420 (-3.5 -57.0 10.6) 피 20 배고픔 20 작은 집 짓기 77/102 | 짓는 중
+[21:35:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1450 (-3.5 -57.0 10.3) 피 20 배고픔 20 작은 집 짓기 81/102 | 자리 옮기는 중
+[21:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1490 (-4.6 -60.0 6.4) 피 20 배고픔 20 작은 집 짓기 81/102 | 짓는 중
+[21:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1500 (-4.6 -60.0 6.4) 피 20 배고픔 20 작은 집 짓기 82/102 | 자리 옮기는 중
+[21:35:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1530 (-0.5 -60.0 3.5) 피 20 배고픔 20 작은 집 짓기 82/102 | 짓는 중
+[21:35:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1540 (-0.5 -60.0 3.5) 피 20 배고픔 20 작은 집 짓기 83/102 | 자리 옮기는 중
+[21:35:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1550 (0.6 -60.0 3.5) 피 20 배고픔 20 작은 집 짓기 83/102 | 짓는 중
+[21:35:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1560 (0.8 -60.0 3.6) 피 20 배고픔 20 작은 집 짓기 84/102 | 자리 옮기는 중
+[21:35:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1565 (1.6 -60.0 3.5) 피 20 배고픔 20 작은 집 짓기 84/102 | 짓는 중
+[21:35:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1575 (1.6 -60.0 3.5) 피 20 배고픔 20 작은 집 짓기 85/102 | 자리 옮기는 중
+[21:35:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1585 (2.5 -60.0 3.6) 피 20 배고픔 20 작은 집 짓기 85/102 | 짓는 중
+[21:35:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1595 (2.5 -60.0 4.2) 피 20 배고픔 20 작은 집 짓기 86/102 | 자리 옮기는 중
+[21:35:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (3.0 -60.0 5.1) 피 20 배고픔 20 작은 집 짓기 86/102 | 자리 옮기는 중
+[21:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1620 (5.5 -60.0 7.5) 피 20 배고픔 20 작은 집 짓기 86/102 | 짓는 중
+[21:35:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1630 (5.5 -60.0 7.5) 피 20 배고픔 20 작은 집 짓기 87/102 | 자리 옮기는 중
+[21:35:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1640 (5.5 -60.0 8.6) 피 20 배고픔 20 작은 집 짓기 87/102 | 짓는 중
+[21:35:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1650 (5.4 -60.0 8.8) 피 20 배고픔 20 작은 집 짓기 88/102 | 자리 옮기는 중
+[21:35:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1655 (5.5 -60.0 9.5) 피 20 배고픔 20 작은 집 짓기 88/102 | 짓는 중
+[21:35:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1665 (5.5 -60.0 9.6) 피 20 배고픔 20 작은 집 짓기 89/102 | 자리 옮기는 중
+[21:35:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1675 (5.4 -60.0 10.5) 피 20 배고픔 20 작은 집 짓기 89/102 | 짓는 중
+[21:35:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1685 (5.4 -60.0 10.5) 피 20 배고픔 20 작은 집 짓기 90/102 | 자리 옮기는 중
+[21:35:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1715 (1.5 -60.0 13.5) 피 20 배고픔 20 작은 집 짓기 90/102 | 짓는 중
+[21:35:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1725 (1.4 -60.0 13.4) 피 20 배고픔 20 작은 집 짓기 91/102 | 자리 옮기는 중
+[21:35:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1730 (0.6 -60.0 13.5) 피 20 배고픔 20 작은 집 짓기 91/102 | 짓는 중
+[21:35:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1750 (0.2 -60.0 13.1) 피 20 배고픔 20 작은 집 짓기 93/102 | 자리 옮기는 중
+[21:35:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (-0.2 -60.0 5.5) 피 20 배고픔 20 작은 집 짓기 93/102 | 자리 옮기는 중
+[21:35:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1840 (0.5 -59.0 6.5) 피 20 배고픔 20 작은 집 짓기 93/102 | 짓는 중
+[21:35:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1885 (0.5 -59.0 7.2) 피 20 배고픔 20 작은 집 짓기 99/102 | 자리 옮기는 중
+[21:35:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1890 (0.5 -59.0 7.6) 피 20 배고픔 20 작은 집 짓기 99/102 | 짓는 중
+[21:35:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1920 (0.5 -59.0 7.4) 피 20 배고픔 20 작은 집 짓기 102/102 | 발판 치우는 중
+[21:35:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (-2.6 -60.0 6.6) 피 20 배고픔 20 작은 집 짓기 102/102 | 발판 치우는 중
+[21:35:51] [Render thread/INFO] (노가다 봇) 작은 집 다 지었어요! (1분 걸림, 블록 3개 캠)
+[21:35:51] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 작은 집 다 지었어요! (1분 걸림, 블록 3개 캠)
+[21:35:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2010 (-2.6 -60.0 6.6) 피 20 배고픔 20 정지 | 
+[21:35:51] [Render thread/INFO] (Minecraft) [System] [CHAT] Your game mode has been updated to Spectator Mode
+[21:35:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 도면 파일로 짓기 : 판자 43/44, 문 2/2, 침대 2/2, 유리 3/3, 계단 10/10, 반블록 15/15, 횃불 1/1, 2010틱, (-2.6 -60.0 6.6) 피 20 배고픔 20 정지 | 
+[21:35:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[21:35:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 도면 파일로 짓기 : 판자 43/44, 문 2/2, 침대 2/2, 유리 3/3, 계단 10/10, 반블록 15/15, 횃불 1/1, 2010틱, (-2.6 -60.0 6.6) 피 20 배고픔 20 정지 | 
