@@ -53,6 +53,7 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("cane")) cane();
 		if (only.contains("tower")) tower();
 		if (only.contains("golfarm")) ironFarm();
+		if (only.contains("litem")) litematic();
 		if (only.contains("scratch")) scratch();
 		if (only.contains("farmmenu")) farmMenu();
 		if (only.contains("perf")) perf();
@@ -1761,6 +1762,88 @@ public class BotTest implements FabricClientGameTest {
 	}
 
 	/** 완성품을 다 갖고 사탕수수 팜 짓기, 그다음 정말 모이는지 */
+	/** 작은 집을 .litematic 파일로 만들어 놓고 그대로 짓는지 */
+	private void litematic() {
+		open();
+		try {
+			server("tick rate 60");
+			kit();
+			server("tp @a 0.5 -60 2.5 0 0");
+			stock(-4, -60, 2, "oak_log 24", "cobblestone 90", "glass 8", "coal 4", "white_wool 6", "cobblestone_stairs 14");
+			String[][] rows = {
+					{"SSSSS", "SSSSS", "SSSSS", "SSSSS", "SSSSS"},
+					{"PPdPP", "Pb.cP", "PB..P", "P...P", "PPPPP"},
+					{"PPDPP", "Pt..P", "G...G", "P...P", "PPGPP"},
+					{"PPPPP", "P...P", "P...P", "P...P", "PPPPP"},
+					{"nnnnn", "ppppp", "ppppp", "ppppp", "sssss"}};
+			java.util.Map<Character, String> key = new java.util.LinkedHashMap<>();
+			key.put('.', "air");
+			key.put('S', "cobblestone");
+			key.put('P', "oak_planks");
+			key.put('G', "glass");
+			key.put('d', "oak_door[facing=south,half=lower,hinge=left]");
+			key.put('D', "oak_door[facing=south,half=upper,hinge=left]");
+			key.put('b', "white_bed[facing=south,part=foot]");
+			key.put('B', "white_bed[facing=south,part=head]");
+			key.put('c', "crafting_table");
+			key.put('t', "wall_torch[facing=east]");
+			key.put('n', "cobblestone_stairs[facing=south,half=bottom]");
+			key.put('s', "cobblestone_stairs[facing=north,half=bottom]");
+			key.put('p', "oak_slab[type=bottom]");
+			var palette = new net.minecraft.nbt.ListTag();
+			List<Character> ids = new ArrayList<>(key.keySet());
+			for (String v : key.values()) {
+				var t = new net.minecraft.nbt.CompoundTag();
+				t.putString("Name", "minecraft:" + v.replaceAll("\\[.*", ""));
+				if (v.contains("[")) {
+					var props = new net.minecraft.nbt.CompoundTag();
+					for (String kv : v.replaceAll(".*\\[|\\]", "").split(",")) props.putString(kv.split("=")[0], kv.split("=")[1]);
+					t.put("Properties", props);
+				}
+				palette.add(t);
+			}
+			int bits = 32 - Integer.numberOfLeadingZeros(ids.size() - 1);
+			long[] data = new long[(125 * bits + 63) / 64];
+			for (int i = 0; i < 125; i++) {
+				long v = ids.indexOf(rows[i / 25][i / 5 % 5].charAt(i % 5));
+				int bit = i * bits;
+				data[bit >> 6] |= v << (bit & 63);
+				if ((bit & 63) + bits > 64) data[(bit >> 6) + 1] |= v >>> 64 - (bit & 63);
+			}
+			var region = new net.minecraft.nbt.CompoundTag();
+			region.put("BlockStatePalette", palette);
+			region.putLongArray("BlockStates", data);
+			for (String n : new String[] {"Position", "Size"}) {
+				var t = new net.minecraft.nbt.CompoundTag();
+				for (String a : new String[] {"x", "y", "z"}) t.putInt(a, n.equals("Size") ? 5 : 0);
+				region.put(n, t);
+			}
+			var regions = new net.minecraft.nbt.CompoundTag();
+			regions.put("house", region);
+			var root = new net.minecraft.nbt.CompoundTag();
+			root.put("Regions", regions);
+			var dir = net.fabricmc.loader.api.FabricLoader.getInstance().getConfigDir().resolve("nogadabot-plans");
+			try {
+				java.nio.file.Files.createDirectories(dir);
+				net.minecraft.nbt.NbtIo.writeCompressed(root, dir.resolve("작은 집.litematic"));
+			} catch (java.io.IOException e) {
+				throw new RuntimeException(e);
+			}
+			site("file:작은 집.litematic", 0, -60, 6);
+			context.waitTicks(20);
+			say("bot build");
+			int t = run(12000, 200);
+			String got = "판자 " + built(-6, -60, 4, 6, -55, 14, "oak_planks") + "/44, 문 " + built(-6, -60, 4, 6, -55, 14, "oak_door") + "/2, 침대 " + built(-6, -60, 4, 6, -55, 14, "white_bed") + "/2, 유리 "
+					+ built(-6, -60, 4, 6, -55, 14, "minecraft:glass") + "/3, 계단 " + built(-6, -60, 4, 6, -55, 14, "cobblestone_stairs") + "/10, 반블록 " + built(-6, -60, 4, 6, -55, 14, "oak_slab") + "/15, 횃불 " + built(-6, -60, 4, 6, -55, 14, "wall_torch") + "/1, " + t + "틱, " + state();
+			picture("house", -5, -56, 1, -40, 25);
+			check("도면 파일로 짓기", built(-6, -60, 4, 6, -55, 14, "oak_door") == 2 && built(-6, -60, 4, 6, -55, 14, "cobblestone_stairs") == 10 && built(-6, -60, 4, 6, -55, 14, "oak_slab") == 15, got);
+		} finally {
+			close();
+		}
+	}
+
+	private static final boolean BAMBOO = "bamboo".equals(System.getenv("BOT_SEED"));
+
 	private void cane() {
 		open();
 		try {
@@ -1768,18 +1851,18 @@ public class BotTest implements FabricClientGameTest {
 			kit();
 			server("tp @a 0.5 -60 2.5 0 0");
 			server("fill -1 -61 -3 0 -61 -2 water");
-			stock(-4, -60, 2, "piston 10", "redstone 80", "iron_ingot 25", "oak_log 12", "observer 1", "quartz 1", "dirt 16", "sugar_cane 16", "cobblestone 250");
-			site("CANE", 0, -60, 6);
+			stock(-4, -60, 2, "piston 10", "redstone 80", "iron_ingot 25", "oak_log 12", "observer 1", "quartz 1", "dirt 16", (BAMBOO ? "bamboo" : "sugar_cane") + " 16", "cobblestone 250");
+			site(BAMBOO ? "BAMBOO" : "CANE", 0, -60, 6);
 			context.waitTicks(20);
 			say("bot build");
 			int t = run(12000, 200);
-			check("사탕수수 팜 짓기", built(-3, -60, 6, 3, -56, 15, "piston}") == 16 && built(-3, -60, 6, 3, -56, 15, "sugar_cane") == 16, "피스톤 " + built(-3, -60, 6, 3, -56, 15, "piston}") + ", 관측기 " + built(-3, -60, 6, 3, -56, 15, "observer")
-					+ ", 사탕수수 " + built(-3, -60, 6, 3, -56, 15, "sugar_cane") + ", 물 " + built(-3, -60, 6, 3, -56, 15, "minecraft:water") + ", " + t + "틱, " + state());
+			check((BAMBOO ? "대나무" : "사탕수수") + " 팜 짓기", built(-3, -60, 6, 3, -56, 15, "piston}") == 16 && built(-3, -60, 6, 3, -56, 15, BAMBOO ? "bamboo" : "sugar_cane") == 16, "피스톤 " + built(-3, -60, 6, 3, -56, 15, "piston}") + ", 관측기 " + built(-3, -60, 6, 3, -56, 15, "observer")
+					+ ", 사탕수수 " + built(-3, -60, 6, 3, -56, 15, BAMBOO ? "bamboo" : "sugar_cane") + ", 물 " + built(-3, -60, 6, 3, -56, 15, "minecraft:water") + ", " + t + "틱, " + state());
 			picture("cane", -6, -52, 2, -40, 35);
 			server("gamerule random_tick_speed 300");
 			server("gamerule randomTickSpeed 300");
 			context.waitTicks(3000);
-			int got = inChest(0, -60, 6, "sugar_cane");
+			int got = inChest(0, -60, 6, BAMBOO ? "bamboo" : "sugar_cane");
 			check("사탕수수가 상자에 모임", got > 10, "상자에 " + got + "개");
 			picture("cane_after", 6, -54, 2, 40, 30);
 		} finally {
@@ -1880,12 +1963,15 @@ public class BotTest implements FabricClientGameTest {
 			picture("tower_inside", -6, -33, 9, -45, 20);
 			server("gamemode survival @a");
 			server("gamerule spawn_mobs true");
-			server("gamerule doMobSpawning true");
-			server("time set midnight");
+			server("difficulty hard");
+			server("time set noon");
 			server("effect give @a resistance infinite 5");
 			server("tp @a 0.5 -59 12.5 0 5");
 			for (int i = 0; i < 6; i++) {
-				context.waitTicks(1200);
+				for (int k = 0; k < 12; k++) {
+					context.waitTicks(100);
+					server("kill @e[type=slime]");
+				}
 				log("떨어진 몬스터: " + world.getServer().computeOnServer(s -> {
 					int low = 0;
 					int room = 0;

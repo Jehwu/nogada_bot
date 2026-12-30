@@ -41,9 +41,17 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: tower, test: tower, seed: from270 }
+          - { name: tower, test: tower }
+          - { name: drop, test: tower, seed: from910 }
           - { name: menu, test: farmmenu }
-          - { name: iron, test: golfarm, seed: from880 }
+          - { name: iron, test: golfarm }
+          - { name: cane, test: cane }
+          - { name: bamboo, test: cane, seed: bamboo }
+          - { name: house, test: litem }
+          - { name: scratch, test: scratch }
+          - { name: gather, test: gather }
+          - { name: natural, test: natural }
+          - { name: flat, test: flat }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }

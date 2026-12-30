@@ -106,7 +106,7 @@ enum Plans {
 		p.air(1, 11, 3, 3, 14, 10);
 		// 골렘은 물에서 떠올라 한 칸을 더 딛고 두 칸 턱도 넘으므로 세 칸
 		for (int y = 11; y <= 13; y++) {
-			String rim = y == 11 ? STONE : "glass";
+			String rim = y <= 12 ? STONE : "glass";
 			// 맨 위 턱까지 쌓으면 물 부을 자리에 손이 안 닿음
 			int order = y == 13 ? 890 : y * 10;
 			for (int z = 0; z <= 11; z++) {
@@ -223,7 +223,7 @@ enum Plans {
 		p.roofFrom = 280;
 		p.roofY = 28;
 		// 올라온 구멍은 마지막에 밑에서 막음
-		for (int z = 15; z <= 17; z++) p.set(12, 25, z, STONE, 900);
+		for (int z = 15; z <= 17; z++) p.set(12, 25, z, STONE, 900 + 10 * (17 - z));
 		p.sealFrom = 900;
 		p.exit = new dev.nogadabot.core.P(12, 25, 16);
 		for (int x = 1; x <= 18; x++) for (int z = 1; z <= 18; z++) for (int y = 25; y <= 27; y++) p.inside.add(new dev.nogadabot.core.P(x, y, z));
