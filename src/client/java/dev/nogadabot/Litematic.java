@@ -9,9 +9,9 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
 import net.minecraft.nbt.NbtAccounter;
 import net.minecraft.nbt.NbtIo;
-import net.minecraft.nbt.NbtUtils;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.Property;
 
 /** .litematic 도면 파일 읽기 */
 final class Litematic {
@@ -48,13 +48,13 @@ final class Litematic {
 		BlockState[] palette = new BlockState[names.size()];
 		for (int i = 0; i < palette.length; i++) {
 			CompoundTag t = names.getCompoundOrEmpty(i);
-			String id = t.getStringOr("Name", "minecraft:air");
+			String id = t.getStringOr("Name", t.getStringOr("name", "minecraft:air"));
 			Identifier key = Identifier.tryParse(id);
 			if (key == null || !BuiltInRegistries.BLOCK.containsKey(key)) {
 				plan.unknown.add(id);
 				palette[i] = null;
 			} else {
-				palette[i] = NbtUtils.readBlockState(BuiltInRegistries.BLOCK, t);
+				palette[i] = state(BuiltInRegistries.BLOCK.getValue(key).defaultBlockState(), t.contains("Properties") ? t.getCompoundOrEmpty("Properties") : t.getCompoundOrEmpty("properties"));
 			}
 		}
 		long[] data = r.getLongArray("BlockStates").orElse(new long[0]);
@@ -80,6 +80,18 @@ final class Litematic {
 				}
 			}
 		}
+	}
+
+	private static BlockState state(BlockState s, CompoundTag props) {
+		for (String k : props.keySet()) {
+			Property<?> p = s.getBlock().getStateDefinition().getProperty(k);
+			if (p != null) s = with(s, p, props.getStringOr(k, ""));
+		}
+		return s;
+	}
+
+	private static <T extends Comparable<T>> BlockState with(BlockState s, Property<T> p, String v) {
+		return p.getValue(v).map(x -> s.setValue(p, x)).orElse(s);
 	}
 
 	/** 한 층에서 단단한 블록, 붙는 것, 물, 작물 순서 */

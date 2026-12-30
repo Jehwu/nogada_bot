@@ -101,10 +101,40 @@ public class BotTest implements FabricClientGameTest {
 	}
 
 	/** 봇이 멈출 때까지 기다림. 걸린 틱을 돌려줌 */
+	private static volatile long beat;
+	private static Thread watcher;
+
+	/** 게임이 멈추면 어디서 멈췄는지 남김 */
+	private void watch() {
+		beat = System.currentTimeMillis();
+		if (watcher != null) return;
+		watcher = new Thread(() -> {
+			for (int n = 0; n < 4; ) {
+				try {
+					Thread.sleep(5000);
+				} catch (InterruptedException e) {
+					return;
+				}
+				if (System.currentTimeMillis() - beat < 40000) continue;
+				n++;
+				Thread.getAllStackTraces().forEach((t, st) -> {
+					if (!t.getName().equals("Render thread") && !t.getName().equals("Server thread")) return;
+					StringBuilder b = new StringBuilder("멈춤 " + t.getName());
+					for (int i = 0; i < Math.min(18, st.length); i++) b.append(" < ").append(st[i].getClassName().replaceAll(".*\\.", "")).append('.').append(st[i].getMethodName()).append(':').append(st[i].getLineNumber());
+					System.out.println("[BOTTEST] " + b);
+				});
+			}
+		});
+		watcher.setDaemon(true);
+		watcher.start();
+	}
+
 	private int run(int limit, int logEvery) {
 		String last = "";
 		int t = 0;
+		watch();
 		for (; t < limit; t += 5) {
+			beat = System.currentTimeMillis();
 			context.waitTicks(5);
 			String s = state();
 			String key = s.substring(s.indexOf('|') + 1);

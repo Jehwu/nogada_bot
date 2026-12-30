@@ -1,10 +1,10 @@
 name: dev
 on:
   push:
-    branches: [dev]
+    branches: [dev, side]
 permissions:
   contents: write
-concurrency: { group: dev, cancel-in-progress: true }
+concurrency: { group: "${{ github.ref }}", cancel-in-progress: true }
 jobs:
   probe:
     runs-on: ubuntu-24.04
