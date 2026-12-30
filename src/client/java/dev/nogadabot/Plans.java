@@ -107,13 +107,15 @@ enum Plans {
 		// 골렘은 물에서 떠올라 한 칸을 더 딛고 두 칸 턱도 넘으므로 세 칸
 		for (int y = 11; y <= 13; y++) {
 			String rim = y == 11 ? STONE : "glass";
+			// 맨 위 턱까지 쌓으면 물 부을 자리에 손이 안 닿음
+			int order = y == 13 ? 890 : y * 10;
 			for (int z = 0; z <= 11; z++) {
-				p.set(0, y, z, rim, y * 10);
-				p.set(4, y, z, rim, y * 10);
+				p.set(0, y, z, rim, order);
+				p.set(4, y, z, rim, order);
 			}
 			for (int x = 1; x <= 3; x++) {
-				p.set(x, y, 0, rim, y * 10);
-				p.set(x, y, 11, rim, y * 10);
+				p.set(x, y, 0, rim, order);
+				p.set(x, y, 11, rim, order);
 			}
 		}
 		for (int x = 1; x <= 3; x++) p.set(x, 11, 10, "water[level=0]", 880);

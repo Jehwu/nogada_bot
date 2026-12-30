@@ -265,8 +265,10 @@ final class BuildTask implements Task {
 
 	// ───────── 무엇이 남았는지 ─────────
 
-	private static int late(Plan plan, Plan.Cell c) {
-		return plan.exit != null ? CLICK_LATE : c.order() + 1;
+	/** 나가는 구멍에서 먼 물길의 다락문부터 */
+	private int late(Plan.Cell c) {
+		if (plan.exit == null) return c.order() + 1;
+		return besideExit(c.at()) ? CLICK_LATE + 1 : CLICK_LATE;
 	}
 
 	private void scan() {
@@ -279,7 +281,7 @@ final class BuildTask implements Task {
 			} else if (hopeless.contains(c.at())) {
 				continue;
 			} else if (plan.needsClick(s, c.want())) {
-				out.add(new Todo(c.at(), c.want(), late(plan, c), Kind.CLICK));
+				out.add(new Todo(c.at(), c.want(), late(c), Kind.CLICK));
 			} else if (!s.canBeReplaced() && !pushed(s)) {
 				out.add(new Todo(c.at(), c.want(), c.order(), Kind.CLEAR));
 			} else if (!pushed(s)) {
@@ -906,7 +908,8 @@ final class BuildTask implements Task {
 		// 물이나 용암을 다 붓기 전에는 그 뒤 순서를 시작하지 않음 (덮어 버리면 못 부음)
 		int pour = Integer.MAX_VALUE;
 		for (Todo t : todo) if (t.kind() == Kind.PLACE && Plan.fluid(t.want())) pour = Math.min(pour, t.order());
-		for (Todo t : todo) if (t.order() <= pour && later.getOrDefault(t.at(), 0) <= clock) open.add(t);
+		int first = todo.isEmpty() ? 0 : todo.get(0).order();
+		for (Todo t : todo) if (t.order() <= pour && (t.order() < plan.sealFrom || first >= plan.sealFrom || first < 0) && later.getOrDefault(t.at(), 0) <= clock) open.add(t);
 		if (open.isEmpty()) {
 			if (todo.isEmpty()) {
 				to(Step.MOP);
@@ -949,7 +952,8 @@ final class BuildTask implements Task {
 			return;
 		}
 		Vec3 eye = bot.player().getEyePosition();
-		boolean late = plan.exit != null && low == CLICK_LATE;
+		boolean late = plan.exit != null && (low == CLICK_LATE || low == CLICK_LATE + 1);
+		if (late) group.removeIf(t -> t.order() != low);
 		if (late) group.sort(Comparator.comparingDouble(t -> -t.at().dist(plan.exit)));
 		else group.sort(Comparator.comparingDouble((Todo t) -> t.order() * 0.35 + eye.distanceTo(center(t.at()))));
 		if (late) group = group.subList(0, Math.min(4, group.size()));
@@ -1041,7 +1045,7 @@ final class BuildTask implements Task {
 	private boolean allowed(int x, int y, int z, int order, List<Todo> group) {
 		if (plan.noStand.contains(new P(x, y, z)) || order >= plan.roofFrom && y >= plan.roofY) return false;
 		if (order >= plan.sealFrom && plan.inside.contains(new P(x, y, z))) return false;
-		if (plan.exit != null && order == CLICK_LATE) {
+		if (plan.exit != null && (order == CLICK_LATE || order == CLICK_LATE + 1)) {
 			if (plan.cells.get(new P(x, y - 1, z)) instanceof Plan.Cell c && McGrid.name(c.want()).endsWith("trapdoor")) return false;
 			for (Todo t : group) if (side(x, z, t.at())) return true;
 			return false;
@@ -1055,6 +1059,14 @@ final class BuildTask implements Task {
 		double cz = plan.plugs.stream().mapToInt(P::z).average().orElse(0);
 		if (Math.abs(t.z() - cz) > Math.abs(t.x() - cx)) return (x > cx) == (plan.exit.x() > cx);
 		return (z > cz) == (plan.exit.z() > cz);
+	}
+
+	/** 나가는 구멍이 있는 바닥에 붙은 물길인지 */
+	private boolean besideExit(P t) {
+		double cx = plan.plugs.stream().mapToInt(P::x).average().orElse(0);
+		double cz = plan.plugs.stream().mapToInt(P::z).average().orElse(0);
+		if (Math.abs(t.z() - cz) > Math.abs(t.x() - cx)) return (t.z() > cz) == (plan.exit.z() > cz);
+		return (t.x() > cx) == (plan.exit.x() > cx);
 	}
 
 	private boolean ready(Todo t) {
