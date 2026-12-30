@@ -82,7 +82,7 @@ final class MineTask implements Task {
 		this.soft = new Guard(bot.grid, stairs::contains);
 		this.firm = new Guard(bot.grid, p -> stairs.contains(p) || trail.isFloor(p));
 		this.pickup.grid = soft;
-		this.map = Config.findOre ? new OreMap(bot, ore) : null;
+		this.map = Config.findOre && ore != Ore.STONE ? new OreMap(bot, ore) : null;
 		P here = bot.here();
 		this.targetY = Math.min(here.y(), ore.level);
 		double yaw = Math.toRadians(bot.player().getYRot());
@@ -455,6 +455,7 @@ final class MineTask implements Task {
 
 	/** 인벤이 거의 찼으면 지나온 쪽으로 돌을 던져 버림. 버리는 중이면 true */
 	private boolean dump(P here) {
+		if (ore == Ore.STONE) return false;
 		if (!dumping) {
 			// 상자가 없으면 멈추는 것보다 돌을 버리고 계속 캐는 게 나음
 			if (!Config.dropJunk && ChestRun.ready(bot) || bot.inv.freeSlots() > 3 || bot.inv.junkSlot() < 0 || !bot.player().onGround()) return false;

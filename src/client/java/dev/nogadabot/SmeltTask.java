@@ -38,6 +38,10 @@ final class SmeltTask implements Task {
 	private int got;
 	private int clicks;
 	private boolean noFuel;
+	/** 정해 두면 이것만 limit개까지 구움 */
+	private String only;
+	private int limit = Integer.MAX_VALUE;
+	private int fed;
 
 	private SmeltTask(Bot bot, List<P> furnaces, int total) {
 		this.bot = bot;
@@ -61,6 +65,18 @@ final class SmeltTask implements Task {
 			case "smoker" -> food;
 			default -> ore || food;
 		};
+	}
+
+	private boolean mine(ItemStack s, String furnace) {
+		return only == null ? raw(s, furnace) : Recipes.is(s, only) && (furnace.equals("furnace") || raw(s, furnace));
+	}
+
+	/** 화로 하나에 정해진 것만 굽기 */
+	static SmeltTask one(Bot bot, P furnace, String what, int n) {
+		SmeltTask t = new SmeltTask(bot, List.of(furnace), n);
+		t.only = what;
+		t.limit = n;
+		return t;
 	}
 
 	private static boolean fuel(ItemStack s) {
@@ -165,7 +181,7 @@ final class SmeltTask implements Task {
 				}
 				if (now == null) {
 					if (readyAt.values().stream().allMatch(t -> t < 0)) {
-						String left = bot.inv.count(s -> raw(s, "furnace")) > 0 && noFuel ? ". 연료(석탄, 숯)가 모자라서 남은 게 있어요" : "";
+						String left = bot.inv.count(s -> mine(s, "furnace")) > 0 && noFuel ? ". 연료(석탄, 숯)가 모자라서 남은 게 있어요" : "";
 						bot.complete("굽기 끝! " + got + "개" + left);
 						return;
 					}
@@ -236,9 +252,9 @@ final class SmeltTask implements Task {
 		}
 
 		// 2. 이 화로 몫만큼 넣기
-		int mine = bot.inv.count(s -> raw(s, name)) + (held.isEmpty() || !raw(held, name) ? 0 : held.getCount());
+		int mine = Math.min(limit - fed, bot.inv.count(s -> mine(s, name)) + (held.isEmpty() || !mine(held, name) ? 0 : held.getCount()));
 		if (share == 0) share = Math.min(64, (int) Math.ceil(mine / (double) Math.max(1, waiting())));
-		if (raw(held, name)) {
+		if (mine(held, name)) {
 			if (input.getCount() < share && (input.isEmpty() || input.getItem() == held.getItem())) {
 				if (held.getCount() <= share - input.getCount()) click(m, INPUT, 0, ContainerInput.PICKUP);
 				else click(m, INPUT, 1, ContainerInput.PICKUP);
@@ -248,7 +264,7 @@ final class SmeltTask implements Task {
 			return;
 		}
 		if (held.isEmpty() && input.getCount() < share && share > 0) {
-			int s = find(m, i -> raw(i, name) && (m.getSlot(INPUT).getItem().isEmpty() || i.getItem() == m.getSlot(INPUT).getItem().getItem()));
+			int s = find(m, i -> mine(i, name) && (m.getSlot(INPUT).getItem().isEmpty() || i.getItem() == m.getSlot(INPUT).getItem().getItem()));
 			if (s >= 0) {
 				click(m, s, 0, ContainerInput.PICKUP);
 				return;
@@ -283,12 +299,13 @@ final class SmeltTask implements Task {
 		// 4. 언제 다시 올지
 		int each = name.equals("furnace") ? 200 : 100;
 		if (input.isEmpty()) {
-			readyAt.put(now, bot.inv.count(s -> raw(s, name)) > 0 && !noFuel ? clock + 20 : -1);
+			readyAt.put(now, bot.inv.count(s -> mine(s, name)) > 0 && fed < limit && !noFuel ? clock + 20 : -1);
 		} else if (!burning && fuel.isEmpty() && idle++ > 1) {
 			// 연료가 없으면 넣은 것을 도로 꺼냄
 			click(m, INPUT, 0, ContainerInput.QUICK_MOVE);
 			readyAt.put(now, -1);
 		} else {
+			if (input.getCount() > 0) fed += input.getCount();
 			readyAt.put(now, clock + input.getCount() * each + 30);
 		}
 		share = 0;

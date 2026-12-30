@@ -125,22 +125,10 @@ public final class Jobs {
 		return false;
 	}
 
-	public static boolean start(Job job) {
-		Bot b = Bot.INSTANCE;
-		LocalPlayer p = b.player();
-		if (p == null || !onGround()) return false;
+	/** 작업을 만들기만 함. 못 하면 이유를 말하고 null */
+	static Task make(Bot b, Job job) {
 		Ore ore = job.ore();
-		if (job.kind() == Job.Kind.MINE && b.level().dimension() != (ore.nether() ? Level.NETHER : Level.OVERWORLD)) {
-			b.say(ore.label + " 채굴은 " + (ore.nether() ? "네더" : "오버월드") + "에서만 돼요");
-			return false;
-		}
-		b.prepare();
-		P here = b.here();
-		if ((b.grid.at(here) & Grid.OPEN) == 0 || (b.grid.at(here.add(0, -1, 0)) & Grid.FLOOR) == 0 && (b.grid.at(here) & Grid.WATER) == 0) {
-			b.say("평평한 땅에 내려와서 다시 써 주세요");
-			return false;
-		}
-		Task t = switch (job.kind()) {
+		return switch (job.kind()) {
 			case MINE -> {
 				if (b.inv.toolFor(ore.sample()) < 0) {
 					b.say(ore.label + " 캘 수 있는 곡괭이가 없어요");
@@ -156,7 +144,27 @@ public final class Jobs {
 			case HUNT -> new HuntTask(b, job.count());
 			case SMELT -> SmeltTask.create(b);
 			case TRADE -> TradeTask.create(b);
+			case PLANT -> new PlantTask(b, job.count(), null);
+			case BUILD -> BuildTask.create(b);
 		};
+	}
+
+	public static boolean start(Job job) {
+		Bot b = Bot.INSTANCE;
+		LocalPlayer p = b.player();
+		if (p == null || !onGround()) return false;
+		Ore ore = job.ore();
+		if (job.kind() == Job.Kind.MINE && b.level().dimension() != (ore.nether() ? Level.NETHER : Level.OVERWORLD)) {
+			b.say(ore.label + " 채굴은 " + (ore.nether() ? "네더" : "오버월드") + "에서만 돼요");
+			return false;
+		}
+		b.prepare();
+		P here = b.here();
+		if ((b.grid.at(here) & Grid.OPEN) == 0 || (b.grid.at(here.add(0, -1, 0)) & Grid.FLOOR) == 0 && (b.grid.at(here) & Grid.WATER) == 0) {
+			b.say("평평한 땅에 내려와서 다시 써 주세요");
+			return false;
+		}
+		Task t = make(b, job);
 		if (t == null) return false;
 		b.start(t, job);
 		b.say(job.text() + " 시작할게요" + (ore == Ore.EMERALD ? ". 에메랄드는 산에서만 나와요" : ""));

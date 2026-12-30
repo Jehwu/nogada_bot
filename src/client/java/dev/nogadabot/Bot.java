@@ -32,6 +32,8 @@ public final class Bot {
 	private ClientLevel world;
 	private boolean surviving;
 	private Job job;
+	/** 심부름을 시킨 작업. 지금 작업이 끝나면 여기로 돌아감 */
+	private BuildTask boss;
 	/** 이번 작업에 쓴 틱과 캔 블록 수 */
 	private int ticks;
 	private int broken;
@@ -59,7 +61,7 @@ public final class Bot {
 	}
 
 	public String status() {
-		return surviving ? survival.status() : task == null ? "" : task.status();
+		return surviving ? survival.status() : task == null ? "" : boss != null ? boss.errandStatus(task) : task.status();
 	}
 
 	PathSearch.Cost avoid() {
@@ -126,6 +128,7 @@ public final class Bot {
 
 	void start(Task t, Job job) {
 		Picker.stop();
+		Site.stop();
 		task = t;
 		this.job = job;
 		ticks = 0;
@@ -140,7 +143,37 @@ public final class Bot {
 	/** 작업을 이어받음 (생존 상태 유지) */
 	void change(Task t) {
 		task.closed();
+		if (boss != null) boss.closed();
+		boss = null;
 		task = t;
+	}
+
+	/** 하던 작업을 잠깐 두고 다른 작업을 시킴 */
+	void errand(BuildTask from, Task t) {
+		boss = from;
+		task = t;
+	}
+
+	/** 심부름이 끝났으면 원래 작업으로. 심부름이 아니었으면 false */
+	private boolean back(boolean ok, String message) {
+		if (boss == null) return false;
+		BuildTask b = boss;
+		boss = null;
+		LOG.info("심부름 {}: {}", ok ? "끝" : "실패", message);
+		task.closed();
+		hands.release();
+		input.clear();
+		if (player().containerMenu != player().inventoryMenu) player().closeContainer();
+		landing = null;
+		landingTicks = 0;
+		task = b;
+		b.returned(ok, message);
+		return true;
+	}
+
+	/** 화면에 보일 작업 (심부름 중이면 시킨 쪽) */
+	Task shown() {
+		return boss != null ? boss : task;
 	}
 
 	void countPlaced() {
@@ -167,7 +200,7 @@ public final class Bot {
 
 	/** 지금 속도로 남은 시간(초). 아직 모르면 -1 */
 	public int secondsLeft() {
-		if (task == null || task.total() <= 0 || task.done() < 2 || task.done() >= task.total()) return -1;
+		if (boss != null || task == null || task.total() <= 0 || task.done() < 2 || task.done() >= task.total()) return -1;
 		return (int) ((long) ticks * (task.total() - task.done()) / task.done() / 20);
 	}
 
@@ -190,9 +223,9 @@ public final class Bot {
 	/** 사람이 멈추거나 더 못 할 때. 예약도 멈춤 */
 	public void stop(String reason) {
 		if (!active()) return;
-		String title = task.title();
-		int done = task.done();
-		int total = task.total();
+		String title = shown().title();
+		int done = shown().done();
+		int total = shown().total();
 		Jobs.remember(job, done);
 		halt();
 		say(title + " 정지: " + reason + (total > 0 ? " (" + done + "/" + total + ")" : ""));
@@ -207,6 +240,7 @@ public final class Bot {
 			landing = message;
 			return;
 		}
+		if (back(true, message)) return;
 		say(message + " (" + summary() + ")");
 		ding(true);
 		Jobs.forget();
@@ -216,6 +250,7 @@ public final class Bot {
 
 	/** 이 작업은 더 못 하지만 위험하진 않음: 다음 예약으로 */
 	void giveUp(String reason) {
+		if (back(false, reason)) return;
 		say(task.title() + ": " + reason + (task.total() > 0 ? " (" + task.done() + "/" + task.total() + ")" : ""));
 		ding(false);
 		Jobs.remember(job, task.done());
@@ -260,6 +295,8 @@ public final class Bot {
 
 	private void halt() {
 		if (task != null) task.closed();
+		if (boss != null) boss.closed();
+		boss = null;
 		task = null;
 		landing = null;
 		landingTicks = 0;
