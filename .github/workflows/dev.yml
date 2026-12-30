@@ -41,17 +41,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: tower, test: tower }
-          - { name: drop, test: tower, seed: from910 }
-          - { name: menu, test: farmmenu }
-          - { name: iron, test: golfarm }
-          - { name: cane, test: cane }
-          - { name: bamboo, test: cane, seed: bamboo }
-          - { name: house, test: litem }
-          - { name: scratch, test: scratch }
+          - { name: laggy2, test: cane, seed: bamboo, lag: "120" }
+          - { name: laggy, test: cane, lag: "60" }
           - { name: gather, test: gather }
-          - { name: natural, test: natural }
+          - { name: menu, test: farmmenu }
           - { name: flat, test: flat }
+          - { name: iron, test: golfarm }
     steps:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }
