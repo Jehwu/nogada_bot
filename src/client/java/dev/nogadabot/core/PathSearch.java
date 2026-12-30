@@ -208,6 +208,7 @@ public final class PathSearch {
 		int y = n.y;
 		int z = n.z;
 		boolean inWater = (g.at(x, y, z) & Grid.WATER) != 0;
+		boolean low = !inWater && (g.at(x, y - 1, z) & Grid.LOW) != 0;
 		for (int[] d : SIDES) {
 			int nx = x + d[0];
 			int nz = z + d[1];
@@ -221,7 +222,7 @@ public final class PathSearch {
 			if (head >= 0) {
 				double top = clearCost(nx, y + 2, nz);
 				double above = clearCost(x, y + 2, z);
-				if (top >= 0 && above >= 0 && g.floor(nx, y, nz)) {
+				if (top >= 0 && above >= 0 && g.floor(nx, y, nz) && !(low && (g.at(nx, y, nz) & Grid.LOW) == 0)) {
 					link(n, nx, y + 1, nz, 1.8 + head + top + above);
 				}
 			}

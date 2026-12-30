@@ -852,6 +852,10 @@ final class BuildTask implements Task {
 	}
 
 	private void build() {
+		if (breaking != null) {
+			breakOut();
+			return;
+		}
 		if (job != null) {
 			work();
 			return;
@@ -875,7 +879,10 @@ final class BuildTask implements Task {
 		if (open.isEmpty()) {
 			if (todo.isEmpty()) {
 				to(Step.MOP);
-			} else if (clock - lastProgress > 1200) {
+			} else if (clock - lastProgress > 300 * (escapes + 1) && escapes < 4) {
+				escapes++;
+				breaking = wall();
+			} else if (clock - lastProgress > 1800) {
 				Bot.LOG.info("못 놓은 칸 {}: {}", todo.size(), todo.subList(0, Math.min(6, todo.size())));
 				for (Todo t : todo) hopeless.add(t.at());
 			}
@@ -937,6 +944,45 @@ final class BuildTask implements Task {
 		walkTo(group, low);
 	}
 
+	/** 벽에 갇혔을 때 나갈 구멍으로 부술 칸들. 나중에 다시 놓음 */
+	private List<P> breaking;
+	private int escapes;
+
+	private List<P> wall() {
+		P me = bot.here();
+		List<P> best = null;
+		for (int[] d : new int[][] {{1, 0}, {-1, 0}, {0, 1}, {0, -1}}) {
+			List<P> cut = new ArrayList<>();
+			boolean ok = true;
+			for (int i = 1; i <= 2 && ok; i++) {
+				for (int y = 1; y >= 0; y--) {
+					P p = me.add(d[0] * i, y, d[1] * i);
+					if ((bot.grid.at(p) & Grid.OPEN) != 0) continue;
+					if (!plan.cells.containsKey(p) && !scaffold.contains(p)) ok = false;
+					cut.add(p);
+				}
+				if (bot.grid.open(me.x() + d[0] * (i + 1), me.y(), me.z() + d[1] * (i + 1))) break;
+			}
+			if (ok && !cut.isEmpty() && (best == null || cut.size() < best.size())) best = cut;
+		}
+		if (best != null) Bot.LOG.info("갇혀서 나감: {} 에서 {}", me, best);
+		return best;
+	}
+
+	private void breakOut() {
+		breaking.removeIf(p -> (bot.grid.at(p) & Grid.OPEN) != 0);
+		if (breaking.isEmpty() || bot.hands.visible(breaking.get(0)) == null) {
+			breaking = null;
+			later.clear();
+			badSpots.clear();
+			fails.clear();
+			hopeless.clear();
+			return;
+		}
+		Hands.Result r = bot.hands.dig(breaking.get(0));
+		if (r == Hands.Result.FAIL || r == Hands.Result.NO_TOOL) breaking = null;
+	}
+
 	private static Vec3 center(P p) {
 		return new Vec3(p.x() + 0.5, p.y() + 0.5, p.z() + 0.5);
 	}
@@ -953,6 +999,7 @@ final class BuildTask implements Task {
 
 	/** 여기 서서 일해도 되는지 */
 	private boolean allowed(int x, int y, int z, int order, List<Todo> group) {
+		if (plan.noStand.contains(new P(x, y, z))) return false;
 		if (order >= plan.sealFrom && plan.inside.contains(new P(x, y, z))) return false;
 		if (plan.exit != null && order == CLICK_LATE) {
 			if (plan.cells.get(new P(x, y - 1, z)) instanceof Plan.Cell c && McGrid.name(c.want()).endsWith("trapdoor")) return false;

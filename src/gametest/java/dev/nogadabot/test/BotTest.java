@@ -1758,14 +1758,14 @@ public class BotTest implements FabricClientGameTest {
 			kit();
 			server("tp @a 0.5 -60 2.5 0 0");
 			server("fill -1 -61 -3 0 -61 -2 water");
-			stock(-4, -60, 2, "cobblestone 500", "sand 30", "coal 8", "oak_log 20", "iron_ingot 30", "red_bed 3 1", "lava_bucket 1 1");
+			stock(-4, -60, 2, "cobblestone 500", "sand 40", "coal 8", "oak_log 20", "iron_ingot 30", "red_bed 3 1", "lava_bucket 1 1");
 			site("IRON", 0, -60, 6);
 			context.waitTicks(20);
 			context.getInput().resizeWindow(160, 120);
 			say("bot build");
-			int t = run(60000, 400);
+			int t = run(16000, 400);
 			context.getInput().resizeWindow(854, 480);
-			check("철팜 짓기", built(-2, -60, 6, 2, -46, 17, "minecraft:glass") == 30 && built(-2, -60, 6, 2, -46, 17, "minecraft:lava") > 0, "유리 " + built(-2, -60, 6, 2, -46, 17, "minecraft:glass") + ", 침대 " + built(-2, -60, 6, 2, -46, 17, "red_bed") + ", 용암 "
+			check("철팜 짓기", built(-2, -60, 6, 2, -46, 17, "minecraft:glass") == 31 && built(-2, -60, 6, 2, -46, 17, "minecraft:lava") > 0, "유리 " + built(-2, -60, 6, 2, -46, 17, "minecraft:glass") + ", 침대 " + built(-2, -60, 6, 2, -46, 17, "red_bed") + ", 용암 "
 					+ built(-2, -60, 6, 2, -46, 17, "minecraft:lava") + ", 물 " + built(-2, -60, 6, 2, -46, 17, "minecraft:water") + ", 사다리 " + built(-2, -60, 6, 2, -46, 17, "ladder") + ", " + t + "틱, " + state());
 			picture("iron", -9, -48, -1, -35, 25);
 			picture("iron_back", 10, -47, 18, 130, 25);
@@ -1821,7 +1821,7 @@ public class BotTest implements FabricClientGameTest {
 			context.waitTicks(20);
 			context.getInput().resizeWindow(160, 120);
 			say("bot build");
-			int t = run(60000, 400);
+			int t = run(36000, 400);
 			context.getInput().resizeWindow(854, 480);
 			String detail = "다락문 " + built(-10, -60, 6, 10, -30, 26, "trapdoor") + " (열림 " + built(-10, -60, 6, 10, -30, 26, "open=true") + "), 반블록 " + built(-10, -60, 6, 10, -30, 26, "cobblestone_slab") + ", " + t + "틱, " + state();
 			check("몹타워 짓기", !context.computeOnClient(mc -> Bot.INSTANCE.active()) && built(-10, -60, 6, 10, -30, 26, "open=true") == 64, detail);

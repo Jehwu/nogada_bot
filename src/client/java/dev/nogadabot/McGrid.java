@@ -126,6 +126,7 @@ final class McGrid implements Grid {
 				&& shape.min(Direction.Axis.Z) <= 0.2 && shape.max(Direction.Axis.Z) >= 0.8;
 		// 나뭇잎 위는 안 다니고, 밭은 안 밟음
 		if (wide && top <= 1.0 && !s.is(BlockTags.LEAVES) && !n.equals("farmland")) f |= FLOOR;
+		if (wide && top <= 0.6) f |= LOW;
 		if (n.equals("farmland")) f |= FARM;
 		if (s.is(BlockTags.LOGS)) f |= LOG;
 		if (s.getBlock() instanceof FallingBlock || n.startsWith("suspicious_")) f |= FALLS;

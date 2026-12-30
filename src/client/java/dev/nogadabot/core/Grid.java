@@ -26,6 +26,8 @@ public interface Grid {
 	int FULL = 2048;
 	/** 비었거나 풀, 물처럼 그 자리에 바로 블록을 놓을 수 있음 */
 	int REPLACE = 4096;
+	/** 반블록처럼 낮은 바닥. 여기서 한 칸 위로는 못 뛰어오름 */
+	int LOW = 8192;
 
 	int at(int x, int y, int z);
 
