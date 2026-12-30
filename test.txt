@@ -1,0 +1,352 @@
+[21:34:40] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:40] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:44] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (-9, 73, 1)
+[21:34:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (-9, 73, 1)
+[21:34:45] [Render thread/INFO] (노가다 봇) 팜 짓기 시작할게요
+[21:34:45] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 팜 짓기 시작할게요
+[21:34:45] [Render thread/INFO] (노가다 봇) 재료: GET cobblestone x208
+[21:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (-8.5 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Cobblestone 구하러 가는 중
+[21:34:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (-8.5 74.0 -4.8) 피 20 배고픔 20 조약돌 채굴 0/208 | 재료 구하기: 조약돌 채굴 0/208 · 땅속으로 내려가는 중 (Y 74 → 64)
+[21:34:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 245 (-5.3 64.0 -23.4) 피 20 배고픔 20 조약돌 채굴 0/208 | 재료 구하기: 조약돌 채굴 0/208 · 돌 캐는 중
+[21:35:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (-5.5 64.0 -24.5) 피 20 배고픔 20 조약돌 채굴 0/208 | 재료 구하기: 조약돌 채굴 0/208 · 돌 캐는 중
+[21:35:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 485 (-5.5 64.0 -24.5) 피 20 배고픔 20 조약돌 채굴 1/208 | 재료 구하기: 조약돌 채굴 1/208 · 돌 캐는 중
+[21:35:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 500 (-5.5 64.0 -24.5) 피 20 배고픔 20 조약돌 채굴 2/208 | 재료 구하기: 조약돌 채굴 2/208 · 돌 캐는 중
+[21:35:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 755 (-5.5 64.0 -25.5) 피 20 배고픔 20 조약돌 채굴 3/208 | 재료 구하기: 조약돌 채굴 3/208 · 돌 캐는 중
+[21:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 770 (-5.5 64.0 -25.5) 피 20 배고픔 20 조약돌 채굴 3/208 | 재료 구하기: 조약돌 채굴 3/208 · 줍는 중
+[21:35:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 780 (-5.5 64.0 -25.5) 피 20 배고픔 20 조약돌 채굴 4/208 | 재료 구하기: 조약돌 채굴 4/208 · 줍는 중
+[21:35:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 790 (-4.1 64.0 -25.5) 피 20 배고픔 20 조약돌 채굴 7/208 | 재료 구하기: 조약돌 채굴 7/208 · 줍는 중
+[21:35:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 795 (-4.0 64.0 -25.5) 피 20 배고픔 20 조약돌 채굴 7/208 | 재료 구하기: 조약돌 채굴 7/208 · 돌 캐는 중
+[21:35:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (-4.5 64.0 -25.9) 피 20 배고픔 20 조약돌 채굴 7/208 | 재료 구하기: 조약돌 채굴 7/208 · 돌 캐는 중
+[21:35:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1015 (-5.5 64.0 -27.6) 피 20 배고픔 20 조약돌 채굴 8/208 | 재료 구하기: 조약돌 채굴 8/208 · 돌 캐는 중
+[21:35:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-5.5 64.0 -27.6) 피 20 배고픔 20 조약돌 채굴 10/208 | 재료 구하기: 조약돌 채굴 10/208 · 돌 캐는 중
+[21:35:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1205 (-5.5 64.0 -27.6) 피 20 배고픔 20 조약돌 채굴 10/208 | 재료 구하기: 조약돌 채굴 10/208 · 줍는 중
+[21:35:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1220 (-4.8 64.0 -27.6) 피 20 배고픔 20 조약돌 채굴 11/208 | 재료 구하기: 조약돌 채굴 11/208 · 줍는 중
+[21:35:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1225 (-4.2 64.0 -27.5) 피 20 배고픔 20 조약돌 채굴 13/208 | 재료 구하기: 조약돌 채굴 13/208 · 돌 캐는 중
+[21:35:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1440 (-5.6 64.0 -28.5) 피 20 배고픔 20 조약돌 채굴 14/208 | 재료 구하기: 조약돌 채굴 14/208 · 돌 캐는 중
+[21:36:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (-5.5 64.0 -29.6) 피 20 배고픔 20 조약돌 채굴 14/208 | 재료 구하기: 조약돌 채굴 14/208 · 돌 캐는 중
+[21:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1685 (-5.5 64.0 -29.6) 피 20 배고픔 20 조약돌 채굴 14/208 | 재료 구하기: 조약돌 채굴 14/208 · 줍는 중
+[21:36:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1700 (-5.1 64.0 -29.6) 피 20 배고픔 20 조약돌 채굴 16/208 | 재료 구하기: 조약돌 채굴 16/208 · 줍는 중
+[21:36:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1705 (-4.8 64.0 -29.2) 피 20 배고픔 20 조약돌 채굴 18/208 | 재료 구하기: 조약돌 채굴 18/208 · 줍는 중
+[21:36:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1710 (-4.2 64.0 -29.2) 피 20 배고픔 20 조약돌 채굴 19/208 | 재료 구하기: 조약돌 채굴 19/208 · 줍는 중
+[21:36:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1715 (-4.1 64.0 -29.2) 피 20 배고픔 20 조약돌 채굴 19/208 | 재료 구하기: 조약돌 채굴 19/208 · 돌 캐는 중
+[21:36:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1935 (-5.5 64.0 -30.5) 피 20 배고픔 20 조약돌 채굴 20/208 | 재료 구하기: 조약돌 채굴 20/208 · 돌 캐는 중
+[21:36:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (-5.5 64.0 -31.6) 피 20 배고픔 20 조약돌 채굴 20/208 | 재료 구하기: 조약돌 채굴 20/208 · 돌 캐는 중
+[21:36:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2140 (-5.5 64.0 -31.6) 피 20 배고픔 20 조약돌 채굴 20/208 | 재료 구하기: 조약돌 채굴 20/208 · 줍는 중
+[21:36:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2160 (-4.2 64.0 -31.5) 피 20 배고픔 20 조약돌 채굴 22/208 | 재료 구하기: 조약돌 채굴 22/208 · 줍는 중
+[21:36:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2165 (-4.0 64.0 -31.5) 피 20 배고픔 20 조약돌 채굴 22/208 | 재료 구하기: 조약돌 채굴 22/208 · 돌 캐는 중
+[21:36:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2385 (-5.5 64.0 -33.6) 피 20 배고픔 20 조약돌 채굴 23/208 | 재료 구하기: 조약돌 채굴 23/208 · 돌 캐는 중
+[21:36:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (-5.5 64.0 -33.6) 피 20 배고픔 20 조약돌 채굴 23/208 | 재료 구하기: 조약돌 채굴 23/208 · 돌 캐는 중
+[21:36:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2575 (-5.5 64.0 -33.6) 피 20 배고픔 20 조약돌 채굴 23/208 | 재료 구하기: 조약돌 채굴 23/208 · 줍는 중
+[21:36:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2590 (-5.0 64.0 -33.6) 피 20 배고픔 20 조약돌 채굴 25/208 | 재료 구하기: 조약돌 채굴 25/208 · 줍는 중
+[21:36:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2595 (-4.7 64.0 -33.6) 피 20 배고픔 20 조약돌 채굴 26/208 | 재료 구하기: 조약돌 채굴 26/208 · 줍는 중
+[21:36:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2600 (-4.0 64.0 -33.5) 피 20 배고픔 20 조약돌 채굴 28/208 | 재료 구하기: 조약돌 채굴 28/208 · 돌 캐는 중
+[21:37:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2800 (-5.6 64.0 -34.6) 피 20 배고픔 20 조약돌 채굴 29/208 | 재료 구하기: 조약돌 채굴 29/208 · 돌 캐는 중
+[21:37:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2820 (-5.5 64.0 -35.6) 피 20 배고픔 20 조약돌 채굴 30/208 | 재료 구하기: 조약돌 채굴 30/208 · 돌 캐는 중
+[21:37:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2930 (-5.5 64.0 -35.6) 피 20 배고픔 20 조약돌 채굴 31/208 | 재료 구하기: 조약돌 채굴 31/208 · 돌 캐는 중
+[21:37:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3015 (-5.5 64.0 -35.6) 피 20 배고픔 20 조약돌 채굴 31/208 | 재료 구하기: 조약돌 채굴 31/208 · 줍는 중
+[21:37:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3035 (-4.4 64.0 -35.5) 피 20 배고픔 20 조약돌 채굴 35/208 | 재료 구하기: 조약돌 채굴 35/208 · 줍는 중
+[21:37:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3040 (-4.4 64.0 -35.5) 피 20 배고픔 20 조약돌 채굴 35/208 | 재료 구하기: 조약돌 채굴 35/208 · 돌 캐는 중
+[21:37:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3085 (-5.5 64.0 -36.5) 피 20 배고픔 20 조약돌 채굴 36/208 | 재료 구하기: 조약돌 채굴 36/208 · 돌 캐는 중
+[21:37:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3125 (-5.5 64.0 -36.5) 피 20 배고픔 20 조약돌 채굴 37/208 | 재료 구하기: 조약돌 채굴 37/208 · 돌 캐는 중
+[21:37:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3150 (-5.5 64.0 -36.5) 피 20 배고픔 20 조약돌 채굴 38/208 | 재료 구하기: 조약돌 채굴 38/208 · 돌 캐는 중
+[21:37:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3165 (-5.5 64.0 -36.5) 피 20 배고픔 20 조약돌 채굴 39/208 | 재료 구하기: 조약돌 채굴 39/208 · 돌 캐는 중
+[21:37:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3175 (-5.5 64.0 -36.5) 피 20 배고픔 20 조약돌 채굴 40/208 | 재료 구하기: 조약돌 채굴 40/208 · 돌 캐는 중
+[21:37:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3200 (-5.5 64.0 -36.5) 피 20 배고픔 20 조약돌 채굴 40/208 | 재료 구하기: 조약돌 채굴 40/208 · 돌 캐는 중
+[21:37:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3220 (-5.5 64.0 -36.5) 피 20 배고픔 20 조약돌 채굴 41/208 | 재료 구하기: 조약돌 채굴 41/208 · 돌 캐는 중
+[21:37:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3275 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 42/208 | 재료 구하기: 조약돌 채굴 42/208 · 돌 캐는 중
+[21:37:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3290 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 43/208 | 재료 구하기: 조약돌 채굴 43/208 · 돌 캐는 중
+[21:37:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3300 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 44/208 | 재료 구하기: 조약돌 채굴 44/208 · 돌 캐는 중
+[21:37:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3315 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 45/208 | 재료 구하기: 조약돌 채굴 45/208 · 돌 캐는 중
+[21:37:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3325 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 46/208 | 재료 구하기: 조약돌 채굴 46/208 · 돌 캐는 중
+[21:37:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3340 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 47/208 | 재료 구하기: 조약돌 채굴 47/208 · 돌 캐는 중
+[21:37:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3355 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 48/208 | 재료 구하기: 조약돌 채굴 48/208 · 돌 캐는 중
+[21:37:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3365 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 49/208 | 재료 구하기: 조약돌 채굴 49/208 · 돌 캐는 중
+[21:37:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3380 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 50/208 | 재료 구하기: 조약돌 채굴 50/208 · 돌 캐는 중
+[21:37:36] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3390 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 51/208 | 재료 구하기: 조약돌 채굴 51/208 · 돌 캐는 중
+[21:37:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3445 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 52/208 | 재료 구하기: 조약돌 채굴 52/208 · 돌 캐는 중
+[21:37:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3450 (-5.5 64.0 -37.6) 피 20 배고픔 20 조약돌 채굴 52/208 | 재료 구하기: 조약돌 채굴 52/208 · 줍는 중
+[21:37:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3465 (-4.5 64.0 -37.5) 피 20 배고픔 20 조약돌 채굴 56/208 | 재료 구하기: 조약돌 채굴 56/208 · 줍는 중
+[21:37:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3470 (-4.4 64.0 -37.5) 피 20 배고픔 20 조약돌 채굴 57/208 | 재료 구하기: 조약돌 채굴 57/208 · 줍는 중
+[21:37:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3485 (-6.7 64.0 -37.5) 피 20 배고픔 20 조약돌 채굴 61/208 | 재료 구하기: 조약돌 채굴 61/208 · 줍는 중
+[21:37:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3490 (-7.0 64.0 -37.5) 피 20 배고픔 20 조약돌 채굴 61/208 | 재료 구하기: 조약돌 채굴 61/208 · 돌 캐는 중
+[21:37:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3525 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 62/208 | 재료 구하기: 조약돌 채굴 62/208 · 돌 캐는 중
+[21:37:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3540 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 63/208 | 재료 구하기: 조약돌 채굴 63/208 · 돌 캐는 중
+[21:37:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3550 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 64/208 | 재료 구하기: 조약돌 채굴 64/208 · 돌 캐는 중
+[21:37:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3565 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 65/208 | 재료 구하기: 조약돌 채굴 65/208 · 돌 캐는 중
+[21:37:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3580 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 66/208 | 재료 구하기: 조약돌 채굴 66/208 · 돌 캐는 중
+[21:37:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3590 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 67/208 | 재료 구하기: 조약돌 채굴 67/208 · 돌 캐는 중
+[21:37:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3600 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 67/208 | 재료 구하기: 조약돌 채굴 67/208 · 돌 캐는 중
+[21:37:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3605 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 68/208 | 재료 구하기: 조약돌 채굴 68/208 · 돌 캐는 중
+[21:37:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3615 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 69/208 | 재료 구하기: 조약돌 채굴 69/208 · 돌 캐는 중
+[21:37:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3630 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 70/208 | 재료 구하기: 조약돌 채굴 70/208 · 돌 캐는 중
+[21:37:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3675 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 71/208 | 재료 구하기: 조약돌 채굴 71/208 · 돌 캐는 중
+[21:37:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3695 (-5.4 64.0 -38.6) 피 20 배고픔 20 조약돌 채굴 73/208 | 재료 구하기: 조약돌 채굴 73/208 · 돌 캐는 중
+[21:37:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3730 (-5.5 64.0 -39.6) 피 20 배고픔 20 조약돌 채굴 74/208 | 재료 구하기: 조약돌 채굴 74/208 · 돌 캐는 중
+[21:37:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3740 (-5.5 64.0 -39.6) 피 20 배고픔 20 조약돌 채굴 75/208 | 재료 구하기: 조약돌 채굴 75/208 · 돌 캐는 중
+[21:37:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3755 (-5.5 64.0 -39.6) 피 20 배고픔 20 조약돌 채굴 76/208 | 재료 구하기: 조약돌 채굴 76/208 · 돌 캐는 중
+[21:37:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3765 (-5.5 64.0 -39.6) 피 20 배고픔 20 조약돌 채굴 77/208 | 재료 구하기: 조약돌 채굴 77/208 · 돌 캐는 중
+[21:37:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3780 (-5.5 64.0 -39.6) 피 20 배고픔 20 조약돌 채굴 78/208 | 재료 구하기: 조약돌 채굴 78/208 · 돌 캐는 중
+[21:37:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3795 (-5.5 64.0 -39.6) 피 20 배고픔 20 조약돌 채굴 79/208 | 재료 구하기: 조약돌 채굴 79/208 · 돌 캐는 중
+[21:37:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3805 (-5.5 64.0 -39.6) 피 20 배고픔 20 조약돌 채굴 80/208 | 재료 구하기: 조약돌 채굴 80/208 · 돌 캐는 중
+[21:37:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3820 (-5.5 64.0 -39.6) 피 20 배고픔 20 조약돌 채굴 81/208 | 재료 구하기: 조약돌 채굴 81/208 · 돌 캐는 중
+[21:38:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3905 (-5.5 64.0 -39.6) 피 20 배고픔 20 조약돌 채굴 82/208 | 재료 구하기: 조약돌 채굴 82/208 · 줍는 중
+[21:38:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3925 (-5.9 64.0 -40.0) 피 20 배고픔 20 조약돌 채굴 83/208 | 재료 구하기: 조약돌 채굴 83/208 · 줍는 중
+[21:38:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3935 (-7.2 64.0 -40.6) 피 20 배고픔 20 조약돌 채굴 87/208 | 재료 구하기: 조약돌 채굴 87/208 · 줍는 중
+[21:38:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3955 (-4.1 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 90/208 | 재료 구하기: 조약돌 채굴 90/208 · 돌 캐는 중
+[21:38:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3995 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 91/208 | 재료 구하기: 조약돌 채굴 91/208 · 돌 캐는 중
+[21:38:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4000 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 91/208 | 재료 구하기: 조약돌 채굴 91/208 · 돌 캐는 중
+[21:38:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4005 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 92/208 | 재료 구하기: 조약돌 채굴 92/208 · 돌 캐는 중
+[21:38:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4020 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 93/208 | 재료 구하기: 조약돌 채굴 93/208 · 돌 캐는 중
+[21:38:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4030 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 94/208 | 재료 구하기: 조약돌 채굴 94/208 · 돌 캐는 중
+[21:38:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4045 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 95/208 | 재료 구하기: 조약돌 채굴 95/208 · 돌 캐는 중
+[21:38:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4060 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 96/208 | 재료 구하기: 조약돌 채굴 96/208 · 돌 캐는 중
+[21:38:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4070 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 97/208 | 재료 구하기: 조약돌 채굴 97/208 · 돌 캐는 중
+[21:38:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4085 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 98/208 | 재료 구하기: 조약돌 채굴 98/208 · 돌 캐는 중
+[21:38:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4095 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 99/208 | 재료 구하기: 조약돌 채굴 99/208 · 돌 캐는 중
+[21:38:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4135 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 100/208 | 재료 구하기: 조약돌 채굴 100/208 · 돌 캐는 중
+[21:38:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4160 (-5.5 64.0 -40.5) 피 20 배고픔 20 조약돌 채굴 101/208 | 재료 구하기: 조약돌 채굴 101/208 · 돌 캐는 중
+[21:38:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4170 (-5.5 64.0 -41.3) 피 20 배고픔 20 조약돌 채굴 102/208 | 재료 구하기: 조약돌 채굴 102/208 · 돌 캐는 중
+[21:38:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4195 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 103/208 | 재료 구하기: 조약돌 채굴 103/208 · 돌 캐는 중
+[21:38:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4210 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 104/208 | 재료 구하기: 조약돌 채굴 104/208 · 돌 캐는 중
+[21:38:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4220 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 105/208 | 재료 구하기: 조약돌 채굴 105/208 · 돌 캐는 중
+[21:38:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4235 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 106/208 | 재료 구하기: 조약돌 채굴 106/208 · 돌 캐는 중
+[21:38:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4245 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 107/208 | 재료 구하기: 조약돌 채굴 107/208 · 돌 캐는 중
+[21:38:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4260 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 108/208 | 재료 구하기: 조약돌 채굴 108/208 · 돌 캐는 중
+[21:38:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4275 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 109/208 | 재료 구하기: 조약돌 채굴 109/208 · 돌 캐는 중
+[21:38:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4285 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 110/208 | 재료 구하기: 조약돌 채굴 110/208 · 돌 캐는 중
+[21:38:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4300 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 111/208 | 재료 구하기: 조약돌 채굴 111/208 · 돌 캐는 중
+[21:38:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4365 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 112/208 | 재료 구하기: 조약돌 채굴 112/208 · 돌 캐는 중
+[21:38:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4370 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 112/208 | 재료 구하기: 조약돌 채굴 112/208 · 줍는 중
+[21:38:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4375 (-5.5 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 113/208 | 재료 구하기: 조약돌 채굴 113/208 · 줍는 중
+[21:38:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4385 (-5.7 64.0 -41.6) 피 20 배고픔 20 조약돌 채굴 115/208 | 재료 구하기: 조약돌 채굴 115/208 · 줍는 중
+[21:38:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4395 (-6.9 64.0 -41.8) 피 20 배고픔 20 조약돌 채굴 118/208 | 재료 구하기: 조약돌 채굴 118/208 · 줍는 중
+[21:38:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4400 (-6.5 64.0 -41.8) 피 20 배고픔 20 조약돌 채굴 118/208 | 재료 구하기: 조약돌 채굴 118/208 · 줍는 중
+[21:38:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4410 (-4.5 64.0 -41.5) 피 20 배고픔 20 조약돌 채굴 119/208 | 재료 구하기: 조약돌 채굴 119/208 · 줍는 중
+[21:38:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4415 (-4.2 64.0 -41.5) 피 20 배고픔 20 조약돌 채굴 120/208 | 재료 구하기: 조약돌 채굴 120/208 · 돌 캐는 중
+[21:38:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4450 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 121/208 | 재료 구하기: 조약돌 채굴 121/208 · 돌 캐는 중
+[21:38:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4465 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 122/208 | 재료 구하기: 조약돌 채굴 122/208 · 돌 캐는 중
+[21:38:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4475 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 123/208 | 재료 구하기: 조약돌 채굴 123/208 · 돌 캐는 중
+[21:38:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4490 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 124/208 | 재료 구하기: 조약돌 채굴 124/208 · 돌 캐는 중
+[21:38:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4500 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 125/208 | 재료 구하기: 조약돌 채굴 125/208 · 돌 캐는 중
+[21:38:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4515 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 126/208 | 재료 구하기: 조약돌 채굴 126/208 · 돌 캐는 중
+[21:38:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4530 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 127/208 | 재료 구하기: 조약돌 채굴 127/208 · 돌 캐는 중
+[21:38:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4540 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 128/208 | 재료 구하기: 조약돌 채굴 128/208 · 돌 캐는 중
+[21:38:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4555 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 129/208 | 재료 구하기: 조약돌 채굴 129/208 · 돌 캐는 중
+[21:38:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4565 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 130/208 | 재료 구하기: 조약돌 채굴 130/208 · 돌 캐는 중
+[21:38:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4605 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 131/208 | 재료 구하기: 조약돌 채굴 131/208 · 돌 캐는 중
+[21:38:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4620 (-5.5 64.0 -42.5) 피 20 배고픔 20 조약돌 채굴 132/208 | 재료 구하기: 조약돌 채굴 132/208 · 돌 캐는 중
+[21:38:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4635 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 133/208 | 재료 구하기: 조약돌 채굴 133/208 · 돌 캐는 중
+[21:38:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4650 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 134/208 | 재료 구하기: 조약돌 채굴 134/208 · 돌 캐는 중
+[21:38:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4665 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 135/208 | 재료 구하기: 조약돌 채굴 135/208 · 돌 캐는 중
+[21:38:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4680 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 136/208 | 재료 구하기: 조약돌 채굴 136/208 · 돌 캐는 중
+[21:38:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4690 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 137/208 | 재료 구하기: 조약돌 채굴 137/208 · 돌 캐는 중
+[21:38:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4705 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 138/208 | 재료 구하기: 조약돌 채굴 138/208 · 돌 캐는 중
+[21:38:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4715 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 139/208 | 재료 구하기: 조약돌 채굴 139/208 · 돌 캐는 중
+[21:38:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4730 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 140/208 | 재료 구하기: 조약돌 채굴 140/208 · 돌 캐는 중
+[21:38:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4745 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 141/208 | 재료 구하기: 조약돌 채굴 141/208 · 돌 캐는 중
+[21:38:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4755 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 142/208 | 재료 구하기: 조약돌 채굴 142/208 · 돌 캐는 중
+[21:38:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4800 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 142/208 | 재료 구하기: 조약돌 채굴 142/208 · 돌 캐는 중
+[21:38:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4825 (-5.5 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 142/208 | 재료 구하기: 조약돌 채굴 142/208 · 줍는 중
+[21:38:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4840 (-5.1 64.0 -43.6) 피 20 배고픔 20 조약돌 채굴 144/208 | 재료 구하기: 조약돌 채굴 144/208 · 줍는 중
+[21:38:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4845 (-4.1 64.0 -43.5) 피 20 배고픔 20 조약돌 채굴 145/208 | 재료 구하기: 조약돌 채굴 145/208 · 줍는 중
+[21:38:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4865 (-6.7 64.0 -43.5) 피 20 배고픔 20 조약돌 채굴 150/208 | 재료 구하기: 조약돌 채굴 150/208 · 줍는 중
+[21:38:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4870 (-6.9 64.0 -43.5) 피 20 배고픔 20 조약돌 채굴 150/208 | 재료 구하기: 조약돌 채굴 150/208 · 돌 캐는 중
+[21:38:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4905 (-5.5 64.0 -44.5) 피 20 배고픔 20 조약돌 채굴 151/208 | 재료 구하기: 조약돌 채굴 151/208 · 돌 캐는 중
+[21:38:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4920 (-5.5 64.0 -44.5) 피 20 배고픔 20 조약돌 채굴 152/208 | 재료 구하기: 조약돌 채굴 152/208 · 돌 캐는 중
+[21:38:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4930 (-5.5 64.0 -44.5) 피 20 배고픔 20 조약돌 채굴 153/208 | 재료 구하기: 조약돌 채굴 153/208 · 돌 캐는 중
+[21:38:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4945 (-5.5 64.0 -44.5) 피 20 배고픔 20 조약돌 채굴 154/208 | 재료 구하기: 조약돌 채굴 154/208 · 돌 캐는 중
+[21:38:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4955 (-5.5 64.0 -44.5) 피 20 배고픔 20 조약돌 채굴 155/208 | 재료 구하기: 조약돌 채굴 155/208 · 돌 캐는 중
+[21:38:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4970 (-5.5 64.0 -44.5) 피 20 배고픔 20 조약돌 채굴 156/208 | 재료 구하기: 조약돌 채굴 156/208 · 돌 캐는 중
+[21:38:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4985 (-5.5 64.0 -44.5) 피 20 배고픔 20 조약돌 채굴 157/208 | 재료 구하기: 조약돌 채굴 157/208 · 돌 캐는 중
+[21:38:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4995 (-5.5 64.0 -44.5) 피 20 배고픔 20 조약돌 채굴 158/208 | 재료 구하기: 조약돌 채굴 158/208 · 돌 캐는 중
+[21:38:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5010 (-5.5 64.0 -44.5) 피 20 배고픔 20 조약돌 채굴 159/208 | 재료 구하기: 조약돌 채굴 159/208 · 돌 캐는 중
+[21:39:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5105 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 160/208 | 재료 구하기: 조약돌 채굴 160/208 · 돌 캐는 중
+[21:39:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5120 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 161/208 | 재료 구하기: 조약돌 채굴 161/208 · 돌 캐는 중
+[21:39:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5135 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 162/208 | 재료 구하기: 조약돌 채굴 162/208 · 돌 캐는 중
+[21:39:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5145 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 163/208 | 재료 구하기: 조약돌 채굴 163/208 · 돌 캐는 중
+[21:39:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5160 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 164/208 | 재료 구하기: 조약돌 채굴 164/208 · 돌 캐는 중
+[21:39:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5170 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 165/208 | 재료 구하기: 조약돌 채굴 165/208 · 돌 캐는 중
+[21:39:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5185 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 166/208 | 재료 구하기: 조약돌 채굴 166/208 · 돌 캐는 중
+[21:39:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5200 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 167/208 | 재료 구하기: 조약돌 채굴 167/208 · 돌 캐는 중
+[21:39:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5210 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 168/208 | 재료 구하기: 조약돌 채굴 168/208 · 돌 캐는 중
+[21:39:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5255 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 169/208 | 재료 구하기: 조약돌 채굴 169/208 · 돌 캐는 중
+[21:39:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5280 (-5.5 64.0 -45.6) 피 20 배고픔 20 조약돌 채굴 169/208 | 재료 구하기: 조약돌 채굴 169/208 · 줍는 중
+[21:39:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5300 (-4.2 64.0 -45.5) 피 20 배고픔 20 조약돌 채굴 175/208 | 재료 구하기: 조약돌 채굴 175/208 · 줍는 중
+[21:39:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5320 (-6.9 64.0 -45.5) 피 20 배고픔 20 조약돌 채굴 180/208 | 재료 구하기: 조약돌 채굴 180/208 · 돌 캐는 중
+[21:39:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5360 (-5.4 64.0 -46.6) 피 20 배고픔 20 조약돌 채굴 181/208 | 재료 구하기: 조약돌 채굴 181/208 · 돌 캐는 중
+[21:39:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5370 (-5.4 64.0 -46.6) 피 20 배고픔 20 조약돌 채굴 182/208 | 재료 구하기: 조약돌 채굴 182/208 · 돌 캐는 중
+[21:39:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5385 (-5.4 64.0 -46.6) 피 20 배고픔 20 조약돌 채굴 183/208 | 재료 구하기: 조약돌 채굴 183/208 · 돌 캐는 중
+[21:39:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5395 (-5.4 64.0 -46.6) 피 20 배고픔 20 조약돌 채굴 184/208 | 재료 구하기: 조약돌 채굴 184/208 · 돌 캐는 중
+[21:39:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5410 (-5.4 64.0 -46.6) 피 20 배고픔 20 조약돌 채굴 185/208 | 재료 구하기: 조약돌 채굴 185/208 · 돌 캐는 중
+[21:39:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5425 (-5.4 64.0 -46.6) 피 20 배고픔 20 조약돌 채굴 186/208 | 재료 구하기: 조약돌 채굴 186/208 · 돌 캐는 중
+[21:39:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5435 (-5.4 64.0 -46.6) 피 20 배고픔 20 조약돌 채굴 187/208 | 재료 구하기: 조약돌 채굴 187/208 · 돌 캐는 중
+[21:39:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5450 (-5.4 64.0 -46.6) 피 20 배고픔 20 조약돌 채굴 188/208 | 재료 구하기: 조약돌 채굴 188/208 · 돌 캐는 중
+[21:39:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5460 (-5.4 64.0 -46.6) 피 20 배고픔 20 조약돌 채굴 189/208 | 재료 구하기: 조약돌 채굴 189/208 · 돌 캐는 중
+[21:39:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5560 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 190/208 | 재료 구하기: 조약돌 채굴 190/208 · 돌 캐는 중
+[21:39:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5575 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 191/208 | 재료 구하기: 조약돌 채굴 191/208 · 돌 캐는 중
+[21:39:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5585 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 192/208 | 재료 구하기: 조약돌 채굴 192/208 · 돌 캐는 중
+[21:39:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5600 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 193/208 | 재료 구하기: 조약돌 채굴 193/208 · 돌 캐는 중
+[21:39:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5610 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 194/208 | 재료 구하기: 조약돌 채굴 194/208 · 돌 캐는 중
+[21:39:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5625 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 195/208 | 재료 구하기: 조약돌 채굴 195/208 · 돌 캐는 중
+[21:39:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5640 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 196/208 | 재료 구하기: 조약돌 채굴 196/208 · 돌 캐는 중
+[21:39:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5650 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 197/208 | 재료 구하기: 조약돌 채굴 197/208 · 돌 캐는 중
+[21:39:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5665 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 198/208 | 재료 구하기: 조약돌 채굴 198/208 · 돌 캐는 중
+[21:39:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5690 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 199/208 | 재료 구하기: 조약돌 채굴 199/208 · 돌 캐는 중
+[21:39:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5735 (-5.5 64.0 -47.6) 피 20 배고픔 20 조약돌 채굴 199/208 | 재료 구하기: 조약돌 채굴 199/208 · 줍는 중
+[21:39:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5750 (-4.5 64.0 -47.5) 피 20 배고픔 20 조약돌 채굴 202/208 | 재료 구하기: 조약돌 채굴 202/208 · 줍는 중
+[21:39:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5755 (-4.2 64.0 -47.5) 피 20 배고픔 20 조약돌 채굴 205/208 | 재료 구하기: 조약돌 채굴 205/208 · 줍는 중
+[21:39:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5770 (-6.7 64.0 -47.5) 피 20 배고픔 20 조약돌 채굴 210/208 | 재료 구하기: 조약돌 채굴 210/208 · 줍는 중
+[21:39:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5775 (-7.0 64.0 -47.5) 피 20 배고픔 20 조약돌 채굴 210/208 | 재료 구하기: 조약돌 채굴 210/208 · 나가는 중
+[21:39:46] [Render thread/INFO] (노가다 봇) 심부름 끝: 채굴 끝! 조약돌 210개
+[21:39:46] [Render thread/INFO] (노가다 봇) 재료: GET oak_log x17
+[21:39:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5990 (-8.5 74.0 -6.6) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Oak Log 구하러 가는 중
+[21:39:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5995 (-8.5 74.0 -6.5) 피 20 배고픔 20 벌목 0/17 | 재료 구하기: 벌목 0/17 · 나무 캐는 중
+[21:39:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6000 (-8.5 74.0 -6.5) 피 20 배고픔 20 벌목 0/17 | 재료 구하기: 벌목 0/17 · 나무 캐는 중
+[21:39:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6020 (-8.5 74.0 -6.5) 피 20 배고픔 20 벌목 1/17 | 재료 구하기: 벌목 1/17 · 나무 캐는 중
+[21:39:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6055 (-8.5 74.0 -6.5) 피 20 배고픔 20 벌목 2/17 | 재료 구하기: 벌목 2/17 · 나무 캐는 중
+[21:39:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6120 (-8.5 74.0 -6.5) 피 20 배고픔 20 벌목 2/17 | 재료 구하기: 벌목 2/17 · 원목 줍는 중
+[21:39:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6135 (-8.5 74.0 -6.0) 피 20 배고픔 20 벌목 3/17 | 재료 구하기: 벌목 3/17 · 원목 줍는 중
+[21:39:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6140 (-8.5 74.0 -5.2) 피 20 배고픔 20 벌목 6/17 | 재료 구하기: 벌목 6/17 · 나무 찾는 중
+[21:39:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6145 (-8.5 74.0 -5.2) 피 20 배고픔 20 벌목 6/17 | 재료 구하기: 벌목 6/17 · 나무 캐는 중
+[21:40:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6290 (-8.5 74.0 -5.2) 피 20 배고픔 20 벌목 6/17 | 재료 구하기: 벌목 6/17 · 원목 줍는 중
+[21:40:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6315 (-9.8 74.0 -4.4) 피 20 배고픔 20 벌목 7/17 | 재료 구하기: 벌목 7/17 · 원목 줍는 중
+[21:40:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6320 (-10.4 74.0 -4.5) 피 20 배고픔 20 벌목 9/17 | 재료 구하기: 벌목 9/17 · 원목 줍는 중
+[21:40:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6325 (-10.5 74.0 -4.0) 피 20 배고픔 20 벌목 10/17 | 재료 구하기: 벌목 10/17 · 원목 줍는 중
+[21:40:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6330 (-10.5 74.0 -3.6) 피 20 배고픔 20 벌목 10/17 | 재료 구하기: 벌목 10/17 · 나무로 가는 중
+[21:40:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6350 (-10.5 74.0 -2.5) 피 20 배고픔 20 벌목 10/17 | 재료 구하기: 벌목 10/17 · 나무 캐는 중
+[21:40:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6400 (-10.5 74.0 -2.5) 피 20 배고픔 20 벌목 10/17 | 재료 구하기: 벌목 10/17 · 나무 캐는 중
+[21:40:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6460 (-10.5 74.0 -2.3) 피 20 배고픔 20 벌목 10/17 | 재료 구하기: 벌목 10/17 · 나무로 가는 중
+[21:40:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6465 (-10.5 74.0 -1.5) 피 20 배고픔 20 벌목 10/17 | 재료 구하기: 벌목 10/17 · 나무 캐는 중
+[21:40:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6525 (-10.5 74.0 -1.4) 피 20 배고픔 20 벌목 10/17 | 재료 구하기: 벌목 10/17 · 원목 줍는 중
+[21:40:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6560 (-10.5 73.0 0.7) 피 20 배고픔 20 벌목 13/17 | 재료 구하기: 벌목 13/17 · 원목 줍는 중
+[21:40:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6565 (-10.5 73.0 1.4) 피 20 배고픔 20 벌목 14/17 | 재료 구하기: 벌목 14/17 · 원목 줍는 중
+[21:40:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6570 (-10.5 73.0 1.9) 피 20 배고픔 20 벌목 16/17 | 재료 구하기: 벌목 16/17 · 나무로 가는 중
+[21:40:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6580 (-9.5 73.0 1.5) 피 20 배고픔 20 벌목 16/17 | 재료 구하기: 벌목 16/17 · 나무 캐는 중
+[21:40:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6680 (-8.9 73.0 1.5) 피 20 배고픔 20 벌목 16/17 | 재료 구하기: 벌목 16/17 · 나무로 가는 중
+[21:40:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6685 (-8.4 73.0 1.5) 피 20 배고픔 20 벌목 16/17 | 재료 구하기: 벌목 16/17 · 나무 캐는 중
+[21:40:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6730 (-8.4 73.0 1.5) 피 20 배고픔 20 벌목 16/17 | 재료 구하기: 벌목 16/17 · 원목 줍는 중
+[21:40:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6750 (-6.8 73.0 1.5) 피 20 배고픔 20 벌목 20/17 | 재료 구하기: 벌목 20/17 · 원목 줍는 중
+[21:40:24] [Render thread/INFO] (노가다 봇) 심부름 끝: 벌목 끝! 원목 21개
+[21:40:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6755 (-6.1 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 재료 세는 중
+[21:40:24] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x1
+[21:40:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6760 (-6.1 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:40:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6775 (-6.1 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 재료 세는 중
+[21:40:25] [Render thread/INFO] (노가다 봇) 재료: CRAFT crafting_table x1
+[21:40:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6780 (-6.1 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Crafting Table 조합하는 중
+[21:40:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6795 (-6.1 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 재료 세는 중
+[21:40:26] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:40:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6800 (-6.1 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:40:27] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:40:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6820 (-6.1 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Crafting Table 놓는 중
+[21:40:28] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:40:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6840 (-6.1 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Chest 조합하는 중
+[21:40:30] [Render thread/INFO] (노가다 봇) 재료: CRAFT furnace x1
+[21:40:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6880 (-6.1 73.0 1.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Furnace 조합하는 중
+[21:40:33] [Render thread/INFO] (노가다 봇) 재료: GET raw_iron x24
+[21:40:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6940 (-6.2 73.0 1.3) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Raw Iron 구하러 가는 중
+[21:40:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6975 (-6.5 74.0 -4.6) 피 20 배고픔 20 철 채굴 0/24 | 재료 구하기: 철 채굴 0/24 · 주변 철 찾는 중
+[21:40:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7020 (-6.5 74.0 -4.6) 피 20 배고픔 20 철 채굴 0/24 | 재료 구하기: 철 채굴 0/24 · 철 쪽으로 파는 중 (10칸, 근처에 19890개)
+[21:40:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7170 (-8.3 69.8 -3.6) 피 20 배고픔 20 철 채굴 0/24 | 재료 구하기: 철 채굴 0/24 · 광맥 캐는 중
+[21:40:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7200 (-8.3 69.0 -3.7) 피 20 배고픔 20 철 채굴 0/24 | 재료 구하기: 철 채굴 0/24 · 광맥 캐는 중
+[21:40:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7450 (-8.5 64.0 -5.5) 피 20 배고픔 20 철 채굴 1/24 | 재료 구하기: 철 채굴 1/24 · 광맥 캐는 중
+[21:41:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7460 (-8.5 64.0 -5.5) 피 20 배고픔 20 철 채굴 1/24 | 재료 구하기: 철 채굴 1/24 · 줍는 중
+[21:41:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7490 (-8.5 63.2 -4.3) 피 20 배고픔 20 철 채굴 2/24 | 재료 구하기: 철 채굴 2/24 · 줍는 중
+[21:41:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7495 (-8.5 63.0 -4.3) 피 20 배고픔 20 철 채굴 2/24 | 재료 구하기: 철 채굴 2/24 · 철 쪽으로 파는 중 (15칸, 근처에 19888개)
+[21:41:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7600 (-9.5 65.0 -3.5) 피 20 배고픔 20 철 채굴 2/24 | 재료 구하기: 철 채굴 2/24 · 철 쪽으로 파는 중 (13칸, 근처에 19888개)
+[21:41:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7840 (-15.6 66.0 0.1) 피 20 배고픔 20 철 채굴 2/24 | 재료 구하기: 철 채굴 2/24 · 광맥 캐는 중
+[21:41:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8000 (-18.6 67.0 2.5) 피 20 배고픔 20 철 채굴 2/24 | 재료 구하기: 철 채굴 2/24 · 광맥 캐는 중
+[21:41:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8065 (-18.5 67.0 4.6) 피 20 배고픔 20 철 채굴 2/24 | 재료 구하기: 철 채굴 2/24 · 줍는 중
+[21:41:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8075 (-18.5 67.0 4.6) 피 20 배고픔 20 철 채굴 3/24 | 재료 구하기: 철 채굴 3/24 · 줍는 중
+[21:41:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8080 (-18.5 67.0 4.6) 피 20 배고픔 20 철 채굴 3/24 | 재료 구하기: 철 채굴 3/24 · 철 쪽으로 파는 중 (10칸, 근처에 22339개)
+[21:41:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8235 (-23.5 67.0 5.3) 피 20 배고픔 20 철 채굴 3/24 | 재료 구하기: 철 채굴 3/24 · 광맥 캐는 중
+[21:41:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8400 (-26.6 67.0 7.5) 피 20 배고픔 20 철 채굴 3/24 | 재료 구하기: 철 채굴 3/24 · 광맥 캐는 중
+[21:41:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8550 (-26.4 67.0 8.6) 피 20 배고픔 20 철 채굴 3/24 | 재료 구하기: 철 채굴 3/24 · 줍는 중
+[21:41:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8625 (-27.5 65.8 8.6) 피 20 배고픔 20 철 채굴 4/24 | 재료 구하기: 철 채굴 4/24 · 줍는 중
+[21:41:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8630 (-27.4 65.0 8.7) 피 20 배고픔 20 철 채굴 7/24 | 재료 구하기: 철 채굴 7/24 · 철 쪽으로 파는 중 (11칸, 근처에 22335개)
+[21:42:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8800 (-27.5 61.0 12.7) 피 20 배고픔 20 철 채굴 7/24 | 재료 구하기: 철 채굴 7/24 · 철 쪽으로 파는 중 (6칸, 근처에 22335개)
+[21:42:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8840 (-26.3 60.5 12.5) 피 20 배고픔 20 철 채굴 7/24 | 재료 구하기: 철 채굴 7/24 · 광맥 캐는 중
+[21:42:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9130 (-26.3 55.0 12.5) 피 20 배고픔 20 철 채굴 8/24 | 재료 구하기: 철 채굴 8/24 · 광맥 캐는 중
+[21:42:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9195 (-26.5 55.0 14.6) 피 20 배고픔 20 철 채굴 9/24 | 재료 구하기: 철 채굴 9/24 · 광맥 캐는 중
+[21:42:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9200 (-26.5 55.0 14.6) 피 20 배고픔 20 철 채굴 9/24 | 재료 구하기: 철 채굴 9/24 · 광맥 캐는 중
+[21:42:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9205 (-26.5 55.0 14.6) 피 20 배고픔 20 철 채굴 9/24 | 재료 구하기: 철 채굴 9/24 · 줍는 중
+[21:42:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9215 (-26.5 55.0 14.6) 피 20 배고픔 20 철 채굴 10/24 | 재료 구하기: 철 채굴 10/24 · 줍는 중
+[21:42:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9220 (-26.5 55.0 14.4) 피 20 배고픔 20 철 채굴 10/24 | 재료 구하기: 철 채굴 10/24 · 철 쪽으로 파는 중 (7칸, 근처에 22332개)
+[21:42:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9225 (-26.5 55.0 13.4) 피 20 배고픔 20 철 채굴 10/24 | 재료 구하기: 철 채굴 10/24 · 광맥 캐는 중
+[21:42:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9425 (-27.7 52.0 9.6) 피 20 배고픔 20 철 채굴 11/24 | 재료 구하기: 철 채굴 11/24 · 광맥 캐는 중
+[21:42:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9445 (-27.7 52.0 9.6) 피 20 배고픔 20 철 채굴 12/24 | 재료 구하기: 철 채굴 12/24 · 광맥 캐는 중
+[21:42:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9470 (-27.4 51.5 8.3) 피 20 배고픔 20 철 채굴 13/24 | 재료 구하기: 철 채굴 13/24 · 광맥 캐는 중
+[21:42:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9505 (-27.4 51.0 8.3) 피 20 배고픔 20 철 채굴 14/24 | 재료 구하기: 철 채굴 14/24 · 광맥 캐는 중
+[21:42:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9520 (-27.4 51.0 8.3) 피 20 배고픔 20 철 채굴 15/24 | 재료 구하기: 철 채굴 15/24 · 광맥 캐는 중
+[21:42:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9595 (-27.4 51.0 8.3) 피 20 배고픔 20 철 채굴 16/24 | 재료 구하기: 철 채굴 16/24 · 광맥 캐는 중
+[21:42:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9600 (-27.4 51.0 8.3) 피 20 배고픔 20 철 채굴 16/24 | 재료 구하기: 철 채굴 16/24 · 줍는 중
+[21:42:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9620 (-28.3 51.0 8.4) 피 20 배고픔 20 철 채굴 19/24 | 재료 구하기: 철 채굴 19/24 · 줍는 중
+[21:42:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9625 (-28.8 51.0 8.5) 피 20 배고픔 20 철 채굴 20/24 | 재료 구하기: 철 채굴 20/24 · 철 쪽으로 파는 중 (8칸, 근처에 22322개)
+[21:42:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9710 (-28.5 51.0 11.4) 피 20 배고픔 20 철 채굴 20/24 | 재료 구하기: 철 채굴 20/24 · 광맥 캐는 중
+[21:43:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9950 (-26.3 49.0 15.4) 피 20 배고픔 20 철 채굴 21/24 | 재료 구하기: 철 채굴 21/24 · 광맥 캐는 중
+[21:43:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9990 (-26.5 49.0 16.4) 피 20 배고픔 20 철 채굴 22/24 | 재료 구하기: 철 채굴 22/24 · 광맥 캐는 중
+[21:43:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9995 (-26.6 48.0 16.7) 피 20 배고픔 20 철 채굴 23/24 | 재료 구하기: 철 채굴 23/24 · 광맥 캐는 중
+[21:43:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10000 (-26.6 48.0 16.7) 피 20 배고픔 20 철 채굴 23/24 | 재료 구하기: 철 채굴 23/24 · 광맥 캐는 중
+[21:43:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10025 (-26.6 48.0 16.7) 피 20 배고픔 20 철 채굴 24/24 | 재료 구하기: 철 채굴 24/24 · 굴에서 나가는 중
+[21:43:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10400 (-10.1 66.0 -3.5) 피 20 배고픔 20 철 채굴 24/24 | 재료 구하기: 철 채굴 24/24 · 굴에서 나가는 중
+[21:43:36] [Render thread/INFO] (노가다 봇) 심부름 끝: 채굴 끝! 철 24개
+[21:43:37] [Render thread/INFO] (노가다 봇) 재료: SMELT iron_ingot x5
+[21:43:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10600 (-7.7 68.0 -3.6) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Furnace 놓는 중
+[21:43:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10615 (-7.7 68.0 -3.6) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 재료 세는 중
+[21:43:37] [Render thread/INFO] (노가다 봇) 재료: SMELT iron_ingot x5
+[21:43:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10620 (-7.7 68.0 -3.6) 피 20 배고픔 20 굽기 0/5 | 재료 구하기: 굽기 0/5 · 화로 1/1 넣고 꺼내는 중
+[21:43:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10675 (-7.7 68.0 -3.6) 피 20 배고픔 20 굽기 0/5 | 재료 구하기: 굽기 0/5 · 화로로 가는 중
+[21:43:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10685 (-7.7 68.0 -3.6) 피 20 배고픔 20 굽기 0/5 | 재료 구하기: 굽기 0/5 · 다 구워지길 기다리는 중
+[21:43:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10800 (-7.7 68.0 -3.6) 피 20 배고픔 20 굽기 0/5 | 재료 구하기: 굽기 0/5 · 다 구워지길 기다리는 중
+[21:44:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11200 (-7.7 68.0 -3.6) 피 20 배고픔 20 굽기 0/5 | 재료 구하기: 굽기 0/5 · 다 구워지길 기다리는 중
+[21:44:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11600 (-7.7 68.0 -3.6) 피 20 배고픔 20 굽기 0/5 | 재료 구하기: 굽기 0/5 · 다 구워지길 기다리는 중
+[21:44:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11705 (-7.7 68.0 -3.6) 피 20 배고픔 20 굽기 0/5 | 재료 구하기: 굽기 0/5 · 화로 1/1 넣고 꺼내는 중
+[21:44:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11725 (-7.7 68.0 -3.6) 피 20 배고픔 20 굽기 5/5 | 재료 구하기: 굽기 5/5 · 화로 1/1 넣고 꺼내는 중
+[21:44:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11730 (-7.7 68.0 -3.6) 피 20 배고픔 20 굽기 5/5 | 재료 구하기: 굽기 5/5 · 화로로 가는 중
+[21:44:53] [Render thread/INFO] (노가다 봇) 심부름 끝: 굽기 끝! 5개
+[21:44:53] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:44:53] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11735 (-7.7 68.0 -3.6) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:44:55] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:44:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11760 (-7.7 68.8 -3.5) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Chest 조합하는 중
+[21:45:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11865 (-7.5 74.0 -2.4) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | 재료 세는 중
+[21:45:06] [Render thread/INFO] (노가다 봇) 재료: CRAFT hopper x1
+[21:45:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11870 (-7.5 74.0 -2.4) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Hopper 조합하는 중
+[21:45:11] [Render thread/INFO] (노가다 봇) 재료: CRAFT cobblestone_slab x1
+[21:45:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11915 (-7.5 74.0 -2.4) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Cobblestone Slab 조합하는 중
+[21:45:16] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x6
+[21:45:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11965 (-7.5 74.0 -2.4) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:45:19] [Render thread/INFO] (노가다 봇) 재료: CRAFT birch_planks x6
+[21:45:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12000 (-7.5 74.0 -2.4) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Birch Planks 조합하는 중
+[21:45:22] [Render thread/INFO] (노가다 봇) 재료: SMELT iron_ingot x16
+[21:45:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12035 (-7.5 74.0 -2.4) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 화로로 가는 중
+[21:45:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12085 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 화로 1/1 넣고 꺼내는 중
+[21:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12175 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 화로로 가는 중
+[21:45:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12180 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 다 구워지길 기다리는 중
+[21:45:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12400 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 다 구워지길 기다리는 중
+[21:46:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 12800 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 다 구워지길 기다리는 중
+[21:47:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13200 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 다 구워지길 기다리는 중
+[21:47:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 13600 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 다 구워지길 기다리는 중
+[21:48:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14000 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 다 구워지길 기다리는 중
+[21:49:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14400 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 다 구워지길 기다리는 중
+[21:49:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 14800 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 다 구워지길 기다리는 중
+[21:50:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15200 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 다 구워지길 기다리는 중
+[21:51:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15405 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 0/16 | 재료 구하기: 굽기 0/16 · 화로 1/1 넣고 꺼내는 중
+[21:51:02] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15425 (-9.4 70.0 -3.3) 피 20 배고픔 20 굽기 16/16 | 재료 구하기: 굽기 16/16 · 화로로 가는 중
+[21:51:02] [Render thread/INFO] (노가다 봇) 심부름 끝: 굽기 끝! 16개
+[21:51:02] [Render thread/INFO] (노가다 봇) 재료: GET redstone x36
+[21:51:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15435 (-9.4 70.0 -3.4) 피 20 배고픔 20 사탕수수 팜 짓기 0/175 | Redstone Dust 구하러 가는 중
+[21:51:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15445 (-9.4 71.0 -4.4) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 주변 레드스톤 찾는 중
+[21:51:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15490 (-9.4 71.0 -4.5) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (68칸, 근처에 9346개)
+[21:51:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15600 (-6.3 66.0 -4.4) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (64칸, 근처에 9346개)
+[21:51:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15820 (-6.5 61.0 0.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (57칸, 근처에 9428개)
+[21:51:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15825 (-6.5 61.0 0.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (57칸, 근처에 9776개)
+[21:51:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15830 (-6.5 61.0 0.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (57칸, 근처에 9981개)
+[21:51:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16000 (-6.5 57.0 4.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (52칸, 근처에 9981개)
+[21:52:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16400 (-7.6 48.0 12.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (41칸, 근처에 9981개)
+[21:52:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16580 (-7.5 44.0 16.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (36칸, 근처에 10334개)
+[21:52:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16585 (-7.5 44.0 16.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (36칸, 근처에 10583개)
+[21:53:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16800 (-9.5 39.9 19.6) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (29칸, 근처에 10583개)
+[21:53:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16925 (-10.4 37.0 20.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 돌 버리는 중
+[21:53:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 16960 (-10.4 37.0 20.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (27칸, 근처에 10583개)
+[21:53:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17000 (-11.7 36.0 20.4) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 돌 버리는 중
+[21:53:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17035 (-11.7 36.0 20.4) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 레드스톤 쪽으로 파는 중 (26칸, 근처에 10583개)
+[21:53:47] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 17075 (-11.4 35.0 21.7) 피 20 배고픔 20 레드스톤 채굴 0/36 | 재료 구하기: 레드스톤 채굴 0/36 · 돌 버리는 중
