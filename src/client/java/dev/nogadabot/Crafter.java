@@ -194,7 +194,7 @@ final class Crafter {
 				bot.mc.gameMode.handleContainerInput(m.containerId, -999, 0, ContainerInput.QUICK_CRAFT, p);
 				for (int s : want) bot.mc.gameMode.handleContainerInput(m.containerId, s, 1, ContainerInput.QUICK_CRAFT, p);
 				bot.mc.gameMode.handleContainerInput(m.containerId, -999, 2, ContainerInput.QUICK_CRAFT, p);
-				wait = 3;
+				wait = 2 + pause();
 			}
 			return Result.WORKING;
 		}
@@ -213,7 +213,7 @@ final class Crafter {
 		ItemStack held = m.getCarried();
 		if (out.isEmpty() || !Inv.id(out).equals(recipe.result())) {
 			// 결과는 서버가 알려줄 때까지 잠깐 기다림
-			if (++idle < 15 + 2 * bot.delay()) return Result.WORKING;
+			if (++idle < 15 + 3 * bot.delay()) return Result.WORKING;
 			boolean empty = true;
 			for (int i = 0; i < recipe.grid().size(); i++) if (recipe.grid().get(i) != null && m.getSlot(slotOf(i, w)).getItem().isEmpty()) empty = false;
 			if (empty) return fail(Recipes.label(recipe.result()) + " 조합이 안 돼요");
@@ -237,7 +237,12 @@ final class Crafter {
 
 	private void click(AbstractContainerMenu m, int slot, int button, ContainerInput kind) {
 		bot.mc.gameMode.handleContainerInput(m.containerId, slot, button, kind, bot.player());
-		wait = 1;
+		wait = pause();
+	}
+
+	/** 핑이 높으면 한 번 누를 때마다 서버 답을 기다림 */
+	private int pause() {
+		return bot.delay() > 3 ? bot.delay() + 1 : 1;
 	}
 
 	private boolean mine(Slot s) {
