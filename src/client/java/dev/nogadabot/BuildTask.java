@@ -283,7 +283,8 @@ final class BuildTask implements Task {
 			} else if (plan.needsClick(s, c.want())) {
 				out.add(new Todo(c.at(), c.want(), late(c), Kind.CLICK));
 			} else if (!s.canBeReplaced() && !pushed(s)) {
-				out.add(new Todo(c.at(), c.want(), c.order(), Kind.CLEAR));
+				// 작물 자리의 발판은 심기 전에 다 치움 (심은 뒤엔 발판을 캐다가 작물이 잘림)
+				out.add(new Todo(c.at(), c.want(), c.order() - (plan.optional.contains(plan.item(c.want())) ? 15 : 0), Kind.CLEAR));
 			} else if (!pushed(s)) {
 				out.add(new Todo(c.at(), c.want(), c.order(), Kind.PLACE));
 			}

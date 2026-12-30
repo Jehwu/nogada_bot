@@ -1883,7 +1883,18 @@ public class BotTest implements FabricClientGameTest {
 			server("fill -1 -61 -3 0 -61 -2 water");
 			stock(-4, -60, 2, "piston 10", "redstone 80", "iron_ingot 25", "oak_log 12", "observer 1", "quartz 1", "dirt 16", (BAMBOO ? "bamboo" : "sugar_cane") + " 16", "cobblestone 250");
 			site(BAMBOO ? "BAMBOO" : "CANE", 0, -60, 6);
-			context.waitTicks(LAG > 0 ? 2400 : 20);
+			context.waitTicks(20);
+			if (LAG > 0) context.runOnClient(mc -> {
+				// 혼자 하는 월드는 핑을 안 재므로 직접 넣음 (1초에 60틱으로 도는 만큼 세 배)
+				try {
+					var info = mc.player.connection.getPlayerInfo(mc.player.getUUID());
+					var latency = info.getClass().getDeclaredField("latency");
+					latency.setAccessible(true);
+					latency.setInt(info, LAG * 6);
+				} catch (ReflectiveOperationException e) {
+					throw new RuntimeException(e);
+				}
+			});
 			log("핑 " + context.computeOnClient(mc -> mc.player.connection.getPlayerInfo(mc.player.getUUID()).getLatency()));
 			say("bot build");
 			int t = run(12000, 200);

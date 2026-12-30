@@ -124,7 +124,7 @@ final class Crafter {
 			return Result.WORKING;
 		}
 		if (++tries > 120) return fail("조합대를 못 열었어요");
-		if (bot.hands.clickVisible(table)) wait = 12;
+		if (bot.hands.clickVisible(table)) wait = 12 + 2 * bot.delay();
 		filled = false;
 		return Result.WORKING;
 	}
