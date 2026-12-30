@@ -143,6 +143,7 @@ public final class Bot {
 	/** 작업을 이어받음 (생존 상태 유지) */
 	void change(Task t) {
 		task.closed();
+		grid.onWalls = false;
 		if (boss != null) boss.closed();
 		boss = null;
 		task = t;
@@ -151,6 +152,7 @@ public final class Bot {
 	/** 하던 작업을 잠깐 두고 다른 작업을 시킴 */
 	void errand(BuildTask from, Task t) {
 		boss = from;
+		grid.onWalls = false;
 		task = t;
 	}
 

@@ -28,6 +28,8 @@ public interface Grid {
 	int REPLACE = 4096;
 	/** 반블록처럼 낮은 바닥. 여기서 한 칸 위로는 못 뛰어오름 */
 	int LOW = 8192;
+	/** 우클릭하면 열리거나 바뀌는 블록 */
+	int USE = 16384;
 
 	int at(int x, int y, int z);
 

@@ -99,6 +99,7 @@ final class BuildTask implements Task {
 		this.walker.onPlace = this::laid;
 		this.placer = new Placer(bot);
 		this.opener = new Opener(bot);
+		this.opener.onPlace(this::laid);
 	}
 
 	static BuildTask create(Bot bot) {
@@ -193,6 +194,7 @@ final class BuildTask implements Task {
 	@Override
 	public void tick() {
 		clock++;
+		bot.grid.onWalls = step == Step.BUILD || step == Step.MOP || step == Step.FILL || step == Step.SITE;
 		if (wait > 0) {
 			wait--;
 			return;
@@ -289,6 +291,12 @@ final class BuildTask implements Task {
 				out.add(new Todo(p, PLUG, 231, Kind.PLACE));
 			}
 		}
+		// 드나드는 구멍에 발판이 들어가 있으면 뚫음
+		if (least < plan.sealFrom && plan.exit != null) {
+			for (Plan.Cell c : plan.cells.values()) {
+				if (c.order() >= plan.sealFrom && !bot.grid.state(c.at()).canBeReplaced() && !hopeless.contains(c.at())) out.add(new Todo(c.at(), null, 0, Kind.CLEAR));
+			}
+		}
 		for (P p : plan.clear) {
 			if (plan.plugs.contains(p)) continue;
 			BlockState s = bot.grid.state(p);
@@ -330,7 +338,7 @@ final class BuildTask implements Task {
 			}
 		}
 		// 올라가고 건너갈 때 쓸 발판
-		if (!out.isEmpty()) out.merge("cobblestone", max.y() - min.y() > 3 ? 48 : 16, Integer::sum);
+		if (!out.isEmpty()) out.merge("cobblestone", max.y() - min.y() > 8 ? 64 : max.y() - min.y() > 3 ? 48 : 16, Integer::sum);
 		return out;
 	}
 
@@ -999,6 +1007,7 @@ final class BuildTask implements Task {
 	}
 
 	private List<Todo> heading = List.of();
+	private int lastOrder;
 
 	private void giveUpGroup() {
 		for (Todo t : heading) {
@@ -1041,6 +1050,8 @@ final class BuildTask implements Task {
 	private void walkTo(List<Todo> group, int order) {
 		List<Todo> aim = new ArrayList<>(group.subList(0, Math.min(24, group.size())));
 		heading = aim;
+		if (order != lastOrder) Bot.LOG.info("다음 할 일 {} (남은 {})", aim.get(0), todo.size());
+		lastOrder = order;
 		going = true;
 		walker.canBuild = true;
 		walker.canTunnel = false;

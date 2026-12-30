@@ -41,6 +41,8 @@ final class McGrid implements Grid {
 	private final ClientLevel level;
 	/** 농사할 때만 밭 위를 걸음 */
 	boolean walkOnFarm;
+	/** 팜을 지을 땐 지어 놓은 벽에도 발판을 붙일 수 있음 */
+	boolean onWalls;
 	/** 벌목할 땐 원목 위에 올라서지 않음 */
 	boolean logsAreFloor = true;
 	/** 봇이 굴을 막으려고 놓은 블록. 조약돌이라도 건축물로 안 치고 다시 캘 수 있음 */
@@ -95,6 +97,7 @@ final class McGrid implements Grid {
 			CACHE.put(s, f);
 		}
 		if ((f & BUILT) != 0 && !PLACED.isEmpty() && PLACED.contains(new P(x, y, z))) return DIG | FLOOR | FULL;
+		if (onWalls && (f & (BUILT | FULL | USE)) == (BUILT | FULL)) return f & ~BUILT;
 		if ((f & FARM) != 0) return walkOnFarm ? f | FLOOR : f;
 		return (f & LOG) != 0 && !logsAreFloor ? f & ~FLOOR : f;
 	}
@@ -109,6 +112,7 @@ final class McGrid implements Grid {
 		if (s.getFluidState().is(FluidTags.LAVA)) return OPEN | LAVA | (s.canBeReplaced() ? REPLACE : 0);
 		int f = s.getFluidState().is(FluidTags.WATER) ? WATER : 0;
 		if (s.canBeReplaced()) f |= REPLACE;
+		if (Placer.touchy(s)) f |= USE;
 		if (HURTS.contains(n)) return f | HURT | (s.getCollisionShape(level, pos).isEmpty() ? OPEN : 0);
 		for (String w : BUILT_WORDS) {
 			if (n.contains(w)) {
