@@ -273,6 +273,8 @@ public final class PathSearch {
 			}
 			return;
 		}
+		// 작업대나 상자 위에서는 놓으려다 열어 버림
+		if ((g.at(x, y - 1, z) & Grid.USE) != 0) return;
 		for (int[] d : SIDES) {
 			int nx = x + d[0];
 			int nz = z + d[1];
