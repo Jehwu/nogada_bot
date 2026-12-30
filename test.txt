@@ -1,0 +1,130 @@
+[21:17:57] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:17:57] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:17:58] [Render thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 지연 120ms [splitter, FlowControlHandler#0, decoder, fabric:merger, bundler, prepender, encoder, fabric:splitter, hackfix, nogadabot_lag, packet_handler, DefaultChannelPipeline$TailContext#0]
+[21:18:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 핑 720
+[21:18:00] [Render thread/INFO] (노가다 봇) 팜 짓기 시작할게요
+[21:18:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 팜 짓기 시작할게요
+[21:18:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (0.1 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 상자로 가는 중
+[21:18:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (-0.5 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 상자에서 재료 꺼내는 중
+[21:18:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 15 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:18:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 20 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 상자로 가는 중
+[21:18:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 25 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 상자에서 재료 꺼내는 중
+[21:18:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 65 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:18:04] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x1
+[21:18:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 70 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:10] [Render thread/INFO] (노가다 봇) 재료: CRAFT crafting_table x1
+[21:18:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 205 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Crafting Table 조합하는 중
+[21:18:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 325 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:18:16] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:18:17] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 330 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:24] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:18:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Crafting Table 놓는 중
+[21:18:25] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:18:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 495 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Chest 조합하는 중
+[21:18:27] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x2
+[21:18:27] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 540 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 565 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:18:28] [Render thread/INFO] (노가다 봇) 재료: CRAFT chest x1
+[21:18:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 570 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Chest 조합하는 중
+[21:18:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Chest 조합하는 중
+[21:18:31] [Render thread/INFO] (노가다 봇) 재료: CRAFT hopper x1
+[21:18:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 610 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Hopper 조합하는 중
+[21:18:35] [Render thread/INFO] (노가다 봇) 재료: CRAFT cobblestone_slab x1
+[21:18:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 690 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Cobblestone Slab 조합하는 중
+[21:18:38] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x5
+[21:18:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 755 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:18:40] [Render thread/INFO] (노가다 봇) 재료: CRAFT piston x6
+[21:18:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:18:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1000 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:19:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:19:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1400 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:19:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:19:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1800 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:19:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2000 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:19:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2200 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:20:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2400 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:20:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2600 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:20:14] [Render thread/INFO] (노가다 봇) 조합 piston 실패 (조합이 안 돼요): 칸 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air  손 20 minecraft:iron_ingot 고른 것 {iron_ingot=iron_ingot, cobblestone=cobblestone, #planks=oak_planks, redstone=redstone} 칸마다 5 남은 5
+[21:20:14] [Render thread/INFO] (노가다 봇) 조합 실패: 조합이 안 돼요
+[21:20:14] [Render thread/INFO] (노가다 봇) 재료: CRAFT furnace x1
+[21:20:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2685 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Furnace 조합하는 중
+[21:20:19] [Render thread/INFO] (노가다 봇) 재료: CRAFT piston x6
+[21:20:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2780 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:20:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2800 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:20:22] [Render thread/INFO] (노가다 봇) 조합 piston 실패 (판자 모자람): 칸 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air 20 minecraft:oak_planks 20 minecraft:iron_ingot 6 minecraft:cobblestone 6 minecraft:cobblestone 0 minecraft:air 6 minecraft:cobblestone  손 0 minecraft:air 고른 것 {iron_ingot=iron_ingot, cobblestone=cobblestone, #planks=oak_planks, redstone=redstone} 칸마다 6 남은 6
+[21:20:22] [Render thread/INFO] (노가다 봇) 조합 실패: 판자 모자람
+[21:20:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2845 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:20:22] [Render thread/INFO] (노가다 봇) 재료: CRAFT oak_planks x1
+[21:20:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2850 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Oak Planks 조합하는 중
+[21:20:24] [Render thread/INFO] (노가다 봇) 재료: CRAFT piston x6
+[21:20:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 2870 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:20:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3000 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:20:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3200 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:20:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3400 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:21:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3600 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:21:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 3800 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:21:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4000 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:21:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4200 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:21:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4400 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:21:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4600 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:22:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 4800 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:22:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5000 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:22:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5200 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:22:24] [Render thread/INFO] (노가다 봇) 조합 piston 실패 (조합이 안 돼요): 칸 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air 16 minecraft:cobblestone 20 minecraft:iron_ingot 16 minecraft:cobblestone 16 minecraft:cobblestone 0 minecraft:air 16 minecraft:cobblestone  손 0 minecraft:air 고른 것 {iron_ingot=iron_ingot, cobblestone=cobblestone, #planks=oak_planks, redstone=redstone} 칸마다 6 남은 6
+[21:22:24] [Render thread/INFO] (노가다 봇) 조합 실패: 조합이 안 돼요
+[21:22:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5285 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 상자에서 재료 꺼내는 중
+[21:22:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5305 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | 재료 세는 중
+[21:22:25] [Render thread/INFO] (노가다 봇) 재료: CRAFT piston x6
+[21:22:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5310 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:22:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5400 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:22:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5600 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:22:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5800 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:23:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6000 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:23:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6200 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:23:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6400 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:23:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6600 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:23:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 6800 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:23:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7000 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:24:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7200 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:24:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7400 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:24:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7600 (-0.6 -60.0 2.5) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Piston 조합하는 중
+[21:24:26] [Render thread/INFO] (노가다 봇) 조합 piston 실패 (조합이 안 돼요): 칸 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 minecraft:air 16 minecraft:cobblestone 20 minecraft:iron_ingot 16 minecraft:cobblestone 16 minecraft:cobblestone 0 minecraft:air 16 minecraft:cobblestone  손 0 minecraft:air 고른 것 {iron_ingot=iron_ingot, cobblestone=cobblestone, #planks=oak_planks, redstone=redstone} 칸마다 6 남은 6
+[21:24:26] [Render thread/INFO] (노가다 봇) 조합 실패: 조합이 안 돼요
+[21:24:26] [Render thread/INFO] (노가다 봇) 재료: GET coal x2
+[21:24:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7720 (-0.6 -60.0 2.1) 피 20 배고픔 20 대나무 팜 짓기 0/175 | Coal 구하러 가는 중
+[21:24:28] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7745 (-1.6 -60.0 -3.2) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 주변 석탄 찾는 중
+[21:24:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7790 (-1.6 -60.0 -3.4) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:24:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 7800 (-1.5 -60.0 -5.1) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:24:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8000 (-1.5 -60.0 -46.8) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:24:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8200 (-1.5 -60.0 -88.2) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:25:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8400 (-1.5 -60.0 -129.5) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:25:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8600 (-1.5 -60.0 -170.9) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:25:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 8800 (-1.5 -60.0 -212.4) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:25:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9000 (-1.5 -60.0 -253.9) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:25:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9200 (-1.5 -60.0 -295.5) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:25:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9400 (-1.5 -60.0 -337.1) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:26:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9600 (-1.5 -60.0 -378.6) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:26:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 9800 (-1.5 -60.0 -419.8) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:26:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10000 (-1.5 -60.0 -461.5) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:26:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10200 (-1.5 -60.0 -503.3) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:26:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10400 (-1.5 -60.0 -544.9) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:26:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10600 (-1.5 -60.0 -586.2) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:27:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 10800 (-1.5 -60.0 -627.5) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:27:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11000 (-1.5 -60.0 -669.0) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:27:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11200 (-1.5 -60.0 -710.3) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:27:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11400 (-1.5 -60.0 -751.6) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:27:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11600 (-1.5 -60.0 -793.0) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:28:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 11800 (-1.5 -60.0 -832.9) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:28:19] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 실패 대나무 팜 짓기 : 피스톤 0, 관측기 0, 사탕수수 0, 물 0, 12000틱, (-1.5 -60.0 -871.5) 피 20 배고픔 20 석탄 채굴 0/2 | 재료 구하기: 석탄 채굴 0/2 · 큰 굴 파는 중
+[21:28:21] [Render thread/INFO] (노가다 봇) 대나무 팜 짓기 정지: 더 팔 수 있는 안전한 곳이 없어요. 집이 없어서 여기서 멈춰요 (0/175)
+[21:28:21] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 대나무 팜 짓기 정지: 더 팔 수 있는 안전한 곳이 없어요. 집이 없어서 여기서 멈춰요 (0/175)
+[21:29:00] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zin000$fabric-client-gametest-api-v1$postRunTasks:5423 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x000000002d730000.call:-1 < MinecraftServer.wrapMethod$zin000$fabric-client-gametest-api-v1$onRunServer:5403 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x000000002d6dc8b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:29:00] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < LambdaForm$MH/0x000000002d4eb000.invoke:-1 < LambdaForm$MH/0x000000002d1f6400.invokeExact_MT:-1 < DowncallStub/0x000000002d1f3800.invoke:-1 < LambdaForm$DMH/0x000000002d1f3c00.invokeStatic:-1 < LambdaForm$MH/0x000000002d4eac00.invoke:-1 < LambdaForm$MH/0x000000002d1f5c00.invokeExact_MT:-1 < JNIBindingsImpl/0x000000002c308000.callPJPV:-1 < JNI.callPJPV:2541 < VK10.nvkDestroyBufferView:2027 < VK10.vkDestroyBufferView:2032 < VulkanRenderPass.lambda$pushDescriptors$0:292 < VulkanRenderPass$$Lambda/0x000000002da00a98.destroy:-1 < VulkanCommandEncoder$$Lambda/0x000000002d20b428.destroy:-1 < DestructionQueue$$Lambda/0x000000002d42aba8.accept:-1 < ReferenceArrayList.forEach:732 < DestructionQueue.rotate:40 < VulkanCommandEncoder.submit:285 < FrontendCommandEncoder.submit:46
+[21:29:05] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zin000$fabric-client-gametest-api-v1$postRunTasks:5423 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x000000002d730000.call:-1 < MinecraftServer.wrapMethod$zin000$fabric-client-gametest-api-v1$onRunServer:5403 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x000000002d6dc8b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:29:05] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x000000002d4111a8.call:-1 < Minecraft.wrapMethod$zim000$fabric-client-gametest-api-v1$onRun:4769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000002c220000.invokeStaticInit:-1 < LambdaForm$MH/0x000000002c045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x000000002c044c00.invokeStatic:-1 < LambdaForm$MH/0x000000002c045400.invokeExact_MT:-1
+[21:29:10] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zin000$fabric-client-gametest-api-v1$postRunTasks:5423 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x000000002d730000.call:-1 < MinecraftServer.wrapMethod$zin000$fabric-client-gametest-api-v1$onRunServer:5403 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x000000002d6dc8b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:29:10] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x000000002d4111a8.call:-1 < Minecraft.wrapMethod$zim000$fabric-client-gametest-api-v1$onRun:4769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000002c220000.invokeStaticInit:-1 < LambdaForm$MH/0x000000002c045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x000000002c044c00.invokeStatic:-1 < LambdaForm$MH/0x000000002c045400.invokeExact_MT:-1
+[21:29:15] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$zin000$fabric-client-gametest-api-v1$postRunTasks:5423 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x000000002d730000.call:-1 < MinecraftServer.wrapMethod$zin000$fabric-client-gametest-api-v1$onRunServer:5403 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x000000002d6dc8b0.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:29:15] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x000000002d4111a8.call:-1 < Minecraft.wrapMethod$zim000$fabric-client-gametest-api-v1$onRun:4769 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000002c220000.invokeStaticInit:-1 < LambdaForm$MH/0x000000002c045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x000000002c044c00.invokeStatic:-1 < LambdaForm$MH/0x000000002c045400.invokeExact_MT:-1
