@@ -1,0 +1,50 @@
+## data/minecraft/tags/item/planks.json
+{ "values": [ "minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:jungle_planks", "minecraft:acacia_planks", "minecraft:dark_oak_planks", "minecraft:pale_oak_planks", "minecraft:crimson_planks", "minecraft:warped_planks", "minecraft:mangrove_planks", "minecraft:bamboo_planks", "minecraft:cherry_planks", "minecraft:poplar_planks" ] }
+## data/minecraft/recipe/iron_ingot_from_smelting_raw_iron.json
+{ "type": "minecraft:smelting", "cookingtime": 200, "experience": 0.7, "group": "iron_ingot", "ingredient": "minecraft:raw_iron", "result": { "id": "minecraft:iron_ingot" } }
+## data/minecraft/recipe/oak_planks.json
+{ "type": "minecraft:crafting_shapeless", "category": "building", "group": "planks", "ingredients": [ "#minecraft:oak_logs" ], "result": { "count": 4, "id": "minecraft:oak_planks" } }
+## data/minecraft/recipe/cobblestone_slab.json
+{ "type": "minecraft:crafting_shaped", "category": "building", "key": { "#": "minecraft:cobblestone" }, "pattern": [ "###" ], "result": { "count": 6, "id": "minecraft:cobblestone_slab" } }
+## data/minecraft/recipe/oak_trapdoor.json
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "group": "wooden_trapdoor", "key": { "#": "minecraft:oak_planks" }, "pattern": [ "###", "###" ], "result": { "count": 2, "id": "minecraft:oak_trapdoor" } }
+## data/minecraft/tags/item/stone_crafting_materials.json
+{ "values": [ "minecraft:cobblestone", "minecraft:blackstone", "minecraft:cobbled_deepslate" ] }
+## data/minecraft/recipe/white_bed.json
+{ "type": "minecraft:crafting_shaped", "group": "bed", "key": { "#": "minecraft:white_wool", "X": "#minecraft:planks" }, "pattern": [ "###", "XXX" ], "result": { "id": "minecraft:white_bed" } }
+## data/minecraft/tags/enchantment/tradeable.json
+{ "values": [ "#minecraft:non_treasure", "minecraft:binding_curse", "minecraft:vanishing_curse", "minecraft:frost_walker", "minecraft:mending" ] }
+## data/minecraft/recipe/glass.json
+{ "type": "minecraft:smelting", "category": "blocks", "cookingtime": 200, "experience": 0.1, "ingredient": "#minecraft:smelts_to_glass", "result": { "id": "minecraft:glass" } }
+## data/minecraft/tags/enchantment/non_treasure.json
+{ "values": [ "minecraft:protection", "minecraft:fire_protection", "minecraft:feather_falling", "minecraft:blast_protection", "minecraft:projectile_protection", "minecraft:respiration", "minecraft:aqua_affinity", "minecraft:thorns", "minecraft:depth_strider", "minecraft:sharpness", "minecraft:smite", "minecraft:bane_of_arthropods", "minecraft:knockback", "minecraft:fire_aspect", "minecraft:looting", "minecraft:sweeping_edge", "minecraft:efficiency", "minecraft:silk_touch", "minecraft:unbreaking", "minecraft:fortune", "minecraft:power", "minecraft:punch", "minecraft:flame", "minecraft:infinity", "minecraft:luck_of_the_sea", "minecraft:lure", "minecraft:loyalty", "minecraft:impaling", "minecraft:riptide", "minecraft:channeling", "minecraft:multishot", "minecraft:quick_charge", "minecraft:piercing", "minecraft:density", "minecraft:breach", "minecraft:lunge" ] }
+## data/minecraft/recipe/stick.json
+{ "type": "minecraft:crafting_shaped", "group": "sticks", "key": { "#": "#minecraft:planks" }, "pattern": [ "#", "#" ], "result": { "count": 4, "id": "minecraft:stick" } }
+## data/minecraft/recipe/hopper.json
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "key": { "C": "minecraft:chest", "I": "minecraft:iron_ingot" }, "pattern": [ "I I", "ICI", " I " ], "result": { "id": "minecraft:hopper" } }
+## data/minecraft/tags/item/wooden_slabs.json
+{ "values": [ "minecraft:oak_slab", "minecraft:spruce_slab", "minecraft:birch_slab", "minecraft:jungle_slab", "minecraft:acacia_slab", "minecraft:dark_oak_slab", "minecraft:pale_oak_slab", "minecraft:crimson_slab", "minecraft:warped_slab", "minecraft:mangrove_slab", "minecraft:bamboo_slab", "minecraft:cherry_slab", "minecraft:poplar_slab" ] }
+## data/minecraft/recipe/iron_ingot_from_nuggets.json
+{ "type": "minecraft:crafting_shaped", "group": "iron_ingot", "key": { "#": "minecraft:iron_nugget" }, "pattern": [ "###", "###", "###" ], "result": { "id": "minecraft:iron_ingot" } }
+## data/minecraft/recipe/chest.json
+{ "type": "minecraft:crafting_shaped", "key": { "#": "#minecraft:planks" }, "pattern": [ "###", "# #", "###" ], "result": { "id": "minecraft:chest" } }
+## data/minecraft/recipe/stone.json
+{ "type": "minecraft:smelting", "category": "blocks", "cookingtime": 200, "experience": 0.1, "ingredient": "minecraft:cobblestone", "result": { "id": "minecraft:stone" } }
+## data/minecraft/recipe/redstone.json
+{ "type": "minecraft:crafting_shapeless", "category": "redstone", "ingredients": [ "minecraft:redstone_block" ], "result": { "count": 9, "id": "minecraft:redstone" } }
+## data/minecraft/recipe/piston.json
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "key": { "#": "minecraft:cobblestone", "R": "minecraft:redstone", "T": "#minecraft:planks", "X": "minecraft:iron_ingot" }, "pattern": [ "TTT", "#X#", "#R#" ], "result": { "id": "minecraft:piston" } }
+## data/minecraft/tags/point_of_interest_type/acquirable_job_site.json
+{ "values": [ "minecraft:armorer", "minecraft:butcher", "minecraft:cartographer", "minecraft:cleric", "minecraft:farmer", "minecraft:fisherman", "minecraft:fletcher", "minecraft:leatherworker", "minecraft:librarian", "minecraft:mason", "minecraft:shepherd", "minecraft:toolsmith", "minecraft:weaponsmith" ] }
+## data/minecraft/tags/item/oak_logs.json
+{ "values": [ "minecraft:oak_log", "minecraft:oak_wood", "minecraft:stripped_oak_log", "minecraft:stripped_oak_wood" ] }
+## data/minecraft/recipe/bucket.json
+{ "type": "minecraft:crafting_shaped", "key": { "#": "minecraft:iron_ingot" }, "pattern": [ "# #", " # " ], "result": { "id": "minecraft:bucket" } }
+## data/minecraft/recipe/iron_ingot_from_iron_block.json
+{ "type": "minecraft:crafting_shapeless", "group": "iron_ingot", "ingredients": [ "minecraft:iron_block" ], "result": { "count": 9, "id": "minecraft:iron_ingot" } }
+## data/minecraft/recipe/smooth_stone.json
+{ "type": "minecraft:smelting", "category": "blocks", "cookingtime": 200, "experience": 0.1, "ingredient": "minecraft:stone", "result": { "id": "minecraft:smooth_stone" } }
+## data/minecraft/recipe/observer.json
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "key": { "#": "minecraft:cobblestone", "Q": "minecraft:quartz", "R": "minecraft:redstone" }, "pattern": [ "###", "RRQ", "###" ], "result": { "id": "minecraft:observer" } }
+## data/minecraft/recipe/bamboo_planks.json
+{ "type": "minecraft:crafting_shapeless", "category": "building", "group": "planks", "ingredients": [ "#minecraft:bamboo_blocks" ], "result": { "count": 2, "id": "minecraft:bamboo_planks" } }
