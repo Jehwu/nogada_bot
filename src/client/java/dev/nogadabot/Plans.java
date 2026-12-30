@@ -104,8 +104,8 @@ enum Plans {
 		// 지붕 물길과 유리 턱 (유리 위에는 골렘이 안 나옴)
 		p.fill(0, 10, 3, 4, 10, 11, STONE, 100);
 		p.air(1, 11, 3, 3, 14, 10);
-		// 골렘은 한 칸 턱을 걸어 올라가므로 두 칸
-		for (int y = 11; y <= 12; y++) {
+		// 골렘은 물에서 떠올라 한 칸을 더 딛고 두 칸 턱도 넘으므로 세 칸
+		for (int y = 11; y <= 13; y++) {
 			String rim = y == 11 ? STONE : "glass";
 			for (int z = 0; z <= 11; z++) {
 				p.set(0, y, z, rim, y * 10);
@@ -228,6 +228,7 @@ enum Plans {
 		p.mops.add(252);
 		p.wet(9, 24, 1, 10, 24, 18);
 		p.wet(1, 24, 9, 18, 24, 10);
+		p.mops.add(280);
 		p.mops.add(900);
 		return p;
 	}

@@ -211,6 +211,8 @@ final class BuildTask implements Task {
 			case AWAY -> away();
 			case BUILD -> build();
 			case MOP -> {
+				if (mopStart == 0) mopStart = clock;
+				if (clock - mopStart > 2400) stuckScaffold.addAll(scaffold);
 				if (mop(new ArrayList<>(scaffold), true)) finish();
 			}
 		}
@@ -865,6 +867,7 @@ final class BuildTask implements Task {
 		Plan.Cell c = plan.cells.get(p);
 		if (c != null && plan.placed(bot.grid.state(p), c.want())) return;
 		scaffold.add(p);
+		if (step == Step.MOP) laidLast.add(p);
 	}
 
 	private void progress() {
@@ -922,7 +925,7 @@ final class BuildTask implements Task {
 		if (mop != null) {
 			// 물길처럼 비어야 하는 칸의 발판을 먼저 치움
 			List<P> dirty = new ArrayList<>();
-			for (P p : scaffold) if (!stuckScaffold.contains(p) && (plan.wet.contains(p) || low >= plan.sealFrom && plan.inside.contains(p))) dirty.add(p);
+			for (P p : scaffold) if (!stuckScaffold.contains(p) && (plan.wet.contains(p) || low >= Math.min(plan.sealFrom, plan.roofFrom) && plan.inside.contains(p))) dirty.add(p);
 			if (!dirty.isEmpty() && !mop(dirty, false)) return;
 		}
 		if (mopping != null) {
@@ -1040,16 +1043,23 @@ final class BuildTask implements Task {
 		if (order >= plan.sealFrom && plan.inside.contains(new P(x, y, z))) return false;
 		if (plan.exit != null && order == CLICK_LATE) {
 			if (plan.cells.get(new P(x, y - 1, z)) instanceof Plan.Cell c && McGrid.name(c.want()).endsWith("trapdoor")) return false;
-			P here = new P(x, y, z);
-			for (Todo t : group) if (here.dist(plan.exit) < t.at().dist(plan.exit)) return true;
+			for (Todo t : group) if (side(x, z, t.at())) return true;
 			return false;
 		}
 		return true;
 	}
 
+	/** 십자 물길의 다락문은 나가는 구멍 쪽에 서서 열어야 갇히지 않음 */
+	private boolean side(int x, int z, P t) {
+		double cx = plan.plugs.stream().mapToInt(P::x).average().orElse(0);
+		double cz = plan.plugs.stream().mapToInt(P::z).average().orElse(0);
+		if (Math.abs(t.z() - cz) > Math.abs(t.x() - cx)) return (x > cx) == (plan.exit.x() > cx);
+		return (z > cz) == (plan.exit.z() > cz);
+	}
+
 	private boolean ready(Todo t) {
 		if (t.kind() != Kind.PLACE) {
-			if (plan.exit != null && t.kind() == Kind.CLICK && bot.here().dist(plan.exit) >= t.at().dist(plan.exit)) return false;
+			if (plan.exit != null && t.kind() == Kind.CLICK && !side(bot.here().x(), bot.here().z(), t.at())) return false;
 			P me = bot.here();
 			// 딛고 선 블록은 밑이 가까울 때만 부숨
 			if (t.kind() == Kind.CLEAR && t.at().equals(me.add(0, -1, 0)) && !shortDrop(t.at())) return false;
@@ -1081,7 +1091,7 @@ final class BuildTask implements Task {
 					if (t.kind() == Kind.PLACE) {
 						if (Placer.reaches(bot.grid, x, y, z, t.at(), t.want(), 4.2)) return true;
 					} else if (!(t.at().x() == x && t.at().z() == z) && dev.nogadabot.core.Sight.canReach(bot.grid, x + 0.5, y + 1.62, z + 0.5, t.at(), 4.2)
-							&& (plan.exit == null || t.kind() != Kind.CLICK || new P(x, y, z).dist(plan.exit) < t.at().dist(plan.exit))) {
+							&& (plan.exit == null || t.kind() != Kind.CLICK || side(x, z, t.at()))) {
 						return true;
 					}
 				}
@@ -1205,7 +1215,7 @@ final class BuildTask implements Task {
 				public boolean done(int x, int y, int z) {
 					boolean above = x == t.x() && z == t.z() && y == t.y() + 1;
 					if (top) return above;
-					return (!above || shortDrop(t)) && !(x == t.x() && z == t.z() && !above) && (last || !plan.clear.contains(new P(x, y, z)) || above)
+					return (!above || shortDrop(t)) && !(x == t.x() && z == t.z() && !above) && (last || !plan.clear.contains(new P(x, y, z)) || lastOrder >= plan.roofFrom && !plan.wet.contains(new P(x, y, z)) || above)
 							&& dev.nogadabot.core.Sight.canReach(bot.grid, x + 0.5, y + 1.62, z + 0.5, t, 4.2);
 				}
 
@@ -1219,7 +1229,8 @@ final class BuildTask implements Task {
 			case FAIL -> {
 				going = false;
 				if (column && topFailed.add(t)) return false;
-				if (climb.add(t)) return false;
+				// 치우러 올라가느라 쌓은 것까지 쌓아서 치우려 들면 끝이 없음
+				if (last && !laidLast.contains(t) && climb.size() < 12 && climb.add(t)) return false;
 				stuckScaffold.add(t);
 			}
 			case DONE -> {
@@ -1232,6 +1243,8 @@ final class BuildTask implements Task {
 
 	private final Set<P> topFailed = new HashSet<>();
 	private final Set<P> climb = new HashSet<>();
+	private final Set<P> laidLast = new HashSet<>();
+	private int mopStart;
 
 	/** 세 칸 넘게 쌓은 기둥의 일부인지 */
 	private boolean pillar(P p) {
