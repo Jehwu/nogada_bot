@@ -211,7 +211,14 @@ final class Placer {
 			double py = t.y() + 0.5 + dy * 0.49;
 			double pz = t.z() + 0.5 + dz * 0.49;
 			if ((px - ex) * dx + (py - ey) * dy + (pz - ez) * dz <= 0.08) continue;
-			if (Sight.clear(g, ex, ey, ez, px, py, pz)) return true;
+			// 모서리에 걸쳐 겨우 보이는 자리는 실제로는 안 되므로, 면의 여러 점 중 절반 넘게 보여야 함
+			int seen = 0;
+			for (int i = 0; i < 5; i++) {
+				double a = i == 1 ? 0.3 : i == 2 ? -0.3 : 0;
+				double b = i == 3 ? 0.3 : i == 4 ? -0.3 : 0;
+				if (Sight.clear(g, ex, ey, ez, px + (dx != 0 ? 0 : a), py + (dx != 0 ? a : dz != 0 ? b : 0), pz + (dz != 0 ? 0 : b))) seen++;
+			}
+			if (seen >= 3) return true;
 		}
 		return false;
 	}

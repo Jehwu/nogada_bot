@@ -55,6 +55,7 @@ enum Plans {
 			p.fill(crops, 2, 1, crops, 2, 8, crop, 950);
 		}
 		p.mops.add(900);
+		p.wet(3, 1, 1, 3, 3, 8);
 		p.optional.add(crop);
 		return p;
 	}
@@ -118,6 +119,8 @@ enum Plans {
 		p.set(2, 3, 2, "lava[level=0]", 900);
 		p.set(2, 4, 0, STONE, 905);
 		p.mops.add(880);
+		p.wet(1, 1, 1, 3, 13, 2);
+		p.wet(1, 11, 3, 3, 13, 10);
 		p.note = "옆에 뚫린 구멍 두 개로 뒤쪽엔 주민 3명, 앞쪽엔 좀비 1마리를 넣고 막아 주세요. 좀비는 이름표를 붙여야 안 사라져요.";
 		return p;
 	}
@@ -216,6 +219,8 @@ enum Plans {
 		p.exit = new dev.nogadabot.core.P(12, 25, 16);
 		for (int x = 1; x <= 18; x++) for (int z = 1; z <= 18; z++) for (int y = 25; y <= 27; y++) p.inside.add(new dev.nogadabot.core.P(x, y, z));
 		p.mops.add(252);
+		p.wet(9, 24, 1, 10, 24, 18);
+		p.wet(1, 24, 9, 18, 24, 10);
 		p.mops.add(900);
 		return p;
 	}

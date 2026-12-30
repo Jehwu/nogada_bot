@@ -97,6 +97,8 @@ final class BuildTask implements Task {
 		this.max = b[1];
 		this.walker = new Walker(bot);
 		this.walker.onPlace = this::laid;
+		// 계단이나 길이 있으면 돌아가더라도 걸어서 감
+		this.walker.placeCost = 14;
 		this.placer = new Placer(bot);
 		this.opener = new Opener(bot);
 		this.opener.onPlace(this::laid);
@@ -291,10 +293,11 @@ final class BuildTask implements Task {
 				out.add(new Todo(p, PLUG, 231, Kind.PLACE));
 			}
 		}
-		// 드나드는 구멍에 발판이 들어가 있으면 뚫음
-		if (least < plan.sealFrom && plan.exit != null) {
+		// 마지막에 막을 구멍에 발판이 들어가 있으면 뚫음
+		if (least < Integer.MAX_VALUE) {
 			for (Plan.Cell c : plan.cells.values()) {
-				if (c.order() >= plan.sealFrom && !bot.grid.state(c.at()).canBeReplaced() && !hopeless.contains(c.at())) out.add(new Todo(c.at(), null, 0, Kind.CLEAR));
+				if (c.order() < plan.sealFrom || c.order() <= least || Plan.fluid(c.want())) continue;
+				if (!bot.grid.state(c.at()).canBeReplaced() && !hopeless.contains(c.at())) out.add(new Todo(c.at(), null, 0, Kind.CLEAR));
 			}
 		}
 		for (P p : plan.clear) {
@@ -868,6 +871,7 @@ final class BuildTask implements Task {
 		lastProgress = clock;
 		later.clear();
 		badSpots.clear();
+		noWay = 0;
 	}
 
 	private void build() {
@@ -884,6 +888,8 @@ final class BuildTask implements Task {
 				case DONE -> { }
 				case FAIL -> {
 					going = false;
+					noWay++;
+					Bot.LOG.info("길 없음: {} 에서 {}", bot.here(), heading.isEmpty() ? null : heading.get(0));
 					giveUpGroup();
 				}
 				default -> {
@@ -898,7 +904,8 @@ final class BuildTask implements Task {
 		if (open.isEmpty()) {
 			if (todo.isEmpty()) {
 				to(Step.MOP);
-			} else if (clock - lastProgress > 300 * (escapes + 1) && escapes < 4) {
+			} else if (clock - lastProgress > 300 * (escapes + 1) && escapes < 4 && noWay >= 2) {
+				noWay = 0;
 				escapes++;
 				breaking = wall();
 			} else if (clock - lastProgress > 1800) {
@@ -912,7 +919,7 @@ final class BuildTask implements Task {
 		if (mop != null) {
 			// 물길처럼 비어야 하는 칸의 발판을 먼저 치움
 			List<P> dirty = new ArrayList<>();
-			for (P p : scaffold) if (!stuckScaffold.contains(p) && (plan.clear.contains(p) || plan.cells.containsKey(p) && plan.cells.get(p).order() < CLICK_LATE)) dirty.add(p);
+			for (P p : scaffold) if (!stuckScaffold.contains(p) && (plan.wet.contains(p) || low >= plan.sealFrom && plan.inside.contains(p))) dirty.add(p);
 			if (!dirty.isEmpty() && !mop(dirty, false)) return;
 		}
 		mopping = null;
@@ -955,6 +962,7 @@ final class BuildTask implements Task {
 			// 와 봤는데 안 되는 것들
 			going = false;
 			badSpots.add(me);
+			Bot.LOG.info("여기선 안 됨: {} 에서 {}", me, group.get(0));
 			if (badSpots.size() % 6 == 0) {
 				giveUpGroup();
 				return;
@@ -966,6 +974,8 @@ final class BuildTask implements Task {
 	/** 벽에 갇혔을 때 나갈 구멍으로 부술 칸들. 나중에 다시 놓음 */
 	private List<P> breaking;
 	private int escapes;
+	/** 하나도 못 놓은 채 길 찾기에 실패한 횟수 */
+	private int noWay;
 
 	private List<P> wall() {
 		P me = bot.here();

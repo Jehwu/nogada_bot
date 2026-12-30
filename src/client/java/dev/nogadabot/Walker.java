@@ -52,6 +52,8 @@ final class Walker {
 	boolean canTunnel = true;
 	/** 발판을 놓을 때마다 알려 줌 */
 	java.util.function.Consumer<P> onPlace;
+	/** 블록 하나 놓는 걸 몇 칸 걷는 것만큼으로 칠지. 0이면 기본 */
+	double placeCost;
 	/** 지금 블록을 놓으면서 가는 중인지 */
 	private boolean building;
 	/** 캐면서 가는 중인지. 다른 방법이 다 안 될 때만 */
@@ -144,6 +146,7 @@ final class Walker {
 	private void startSearch() {
 		aim = aim();
 		search = new PathSearch(grid, bot.here(), aim, canDig(), digging ? 1 : maxDrop, digging ? Math.min(maxNodes, 30000) : maxNodes, cost, building ? blocks() : 0);
+		if (placeCost > 0) search.place = placeCost;
 		searchReached = false;
 		state = State.SEARCH;
 	}

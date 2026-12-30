@@ -46,6 +46,8 @@ final class Plan {
 	/** 짓는 동안 떨어지지 않게 막아 두는 구멍. unplugAt 순서가 되면 뚫음 */
 	final Set<P> plugs = new HashSet<>();
 	int unplugAt = Integer.MAX_VALUE;
+	/** 물이나 용암이 지나갈 칸. 붓기 전에 여기 있는 발판은 치움 */
+	final Set<P> wet = new HashSet<>();
 	/** 다 지은 뒤에 알려 줄 말 */
 	String note = "";
 	/** 나가는 구멍. 다락문은 여기서 먼 것부터, 구멍 쪽에 서서 엶 */
@@ -93,6 +95,10 @@ final class Plan {
 		for (int y = y1; y <= y2; y++) for (int z = z1; z <= z2; z++) for (int x = x1; x <= x2; x++) noStand.add(new P(x, y, z));
 	}
 
+	void wet(int x1, int y1, int z1, int x2, int y2, int z2) {
+		for (int y = y1; y <= y2; y++) for (int z = z1; z <= z2; z++) for (int x = x1; x <= x2; x++) wet.add(new P(x, y, z));
+	}
+
 	private Collection<P> all() {
 		List<P> out = new ArrayList<>(cells.keySet());
 		out.addAll(clear);
@@ -133,6 +139,7 @@ final class Plan {
 		}
 		for (P p : clear) out.clear.add(turn(p, cx, b[0], origin, turn));
 		for (P p : inside) out.inside.add(turn(p, cx, b[0], origin, turn));
+		for (P p : wet) out.wet.add(turn(p, cx, b[0], origin, turn));
 		for (P p : noStand) out.noStand.add(turn(p, cx, b[0], origin, turn));
 		return out;
 	}
