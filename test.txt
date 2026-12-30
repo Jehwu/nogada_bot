@@ -1,0 +1,116 @@
+[21:34:12] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 자세한 설정 : 버튼 24개, 닫으면 처음 설정으로
+[21:34:24] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 개수 직접 입력 : 비우면 꺼짐=true, [벌목 300개] [벌목 끝없이]
+[21:34:25] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 메뉴 : 열림=true, 예약 [철 80개, 벌목 80개], 뺀 뒤 0개, 닫힘=true
+[21:34:25] [Render thread/INFO] (노가다 봇) 벌목 12개 시작할게요
+[21:34:25] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 12개 시작할게요
+[21:34:29] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (3.6 -60.0 3.6) 피 20 배고픔 20 벌목 0/12 | 나무 캐는 중
+[21:34:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 115 (3.6 -60.0 3.6) 피 20 배고픔 20 벌목 0/12 | 원목 줍는 중
+[21:34:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 185 (6.1 -60.0 6.6) 피 20 배고픔 20 벌목 4/12 | 나무로 가는 중
+[21:34:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (4.6 -60.0 5.4) 피 20 배고픔 20 벌목 4/12 | 나무로 가는 중
+[21:34:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 225 (3.5 -60.0 10.6) 피 20 배고픔 20 벌목 4/12 | 나무 캐는 중
+[21:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 335 (3.5 -60.0 10.8) 피 20 배고픔 20 벌목 4/12 | 나무로 가는 중
+[21:34:46] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 340 (3.5 -60.0 11.5) 피 20 배고픔 20 벌목 4/12 | 나무 캐는 중
+[21:34:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (3.5 -60.0 11.6) 피 20 배고픔 20 벌목 4/12 | 원목 줍는 중
+[21:34:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 425 (3.3 -60.0 13.9) 피 20 배고픔 20 벌목 9/12 | 나무로 가는 중
+[21:34:51] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 445 (5.5 -60.0 14.5) 피 20 배고픔 20 벌목 9/12 | 나무 캐는 중
+[21:34:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 500 (6.0 -60.0 14.6) 피 20 배고픔 20 벌목 9/12 | 나무로 가는 중
+[21:34:54] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 505 (6.6 -60.0 14.5) 피 20 배고픔 20 벌목 9/12 | 나무 캐는 중
+[21:34:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 590 (6.6 -60.0 14.5) 피 20 배고픔 20 벌목 9/12 | 나무로 가는 중
+[21:34:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 595 (6.6 -60.0 14.5) 피 20 배고픔 20 벌목 9/12 | 원목 줍는 중
+[21:34:59] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 600 (6.6 -60.0 14.5) 피 20 배고픔 20 벌목 9/12 | 원목 줍는 중
+[21:35:00] [Render thread/INFO] (노가다 봇) 벌목 끝! 원목 14개 (34초 걸림, 블록 32개 캠)
+[21:35:00] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 벌목 끝! 원목 14개 (34초 걸림, 블록 32개 캠)
+[21:35:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 625 (9.0 -60.0 16.6) 피 20 배고픔 20 정지 | 
+[21:35:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 갑옷 입기 : 투구와 흉갑 true
+[21:35:00] [Server thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 집에 남은 원목 81
+[21:35:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 벌목 : 원목 14개, 집 원목 그대로=true, 625틱
+[21:35:01] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[21:35:01] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[21:35:02] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[21:35:02] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[21:35:03] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.7 -59.0 60.5) 피 18 배고픔 20 집으로 가기 0/0 | Spider와 싸우는 중
+[21:35:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 35 (41.2 -60.0 62.0) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (21칸 남음)
+[21:35:07] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 70 (35.5 -60.0 55.6) 피 20 배고픔 20 집으로 가기 0/0 | Spider와 싸우는 중
+[21:35:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 85 (36.2 -60.0 57.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (17칸 남음)
+[21:35:08] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (33.3 -60.0 55.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (17칸 남음)
+[21:35:13] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:35:13] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:35:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 195 (39.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[21:35:13] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 거미 : 남은 피 20.0, 남은 몬스터 0, 195틱, (39.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[21:35:14] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[21:35:14] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[21:35:15] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[21:35:15] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[21:35:16] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.6 -60.0 72.7) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (32칸 남음)
+[21:35:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (55.5 -60.0 62.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (27칸 남음)
+[21:35:26] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:35:26] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:35:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (41.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[21:35:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 크리퍼 : 남은 피 20.0, 남은 몬스터 1, 200틱, (41.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[21:35:27] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[21:35:27] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[21:35:28] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[21:35:28] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[21:35:30] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 78.0) 피 20 배고픔 20 집으로 가기 0/0 | 몬스터가 많아서 도망 중
+[21:35:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 50 (40.5 -60.0 91.7) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (51칸 남음)
+[21:35:35] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (31.1 -60.0 84.5) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (45칸 남음)
+[21:35:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (21.5 -60.0 61.0) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (28칸 남음)
+[21:35:45] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:35:45] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:35:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 300 (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[21:35:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 좀비 4마리 : 남은 피 20.0, 남은 몬스터 4, 300틱, (39.7 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[21:35:46] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[21:35:46] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[21:35:46] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[21:35:46] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[21:35:48] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 59.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (19칸 남음)
+[21:35:51] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:35:51] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:35:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 70 (40.5 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[21:35:52] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 엔더맨 : 남은 피 20.0, 남은 몬스터 1, 70틱, (40.5 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[21:35:53] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[21:35:53] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[21:35:53] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[21:35:53] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[21:35:55] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.5 -60.0 60.2) 피 20 배고픔 20 집으로 가기 0/0 | Skeleton와 싸우는 중
+[21:35:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 30 (40.5 -60.0 60.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (20칸 남음)
+[21:36:00] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (54.4 -60.0 67.6) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (30칸 남음)
+[21:36:05] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (48.2 -60.0 44.1) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (9칸 남음)
+[21:36:06] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:36:06] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:36:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 230 (41.3 -60.0 41.4) 피 20 배고픔 20 정지 | 
+[21:36:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 못 닿는 스켈레톤 : 남은 피 20.0, 남은 몬스터 0, 230틱, (41.3 -60.0 41.4) 피 20 배고픔 20 정지 | 
+[21:36:07] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[21:36:07] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[21:36:08] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[21:36:08] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[21:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (38.2 -60.0 66.4) 피 20 배고픔 20 집으로 가기 0/0 | Skeleton한테 다가가는 중
+[21:36:10] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 5 (38.7 -60.0 65.6) 피 20 배고픔 20 집으로 가기 0/0 | Skeleton와 싸우는 중
+[21:36:12] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 45 (39.9 -60.0 64.9) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (24칸 남음)
+[21:36:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (50.8 -60.0 54.2) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (17칸 남음)
+[21:36:18] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:36:18] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:36:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 165 (41.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[21:36:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 스켈레톤 (방패 없음) : 남은 피 20.0, 남은 몬스터 0, 165틱, (41.5 -60.0 41.5) 피 20 배고픔 20 정지 | 
+[21:36:19] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (40, -60, 40)
+[21:36:19] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (40, -60, 40)
+[21:36:19] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[21:36:19] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[21:36:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (40.6 -60.0 72.7) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (32칸 남음)
+[21:36:26] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 100 (56.5 -60.0 64.3) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (29칸 남음)
+[21:36:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 200 (42.7 -60.0 42.7) 피 20 배고픔 20 집으로 가기 0/0 | 이동 중 (3칸 남음)
+[21:36:31] [Render thread/INFO] (노가다 봇) 집에 도착했어요
+[21:36:31] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집에 도착했어요
+[21:36:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 210 (41.3 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[21:36:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 크리퍼 (방패 없음) : 남은 피 20.0, 남은 몬스터 1, 210틱, (41.3 -60.0 41.3) 피 20 배고픔 20 정지 | 
+[21:36:33] [Render thread/INFO] (노가다 봇) 집을 지정했어요 (65, -60, 24)
+[21:36:33] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집을 지정했어요 (65, -60, 24)
+[21:36:37] [Render thread/INFO] (노가다 봇) 집으로 갈게요
+[21:36:37] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 집으로 갈게요
+[21:36:37] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 굴 0 (65.5 -60.0 2.5) 피 8 배고픔 20 집으로 가기 0/0 | 굴 입구 막는 중
+[21:36:39] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 굴 40 (65.5 -60.0 2.5) 피 12 배고픔 20 집으로 가기 0/0 | 막힌 굴에서 회복 중 (12/20)
+[21:36:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 굴 80 (65.5 -60.0 2.5) 피 16 배고픔 20 집으로 가기 0/0 | 막은 곳 다시 뚫는 중
+[21:36:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 굴 120 (65.5 -60.0 2.5) 피 19 배고픔 20 집으로 가기 0/0 | 막은 곳 다시 뚫는 중
+[21:36:45] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 굴 160 (65.5 -60.0 4.0) 피 20 배고픔 20 집으로 가기 0/0 | Zombie와 싸우는 중
