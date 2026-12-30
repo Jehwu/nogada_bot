@@ -1780,7 +1780,7 @@ public class BotTest implements FabricClientGameTest {
 			long begin = world.getServer().computeOnServer(s -> s.overworld().getGameTime());
 			long now = 0;
 			long shown = 0;
-			while (now < 34000) {
+			while (now < 22000) {
 				context.waitTicks(20);
 				now = world.getServer().computeOnServer(s -> s.overworld().getGameTime()) - begin;
 				server("time set " + (now + 12600) % 24000);

@@ -34,6 +34,7 @@ final class BuildTask implements Task {
 
 	private record Todo(P at, BlockState want, int order, Kind kind) {}
 
+	private static final BlockState PLUG = Plan.state("cobblestone");
 	/** 한 번에 들고 다닐 재료 칸 수 */
 	private static final int STACKS = 22;
 	/** 다락문 열기처럼 다 놓고 나서 하는 것 */
@@ -279,7 +280,17 @@ final class BuildTask implements Task {
 				out.add(new Todo(c.at(), c.want(), c.order(), Kind.PLACE));
 			}
 		}
+		int least = out.stream().mapToInt(Todo::order).min().orElse(Integer.MAX_VALUE);
+		for (P p : plan.plugs) {
+			boolean open = bot.grid.state(p).canBeReplaced();
+			if (least >= plan.unplugAt) {
+				if (!open && !hopeless.contains(p)) out.add(new Todo(p, null, plan.unplugAt, Kind.CLEAR));
+			} else if (open && !hopeless.contains(p)) {
+				out.add(new Todo(p, PLUG, 231, Kind.PLACE));
+			}
+		}
 		for (P p : plan.clear) {
+			if (plan.plugs.contains(p)) continue;
 			BlockState s = bot.grid.state(p);
 			// 발판은 다 쓰고 나서 한꺼번에 치움
 			if (s.canBeReplaced() || pushed(s) || scaffold.contains(p) || hopeless.contains(p) || (bot.grid.at(p) & Grid.OPEN) != 0 && !s.getFluidState().isEmpty()) continue;
@@ -309,9 +320,8 @@ final class BuildTask implements Task {
 			String i = plan.item(t.want());
 			if (i.equals("water_bucket")) {
 				// 양동이는 몇 개로 물을 여러 번 떠 옴
-				if (!all && buckets >= 4) continue;
+				if (buckets >= (plan.exit != null ? 4 : 6)) continue;
 				buckets++;
-				if (buckets > 4) continue;
 			}
 			out.merge(i, Plan.amount(t.want()), Integer::sum);
 			if (!all && stacks(out) > STACKS) {
@@ -830,6 +840,7 @@ final class BuildTask implements Task {
 		}
 		if (walker.tick() == Walker.State.FAIL) {
 			going = false;
+			Bot.LOG.info("물까지 길 없음: {} 에서 {}", bot.here(), w);
 			dryWater.add(w);
 			water = null;
 			if (dryWater.size() > 6) bot.stop("물가까지 길을 못 찾았어요. 물 양동이를 넣고 다시 시작해 주세요");

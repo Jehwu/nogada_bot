@@ -43,6 +43,9 @@ final class Plan {
 	final Set<String> optional = new HashSet<>();
 	/** 갇히기 쉬워서 들어가 서지 않는 칸 */
 	final Set<P> noStand = new HashSet<>();
+	/** 짓는 동안 떨어지지 않게 막아 두는 구멍. unplugAt 순서가 되면 뚫음 */
+	final Set<P> plugs = new HashSet<>();
+	int unplugAt = Integer.MAX_VALUE;
 	/** 다 지은 뒤에 알려 줄 말 */
 	String note = "";
 	/** 나가는 구멍. 다락문은 여기서 먼 것부터, 구멍 쪽에 서서 엶 */
@@ -121,6 +124,8 @@ final class Plan {
 		out.mops.addAll(mops);
 		out.optional.addAll(optional);
 		out.note = note;
+		out.unplugAt = unplugAt;
+		for (P p : plugs) out.plugs.add(turn(p, cx, b[0], origin, turn));
 		if (exit != null) out.exit = turn(exit, cx, b[0], origin, turn);
 		for (Cell c : cells.values()) {
 			P p = turn(c.at(), cx, b[0], origin, turn);

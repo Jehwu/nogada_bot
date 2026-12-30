@@ -112,6 +112,9 @@ enum Plans {
 			p.set(x, 11, 11, "glass", 110);
 			p.set(x, 11, 10, "water[level=0]", 880);
 		}
+		// 지붕에 물을 부은 뒤에는 거기 서 있으면 떠밀려 떨어짐
+		for (int x = 1; x <= 3; x++) for (int z = 1; z <= 10; z++) for (int y = 11; y <= 13; y++) p.inside.add(new dev.nogadabot.core.P(x, y, z));
+		p.sealFrom = 880;
 		p.set(2, 3, 2, "lava[level=0]", 900);
 		p.set(2, 4, 0, STONE, 905);
 		p.mops.add(880);
@@ -176,6 +179,9 @@ enum Plans {
 				}
 			}
 		}
+		// 떨어지면 크게 다치는 구멍은 다락문을 열기 전까지 막아 둠
+		for (int x = 9; x <= 10; x++) for (int z = 9; z <= 10; z++) p.plugs.add(new dev.nogadabot.core.P(x, 23, z));
+		p.unplugAt = 880;
 		// 바닥 네 조각
 		for (int x = 1; x <= 18; x++) {
 			for (int z = 1; z <= 18; z++) {

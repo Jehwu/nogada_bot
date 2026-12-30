@@ -60,6 +60,9 @@ jobs:
         env: { BOT_TEST: "${{ matrix.test }}", BOT_SEED: "${{ matrix.seed || 'nogada' }}", BOT_LAG: "${{ matrix.lag || '0' }}" }
         run: |
           sudo apt-get update -q; sudo apt-get install -yq xvfb mesa-vulkan-drivers > /dev/null
+          ( mkdir -p /tmp/live; cd /tmp/live; git init -q; git config user.name ci; git config user.email ci@users.noreply.github.com
+            U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+            while sleep 90; do grep -aE 'BOTTEST|노가다 봇' $GITHUB_WORKSPACE/out/test-full.txt > test.txt; git add -A; git commit -qm "$GITHUB_SHA" --amend --allow-empty 2>/dev/null || git commit -qm "$GITHUB_SHA" --allow-empty; git push -qf "$U" HEAD:refs/heads/live-${{ matrix.name }}; done ) > /dev/null 2>&1 &
           [ -z "$BOT_TEST" ] || timeout ${LIMIT:-2700} xvfb-run -a ./gradlew runClientGameTest --console=plain > out/test-full.txt 2>&1 || true
           grep -E 'BOTTEST|노가다 봇|\[CHAT\]' out/test-full.txt > out/test.txt || true
           tail -c 60000 out/test-full.txt > out/test-tail.txt; rm out/test-full.txt
