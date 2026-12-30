@@ -1,0 +1,69 @@
+[21:34:12] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:12] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:13] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[21:34:17] [Render thread/INFO] (노가다 봇) 팜 짓기 시작할게요
+[21:34:17] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 팜 짓기 시작할게요
+[21:34:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 0 (6.1 -34.0 20.5) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 상자로 가는 중
+[21:34:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 400 (3.6 -60.0 12.2) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 상자로 가는 중
+[21:34:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 435 (-1.5 -60.0 5.5) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 상자에서 재료 꺼내는 중
+[21:34:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 445 (-1.6 -60.0 5.4) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 재료 세는 중
+[21:34:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 450 (-2.0 -60.0 5.0) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 상자로 가는 중
+[21:34:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 455 (-2.5 -60.0 4.5) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 상자에서 재료 꺼내는 중
+[21:34:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 460 (-2.5 -60.0 4.5) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 재료 세는 중
+[21:34:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 465 (-2.5 -60.0 4.5) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 상자로 가는 중
+[21:34:41] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 470 (-2.5 -60.0 4.5) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 상자에서 재료 꺼내는 중
+[21:34:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 480 (-2.5 -60.0 4.5) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 재료 세는 중
+[21:34:42] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 485 (-2.5 -60.0 4.5) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 자리 옮기는 중
+[21:34:56] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 760 (3.5 -38.0 20.5) 피 20 배고픔 20 몹타워 짓기 1301/1367 | 치우는 중
+[21:34:56] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=0, -35, 7, want=Block{minecraft:oak_trapdoor}[facing=east,half=top,open=true,powered=false,waterlogged=false], order=890, kind=CLICK] (남은 67)
+[21:34:57] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 775 (3.5 -37.0 20.7) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 자리 옮기는 중
+[21:34:58] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 800 (3.5 -35.0 23.2) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 자리 옮기는 중
+[21:35:01] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 860 (2.5 -34.0 11.5) 피 20 배고픔 20 몹타워 짓기 1300/1367 | 짓는 중
+[21:35:04] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 930 (2.5 -34.0 11.4) 피 20 배고픔 20 몹타워 짓기 1308/1367 | 자리 옮기는 중
+[21:35:06] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 965 (-3.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1308/1367 | 짓는 중
+[21:35:09] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1030 (-3.6 -34.0 17.6) 피 20 배고픔 20 몹타워 짓기 1315/1367 | 자리 옮기는 중
+[21:35:11] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1070 (2.6 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 1315/1367 | 짓는 중
+[21:35:14] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1120 (2.0 -34.0 14.5) 피 20 배고픔 20 몹타워 짓기 1320/1367 | 자리 옮기는 중
+[21:35:15] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1145 (-0.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1320/1367 | 짓는 중
+[21:35:18] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1200 (-0.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1325/1367 | 짓는 중
+[21:35:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1235 (-0.4 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1329/1367 | 자리 옮기는 중
+[21:35:20] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1250 (2.4 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1329/1367 | 짓는 중
+[21:35:22] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=9, -35, 15, want=Block{minecraft:oak_trapdoor}[facing=south,half=top,open=true,powered=false,waterlogged=false], order=891, kind=CLICK] (남은 35)
+[21:35:22] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1280 (2.5 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1332/1367 | 자리 옮기는 중
+[21:35:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1295 (4.6 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1332/1367 | 짓는 중
+[21:35:31] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1470 (4.0 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1350/1367 | 자리 옮기는 중
+[21:35:32] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1475 (3.4 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1350/1367 | 짓는 중
+[21:35:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1500 (3.4 -34.0 17.5) 피 20 배고픔 20 몹타워 짓기 1353/1367 | 자리 옮기는 중
+[21:35:33] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1510 (2.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1353/1367 | 짓는 중
+[21:35:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1515 (2.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1354/1367 | 자리 옮기는 중
+[21:35:34] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1530 (2.5 -34.0 20.6) 피 20 배고픔 20 몹타워 짓기 1354/1367 | 짓는 중
+[21:35:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1600 (2.5 -34.0 20.6) 피 20 배고픔 20 몹타워 짓기 1361/1367 | 짓는 중
+[21:35:38] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1605 (2.5 -34.0 20.6) 피 20 배고픔 20 몹타워 짓기 1362/1367 | 자리 옮기는 중
+[21:35:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1635 (6.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1362/1367 | 짓는 중
+[21:35:40] [Render thread/INFO] (노가다 봇) 다음 할 일 Todo[at=3, -35, 23, want=Block{minecraft:cobblestone}, order=900, kind=PLACE] (남은 3)
+[21:35:40] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1650 (6.5 -34.0 18.5) 피 20 배고픔 20 몹타워 짓기 1364/1367 | 자리 옮기는 중
+[21:35:43] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1695 (3.4 -37.0 21.3) 피 20 배고픔 20 몹타워 짓기 1364/1367 | 짓는 중
+[21:35:44] [Render thread/INFO] (노가다 봇) 몹타워 다 지었어요! (1분 걸림, 블록 1개 캠)
+[21:35:44] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 몹타워 다 지었어요! (1분 걸림, 블록 1개 캠)
+[21:35:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 1720 (3.4 -37.0 21.3) 피 20 배고픔 20 정지 | 
+[21:35:44] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 몹타워 짓기 : 다락문 64 (열림 64), 반블록 406, 1720틱, (3.4 -37.0 21.3) 피 20 배고픔 20 정지 | 
+[21:35:44] [Render thread/INFO] (Minecraft) [System] [CHAT] Your game mode has been updated to Spectator Mode
+[21:35:49] [Render thread/INFO] (Minecraft) [System] [CHAT] Your game mode has been updated to Survival Mode
+[21:36:28] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < GameEventDispatcher.post:45 < ServerLevel.gameEvent:1124 < Entity.vibrationAndSoundEffectsFromBlock:1137 < Entity.applyMovementEmissionAndPlaySound:999 < Entity.move:897 < LivingEntity.handleRelativeFrictionAndCalculateMovement:2793 < LivingEntity.travelInAir:2547 < LivingEntity.travel:2521 < LivingEntity.aiStep:3249 < Mob.aiStep:530 < AgeableMob.aiStep:193 < LivingEntity.tick:2915 < Mob.tick:395 < AbstractCubeMob.tick:130 < ServerLevel.tickNonPassenger:860 < ServerLevel$$Lambda/0x00000000419a6e68.accept:-1 < Level.guardEntityTick:484 < ServerLevel.lambda$tick$0:453
+[21:36:28] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < LambdaForm$MH/0x0000000041455c00.invoke:-1 < LambdaForm$MH/0x00000000411cb400.invokeExact_MT:-1 < DowncallStub/0x00000000411c8800.invoke:-1 < LambdaForm$DMH/0x00000000411c8c00.invokeStatic:-1 < LambdaForm$MH/0x0000000041455800.invoke:-1 < LambdaForm$MH/0x00000000411cac00.invokeExact_MT:-1 < JNIBindingsImpl/0x0000000040308000.callPPV:-1 < JNI.callPPV:2491 < KHRSynchronization2.nvkCmdPipelineBarrier2KHR:189 < KHRSynchronization2.vkCmdPipelineBarrier2KHR:194 < VulkanGpuSurface.blitFromTexture:332 < FrontendGpuSurface.blitFromTexture:106 < Minecraft.renderFrame:1410 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x00000000414091d0.call:-1 < Minecraft.wrapMethod$bbe000$fabric-client-gametest-api-v1$onRun:6269
+[21:36:33] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$bbf000$fabric-client-gametest-api-v1$postRunTasks:5923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x00000000417134f8.call:-1 < MinecraftServer.wrapMethod$bbf000$fabric-client-gametest-api-v1$onRunServer:5903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x00000000416bf680.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:36:33] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x00000000414091d0.call:-1 < Minecraft.wrapMethod$bbe000$fabric-client-gametest-api-v1$onRun:6269 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000004021c000.invokeStaticInit:-1 < LambdaForm$MH/0x0000000040045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x0000000040044c00.invokeStatic:-1 < LambdaForm$MH/0x0000000040045400.invokeExact_MT:-1
+[21:36:38] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$bbf000$fabric-client-gametest-api-v1$postRunTasks:5923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x00000000417134f8.call:-1 < MinecraftServer.wrapMethod$bbf000$fabric-client-gametest-api-v1$onRunServer:5903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x00000000416bf680.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:36:38] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < Unsafe.park:-2 < LockSupport.parkNanos:408 < FramerateLimiter.limitDisplayFPS:35 < Minecraft.renderFrame:1438 < Minecraft.runTick:1294 < Minecraft.run$mixinextras$wrapped$275:983 < Minecraft.mixinextras$bridge$run$mixinextras$wrapped$275$276:-1 < Minecraft$$Lambda/0x00000000414091d0.call:-1 < Minecraft.wrapMethod$bbe000$fabric-client-gametest-api-v1$onRun:6269 < Minecraft.run:-1 < Main.main:290 < LambdaForm$DMH/0x000000004021c000.invokeStaticInit:-1 < LambdaForm$MH/0x0000000040045400.invokeExact_MT:-1 < MinecraftGameProvider.launch:517 < Knot.launch:72 < KnotClient.main:23 < LambdaForm$DMH/0x0000000040044c00.invokeStatic:-1 < LambdaForm$MH/0x0000000040045400.invokeExact_MT:-1
+[21:36:43] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Server thread < Unsafe.park:-2 < LockSupport.park:223 < Phaser$QNode.block:1135 < ForkJoinPool.unmanagedBlock:4364 < ForkJoinPool.managedBlock:4310 < Phaser.internalAwaitAdvance:1065 < Phaser.arriveAndAwaitAdvance:687 < ThreadingImpl.enterPhase:110 < MinecraftServer.handler$bbf000$fabric-client-gametest-api-v1$postRunTasks:5923 < MinecraftServer.runServer$mixinextras$wrapped$308:767 < MinecraftServer.mixinextras$bridge$runServer$mixinextras$wrapped$308$309:-1 < MinecraftServer$$Lambda/0x00000000417134f8.call:-1 < MinecraftServer.wrapMethod$bbf000$fabric-client-gametest-api-v1$onRunServer:5903 < MinecraftServer.runServer:-1 < MinecraftServer.lambda$spin$0:312 < MinecraftServer$$Lambda/0x00000000416bf680.run:-1 < Thread.runWith:1487 < Thread.run:1474
+[21:36:43] [Thread-2/INFO] (Minecraft) [STDOUT]: [BOTTEST] 멈춤 Render thread < LambdaForm$MH/0x00000000414bdc00.invoke:-1 < LambdaForm$MH/0x00000000411f9000.invokeExact_MT:-1 < DowncallStub/0x00000000411f2400.invoke:-1 < LambdaForm$DMH/0x00000000411f2800.invokeStatic:-1 < LambdaForm$MH/0x00000000414bd800.invoke:-1 < LambdaForm$MH/0x00000000411f8800.invokeExact_MT:-1 < JNIBindingsImpl/0x0000000040308000.callPJPV:-1 < JNI.callPJPV:2541 < VK10.nvkDestroyBufferView:2027 < VK10.vkDestroyBufferView:2032 < VulkanRenderPass.lambda$pushDescriptors$0:292 < VulkanRenderPass$$Lambda/0x0000000041a20650.destroy:-1 < VulkanCommandEncoder$$Lambda/0x000000004120b428.destroy:-1 < DestructionQueue$$Lambda/0x000000004141eb68.accept:-1 < ReferenceArrayList.forEach:732 < DestructionQueue.rotate:40 < VulkanCommandEncoder.submit:285 < FrontendCommandEncoder.submit:46
+[21:36:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 9마리 바닥, 13마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[21:37:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 26마리 바닥, 12마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[21:38:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 35마리 바닥, 11마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[21:39:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 49마리 바닥, 14마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[21:40:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 56마리 바닥, 8마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[21:41:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 떨어진 몬스터: 60마리 바닥, 6마리 방, 뼈 -1/0, (0.5 -59.0 12.5) 피 20 배고픔 20 정지 | 
+[21:41:49] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 몬스터가 떨어짐 : 60마리
+[21:41:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[21:41:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 몹타워 짓기 : 다락문 64 (열림 64), 반블록 406, 1720틱, (3.4 -37.0 21.3) 피 20 배고픔 20 정지 | 
+[21:41:50] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 몬스터가 떨어짐 : 60마리
