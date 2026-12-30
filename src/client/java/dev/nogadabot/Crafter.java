@@ -34,6 +34,7 @@ final class Crafter {
 	private int each;
 	private Map<String, String> chosen = new HashMap<>();
 	private boolean closing;
+	private boolean settled;
 	String problem = "";
 
 	Crafter(Bot bot, Recipes.Recipe recipe, int times, P table) {
@@ -77,17 +78,25 @@ final class Crafter {
 			// 남은 재료를 도로 인벤에
 			if (!m.getCarried().isEmpty()) {
 				if (!putBack(m)) return fail("인벤에 빈칸이 없어요");
+				settled = false;
 				return Result.WORKING;
 			}
 			for (int i = 1; i <= w * w; i++) {
 				if (m.getSlot(i).hasItem()) {
 					click(m, i, 0, ContainerInput.QUICK_MOVE);
+					settled = false;
 					return ++idle > 60 ? fail("인벤에 빈칸이 없어요") : Result.WORKING;
 				}
 			}
+			if (!settled) {
+				// 렉이 있으면 서버가 보낸 게 다 올 때까지 기다렸다가 다시 셈
+				settled = true;
+				wait = 2 + 2 * bot.delay();
+				return Result.WORKING;
+			}
 			if (table == null) return Result.DONE;
 			p.closeContainer();
-			wait = 4;
+			wait = 4 + bot.delay();
 			return Result.WORKING;
 		}
 		if (left <= 0) {
@@ -135,6 +144,7 @@ final class Crafter {
 			for (int i = 1; i <= w * w; i++) {
 				if (m.getSlot(i).hasItem()) {
 					click(m, i, 0, ContainerInput.QUICK_MOVE);
+					settled = false;
 					return ++idle > 60 ? fail("인벤에 빈칸이 없어요") : Result.WORKING;
 				}
 			}
@@ -193,6 +203,7 @@ final class Crafter {
 			return Result.WORKING;
 		}
 		filled = true;
+		wait = bot.delay();
 		idle = 0;
 		return Result.WORKING;
 	}
@@ -217,6 +228,8 @@ final class Crafter {
 		}
 		idle = 0;
 		click(m, 0, 0, ContainerInput.PICKUP);
+		// 서버의 늦은 답을 새 결과로 착각하지 않게
+		wait = 1 + bot.delay();
 		left--;
 		if (left <= 0) closing = true;
 		return Result.WORKING;

@@ -1883,7 +1883,8 @@ public class BotTest implements FabricClientGameTest {
 			server("fill -1 -61 -3 0 -61 -2 water");
 			stock(-4, -60, 2, "piston 10", "redstone 80", "iron_ingot 25", "oak_log 12", "observer 1", "quartz 1", "dirt 16", (BAMBOO ? "bamboo" : "sugar_cane") + " 16", "cobblestone 250");
 			site(BAMBOO ? "BAMBOO" : "CANE", 0, -60, 6);
-			context.waitTicks(20);
+			context.waitTicks(LAG > 0 ? 2400 : 20);
+			log("핑 " + context.computeOnClient(mc -> mc.player.connection.getPlayerInfo(mc.player.getUUID()).getLatency()));
 			say("bot build");
 			int t = run(12000, 200);
 			check((BAMBOO ? "대나무" : "사탕수수") + " 팜 짓기", built(-3, -60, 6, 3, -56, 15, "piston}") == 16 && built(-3, -60, 6, 3, -56, 15, BAMBOO ? "bamboo" : "sugar_cane") == 16, "피스톤 " + built(-3, -60, 6, 3, -56, 15, "piston}") + ", 관측기 " + built(-3, -60, 6, 3, -56, 15, "observer")

@@ -1140,6 +1140,7 @@ final class BuildTask implements Task {
 			progress();
 			return;
 		}
+		if (jobTicks == 0 && t.kind() == Kind.CLEAR && todo.size() < 40) Bot.LOG.info("치움: {} 에서 {} 지금 {}", bot.here(), t, s);
 		if (++jobTicks > (t.kind() == Kind.CLEAR ? 400 : 90)) {
 			putOff();
 			return;
