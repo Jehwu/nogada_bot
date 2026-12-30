@@ -883,7 +883,7 @@ final class BuildTask implements Task {
 			work();
 			return;
 		}
-		if (walker.active()) {
+		if (walker.active() && mopping == null) {
 			switch (walker.tick()) {
 				case DONE -> { }
 				case FAIL -> {
@@ -925,7 +925,11 @@ final class BuildTask implements Task {
 			for (P p : scaffold) if (!stuckScaffold.contains(p) && (plan.wet.contains(p) || low >= plan.sealFrom && plan.inside.contains(p))) dirty.add(p);
 			if (!dirty.isEmpty() && !mop(dirty, false)) return;
 		}
-		mopping = null;
+		if (mopping != null) {
+			mopping = null;
+			walker.stop();
+			going = false;
+		}
 		List<Todo> group = new ArrayList<>();
 		boolean lacking = false;
 		for (Todo t : open) {
@@ -1192,7 +1196,9 @@ final class BuildTask implements Task {
 		}
 		if (!going) {
 			going = true;
-			walker.canBuild = false;
+			// 걸어서 못 가는 높은 발판은 옆에 쌓고 올라가서 치움
+			walker.canBuild = climb.contains(t);
+			walker.canTunnel = false;
 			boolean top = column && !topFailed.contains(t);
 			walker.go(new Goal() {
 				@Override
@@ -1213,6 +1219,7 @@ final class BuildTask implements Task {
 			case FAIL -> {
 				going = false;
 				if (column && topFailed.add(t)) return false;
+				if (climb.add(t)) return false;
 				stuckScaffold.add(t);
 			}
 			case DONE -> {
@@ -1224,6 +1231,7 @@ final class BuildTask implements Task {
 	}
 
 	private final Set<P> topFailed = new HashSet<>();
+	private final Set<P> climb = new HashSet<>();
 
 	/** 세 칸 넘게 쌓은 기둥의 일부인지 */
 	private boolean pillar(P p) {

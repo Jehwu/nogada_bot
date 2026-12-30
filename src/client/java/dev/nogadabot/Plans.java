@@ -65,8 +65,8 @@ enum Plans {
 		Plan p = new Plan("철팜");
 		p.anyWood = true;
 		// 녹이는 통
-		p.air(1, 1, 1, 3, 13, 2);
-		p.noStand(1, 1, 1, 3, 13, 2);
+		p.air(1, 1, 1, 3, 14, 2);
+		p.noStand(1, 1, 1, 3, 14, 2);
 		p.noStand(1, 7, 4, 3, 9, 9);
 		p.fill(1, 0, 1, 3, 0, 2, STONE, 0);
 		p.set(1, 0, 1, "hopper[facing=north]", 2);
@@ -103,24 +103,28 @@ enum Plans {
 		p.air(3, 7, 4, 4, 8, 4);
 		// 지붕 물길과 유리 턱 (유리 위에는 골렘이 안 나옴)
 		p.fill(0, 10, 3, 4, 10, 11, STONE, 100);
-		p.air(1, 11, 3, 3, 13, 10);
-		for (int z = 0; z <= 11; z++) {
-			p.set(0, 11, z, "glass", 110);
-			p.set(4, 11, z, "glass", 110);
+		p.air(1, 11, 3, 3, 14, 10);
+		// 골렘은 한 칸 턱을 걸어 올라가므로 두 칸
+		for (int y = 11; y <= 12; y++) {
+			String rim = y == 11 ? STONE : "glass";
+			for (int z = 0; z <= 11; z++) {
+				p.set(0, y, z, rim, y * 10);
+				p.set(4, y, z, rim, y * 10);
+			}
+			for (int x = 1; x <= 3; x++) {
+				p.set(x, y, 0, rim, y * 10);
+				p.set(x, y, 11, rim, y * 10);
+			}
 		}
-		for (int x = 1; x <= 3; x++) {
-			p.set(x, 11, 0, "glass", 110);
-			p.set(x, 11, 11, "glass", 110);
-			p.set(x, 11, 10, "water[level=0]", 880);
-		}
+		for (int x = 1; x <= 3; x++) p.set(x, 11, 10, "water[level=0]", 880);
 		// 지붕에 물을 부은 뒤에는 거기 서 있으면 떠밀려 떨어짐
-		for (int x = 1; x <= 3; x++) for (int z = 1; z <= 10; z++) for (int y = 11; y <= 13; y++) p.inside.add(new dev.nogadabot.core.P(x, y, z));
+		for (int x = 1; x <= 3; x++) for (int z = 1; z <= 10; z++) for (int y = 11; y <= 14; y++) p.inside.add(new dev.nogadabot.core.P(x, y, z));
 		p.sealFrom = 880;
 		p.set(2, 3, 2, "lava[level=0]", 900);
 		p.set(2, 4, 0, STONE, 905);
 		p.mops.add(880);
-		p.wet(1, 1, 1, 3, 13, 2);
-		p.wet(1, 11, 3, 3, 13, 10);
+		p.wet(1, 1, 1, 3, 14, 2);
+		p.wet(1, 11, 3, 3, 14, 10);
 		p.note = "옆에 뚫린 구멍 두 개로 뒤쪽엔 주민 3명, 앞쪽엔 좀비 1마리를 넣고 막아 주세요. 좀비는 이름표를 붙여야 안 사라져요.";
 		return p;
 	}
