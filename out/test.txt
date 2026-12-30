@@ -1,0 +1,6 @@
+[21:34:17] [Render thread/INFO] (노가다 봇) 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:17] [Render thread/INFO] (Minecraft) [System] [CHAT] [노가다 봇] 메뉴는 ; 키, 정지는 ' 키예요. 봇 설정에서 바꿀 수 있어요
+[21:34:17] [Render thread/INFO] (Minecraft) [System] [CHAT] Player0 has made the advancement [Stone Age]
+[21:34:21] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 자리 정하기 : (0.5 -60.0 0.5) 피 20 배고픔 20 정지 | 
+[21:34:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] ===== 결과 =====
+[21:34:23] [Test thread/INFO] (Minecraft) [STDOUT]: [BOTTEST] 통과 자리 정하기 : (0.5 -60.0 0.5) 피 20 배고픔 20 정지 | 
