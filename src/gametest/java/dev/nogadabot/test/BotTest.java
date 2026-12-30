@@ -49,6 +49,7 @@ public class BotTest implements FabricClientGameTest {
 		if (only.contains("travel")) travel();
 		if (only.contains("woods")) woods();
 		if (only.contains("modmenu")) modMenu();
+		if (only.contains("golem")) golems();
 		if (only.contains("perf")) perf();
 		if (only.contains("iron")) iron();
 		if (only.contains("nether")) nether();
@@ -1672,6 +1673,73 @@ public class BotTest implements FabricClientGameTest {
 	}
 
 	/** 철 캐면서 다른 광물도 캐고 돌은 버리기 */
+	/** 어떤 구조가 골렘을 뽑는지 */
+	private void golems() {
+		String kind = System.getenv().getOrDefault("BOT_SEED", "zombie");
+		world = context.worldBuilder().adjustSettings(c -> {
+			c.setGameMode(WorldCreationUiState.SelectedGameMode.CREATIVE);
+			c.setDifficulty(net.minecraft.world.Difficulty.NORMAL);
+		}).create();
+		try {
+			context.waitTicks(60);
+			server("tp @a 6 -60 -6");
+			boolean zombie = kind.startsWith("zombie");
+			int n = zombie ? 3 : Integer.parseInt(kind.replaceAll("\\D", ""));
+			if (zombie) {
+				server("fill -1 -61 -1 3 -58 7 cobblestone");
+				server("fill 1 -60 0 1 -59 0 air");
+				server("setblock 1 -59 1 air");
+				server("fill 0 -59 2 2 -59 3 air");
+				server("fill 0 -60 4 2 -59 6 air");
+			} else {
+				server("fill -1 -61 -1 " + n + " -58 5 cobblestone");
+				server("fill 0 -60 0 " + (n - 1) + " -59 4 air");
+			}
+			int bz = zombie ? 5 : 3;
+			for (int i = 0; i < n; i++) {
+				server("setblock " + i + " -60 " + bz + " red_bed[part=foot,facing=south]");
+				server("setblock " + i + " -60 " + (bz + 1) + " red_bed[part=head,facing=south]");
+				server("summon villager " + (i + .5) + " -60 " + (bz - .5));
+			}
+			if (zombie) server("summon zombie 1.5 -60 0.5 {PersistenceRequired:1b}");
+			server("tick rate 400");
+			long begin = world.getServer().computeOnServer(s -> s.overworld().getGameTime());
+			int[] got = {0};
+			boolean day0 = true;
+			long now = 0;
+			long shown = 0;
+			for (int i = 0; i < 40000 && now < 72000; i++) {
+				context.waitTicks(10);
+				long[] r = world.getServer().computeOnServer(s -> {
+					var l = s.overworld();
+					List<net.minecraft.world.entity.Entity> old = new ArrayList<>();
+					for (var e : l.getAllEntities()) if (e.getType().toString().contains("iron_golem") && e.tickCount > 60) old.add(e);
+					old.forEach(net.minecraft.world.entity.Entity::discard);
+					int asleep = 0;
+					for (var e : l.getAllEntities()) if (e instanceof net.minecraft.world.entity.npc.villager.Villager v && v.isSleeping()) asleep++;
+					return new long[] {l.getGameTime(), old.size(), asleep};
+				});
+				now = r[0] - begin;
+				got[0] += (int) r[1];
+				// 게임 시간으로 밤낮을 직접 맞춤
+				long t = (now + 1000) % 24000;
+				server("time set " + t);
+				boolean day = t < 12500 || t > 23500;
+				if (zombie && day != day0) {
+					day0 = day;
+					server("setblock 1 -59 1 " + (day ? "air" : "cobblestone"));
+				}
+				if (now - shown >= 6000) {
+					shown = now;
+					log(kind + " " + now + "틱 (시각 " + t + "): 골렘 " + got[0] + ", 자는 주민 " + r[2]);
+				}
+			}
+			check("골렘 " + kind, got[0] > 0, got[0] + "마리 / " + now + "틱 = 시간당 철 " + (got[0] * 4L * 72000 / Math.max(1, now)));
+		} finally {
+			close();
+		}
+	}
+
 	/** 봇이 틱마다 얼마나 오래 걸리는지, 어디서 걸리는지 */
 	private void perf() {
 		var event = net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.START_CLIENT_TICK;
